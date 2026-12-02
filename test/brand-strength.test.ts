@@ -1,7 +1,7 @@
 // Copyright 2026 AI Brand Track. Licensed under the Apache License, Version 2.0. See LICENSE.
 
 /**
- * The AI Brand Strength formula and the overall score, pinned: every weight, every ranking bucket, the 50 edge cases,
+ * The AI Brand Strength formula and the overall score, pinned: every weight, every ranking bucket, the no-position case,
  * share of voice, and the worked example in the README.
  */
 import test from 'node:test';
@@ -63,17 +63,18 @@ test('every ranking bucket: <=1 -> 100, <=3 -> 80, <=5 -> 60, <=10 -> 40, >10 ->
   for (const [position, expected] of cases) assert.equal(r(position), expected, `average position ${position}`);
 });
 
-test('no position (0 or undefined) -> ranking 50; a brand that analyzeCompetitors gives 99 (no position at all) -> 20', () => {
+test('no position (0, undefined or null) -> ranking 20, never 50 and never 100; 99 (analyzeCompetitors) -> 20', () => {
   const r = (averagePosition: number) => calculateAIBrandStrength(row({ averagePosition })).breakdown.ranking;
-  assert.equal(r(0), 50);
-  assert.equal(r(undefined as unknown as number), 50);
-  // analyzeCompetitors stores 99 for a brand with no recorded position, which is the > 10 bucket, not the 50.
+  assert.equal(r(0), 20);
+  assert.equal(r(undefined as unknown as number), 20);
+  assert.equal(r(null as unknown as number), 20);
+  // analyzeCompetitors stores 99 for a brand with no recorded position: the > 10 bucket, also 20.
   assert.equal(r(99), 20);
 });
 
-test('the 50/50 edge case: neutral sentiment and no position, nothing else: 0.25 x 50 + 0.20 x 50 = 22.5 -> 23', () => {
+test('neutral sentiment and no position, nothing else: 0.25 x 50 + 0.20 x 20 = 16.5 -> 17', () => {
   const s = calculateAIBrandStrength(row({ sentiment: 'neutral', averagePosition: 0 }));
-  assert.deepEqual(s, { score: 23, breakdown: { visibility: 0, sentiment: 50, shareOfVoice: 0, ranking: 50 } });
+  assert.deepEqual(s, { score: 17, breakdown: { visibility: 0, sentiment: 50, shareOfVoice: 0, ranking: 20 } });
 });
 
 test('inputs are clamped to 0-100 and the score is rounded to a whole number', () => {

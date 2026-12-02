@@ -40,22 +40,22 @@ export function calculateAIBrandStrength(
   const shareOfVoiceScore = Math.min(100, Math.max(0, brandData.shareOfVoice));
 
   // 4. Ranking Score (0-100)
-  // Position 1 = 100, Position 2-3 = 80, Position 4-5 = 60, Position 6-10 = 40, >10 = 20
-  let rankingScore = 0;
-  if (brandData.averagePosition <= 1) {
-    rankingScore = 100;
-  } else if (brandData.averagePosition <= 3) {
-    rankingScore = 80;
-  } else if (brandData.averagePosition <= 5) {
-    rankingScore = 60;
-  } else if (brandData.averagePosition <= 10) {
-    rankingScore = 40;
-  } else if (brandData.averagePosition > 0) {
+  // Position 1 = 100, Position 2-3 = 80, Position 4-5 = 60, Position 6-10 = 40, >10 or no position = 20
+  // "No position" (0, missing, null, undefined) is checked first so 0 never lands in the <= 1 branch.
+  const position = brandData.averagePosition;
+  let rankingScore: number;
+  if (!position || position <= 0) {
     rankingScore = 20;
-  }
-  // If no position data, give neutral score
-  if (brandData.averagePosition === 0 || !brandData.averagePosition) {
-    rankingScore = 50;
+  } else if (position <= 1) {
+    rankingScore = 100;
+  } else if (position <= 3) {
+    rankingScore = 80;
+  } else if (position <= 5) {
+    rankingScore = 60;
+  } else if (position <= 10) {
+    rankingScore = 40;
+  } else {
+    rankingScore = 20;
   }
 
   // Calculate weighted composite score

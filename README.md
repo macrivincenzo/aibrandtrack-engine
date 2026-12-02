@@ -22,13 +22,11 @@ AI Brand Strength = round(0.35 x Visibility + 0.25 x Sentiment + 0.20 x Share of
 - **Sentiment**: positive = 100, neutral = 50, negative = 0, taken from the most common label among the rated answers.
 - **Share of voice**: your mentions ÷ mentions of all tracked brands (you and your competitors) × 100. A brand is counted
   at most once per answer.
-- **Ranking**, from the average position: 1 → 100, up to 3 → 80, up to 5 → 60, up to 10 → 40, worse → 20, no data
-  (an average position of 0 or none given) → 50.
+- **Ranking**, from the average position: 1 → 100, up to 3 → 80, up to 5 → 60, up to 10 → 40, worse or no
+  position → 20. No position = 20.
 
 Position and sentiment only exist for answers where a reader model ranks the brands (in the AI Brand Track product:
-Claude and Perplexity answers). Screen reads get no position and count as neutral. `analyzeCompetitors` stores an
-average position of 99 for a brand that has no recorded position, so for screen reads Ranking is **20**, not 50. The 50
-applies only when you pass an average position of 0 (or none) yourself.
+Claude and Perplexity answers). Screen reads get no position and count as neutral, so their Ranking is 20.
 
 ### Worked example
 
