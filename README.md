@@ -9,6 +9,8 @@ DataForSEO.
 any source, so answers you collect from Claude, Perplexity or any other engine can be scored the same way. The exported
 `AnswerProvider` type (`(prompt) => Promise<AIResponse | null>`) is the shape to write such an adapter in.
 
+Planned for v1.1: Claude and Perplexity adapters.
+
 ## How the 0-100 score is computed
 
 ```
