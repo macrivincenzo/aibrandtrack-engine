@@ -1,0 +1,844 @@
+// Copyright 2026 AI Brand Track. Licensed under the Apache License, Version 2.0. See LICENSE.
+// Portions derived from FireGEO, Copyright (c) 2025 Mendable AI, MIT. See NOTICE.
+
+/**
+ * Enhanced brand detection utilities for accurate brand mention matching
+ * Supports smart matching for ANY brand (small businesses, startups, enterprises)
+ */
+
+import { getBrandDetectionConfig } from './brand-detection-config.js';
+// Word edges in every language: JavaScript's \b and \w only know a-z, so a name starting with Å, Ä or Ö was never
+// found, a short name was found inside a longer word, and the cleaned name lost its non-ASCII letters.
+import { WORD_START as S, WORD_END as E } from '../words.js';
+
+/**
+ * Patterns with Unicode classes take about twice as long to build, and the same name's patterns are built for every
+ * answer it is checked against (one run reads dozens of answers for several names), so each is built once and reused.
+ * lastIndex is reset on every hand-out, so a global pattern always starts from the beginning.
+ */
+const compiled = new Map<string, RegExp>();
+function rx(source: string, flags: string): RegExp {
+  const key = `${flags}/${source}`;
+  let re = compiled.get(key);
+  if (!re) {
+    if (compiled.size > 5000) compiled.clear();
+    re = new RegExp(source, flags);
+    compiled.set(key, re);
+  }
+  re.lastIndex = 0;
+  return re;
+}
+
+/**
+ * SMART BRAND MATCHING SYSTEM
+ * Works for any brand - small bakeries to big enterprises!
+ * 
+ * Features:
+ * 1. Parentheses extraction - "Amazon Web Services (AWS)" matches "AWS"
+ * 2. Auto-abbreviation - "Best Bakery Shop" matches "BBS"
+ * 3. Full name expansion - "AWS" matches "Amazon Web Services"
+ * 4. Fuzzy matching - handles hyphens, spaces, special chars
+ * 5. Suffix handling - ignores Inc, LLC, Ltd, etc.
+ */
+
+/**
+ * Extracts abbreviations and full names from text with parentheses
+ * e.g., "Amazon Web Services (AWS)" → { fullName: "Amazon Web Services", abbreviation: "AWS" }
+ * e.g., "AWS (Amazon Web Services)" → { fullName: "Amazon Web Services", abbreviation: "AWS" }
+ */
+export function extractParenthesesVariations(text: string): { fullName: string; abbreviation: string }[] {
+  const results: { fullName: string; abbreviation: string }[] = [];
+  
+  // Pattern 1: "Full Name (ABBREV)" - e.g., "Amazon Web Services (AWS)"
+  // Letters in every language (\p{L}, \p{Lu}): [A-Za-z] cut a name starting with "Ö" after its first letter.
+  const pattern1 = new RegExp('(\\p{L}[\\p{L}\\s&\\-.]+?)\\s*\\((\\p{Lu}{2,10})\\)', 'gu');
+  let match;
+  while ((match = pattern1.exec(text)) !== null) {
+    results.push({
+      fullName: match[1].trim(),
+      abbreviation: match[2].trim()
+    });
+  }
+  
+  // Pattern 2: "ABBREV (Full Name)" - e.g., "AWS (Amazon Web Services)"
+  const pattern2 = new RegExp(`${S}(\\p{Lu}{2,10})\\s*\\((\\p{L}[\\p{L}\\s&\\-.]+?)\\)`, 'gu');
+  while ((match = pattern2.exec(text)) !== null) {
+    results.push({
+      fullName: match[2].trim(),
+      abbreviation: match[1].trim()
+    });
+  }
+  
+  // Pattern 3: "Full Name - ABBREV" or "ABBREV - Full Name"
+  const pattern3 = new RegExp(`(\\p{L}[\\p{L}\\s&]+?)\\s*[-–—]\\s*(\\p{Lu}{2,10})${E}`, 'gu');
+  while ((match = pattern3.exec(text)) !== null) {
+    results.push({
+      fullName: match[1].trim(),
+      abbreviation: match[2].trim()
+    });
+  }
+  
+  return results;
+}
+
+/**
+ * Generates an abbreviation from a multi-word brand name
+ * e.g., "Best Bakery Shop" → "BBS"
+ * e.g., "Google Cloud Platform" → "GCP"
+ */
+export function generateAbbreviation(brandName: string): string[] {
+  const words = brandName.trim().split(/\s+/).filter(w => w.length > 0);
+  const abbreviations: string[] = [];
+  
+  if (words.length >= 2) {
+    // First letter of each word (uppercase)
+    const firstLetters = words.map(w => w.charAt(0).toUpperCase()).join('');
+    if (firstLetters.length >= 2) {
+      abbreviations.push(firstLetters);
+    }
+    
+    // First letter of significant words (skip common words like "of", "the", "and")
+    const skipWords = ['of', 'the', 'and', 'for', 'to', 'in', 'on', 'at', 'by', 'a', 'an'];
+    const significantWords = words.filter(w => !skipWords.includes(w.toLowerCase()));
+    if (significantWords.length >= 2) {
+      const sigAbbrev = significantWords.map(w => w.charAt(0).toUpperCase()).join('');
+      if (sigAbbrev !== firstLetters && sigAbbrev.length >= 2) {
+        abbreviations.push(sigAbbrev);
+      }
+    }
+  }
+  
+  return abbreviations;
+}
+
+/**
+ * Checks if a short string could be an abbreviation of a longer string
+ * e.g., isAbbreviationOf("AWS", "Amazon Web Services") → true
+ */
+export function isAbbreviationOf(short: string, long: string): boolean {
+  if (short.length >= long.length) return false;
+  
+  const shortUpper = short.toUpperCase();
+  const words = long.split(/\s+/).filter(w => w.length > 0);
+  
+  // Check if first letters match
+  const firstLetters = words.map(w => w.charAt(0).toUpperCase()).join('');
+  if (shortUpper === firstLetters) return true;
+  
+  // Check without common words
+  const skipWords = ['of', 'the', 'and', 'for', 'to', 'in', 'on', 'at', 'by', 'a', 'an'];
+  const significantWords = words.filter(w => !skipWords.includes(w.toLowerCase()));
+  const sigFirstLetters = significantWords.map(w => w.charAt(0).toUpperCase()).join('');
+  if (shortUpper === sigFirstLetters) return true;
+  
+  return false;
+}
+
+/**
+ * Strips markdown formatting from text for cleaner brand matching
+ * Removes: **bold**, *italic*, `code`, [links](url), # headers, etc.
+ */
+export function stripMarkdown(text: string): string {
+  return text
+    // Remove bold/italic: **text** or *text* or ***text***
+    .replace(/\*{1,3}([^*]+)\*{1,3}/g, '$1')
+    // Remove code blocks: `code`
+    .replace(/`([^`]+)`/g, '$1')
+    // Remove links: [text](url)
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    // Remove headers: # Header
+    .replace(/^#{1,6}\s+/gm, '')
+    // Remove horizontal rules
+    .replace(/^[-*_]{3,}$/gm, '')
+    // Remove blockquotes: > text
+    .replace(/^>\s+/gm, '')
+    // Remove numbered list markers but keep text: 1. text -> text
+    .replace(/^\d+\.\s+/gm, '')
+    // Remove bullet list markers: - text or * text
+    .replace(/^[-*]\s+/gm, '')
+    // Clean up extra whitespace
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * UNIVERSAL SMART BRAND MATCHER
+ * Works for ANY brand - small bakeries to big enterprises!
+ * 
+ * Matching strategies (in order of confidence):
+ * 1. Exact match
+ * 2. Parentheses extraction
+ * 3. Contains match (bidirectional) - NEW!
+ * 4. Word prefix match - NEW!
+ * 5. Word overlap scoring - NEW!
+ * 6. Abbreviation matching
+ * 7. Suffix expansion - NEW!
+ * 8. Fuzzy variations
+ */
+export function smartBrandMatch(text: string, brandName: string, opts: { freeText?: boolean } = {}): {
+  found: boolean;
+  matchedText: string | null;
+  matchType: 'exact' | 'abbreviation' | 'fullname' | 'parentheses' | 'contains' | 'prefix' | 'overlap' | 'fuzzy' | 'none';
+  confidence: number;
+} {
+  // IMPORTANT: Strip markdown formatting first!
+  const cleanText = stripMarkdown(text);
+  const textLower = cleanText.toLowerCase();
+  const brandLower = brandName.toLowerCase().trim();
+  const brandClean = brandLower.replace(rx('[^\\p{L}\\p{N}\\s]', 'gu'), '').trim();
+  const brandWords = brandClean.split(/\s+/).filter(w => w.length > 0);
+  
+  // ============================================================
+  // 1. EXACT MATCH (highest confidence)
+  // ============================================================
+  // First try exact match with word boundaries
+  const exactPattern = rx(`${S}${escapeRegex(brandLower)}${E}`, 'iu');
+  if (exactPattern.test(cleanText)) {
+    const match = cleanText.match(exactPattern);
+    return { found: true, matchedText: match?.[0] || brandName, matchType: 'exact', confidence: 1.0 };
+  }
+  
+  // Also try exact match when brand is followed by special characters (+, &, etc.)
+  // This handles cases like "Java Burn + Control Coffee" where brand is "Java Burn"
+  // Pattern: brand name followed by optional whitespace and then special char or capital letter
+  const exactWithSpecialChars = rx(`${S}${escapeRegex(brandLower)}(?:\\s*[+&]|\\s+[A-Z]|\\s*[+&]\\s*[A-Z])`, 'iu');
+  if (exactWithSpecialChars.test(cleanText)) {
+    // Extract just the brand name part
+    const match = cleanText.match(rx(`${S}${escapeRegex(brandLower)}`, 'iu'));
+    if (match) {
+      return { found: true, matchedText: match[0], matchType: 'exact', confidence: 1.0 };
+    }
+  }
+  
+  // Additional check: brand name as complete phrase even when followed by special chars
+  // This catches "Java Burn + Control Coffee" by matching "Java Burn" as a complete phrase
+  const brandPhrasePattern = new RegExp(`(?:^|\\s)${escapeRegex(brandLower)}(?:\\s*[+&]|\\s+[^\\s]|$)`, 'i');
+  if (brandPhrasePattern.test(cleanText)) {
+    const match = cleanText.match(rx(`${S}${escapeRegex(brandLower)}`, 'iu'));
+    if (match) {
+      return { found: true, matchedText: match[0], matchType: 'exact', confidence: 0.95 };
+    }
+  }
+  
+  // ============================================================
+  // 2. PARENTHESES EXTRACTION
+  // "Amazon Web Services (AWS)" should match "AWS"
+  // "Google Cloud Platform (GCP)" should match "Google Cloud"
+  // ============================================================
+  // Use cleaned text for parentheses extraction
+  // "Name (ABBR)" pairs are guesses too: in free text "SEO-and-AI" became "and (AI)" and counted as a
+  // mention of an unrelated brand. Only when comparing names.
+  const parenthesesVariations = opts.freeText ? [] : extractParenthesesVariations(cleanText);
+  for (const variation of parenthesesVariations) {
+    const fullNameLower = variation.fullName.toLowerCase();
+    const abbrevLower = variation.abbreviation.toLowerCase();
+    
+    // Check if brand matches the abbreviation
+    if (abbrevLower === brandLower) {
+      return { found: true, matchedText: `${variation.fullName} (${variation.abbreviation})`, matchType: 'parentheses', confidence: 0.95 };
+    }
+    // Check if brand matches the full name exactly
+    if (fullNameLower === brandLower) {
+      return { found: true, matchedText: `${variation.fullName} (${variation.abbreviation})`, matchType: 'parentheses', confidence: 0.95 };
+    }
+    // Check if brand is contained in full name (e.g., "Google Cloud" in "Google Cloud Platform")
+    if (fullNameLower.includes(brandLower) && brandLower.length >= 3) {
+      return { found: true, matchedText: `${variation.fullName} (${variation.abbreviation})`, matchType: 'parentheses', confidence: 0.92 };
+    }
+    // Check if full name is contained in brand
+    if (brandLower.includes(fullNameLower) && fullNameLower.length >= 3) {
+      return { found: true, matchedText: `${variation.fullName} (${variation.abbreviation})`, matchType: 'parentheses', confidence: 0.90 };
+    }
+  }
+  
+  // ============================================================
+  // 3. CONTAINS MATCH (BIDIRECTIONAL) - UNIVERSAL!
+  // "Google Cloud" should match "Google Cloud Platform"
+  // "Best Bakery" should match "Best Bakery Shop"
+  // "Java Burn" should match "Java Burn + Control Coffee"
+  // ============================================================
+  // Strategy: Find phrases in text that START with the brand name
+  if (brandWords.length >= 1 && brandClean.length >= 3) {
+    // Look for brand as start of a longer phrase
+    // Updated pattern to handle special characters like +, &, etc.
+    const containsPattern = rx(`${S}${escapeRegex(brandClean)}(?:\\s*[+&]\\s*[\\p{L}\\p{N}_]+|\\s+[\\p{L}\\p{N}_+&]+)*`, 'giu');
+    const containsMatches = cleanText.match(containsPattern);
+    if (containsMatches && containsMatches.length > 0) {
+      // Find the best (longest) match
+      const bestMatch = containsMatches.reduce((a, b) => a.length > b.length ? a : b);
+      if (bestMatch.toLowerCase() !== brandLower) {
+        return { found: true, matchedText: bestMatch, matchType: 'contains', confidence: 0.88 };
+      }
+    }
+    
+    // Also try a simpler pattern: brand name followed by any characters (including special chars)
+    // This catches cases like "Java Burn + Control Coffee"
+    const simpleContainsPattern = rx(`${S}${escapeRegex(brandClean)}(?:\\s*[+&]|\\s+[^\\s]+)*`, 'giu');
+    const simpleMatches = cleanText.match(simpleContainsPattern);
+    if (simpleMatches && simpleMatches.length > 0) {
+      const bestMatch = simpleMatches.reduce((a, b) => a.length > b.length ? a : b);
+      // Only return if it's actually longer than just the brand name
+      if (bestMatch.toLowerCase() !== brandLower && bestMatch.length > brandLower.length) {
+        return { found: true, matchedText: bestMatch.trim(), matchType: 'contains', confidence: 0.85 };
+      }
+    }
+  }
+  
+  // ============================================================
+  // 4. WORD PREFIX MATCH - UNIVERSAL!
+  // All brand words appear at the start of a text phrase
+  // "Google Cloud" matches ["Google", "Cloud", "Platform"]
+  // ============================================================
+  // Strategies 4 to 6 guess from partial words and initials. That is fine when comparing one company
+  // name with another, but in a whole answer they find brands that are not there: a product name made of
+  // similar words was counted as a mention. Skipped for free text.
+  if (!opts.freeText && brandWords.length >= 2) {
+    // Find all multi-word phrases in text (use cleaned text)
+    const textPhrases = extractPhrases(cleanText);
+    for (const phrase of textPhrases) {
+      const phraseWords = phrase.toLowerCase().split(/\s+/).filter(w => w.length > 0);
+      if (phraseWords.length >= brandWords.length) {
+        // Check if brand words are a prefix of phrase words
+        const isPrefix = brandWords.every((word, idx) => 
+          phraseWords[idx] && phraseWords[idx].startsWith(word.substring(0, Math.min(word.length, phraseWords[idx].length)))
+        );
+        if (isPrefix && brandWords.join(' ') !== phraseWords.join(' ')) {
+          return { found: true, matchedText: phrase, matchType: 'prefix', confidence: 0.85 };
+        }
+      }
+    }
+  }
+  
+  // ============================================================
+  // 5. WORD OVERLAP SCORING - UNIVERSAL!
+  // Count matching words between brand and text phrases
+  // If >60% of brand words found, it's a match
+  // ============================================================
+  if (!opts.freeText && brandWords.length >= 2) {
+    const textPhrases = extractPhrases(cleanText);
+    for (const phrase of textPhrases) {
+      const phraseWords = phrase.toLowerCase().split(/\s+/).filter(w => w.length > 0);
+      const matchingWords = brandWords.filter(bw => 
+        phraseWords.some(pw => pw === bw || pw.startsWith(bw) || bw.startsWith(pw))
+      );
+      const overlapRatio = matchingWords.length / brandWords.length;
+      if (overlapRatio >= 0.6 && matchingWords.length >= 2) {
+        return { found: true, matchedText: phrase, matchType: 'overlap', confidence: 0.75 + (overlapRatio * 0.15) };
+      }
+    }
+  }
+  
+  // ============================================================
+  // 6. ABBREVIATION CHECK
+  // "AWS" should match if text contains "Amazon Web Services"
+  // ============================================================
+  if (!opts.freeText && brandName.length <= 6 && brandName === brandName.toUpperCase()) {
+    const words = cleanText.split(/\s+/);
+    for (let i = 0; i < words.length - brandName.length + 1; i++) {
+      const segment = words.slice(i, i + brandName.length + 3).join(' ');
+      if (isAbbreviationOf(brandName, segment)) {
+        return { found: true, matchedText: segment, matchType: 'abbreviation', confidence: 0.85 };
+      }
+    }
+  }
+  
+  // Full name to abbreviation
+  const brandAbbreviations = opts.freeText ? [] : generateAbbreviation(brandName);
+  for (const abbrev of brandAbbreviations) {
+    const abbrevPattern = rx(`${S}${escapeRegex(abbrev)}${E}`, 'iu');
+    if (abbrevPattern.test(cleanText)) {
+      const match = cleanText.match(abbrevPattern);
+      return { found: true, matchedText: match?.[0] || abbrev, matchType: 'fullname', confidence: 0.85 };
+    }
+  }
+  
+  // ============================================================
+  // 7. SUFFIX EXPANSION - UNIVERSAL!
+  // Try brand + common business suffixes
+  // "Google Cloud" → try "Google Cloud Platform", "Google Cloud Services", etc.
+  // ============================================================
+  const commonSuffixes = [
+    'platform', 'services', 'solutions', 'cloud', 'tech', 'technologies',
+    'software', 'systems', 'app', 'apps', 'inc', 'incorporated', 'llc', 
+    'ltd', 'limited', 'corp', 'corporation', 'co', 'company', 'group',
+    'labs', 'studio', 'studios', 'digital', 'online', 'web', 'net',
+    'shop', 'store', 'market', 'hub', 'center', 'centre', 'pro', 'plus',
+    // Nordic company forms: "Example Service AB" is written "Example Service" in an answer.
+    'ab', 'aktiebolag', 'hb', 'handelsbolag', 'kb', 'kommanditbolag',
+  ];
+  
+  for (const suffix of commonSuffixes) {
+    // Try brand + suffix
+    const withSuffix = `${brandClean} ${suffix}`;
+    if (!textLower.includes(withSuffix)) continue; // quick test first: most suffixes are not in the answer
+    const withSuffixPattern = rx(`${S}${escapeRegex(withSuffix)}${E}`, 'iu');
+    if (withSuffixPattern.test(cleanText)) {
+      const match = cleanText.match(withSuffixPattern);
+      return { found: true, matchedText: match?.[0] || withSuffix, matchType: 'fuzzy', confidence: 0.82 };
+    }
+  }
+  
+  // Remove suffix from brand and search. Only a whole last word: as a bare ending, a name ending in "net" lost it
+  // and was counted wherever an answer named the shorter word.
+  for (const suffix of commonSuffixes) {
+    if (brandLower.endsWith(` ${suffix}`)) {
+      const withoutSuffix = brandLower.slice(0, -suffix.length).trim();
+      if (withoutSuffix.length >= 3 && textLower.includes(withoutSuffix)) {
+        const withoutSuffixPattern = rx(`${S}${escapeRegex(withoutSuffix)}${E}`, 'iu');
+        if (withoutSuffixPattern.test(cleanText)) {
+          const match = cleanText.match(withoutSuffixPattern);
+          return { found: true, matchedText: match?.[0] || withoutSuffix, matchType: 'fuzzy', confidence: 0.80 };
+        }
+      }
+    }
+  }
+  
+  // ============================================================
+  // 8. FUZZY MATCH - Handle variations
+  // ============================================================
+  const fuzzyVariations = [
+    brandClean,
+    brandClean.replace(/\s+/g, ''),
+    brandClean.replace(/\s+/g, '-'),
+    brandClean.replace(/\s+/g, '.'),
+    brandLower.replace(/-/g, ' '),
+    brandLower.replace(/-/g, ''),
+    brandLower.replace(/\./g, ' '),
+    brandLower.replace(/\./g, ''),
+  ];
+  
+  for (const variation of fuzzyVariations) {
+    if (variation.length < 2 || !textLower.includes(variation)) continue;
+    const fuzzyPattern = rx(`${S}${escapeRegex(variation)}${E}`, 'iu');
+    if (fuzzyPattern.test(cleanText)) {
+      const match = cleanText.match(fuzzyPattern);
+      return { found: true, matchedText: match?.[0] || variation, matchType: 'fuzzy', confidence: 0.70 };
+    }
+  }
+  
+  // FALLBACK: Try original text if cleaned text didn't match (rare edge cases)
+  if (!opts.freeText && text !== cleanText) {
+    const originalTextLower = text.toLowerCase();
+    if (originalTextLower.includes(brandLower)) {
+      return { found: true, matchedText: brandName, matchType: 'fuzzy', confidence: 0.65 };
+    }
+  }
+  
+  return { found: false, matchedText: null, matchType: 'none', confidence: 0 };
+}
+
+/**
+ * Extract meaningful phrases from text (for word matching)
+ * Returns phrases that look like company/brand names
+ */
+function extractPhrases(text: string): string[] {
+  const phrases: string[] = [];
+  
+  // Extract capitalized phrases (likely proper nouns/brand names)
+  // Capitals and letters in every language: [A-Z][a-z]+ never saw a capital like "Ö" and cut words at "ö".
+  const capitalizedPattern = new RegExp(`${S}(\\p{Lu}\\p{Ll}+(?:\\s+\\p{Lu}\\p{Ll}+)*(?:\\s+(?:Platform|Services|Cloud|Inc|LLC|Ltd|Corp|Co|Solutions|Technologies|Tech|Software|Systems|App|Labs|Studio|Digital|Online|Web|Shop|Store|Pro|Plus))?)${E}`, 'gu');
+  let match;
+  while ((match = capitalizedPattern.exec(text)) !== null) {
+    if (match[1].length >= 3) {
+      phrases.push(match[1]);
+    }
+  }
+  
+  // Extract phrases from numbered lists (common in AI responses)
+  // e.g., "1. Google Cloud Platform (GCP)"
+  const listPattern = new RegExp('\\d+\\.\\s*\\*?\\*?(\\p{L}[\\p{L}\\s\\-.]+?)(?:\\s*[(:\\-*]|$)', 'gmu');
+  while ((match = listPattern.exec(text)) !== null) {
+    const phrase = match[1].trim().replace(/\*+/g, '');
+    if (phrase.length >= 3) {
+      phrases.push(phrase);
+    }
+  }
+  
+  // Extract bold text (often brand names in markdown)
+  const boldPattern = new RegExp('\\*\\*(\\p{L}[\\p{L}\\s\\-.]+?)\\*\\*', 'gu');
+  while ((match = boldPattern.exec(text)) !== null) {
+    if (match[1].length >= 3) {
+      phrases.push(match[1]);
+    }
+  }
+  
+  return [...new Set(phrases)]; // Remove duplicates
+}
+
+/**
+ * Helper to escape special regex characters
+ */
+function escapeRegex(str: string): string {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/**
+ * Normalizes a brand name for consistent matching
+ * @param name The brand name to normalize
+ * @returns Normalized brand name
+ */
+export function normalizeBrandName(name: string): string {
+  const config = getBrandDetectionConfig();
+  const suffixPattern = rx(`${S}(${config.ignoredSuffixes.join('|')})${E}\\.?$`, 'giu');
+  
+  return name
+    .toLowerCase()
+    .trim()
+    // Preserve important punctuation but normalize spacing
+    .replace(/\s+/g, ' ')
+    // Remove possessive forms
+    .replace(rx(`'s${E}`, 'gu'), '')
+    // Remove configured suffixes
+    .replace(suffixPattern, '')
+    .trim();
+}
+
+/**
+ * Generates variations of a brand name for matching
+ * @param brandName The original brand name
+ * @returns Array of possible variations
+ */
+export function generateBrandVariations(brandName: string): string[] {
+  const normalized = normalizeBrandName(brandName);
+  const variations = new Set<string>();
+  
+  // Add original and normalized
+  variations.add(brandName.toLowerCase());
+  variations.add(normalized);
+  
+  // Without spaces
+  variations.add(normalized.replace(/\s+/g, ''));
+  
+  // With dashes instead of spaces
+  variations.add(normalized.replace(/\s+/g, '-'));
+  
+  // With underscores instead of spaces
+  variations.add(normalized.replace(/\s+/g, '_'));
+  
+  // With dots instead of spaces (e.g., "open.ai")
+  variations.add(normalized.replace(/\s+/g, '.'));
+  
+  // Camel case variations
+  const words = normalized.split(' ');
+  if (words.length > 1) {
+    // PascalCase
+    variations.add(words.map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(''));
+    // camelCase
+    variations.add(words[0] + words.slice(1).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(''));
+    // lowercase with no separators
+    variations.add(words.join('').toLowerCase());
+    // Each word capitalized with space
+    variations.add(words.map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ').toLowerCase());
+  }
+  
+  // Handle special characters
+  if (brandName.includes('&')) {
+    variations.add(normalized.replace(/&/g, 'and'));
+    variations.add(normalized.replace(/&/g, 'n'));
+    variations.add(normalized.replace(/&/g, ''));
+  }
+  
+  if (brandName.includes('+')) {
+    variations.add(normalized.replace(/\+/g, 'plus'));
+    variations.add(normalized.replace(/\+/g, 'and'));
+    variations.add(normalized.replace(/\+/g, ''));
+  }
+  
+  // Handle numbers written as words, in every supported language: an answer in Swedish writes a digit in a name as
+  // its Swedish number word, not the English one. The name has no language of its own here, so each list adds its own
+  // variation; a variation only counts when it stands as the whole name in the answer. A new language adds its own row.
+  const numberWords: Record<string, string[]> = {
+    en: ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'],
+    sv: ['noll', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio'],
+  };
+  for (const words of Object.values(numberWords)) {
+    words.forEach((word, digit) => {
+      if (normalized.includes(String(digit))) variations.add(normalized.replace(new RegExp(String(digit), 'g'), word));
+    });
+  }
+  
+  // Common abbreviations
+  const abbrevMap: Record<string, string[]> = {
+    'artificial intelligence': ['ai'],
+    'machine learning': ['ml'],
+    'natural language': ['nl', 'nlp'],
+    'technologies': ['tech'],
+    'laboratories': ['labs'],
+    'solutions': ['sol'],
+    'systems': ['sys'],
+    'software': ['sw'],
+    'hardware': ['hw'],
+    'incorporated': ['inc'],
+    'corporation': ['corp'],
+    'limited': ['ltd'],
+  };
+  
+  Object.entries(abbrevMap).forEach(([full, abbrevs]) => {
+    if (normalized.includes(full)) {
+      abbrevs.forEach(abbrev => {
+        variations.add(normalized.replace(full, abbrev));
+      });
+    }
+  });
+  
+  // Add variations with common TLDs if the brand name looks like a domain
+  if (!brandName.includes('.') && brandName.length > 2) {
+    const commonTlds = ['com', 'io', 'ai', 'dev', 'co', 'net', 'org', 'app'];
+    commonTlds.forEach(tld => {
+      variations.add(`${normalized.replace(/\s+/g, '')}.${tld}`);
+    });
+  }
+  
+  return Array.from(variations);
+}
+
+/**
+ * Creates regex patterns for brand detection with word boundaries
+ * @param brandName The brand name
+ * @param variations Optional additional variations
+ * @returns Array of regex patterns
+ */
+export function createBrandRegexPatterns(brandName: string, variations?: string[]): RegExp[] {
+  return brandPatterns(brandName, variations).map((p) => p.re);
+}
+
+/** The patterns with the lowercase text each needs: a pattern whose text is not in the answer cannot match. */
+function brandPatterns(brandName: string, variations?: string[]): { key: string; re: RegExp }[] {
+  const config = getBrandDetectionConfig();
+  
+  // Get aliases from config if available
+  const configAliases = config.brandAliases.get(brandName) || 
+                        config.brandAliases.get(brandName.toLowerCase()) || [];
+  
+  // Initials are not a mention: "ABC" in an answer is not "Acme Brand Co". A short form only counts
+  // when it is set as an alias for the brand.
+  const allVariations = new Set([
+    ...generateBrandVariations(brandName),
+    ...configAliases,
+    ...(variations || [])
+  ]);
+  
+  const patterns: { key: string; re: RegExp }[] = [];
+
+  allVariations.forEach(variation => {
+    // Escape special regex characters
+    const escaped = variation.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const key = variation.toLowerCase();
+
+    // Create patterns with word boundaries
+    // Basic word boundary pattern
+    patterns.push({ key, re: rx(`${S}${escaped}${E}`, 'iu') });
+
+    // Pattern for hyphenated compounds (e.g., "brand-name-based")
+    patterns.push({ key, re: rx(`${S}${escaped}(?:-[\\p{L}\\p{N}_]+)*${E}`, 'iu') });
+
+    // Pattern for possessive forms
+    patterns.push({ key, re: rx(`${S}${escaped}'s?${E}`, 'iu') });
+
+    // Pattern allowing for common suffixes
+    patterns.push({ key, re: rx(`${S}${escaped}(?:\\s+(?:inc|llc|ltd|corp|corporation|company|co)\\.?)?${E}`, 'iu') });
+  });
+  
+  return patterns;
+}
+
+/**
+ * Detects if a brand is mentioned in text using multiple strategies
+ * @param text The text to search in
+ * @param brandName The brand name to search for
+ * @param options Detection options
+ * @returns Detection result with details
+ */
+export interface BrandDetectionResult {
+  mentioned: boolean;
+  matches: {
+    text: string;
+    index: number;
+    pattern: string;
+    confidence: number;
+  }[];
+  confidence: number;
+}
+
+export interface BrandDetectionOptions {
+  caseSensitive?: boolean;
+  wholeWordOnly?: boolean;
+  includeVariations?: boolean;
+  customVariations?: string[];
+  excludeNegativeContext?: boolean;
+  includeUrlDetection?: boolean;
+  brandUrls?: string[];
+}
+
+export function detectBrandMention(
+  text: string, 
+  brandName: string, 
+  options: BrandDetectionOptions = {}
+): BrandDetectionResult {
+  const {
+    caseSensitive = false,
+    wholeWordOnly = true,
+    includeVariations = true,
+    customVariations = [],
+    excludeNegativeContext = false
+  } = options;
+  
+  // Strip markdown formatting for cleaner matching
+  const cleanedText = stripMarkdown(text);
+  const searchText = caseSensitive ? cleanedText : cleanedText.toLowerCase();
+  const matches: BrandDetectionResult['matches'] = [];
+  
+  // FIRST: Try smart brand matching (handles abbreviations, parentheses, etc.)
+  // Pass original text - smartBrandMatch handles markdown stripping internally
+  const smartMatch = smartBrandMatch(text, brandName, { freeText: true });
+  
+  if (smartMatch.found && smartMatch.matchedText) {
+    const matchIndex = cleanedText.toLowerCase().indexOf(smartMatch.matchedText.toLowerCase());
+    matches.push({
+      text: smartMatch.matchedText,
+      index: matchIndex >= 0 ? matchIndex : 0,
+      pattern: `smart:${smartMatch.matchType}`,
+      confidence: smartMatch.confidence
+    });
+  }
+  
+  // THEN: Also try traditional pattern matching for additional matches
+  // A whole-word pattern is only run when its text is in the answer at all (quick test first).
+  const lowerText = cleanedText.toLowerCase();
+  const patterns = wholeWordOnly
+    ? brandPatterns(brandName, customVariations).filter((p) => lowerText.includes(p.key)).map((p) => p.re)
+    : [new RegExp(escapeRegex(brandName), caseSensitive ? 'g' : 'gi')];
+  
+  // Search with each pattern
+  patterns.forEach(pattern => {
+    const regex = rx(pattern.source, pattern.flags.includes('g') ? pattern.flags : pattern.flags + 'g');
+    let match;
+    
+    while ((match = regex.exec(searchText)) !== null) {
+      const matchText = match[0];
+      const matchIndex = match.index;
+      
+      // Check for negative context if requested
+      if (excludeNegativeContext) {
+        const contextStart = Math.max(0, matchIndex - 50);
+        const contextEnd = Math.min(searchText.length, matchIndex + matchText.length + 50);
+        const context = searchText.substring(contextStart, contextEnd);
+        
+        const negativePatterns = [
+          /\bnot\s+(?:recommended|good|worth|reliable)/i,
+          /\bavoid\b/i,
+          /\bworse\s+than\b/i,
+          /\binferior\s+to\b/i,
+          /\bdon't\s+(?:use|recommend|like)\b/i
+        ];
+        
+        const hasNegativeContext = negativePatterns.some(np => np.test(context));
+        if (hasNegativeContext) continue;
+      }
+      
+      // Calculate confidence based on match quality
+      let confidence = 0.5; // Base confidence
+      
+      // Exact match (case-insensitive)
+      if (matchText.toLowerCase() === brandName.toLowerCase()) {
+        confidence = 1.0;
+      }
+      // Exact match with suffix
+      else if (matchText.toLowerCase().startsWith(brandName.toLowerCase() + ' ')) {
+        confidence = 0.9;
+      }
+      // Variation match
+      else if (includeVariations) {
+        confidence = 0.7;
+      }
+      
+      matches.push({
+        text: matchText,
+        index: matchIndex,
+        pattern: pattern.source,
+        confidence
+      });
+    }
+  });
+  
+  // Remove duplicate matches at the same position
+  const uniqueMatches = matches.reduce((acc, match) => {
+    const existing = acc.find(m => m.index === match.index);
+    if (!existing || match.confidence > existing.confidence) {
+      return [...acc.filter(m => m.index !== match.index), match];
+    }
+    return acc;
+  }, [] as typeof matches);
+  
+  // Calculate overall confidence
+  const overallConfidence = uniqueMatches.length > 0
+    ? Math.max(...uniqueMatches.map(m => m.confidence))
+    : 0;
+  
+  return {
+    mentioned: uniqueMatches.length > 0,
+    matches: uniqueMatches.sort((a, b) => b.confidence - a.confidence),
+    confidence: overallConfidence
+  };
+}
+
+/**
+ * Detects multiple brands in text
+ * @param text The text to search in
+ * @param brands Array of brand names
+ * @param options Detection options
+ * @returns Map of brand names to detection results
+ */
+export function detectMultipleBrands(
+  text: string,
+  brands: string[],
+  options: BrandDetectionOptions = {}
+): Map<string, BrandDetectionResult> {
+  const results = new Map<string, BrandDetectionResult>();
+  
+  brands.forEach(brand => {
+    results.set(brand, detectBrandMention(text, brand, options));
+  });
+  
+  return results;
+}
+
+/**
+ * Extracts context around brand mentions
+ * @param text The full text
+ * @param match The match details
+ * @param contextWords Number of words to include on each side
+ * @returns Context string with the match highlighted
+ */
+export function extractMatchContext(
+  text: string,
+  match: BrandDetectionResult['matches'][0],
+  contextWords: number = 10
+): string {
+  const words = text.split(/\s+/);
+  const matchStart = text.substring(0, match.index).split(/\s+/).length - 1;
+  const matchEnd = matchStart + match.text.split(/\s+/).length;
+  
+  const contextStart = Math.max(0, matchStart - contextWords);
+  const contextEnd = Math.min(words.length, matchEnd + contextWords);
+  
+  const contextWords_arr = words.slice(contextStart, contextEnd);
+  
+  // Highlight the match
+  const matchWordIndices = Array.from(
+    { length: matchEnd - matchStart },
+    (_, i) => matchStart - contextStart + i
+  );
+  
+  const highlighted = contextWords_arr.map((word, idx) => {
+    if (matchWordIndices.includes(idx)) {
+      return `**${word}**`;
+    }
+    return word;
+  }).join(' ');
+  
+  const prefix = contextStart > 0 ? '...' : '';
+  const suffix = contextEnd < words.length ? '...' : '';
+  
+  return `${prefix}${highlighted}${suffix}`;
+}

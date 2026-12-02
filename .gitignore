@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.claude/
+_abt/
+_fx2/
+_fx3/
+research_notes/

@@ -1,0 +1,12 @@
+{
+  "round": 10,
+  "finished": "2026-11-23",
+  "scores": [
+    { "market": "Sweden", "score": 8.75, "outOf": 10 },
+    { "market": "English", "score": 9.0, "outOf": 10 }
+  ],
+  "targetsMet": 23,
+  "targetsTotal": 25,
+  "caveat": "Internal quality test, not a customer case, and not a promise of the same result for you.",
+  "source": "https://www.aibrandtrack.com/methodology#test-rounds"
+}
