@@ -12,7 +12,9 @@
  * createEngine(). They are read when a call is made, never stored elsewhere and never logged.
  */
 import type { AIResponse, AiOverviewRead } from '../types.js';
-import { detectBrandMention, stripMarkdown } from '../detection/brand-detection-utils.js';
+import { detectBrandMention } from '../detection/brand-detection-utils.js';
+import { linksToOwnSite, readableText } from '../detection/own-site.js';
+export { readableText } from '../detection/own-site.js';
 import { getBrandDetectionOptions } from '../detection/brand-detection-config.js';
 import { DataUnavailableError, DFS_FUNDS_CODES, DFS_OUTAGE_CODES, isDataUnavailable, type DataUnavailableReason } from './data-unavailable.js';
 import { AI_OVERVIEW_PROVIDER } from '../engines/engines.js';
@@ -39,6 +41,8 @@ export interface ScreenContext {
   brandNames: string[];
   /** The competitors to look for in each answer. */
   competitors: string[];
+  /** Your site ("https://example.com"). An answer that links to it, or cites a page on it, names you. Optional. */
+  siteUrl?: string;
   /** Where the question is read. Default: United States, English. */
   market?: Market;
 }
@@ -208,14 +212,6 @@ function toSources(raw: unknown): NonNullable<AIResponse['sources']> {
   return out;
 }
 
-/** The words a person reads: citation markers and link targets removed, so a cited URL is not counted as a mention. */
-export function readableText(markdown: string): string {
-  return stripMarkdown(markdown.replace(/\[\[\d+\]\]\([^)]*\)/g, ''))
-    .replace(/https?:\/\/\S+/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
 function mentions(text: string, name: string) {
   return detectBrandMention(text, name, getBrandDetectionOptions(name)).mentioned;
 }
@@ -252,7 +248,7 @@ function aiOverviewIn(task: DfsTask): ReadAnswer | null {
 /** The answer as it is returned: who is named in the text a person reads, and the pages it cites. */
 function toAnswer(engine: ScreenEngine, prompt: string, ctx: ScreenContext, read: ReadAnswer): AIResponse {
   const text = readableText(read.markdown);
-  const brandMentioned = ctx.brandNames.some((n) => mentions(text, n));
+  const brandMentioned = ctx.brandNames.some((n) => mentions(text, n)) || linksToOwnSite(read.markdown, ctx.siteUrl, read.sources);
   const competitors = ctx.competitors.filter((c) => !ctx.brandNames.includes(c) && mentions(text, c));
 
   return {

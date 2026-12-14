@@ -1,0 +1,47 @@
+# Changelog
+
+## 1.1.0 (2026-12-14)
+
+### Added
+- **Claude and Perplexity**, asked through their own APIs the way the AI Brand Track product asks them:
+  `askApi`, `apiAnswers`, `createApiEngine`. Same models (Claude: claude-sonnet-5-5, then claude-sonnet-5 and
+  claude-haiku-5-5 if a model is retired; Perplexity: sonar, then sonar-pro), same settings (Claude: at most 3000
+  tokens, no temperature, no web search; Perplexity: temperature 0.7, at most 800 tokens), the question exactly as
+  written with no system prompt. The request bodies were checked against the product's client library.
+- **The reader model** (OpenAI gpt-4o-mini) reads Claude and Perplexity answers for the order of the brands and their
+  tone, with the product's instruction. It never decides who is named. Without an OpenAI key there is no position and
+  the answer counts as neutral.
+- **Counting saved answers again without a key:** `recountOwnBrand`, `ownBrandNamedIn`, `brandNamesFor`, and
+  `examples/recount.ts`.
+- `siteUrl` in the context: an answer that links to your own site, or cites a page on it, names you.
+- The product's call retries: 408, 409, 429 and server errors are tried twice more (2 s, 4 s), a rate limit gets
+  extra waits (3 s, 8 s), and questions are asked three at a time.
+- Tests for both engines (mocked, no real call) and for the counter.
+
+### Fixed
+- **The own-brand counter.** Until this version an answer counted as naming the brand only when its full name (or a
+  variant) stood in the text. It missed a short name the answers use, missed answers that only link to the brand's own
+  site, and could count a one-word name on an ordinary lowercase word. The product found this on 2026-12-13; this
+  version has the product's rule for every engine: names and aliases as whole words in the words a person reads, a
+  one-word name only with its capital letter, and links to the brand's own site (not a shared host, not inside another
+  address, not an e-mail address). Runs counted with 1.0 or earlier can be counted again with `recountOwnBrand`.
+
+### Changed
+- README: which key each engine needs, and that whoever runs the engine pays for their own calls.
+- docs/METHODOLOGY.md: section 3 follows the new counting rule; a section on what changed and what is not done.
+
+### Not done yet
+- Known difference from the product: when an answer cites no pages of its own (Claude always, Perplexity when it
+  returns no citations), the product also saves bare domains and e-mail addresses written in the text as the answer's
+  sources, so an e-mail address on the brand's own domain ("info@example.com") can count as a link to its own site there.
+  This package keeps the rule as written and only takes full http(s) links from the text, so such an answer counts as
+  not naming the brand here. Found in the review of v1.1; the product side is to be fixed, not copied.
+- The short name is not proposed here (the product proposes it and counts it only after the owner says yes): pass it
+  yourself as an alias.
+- Claude and Perplexity are not localized to a country. Claude is asked without web search.
+- Question writing, weekly checks and history are product features, not in this package.
+
+## 0.1.0
+
+First release: ChatGPT, Gemini and Google AI Overviews read through DataForSEO, brand detection, the scores, and asking
+a changed answer twice.
