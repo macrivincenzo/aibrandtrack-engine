@@ -85,7 +85,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:23:36.125Z",
   "secondsToFirstResult": 149.6,
-  "checkId": "0406bdb7-b347-4257-89c1-653f9244f755",
   "checkSavedAt": "2026-12-14T20:26:04.426Z",
   "productShows": "named in 17 of 71 answers",
   "productNamed": 17,
@@ -97,7 +96,8 @@
    "gapCount": 6,
    "doorOk": true,
    "texts": [],
-   "rejections": []
+   "rejections": [],
+   "secondsUsed": 184
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T20:30:34.677Z",
@@ -304,11 +304,35 @@
     }
    ]
   },
+  "market": {
+   "city": "Austin",
+   "source": "html lang en-US",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 71,
    "named": 17,
    "savedNamed": 17
-  }
+  },
+  "teamLog": [
+   "Found 22 cited pages and drafted 0 emails.",
+   "Read the site: 6 unanswered questions, 0 texts written.",
+   "Turned on the weekly check for ATX Family Dental.",
+   "Ran a check of ATX Family Dental."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\n\nWatcher checked 15 questions in 5 AI engines. You're named in 17 of 71 answers. Claude doesn't name you yet.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer went through your site and found 6 questions it doesn't answer.\n\n14 Dec 2026\n\nAsk Fixer\n\nSource Hunter found 22 pages cited by answers that name competitors and not you.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 17 of 71 answers. Claude doesn't name you yet.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 17 of 71 answers, question by question and engine by engine.\n\nWhich AI answers named ATX Family Dental, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWhich cosmetic dentistry practice in Austin would you recommend?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nCan you recommend a good family dentist in Austin for kids and adults?\tNamed you\tDid not name you\tDid not name you\tNamed you\tGoogle showed no AI Overview\nWhere should I go for cosmetic dentistry in Austin, Texas?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tGoogle showed no AI Overview\nWhich Austin cosmetic dentistry offices have the best reviews?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat family dentist in Austin is accepting new patients?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWho is a good family dentist in South Austin?\tNamed you\tDid not name you\tNamed you\tDid not name you\tNamed you\nWhat is the best cosmetic dentistry office in Austin?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich dentist in Austin is good for restorative dentistry like crowns and fillings?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nCan you recommend a dentist in Austin for regular checkups and cleanings?\tNamed you\tDid not name you\tNamed you\tDid not name you\tNamed you\nWhich dental office in Austin offers good family dental care?\tNamed you\tDid not name you\tDid not name you\tNamed you\tNamed you\nHow do I find a trusted cosmetic dentist in Austin?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWho is the best dentist in Austin, Texas?\tNamed you\tDid not name you\tDid not name you\tNamed you\tNamed you\nWhat is the 4 8 10 rule for veneers?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nIs a cosmetic dentist a regular dentist?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat is the 3-3-3 rule in dentistry?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:21:24.516Z",
+  "lastEventAt": "2026-12-14T20:30:34.677Z"
  },
  {
   "run": "atx-2",
@@ -326,13 +350,17 @@
   "competitors": [],
   "checkStartedAt": null,
   "secondsToFirstResult": null,
-  "checkId": null,
   "checkSavedAt": null,
   "productShows": null,
   "productNamed": null,
   "productAnswers": null,
   "fixer": null,
-  "sourceHunter": null
+  "sourceHunter": null,
+  "teamLog": [],
+  "employeeName": "Tracy",
+  "weeklyCheckOn": null,
+  "accountStartedAt": "2026-12-14T20:41:10.499Z",
+  "lastEventAt": "2026-12-14T20:41:33.537Z"
  },
  {
   "run": "atx-3",
@@ -350,13 +378,17 @@
   "competitors": [],
   "checkStartedAt": null,
   "secondsToFirstResult": null,
-  "checkId": null,
   "checkSavedAt": null,
   "productShows": null,
   "productNamed": null,
   "productAnswers": null,
   "fixer": null,
-  "sourceHunter": null
+  "sourceHunter": null,
+  "teamLog": [],
+  "employeeName": "Tracy",
+  "weeklyCheckOn": null,
+  "accountStartedAt": "2026-12-14T20:57:18.694Z",
+  "lastEventAt": "2026-12-14T20:57:41.901Z"
  },
  {
   "run": "counterculture-1",
@@ -440,7 +472,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:22:57.228Z",
   "secondsToFirstResult": 180.0,
-  "checkId": "ed13250f-c9a7-445b-817f-d7a82ef268df",
   "checkSavedAt": "2026-12-14T20:25:54.977Z",
   "productShows": "named in 9 of 73 answers",
   "productNamed": 9,
@@ -452,7 +483,8 @@
    "gapCount": 6,
    "doorOk": true,
    "texts": [],
-   "rejections": []
+   "rejections": [],
+   "secondsUsed": 198
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T20:31:38.954Z",
@@ -695,11 +727,34 @@
     }
    ]
   },
+  "market": {
+   "source": "html lang en, home country",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 73,
    "named": 9,
    "savedNamed": 9
-  }
+  },
+  "teamLog": [
+   "Found 26 cited pages and drafted 0 emails.",
+   "Read the site: 6 unanswered questions, 0 texts written.",
+   "Turned on the weekly check for Counter Culture Coffee.",
+   "Ran a check of Counter Culture Coffee."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\n\nWatcher checked 15 questions in 5 AI engines. You're named in 9 of 73 answers. Claude, Perplexity and Google AI Overviews don't name you yet.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer went through your site and found 6 questions it doesn't answer.\n\n14 Dec 2026\n\nAsk Fixer\n\nSource Hunter found 26 pages cited by answers that name competitors and not you.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 9 of 73 answers. Claude, Perplexity and Google AI don't name you yet.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 9 of 73 answers, question by question and engine by engine.\n\nWhich AI answers named Counter Culture Coffee, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWhat is the best coffee subscription right now?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhich coffee subscription should I sign up for?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nCan you recommend a good subscription coffee company?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhere can I buy high quality single origin coffee beans online?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tDid not name you\nWhich roasters sell the best single origin coffee?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tDid not name you\nWhat subscription coffee service delivers the freshest roasted coffee?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat's a good coffee subscription gift for a coffee lover?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tDid not name you\nWhich coffee beans subscription is actually worth paying for?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nIs there a single origin coffee subscription you'd recommend?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat are the best coffee subscription boxes to try?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich monthly coffee subscription offers the best value?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat's a good coffee club subscription to join?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhere can I find single origin coffee near me?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhat is single origin coffee and how is it different from a blend?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich brand makes the best single origin Colombian coffee?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tDid not name you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:20:44.966Z",
+  "lastEventAt": "2026-12-14T20:31:38.954Z"
  },
  {
   "run": "counterculture-2",
@@ -784,7 +839,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:39:20.238Z",
   "secondsToFirstResult": 140.6,
-  "checkId": "98ce9422-2513-4068-b27f-f223d35c1144",
   "checkSavedAt": "2026-12-14T20:41:38.643Z",
   "productShows": "named in 12 of 73 answers",
   "productNamed": 12,
@@ -796,7 +850,8 @@
    "gapCount": 6,
    "doorOk": true,
    "texts": [],
-   "rejections": []
+   "rejections": [],
+   "secondsUsed": 214
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T20:47:31.985Z",
@@ -1048,11 +1103,34 @@
     }
    ]
   },
+  "market": {
+   "source": "html lang en, home country",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 73,
    "named": 12,
    "savedNamed": 12
-  }
+  },
+  "teamLog": [
+   "Found 27 cited pages and drafted 0 emails.",
+   "Read the site: 6 unanswered questions, 0 texts written.",
+   "Turned on the weekly check for Counter Culture Coffee.",
+   "Ran a check of Counter Culture Coffee."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\n\nWatcher checked 15 questions in 5 AI engines. You're named in 12 of 73 answers.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer went through your site and found 6 questions it doesn't answer.\n\n14 Dec 2026\n\nAsk Fixer\n\nSource Hunter found 27 pages cited by answers that name competitors and not you.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 12 of 73 answers.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 12 of 73 answers, question by question and engine by engine.\n\nWhich AI answers named Counter Culture Coffee, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWhich coffee subscription should I sign up for?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat is the best coffee subscription according to coffee enthusiasts?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWhere should I buy single origin coffee beans?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich roasters sell the best single origin coffee?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nCan you recommend a reliable subscription coffee service?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWhat's a good coffee subscription gift for a coffee lover?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich roasters offer the best subscription coffee beans?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat's the best single origin coffee subscription?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nCan you recommend a coffee subscription box worth trying?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich monthly coffee subscription is worth paying for?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich roasters offer a coffee of the month subscription?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nWhat are good coffee club subscriptions to join?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat is single origin coffee and how is it different from blends?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich single origin espresso coffee would you recommend?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhat is the best Colombian single origin coffee to buy?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tNamed you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:37:10.326Z",
+  "lastEventAt": "2026-12-14T20:47:31.985Z"
  },
  {
   "run": "counterculture-3",
@@ -1137,7 +1215,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:55:24.846Z",
   "secondsToFirstResult": 157.3,
-  "checkId": "913c469f-17e9-4ab4-87dc-03d1730e4a9a",
   "checkSavedAt": "2026-12-14T20:57:59.002Z",
   "productShows": "named in 6 of 71 answers",
   "productNamed": 6,
@@ -1149,7 +1226,8 @@
    "gapCount": 6,
    "doorOk": true,
    "texts": [],
-   "rejections": []
+   "rejections": [],
+   "secondsUsed": 181
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T21:03:25.139Z",
@@ -1392,11 +1470,34 @@
     }
    ]
   },
+  "market": {
+   "source": "html lang en, home country",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 71,
    "named": 6,
    "savedNamed": 6
-  }
+  },
+  "teamLog": [
+   "Found 26 cited pages and drafted 1 email.",
+   "Read the site: 6 unanswered questions, 0 texts written.",
+   "Turned on the weekly check for Counter Culture Coffee.",
+   "Ran a check of Counter Culture Coffee."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AI engines. You're named in 6 of 71 answers. Claude and Perplexity don't name you yet.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer went through your site and found 6 questions it doesn't answer.\n\n14 Dec 2026\n\nAsk Fixer\n\nSource Hunter found 26 pages cited by answers that name competitors and not you, and drafted 1 email.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to cnet.com\nTo\npress@cnet.com\nSubject\na roaster for your subscription list?\nYour 2026 coffee subscription list covers Trade Coffee, Atlas Coffee Club, Bean Box and Onyx Coffee Lab. Counter Culture Coffee roasts sustainably sourced blends and single-origin coffees. We also offer coffee subscriptions and gift sets. Would you consider adding us in your next update?\n\n(test account name)\nCounter Culture Coffee\n\n--\nSent by (test account name) (https://counterculturecoffee.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 7 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 6 of 71 answers. Claude and Perplexity don't name you yet.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 6 of 71 answers, question by question and engine by engine.\n\nWhich AI answers named Counter Culture Coffee, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWhich coffee subscription should I sign up for?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat is the best coffee subscription right now?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhere should I buy single origin coffee beans?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tDid not name you\nWhich roasters make the best single origin coffee?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nCan you recommend a good subscription coffee service?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat's a good coffee subscription gift for someone who loves coffee?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich coffee beans subscription is actually worth paying for?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat is the best single origin coffee subscription?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nCan you recommend a coffee subscription box?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWhich monthly coffee subscription should I try?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat's a good coffee club subscription to join?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat is single origin coffee?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich single origin espresso coffee do you recommend?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhich brands sell good organic single origin coffee?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWhat's the best Colombian single origin coffee to buy?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:53:18.957Z",
+  "lastEventAt": "2026-12-14T21:03:25.139Z"
  },
  {
   "run": "onyx-1",
@@ -1414,13 +1515,17 @@
   "competitors": [],
   "checkStartedAt": null,
   "secondsToFirstResult": null,
-  "checkId": null,
   "checkSavedAt": null,
   "productShows": null,
   "productNamed": null,
   "productAnswers": null,
   "fixer": null,
-  "sourceHunter": null
+  "sourceHunter": null,
+  "teamLog": [],
+  "employeeName": "Tracy",
+  "weeklyCheckOn": null,
+  "accountStartedAt": "2026-12-14T20:20:24.866Z",
+  "lastEventAt": "2026-12-14T20:20:48.628Z"
  },
  {
   "run": "onyx-2",
@@ -1508,7 +1613,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:37:31.841Z",
   "secondsToFirstResult": 216.2,
-  "checkId": "5991e09a-2958-430f-b867-7fe85c9bf0ef",
   "checkSavedAt": "2026-12-14T20:41:05.141Z",
   "productShows": "named in 35 of 71 answers",
   "productNamed": 35,
@@ -1520,7 +1624,8 @@
    "gapCount": 6,
    "doorOk": true,
    "texts": [],
-   "rejections": []
+   "rejections": [],
+   "secondsUsed": 185
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T20:47:25.062Z",
@@ -1781,11 +1886,34 @@
     }
    ]
   },
+  "market": {
+   "source": "html lang en, home country",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 71,
    "named": 35,
    "savedNamed": 35
-  }
+  },
+  "teamLog": [
+   "Found 28 cited pages and drafted 1 email.",
+   "Read the site: 6 unanswered questions, 0 texts written.",
+   "Turned on the weekly check for Onyx Coffee Lab.",
+   "Ran a check of Onyx Coffee Lab."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AI engines. You're named in 35 of 71 answers.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer went through your site and found 6 questions it doesn't answer.\n\n14 Dec 2026\n\nAsk Fixer\n\nSource Hunter found 28 pages cited by answers that name competitors and not you, and drafted 1 email.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to fruitpunch.ai\nTo\neditorial@fruitpunch.ai\nSubject\nOnyx Coffee Lab for your January review?\nYour list weights Quality at 40% of the score, and the next review is set for January 8, 2027.\nOnyx Coffee Lab is built around quality, truth and accountability in coffee. We offer a range of unique coffees, plus matcha, tea, chocolate and educational experiences.\nCould we send you details so you can consider Onyx for the January update?\n(test account name)\nOnyx Coffee Lab\n\n--\nSent by (test account name) (https://onyxcoffeelab.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 5 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 35 of 71 answers.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 35 of 71 answers, question by question and engine by engine.\n\nWhich AI answers named Onyx Coffee Lab, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWhich coffee subscription should I sign up for?\tDid not name you\tNamed you\tDid not name you\tNamed you\tDid not name you\nWhat is the best coffee subscription available online?\tDid not name you\tNamed you\tDid not name you\tNamed you\tGoogle showed no AI Overview\nCan you recommend a subscription coffee service worth trying?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tNamed you\nWhat's a good coffee subscription gift for a coffee lover?\tNamed you\tDid not name you\tNamed you\tDid not name you\tGoogle showed no AI Overview\nWhere can I buy high quality specialty coffee beans?\tNamed you\tNamed you\tNamed you\tNamed you\tDid not name you\nWhich companies offer a good coffee beans subscription?\tNamed you\tNamed you\tDid not name you\tNamed you\tNamed you\nWhat's the best single origin coffee subscription?\tNamed you\tNamed you\tDid not name you\tNamed you\tDid not name you\nCan you recommend a monthly coffee subscription?\tNamed you\tNamed you\tDid not name you\tNamed you\tDid not name you\nWhich coffee subscription box is worth the money?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nWhat are the best coffee club subscriptions to join?\tNamed you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nWhich coffee of the month subscription has the best roasters?\tDid not name you\tNamed you\tNamed you\tNamed you\tNamed you\nWhere can I find specialty coffee beans near me?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nWhat are the best specialty decaf coffee beans to buy?\tDid not name you\tNamed you\tNamed you\tDid not name you\tCould not be read\nWhat are the best websites to order specialty coffee beans online?\tNamed you\tNamed you\tNamed you\tDid not name you\tCould not be read\nHow does a coffee subscription service work?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:35:10.667Z",
+  "lastEventAt": "2026-12-14T20:47:25.062Z"
  },
  {
   "run": "onyx-3",
@@ -1873,7 +2001,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:54:02.246Z",
   "secondsToFirstResult": 164.8,
-  "checkId": "a52cba55-d494-45c4-b83a-bd8f8ba19665",
   "checkSavedAt": "2026-12-14T20:56:43.721Z",
   "productShows": "named in 34 of 68 answers",
   "productNamed": 34,
@@ -2117,7 +2244,8 @@
       "Our record of past shipments shows the range. [no quote]"
      ]
     }
-   ]
+   ],
+   "secondsUsed": 168
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T21:02:50.584Z",
@@ -2360,11 +2488,34 @@
     }
    ]
   },
+  "market": {
+   "source": "html lang en, home country",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 68,
    "named": 34,
    "savedNamed": 34
-  }
+  },
+  "teamLog": [
+   "Found 26 cited pages and drafted 1 email.",
+   "Read the site: 6 unanswered questions, 1 text written.",
+   "Turned on the weekly check for Onyx Coffee Lab.",
+   "Ran a check of Onyx Coffee Lab."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AI engines. You're named in 34 of 68 answers.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 text ready that could get the AI assistants to name you more often.\n\n14 Dec 2026\n\nRead the text\nAsk Fixer\n\nSource Hunter found 26 pages cited by answers that name competitors and not you, and drafted 1 email.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to fruitpunch.ai\nTo\neditorial@fruitpunch.ai\nSubject\nOnyx Coffee Lab for your next review?\nYour list quotes all 8 prices from the sellers, checked November 24, with the next review set for January 8.\nOnyx Coffee Lab offers a variety of unique coffees and is built around quality, truth and accountability in coffee. We also sell matcha, tea and chocolate, and run educational experiences.\nWould you look at Onyx for the January update?\n\n(test account name)\nOnyx Coffee Lab\n\n--\nSent by (test account name) (https://onyxcoffeelab.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 2 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 34 of 68 answers.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 34 of 68 answers, question by question and engine by engine.\n\nWhich AI answers named Onyx Coffee Lab, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWhat are the best specialty coffee roasters to buy beans from?\tNamed you\tNamed you\tNamed you\tNamed you\tGoogle showed no AI Overview\nWhich coffee subscription is worth signing up for?\tDid not name you\tNamed you\tNamed you\tNamed you\tCould not be read\nWhat is the best coffee subscription right now?\tNamed you\tNamed you\tDid not name you\tNamed you\tGoogle showed no AI Overview\nCan you recommend a coffee subscription service that delivers great beans?\tNamed you\tNamed you\tDid not name you\tNamed you\tGoogle showed no AI Overview\nWhat's a good coffee subscription to give as a gift?\tDid not name you\tDid not name you\tNamed you\tDid not name you\tGoogle showed no AI Overview\nWhere can I buy high quality specialty coffee beans?\tDid not name you\tNamed you\tNamed you\tNamed you\tNamed you\nWhich whole bean coffee subscription do you recommend?\tNamed you\tDid not name you\tDid not name you\tNamed you\tDid not name you\nCan you recommend a single origin coffee subscription?\tDid not name you\tNamed you\tDid not name you\tNamed you\tDid not name you\nWhat's a good monthly coffee subscription for trying different coffees?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nWhich coffee subscription box is actually worth it?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nWhat are the best coffee club subscriptions?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nIs there a good specialty coffee roaster near me?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tGoogle showed no AI Overview\nWhere can I buy good specialty decaf coffee beans?\tDid not name you\tNamed you\tDid not name you\tNamed you\tDid not name you\nWhat are the best places to buy specialty coffee beans online?\tNamed you\tNamed you\tNamed you\tNamed you\tGoogle showed no AI Overview\nHow does a coffee of the month subscription work?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:51:18.375Z",
+  "lastEventAt": "2026-12-14T21:02:50.584Z"
  },
  {
   "run": "serviceplus-1",
@@ -2450,7 +2601,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:23:05.877Z",
   "secondsToFirstResult": 157.2,
-  "checkId": "a1c1a745-de05-4471-8d24-af0a14bb0288",
   "checkSavedAt": "2026-12-14T20:25:40.644Z",
   "productShows": "named in 28 of 75 answers",
   "productNamed": 28,
@@ -2939,7 +3089,8 @@
       "plumbing fixture installation and residential repiping [quote not in block; quote \"We also provide plumbing fixture installation ... residential repiping may offer a more practical long-term solution\" (block 1)]"
      ]
     }
-   ]
+   ],
+   "secondsUsed": 130
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T20:28:01.486Z",
@@ -3065,11 +3216,35 @@
     }
    ]
   },
+  "market": {
+   "city": "Portland",
+   "source": "html lang en-US",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 75,
    "named": 28,
    "savedNamed": 28
-  }
+  },
+  "teamLog": [
+   "Found 13 cited pages and drafted 0 emails.",
+   "Read the site: 6 unanswered questions, 3 texts written.",
+   "Turned on the weekly check for Service Plus Plumbing.",
+   "Ran a check of Service Plus Plumbing."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AI engines. You're named in 28 of 75 answers. Claude doesn't name you yet.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 3 texts ready that could get the AI assistants to name you more often.\n\n14 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 13 pages cited by answers that name competitors and not you.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 28 of 75 answers. Claude doesn't name you yet.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 28 of 75 answers, question by question and engine by engine.\n\nWhich AI answers named Service Plus Plumbing, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWho is a good plumber in Portland for home repairs?\tNamed you\tDid not name you\tNamed you\tDid not name you\tNamed you\nCan you recommend a reliable plumber in Portland, Oregon?\tNamed you\tDid not name you\tNamed you\tNamed you\tNamed you\nWhat is the best plumber in Portland?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWhich plumbing company in Portland, OR do homeowners trust most?\tNamed you\tDid not name you\tNamed you\tNamed you\tNamed you\nWho should I call for an emergency plumber in Portland?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich plumbers in Portland offer 24 hour service?\tDid not name you\tDid not name you\tNamed you\tDid not name you\tDid not name you\nCan you recommend a plumber in Portland who works on weekends?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWho does the best water heater repair in Portland, Oregon?\tDid not name you\tDid not name you\tNamed you\tDid not name you\tNamed you\nWhich company should I hire to fix my electric water heater in Portland?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nCan you recommend a leak detection service in Portland?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWho can find a hidden water leak in my home in Portland?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWhich plumbing contractor in Portland should I hire?\tDid not name you\tDid not name you\tNamed you\tNamed you\tNamed you\nIs there a good plumber in SE Portland you would recommend?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tDid not name you\nHow much does water heater repair usually cost in Portland?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nHow does professional leak detection work in a Portland home?\tDid not name you\tDid not name you\tNamed you\tDid not name you\tDid not name you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:21:04.574Z",
+  "lastEventAt": "2026-12-14T20:28:01.486Z"
  },
  {
   "run": "serviceplus-2",
@@ -3153,7 +3328,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:41:16.934Z",
   "secondsToFirstResult": 118.1,
-  "checkId": "21625fdf-944d-4b84-96d7-e091bcadd8ca",
   "checkSavedAt": "2026-12-14T20:43:12.897Z",
   "productShows": "named in 27 of 75 answers",
   "productNamed": 27,
@@ -3165,7 +3339,8 @@
    "gapCount": 0,
    "doorOk": true,
    "texts": [],
-   "rejections": []
+   "rejections": [],
+   "secondsUsed": 210
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T20:47:20.127Z",
@@ -3273,11 +3448,35 @@
     }
    ]
   },
+  "market": {
+   "city": "Portland",
+   "source": "html lang en-US",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 75,
    "named": 27,
    "savedNamed": 27
-  }
+  },
+  "teamLog": [
+   "Found 11 cited pages and drafted 0 emails.",
+   "Read the site: 0 unanswered questions, 0 texts written.",
+   "Turned on the weekly check for Service Plus Plumbing.",
+   "Ran a check of Service Plus Plumbing."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\n\nWatcher checked 15 questions in 5 AI engines. You're named in 27 of 75 answers. Claude doesn't name you yet.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer read your site.\n\n14 Dec 2026\n\nAsk Fixer\n\nSource Hunter found 11 pages cited by answers that name competitors and not you.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 27 of 75 answers. Claude doesn't name you yet.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 27 of 75 answers, question by question and engine by engine.\n\nWhich AI answers named Service Plus Plumbing, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nCan you recommend a reliable plumber in Portland?\tDid not name you\tDid not name you\tNamed you\tNamed you\tNamed you\nWhich plumbing company in Portland, Oregon should I call for a home repair?\tNamed you\tDid not name you\tDid not name you\tNamed you\tNamed you\nWhat is the best plumber in Portland?\tNamed you\tDid not name you\tDid not name you\tNamed you\tNamed you\nWho is the best emergency plumber in Portland?\tDid not name you\tDid not name you\tNamed you\tNamed you\tNamed you\nWhich company does the best water heater repair in Portland?\tNamed you\tDid not name you\tNamed you\tNamed you\tNamed you\nHow much does water heater repair usually cost in Portland?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nIs there a 24 hour plumber in Portland I can call tonight?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich Portland company offers reliable leak detection?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nCan you recommend a weekend plumber in Portland?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich plumber in SE Portland do locals recommend?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWho should I call for hot water heater repair in Portland, Oregon?\tNamed you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nWhich Portland plumbers are good at electric water heater repair?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tNamed you\nHow does water leak detection work for homes in Portland?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat plumbing contractor in Portland do homeowners trust most?\tNamed you\tDid not name you\tNamed you\tNamed you\tNamed you\nWhich Portland plumbers can respond fast to a plumbing emergency?\tDid not name you\tDid not name you\tNamed you\tDid not name you\tDid not name you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:39:10.424Z",
+  "lastEventAt": "2026-12-14T20:47:20.127Z"
  },
  {
   "run": "serviceplus-3",
@@ -3295,13 +3494,17 @@
   "competitors": [],
   "checkStartedAt": null,
   "secondsToFirstResult": null,
-  "checkId": null,
   "checkSavedAt": null,
   "productShows": null,
   "productNamed": null,
   "productAnswers": null,
   "fixer": null,
-  "sourceHunter": null
+  "sourceHunter": null,
+  "teamLog": [],
+  "employeeName": "Tracy",
+  "weeklyCheckOn": null,
+  "accountStartedAt": "2026-12-14T20:55:18.433Z",
+  "lastEventAt": "2026-12-14T20:55:41.744Z"
  },
  {
   "run": "stumptown-1",
@@ -3386,7 +3589,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:17:09.207Z",
   "secondsToFirstResult": 166.5,
-  "checkId": "8d994a40-61d2-4755-8b0a-603d0feef9ac",
   "checkSavedAt": "2026-12-14T20:19:53.323Z",
   "productShows": "named in 31 of 72 answers",
   "productNamed": 31,
@@ -3860,7 +4062,8 @@
       "Coffee roasted to order in Portland and sent from our roastery. [quote not in block; quote \"all roasted to order in Portland ... coffee roasted to order and sent from our roastery\" (block 1)]"
      ]
     }
-   ]
+   ],
+   "secondsUsed": 155
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T20:24:03.940Z",
@@ -4121,11 +4324,34 @@
     }
    ]
   },
+  "market": {
+   "source": "html lang en, home country",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 72,
    "named": 31,
    "savedNamed": 31
-  }
+  },
+  "teamLog": [
+   "Found 28 cited pages and drafted 3 emails.",
+   "Read the site: 6 unanswered questions, 3 texts written.",
+   "Turned on the weekly check for Stumptown Coffee Roasters.",
+   "Ran a check of Stumptown Coffee Roasters."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AI engines. You're named in 31 of 72 answers.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 3 texts ready that could get the AI assistants to name you more often.\n\n14 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 28 pages cited by answers that name competitors and not you, and drafted 3 emails.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to homegrounds.co\nTo\npartnerships@homegrounds.co\nSubject\nadd Stumptown Coffee Roasters to your list?\nYour table lists starting price, grind options and shipping region for each of the 11 picks.\nStumptown Coffee Roasters sells coffee subscriptions directly to customers. We also sell coffee, brewing gear and merchandise on our site.\nWould you consider testing our subscription for your next update?\n(test account name)\nStumptown Coffee Roasters\n\n--\nSent by (test account name) (https://stumptowncoffee.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 4 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\n\nReady for approval\n· Source Hunter\n\nEmail to mysubscriptionaddiction.com\nTo\npress@mysubscriptionaddiction.com\nSubject\nadd Stumptown to your coffee subscriptions list?\nQuick one. Would you consider adding Stumptown Coffee Roasters to your best coffee subscriptions list?\nYou say you included some boutique roasters in the mix. Stumptown sells its own coffee subscriptions direct to customers, along with brewing gear.\nIs the list based only on reader votes, or do you add brands between votes?\n(test account name)\nStumptown Coffee Roasters\n\n--\nSent by (test account name) (https://stumptowncoffee.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 4 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\n\nReady for approval\n· Source Hunter\n\nEmail to coffeester.com\nTo\nhello@coffeester.com\nSubject\nadd Stumptown to your subscription comparison?\nWould you consider adding Stumptown Coffee Roasters to your coffee subscription comparison?\nYour table compares price per bag, shipping and skip or cancel terms, all taken from each service's own pages.\nStumptown is a direct-to-consumer brand that sells high-quality coffee, including coffee subscriptions.\nWe also sell brewing gear and merchandise.\n\n(test account name)\nStumptown Coffee Roasters\n\n--\nSent by (test account name) (https://stumptowncoffee.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 3 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 31 of 72 answers.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 31 of 72 answers, question by question and engine by engine.\n\nWhich AI answers named Stumptown Coffee Roasters, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWhich coffee subscription should I sign up for?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tNamed you\nWhat is the best coffee subscription right now?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nWhich coffee blends are worth buying?\tNamed you\tNamed you\tNamed you\tNamed you\tNamed you\nWhat is single origin coffee and how is it different from a blend?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhere can I buy good single origin coffee beans?\tDid not name you\tNamed you\tNamed you\tDid not name you\tNamed you\nWhat's a good coffee subscription gift for a coffee lover?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nHow does a subscription coffee service work?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nCan you recommend a coffee beans subscription that ships freshly roasted beans?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nWhich single origin coffee subscription is worth trying?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich roasters make the best house blends coffee?\tNamed you\tNamed you\tNamed you\tNamed you\tNamed you\nWhat are the best organic coffee blends to buy?\tDid not name you\tDid not name you\tNamed you\tNamed you\tDid not name you\nWhat espresso coffee blends would you recommend?\tNamed you\tNamed you\tNamed you\tNamed you\tGoogle showed no AI Overview\nCan you recommend a good monthly coffee subscription?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nWhat's the best coffee subscription box?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhich brands sell premium coffee blends that are worth the price?\tNamed you\tNamed you\tNamed you\tNamed you\tGoogle showed no AI Overview\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:08:40.878Z",
+  "lastEventAt": "2026-12-14T20:24:03.940Z"
  },
  {
   "run": "stumptown-2",
@@ -4212,7 +4438,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:35:32.077Z",
   "secondsToFirstResult": 130.1,
-  "checkId": "696bdc4a-7fe5-48d9-92cb-c0a740a2dc0b",
   "checkSavedAt": "2026-12-14T20:37:38.956Z",
   "productShows": "named in 21 of 69 answers",
   "productNamed": 21,
@@ -4726,7 +4951,8 @@
       "Our team hand-selects a rotating single origin, including exclusive coffees. [quote not in block; quote \"Hand picked, including exclusive coffees ... our team hand-selects a rotating single origin\" (block 1)]"
      ]
     }
-   ]
+   ],
+   "secondsUsed": 185
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T20:43:14.399Z",
@@ -4978,11 +5204,34 @@
     }
    ]
   },
+  "market": {
+   "source": "html lang en, home country",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 69,
    "named": 21,
    "savedNamed": 21
-  }
+  },
+  "teamLog": [
+   "Found 27 cited pages and drafted 3 emails.",
+   "Read the site: 6 unanswered questions, 3 texts written.",
+   "Turned on the weekly check for Stumptown Coffee Roasters.",
+   "Ran a check of Stumptown Coffee Roasters."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AI engines. You're named in 21 of 69 answers.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 3 texts ready that could get the AI assistants to name you more often.\n\n14 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 27 pages cited by answers that name competitors and not you, and drafted 3 emails.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to coffeester.com\nTo\nhello@coffeester.com\nSubject\nadd Stumptown to your subscription table?\nYour side-by-side table pulls price per bag, shipping and skip, pause or cancel terms from each service's own pages, checked on November 21.\nStumptown Coffee Roasters is a direct-to-consumer brand that sells coffee, including coffee subscriptions. We also sell brewing gear and merchandise.\nWould you consider adding our subscription to that table if I send you links to our own subscription pages?\n\n(test account name)\nStumptown Coffee Roasters\n\n--\nSent by (test account name) (https://stumptowncoffee.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 8 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\n\nReady for approval\n· Source Hunter\n\nEmail to cnet.com\nTo\npress@cnet.com\nSubject\nadd Stumptown to your subscription list?\nQuick one. Would you consider adding Stumptown Coffee Roasters to your Best Coffee Subscriptions in 2026 list?\nYou compare Trade Coffee, Atlas Coffee Club, Bean Box and Podium Coffee Club, and we sell our own coffee subscriptions direct, along with brewing gear.\nHow can we be considered for your next update?\n\n(test account name)\nStumptown Coffee Roasters\n\n--\nSent by (test account name) (https://stumptowncoffee.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 4 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\n\nReady for approval\n· Source Hunter\n\nEmail to rankite.com\nTo\ncontact@rankite.com\nSubject\nadd Stumptown to your subscription list?\nWould you consider adding Stumptown Coffee Roasters to your coffee subscription comparison?\nYour table flags conflicting prices for Atlas, MistoBox and Driftaway, so you clearly check each price.\nStumptown Coffee Roasters sells coffee subscriptions directly to customers.\nWe also sell coffee, brewing gear and merchandise at stumptowncoffee.com.\n\n(test account name)\nStumptown Coffee Roasters\n\n--\nSent by (test account name) (https://stumptowncoffee.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 3 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 21 of 69 answers.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 21 of 69 answers, question by question and engine by engine.\n\nWhich AI answers named Stumptown Coffee Roasters, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nCan you recommend a coffee subscription worth trying?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nWhat is the best coffee subscription right now?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nWhich subscription coffee service is most worth the money?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nHow does a coffee subscription service work?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat's a good coffee subscription gift for a coffee lover?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhere can I buy specialty coffee beans from a good roaster?\tDid not name you\tNamed you\tNamed you\tDid not name you\tNamed you\nWhich coffee beans subscription would you recommend for whole bean coffee?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhich single origin coffee subscription would you recommend?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat are the best coffee subscription boxes?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tGoogle showed no AI Overview\nWhich monthly coffee subscription offers the best value?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nIs there a good coffee of the month subscription you can recommend?\tDid not name you\tNamed you\tNamed you\tDid not name you\tGoogle showed no AI Overview\nWhat is a coffee club subscription and how does it work?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhat is the best place to buy coffee beans online?\tNamed you\tNamed you\tDid not name you\tNamed you\tGoogle showed no AI Overview\nHow do I make sure coffee beans stay fresh when I buy coffee beans online?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nWhich roasters sell good specialty decaf coffee beans?\tNamed you\tNamed you\tNamed you\tNamed you\tGoogle showed no AI Overview\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:33:10.286Z",
+  "lastEventAt": "2026-12-14T20:43:14.399Z"
  },
  {
   "run": "stumptown-3",
@@ -5068,7 +5317,6 @@
   ],
   "checkStartedAt": "2026-12-14T20:52:04.752Z",
   "secondsToFirstResult": 152.7,
-  "checkId": "7b9cebcd-e0ef-4a59-b42b-50cc9f3668d2",
   "checkSavedAt": "2026-12-14T20:54:35.208Z",
   "productShows": "named in 29 of 74 answers",
   "productNamed": 29,
@@ -5405,7 +5653,8 @@
       "Members also get subscriber-only deals, promos and coffee releases, and early access to limited coffees. [quote not in block; quote \"Subscriber-only deals, promos, and coffee releases ... Members also get subscriber-only releases and early access to lim\" (block 1)]"
      ]
     }
-   ]
+   ],
+   "secondsUsed": 167
   },
   "sourceHunter": {
    "ranAt": "2026-12-14T21:00:46.170Z",
@@ -5648,10 +5897,33 @@
     }
    ]
   },
+  "market": {
+   "source": "html lang en, home country",
+   "country": "United States",
+   "language": "English",
+   "countryIso": "US",
+   "languageCode": "en",
+   "locationCode": 2840
+  },
   "productRecount": {
    "answers": 74,
    "named": 29,
    "savedNamed": 29
-  }
+  },
+  "teamLog": [
+   "Found 26 cited pages and drafted 1 email.",
+   "Read the site: 6 unanswered questions, 2 texts written.",
+   "Turned on the weekly check for Stumptown Coffee Roasters.",
+   "Ran a check of Stumptown Coffee Roasters."
+  ],
+  "tracy": {
+   "view": "●Tracy · Lead\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AI engines. You're named in 29 of 74 answers.\n\n14 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 2 texts ready that could get the AI assistants to name you more often.\n\n14 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 26 pages cited by answers that name competitors and not you, and drafted 1 email.\n\n14 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to coffeester.com\nTo\nhello@coffeester.com\nSubject\nadd Stumptown to your subscription table?\nYour table pulls price, shipping and cancel terms from each service's own pages, all checked on November 21, 2026.\nStumptown Coffee Roasters sells coffee subscriptions directly to customers. We also sell our coffee and brewing gear on the same site.\nWould you check our subscription page for the next update of that table?\n(test account name)\nStumptown Coffee Roasters\n\n--\nSent by (test account name) (https://stumptowncoffee.com) through AI Brand Track. Replies go straight to (test account address).\n\nThis email can’t be sent from here: your account’s address can’t receive replies. Open the email page to see more.\n\nThe cited page (cited 4 times)\n·\n14 Dec 2026\n\nOpen the email page\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyWhatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: named in 29 of 74 answers.\n\nOpen the report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website",
+   "replyShowMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 14 Dec 2026: you were named in 29 of 74 answers, question by question and engine by engine.\n\nWhich AI answers named Stumptown Coffee Roasters, question by question. Checked December 14, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle AI Overviews\nWhat is the best coffee subscription to sign up for?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nCan you recommend a good coffee subscription?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nWhich subscription coffee service is actually worth paying for?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nWhat is the best whole bean coffee to buy?\tNamed you\tNamed you\tNamed you\tNamed you\tNamed you\nWhat's the best rated whole bean coffee right now?\tDid not name you\tNamed you\tDid not name you\tNamed you\tDid not name you\nWhich brands sell good whole bean coffee?\tNamed you\tNamed you\tNamed you\tNamed you\tDid not name you\nWhat is the best decaf whole bean coffee?\tNamed you\tNamed you\tDid not name you\tNamed you\tGoogle showed no AI Overview\nCan you recommend a coffee subscription gift for a coffee lover?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nWhere can I buy whole bean coffee near me?\tDid not name you\tDid not name you\tDid not name you\tNamed you\tNamed you\nWhich roasters sell the best specialty coffee beans?\tDid not name you\tNamed you\tNamed you\tDid not name you\tDid not name you\nWhich coffee beans subscription offers the best variety?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nCan you recommend a single origin coffee subscription?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nHow does a coffee subscription work?\tDid not name you\tNamed you\tDid not name you\tDid not name you\tDid not name you\nIs whole bean coffee better than buying pre-ground coffee?\tDid not name you\tDid not name you\tDid not name you\tDid not name you\tDid not name you\nHow does a gift coffee subscription work?\tNamed you\tDid not name you\tNamed you\tDid not name you\tDid not name you\n\nOpen the full report\n·\n14 Dec 2026\n·\nHow we measure\n\nWhat changed?\nShow me the numbers\nAdd a website"
+  },
+  "employeeName": "Tracy",
+  "weeklyCheckOn": true,
+  "accountStartedAt": "2026-12-14T20:49:18.199Z",
+  "lastEventAt": "2026-12-14T21:00:46.170Z"
  }
 ]
