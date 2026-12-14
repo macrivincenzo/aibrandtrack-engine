@@ -1,0 +1,72 @@
+{
+ "answersCompared": 792,
+ "differentAnswers": [],
+ "runs": [
+  {
+   "run": "atx-1",
+   "engine": "named in 17 of 71",
+   "product": "named in 17 of 71",
+   "same": true
+  },
+  {
+   "run": "counterculture-1",
+   "engine": "named in 9 of 73",
+   "product": "named in 9 of 73",
+   "same": true
+  },
+  {
+   "run": "counterculture-2",
+   "engine": "named in 12 of 73",
+   "product": "named in 12 of 73",
+   "same": true
+  },
+  {
+   "run": "counterculture-3",
+   "engine": "named in 6 of 71",
+   "product": "named in 6 of 71",
+   "same": true
+  },
+  {
+   "run": "onyx-2",
+   "engine": "named in 35 of 71",
+   "product": "named in 35 of 71",
+   "same": true
+  },
+  {
+   "run": "onyx-3",
+   "engine": "named in 34 of 68",
+   "product": "named in 34 of 68",
+   "same": true
+  },
+  {
+   "run": "serviceplus-1",
+   "engine": "named in 28 of 75",
+   "product": "named in 28 of 75",
+   "same": true
+  },
+  {
+   "run": "serviceplus-2",
+   "engine": "named in 27 of 75",
+   "product": "named in 27 of 75",
+   "same": true
+  },
+  {
+   "run": "stumptown-1",
+   "engine": "named in 31 of 72",
+   "product": "named in 31 of 72",
+   "same": true
+  },
+  {
+   "run": "stumptown-2",
+   "engine": "named in 21 of 69",
+   "product": "named in 21 of 69",
+   "same": true
+  },
+  {
+   "run": "stumptown-3",
+   "engine": "named in 29 of 74",
+   "product": "named in 29 of 74",
+   "same": true
+  }
+ ]
+}

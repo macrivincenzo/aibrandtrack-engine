@@ -1,0 +1,1536 @@
+{
+ "sentences": 191,
+ "withSource": 168,
+ "claims": 170,
+ "claimsWithSource": 168,
+ "rows": [
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Roaster's Choice: our single origin coffee subscription",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "This is our most loved subscription, featuring the freshest single origins that we offer."
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Roaster's Choice is our most loved subscription.",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "This is our most loved subscription"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "It features the freshest single origins that we offer, so expect something new on every shipment.",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "featuring the freshest single origins that we offer... so expect something new on every shipment."
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Every coffee comes with a dedicated brew guide and all the resources you'll need along the way.",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Every coffee comes with a dedicated brew guide and all the resources you'll need along the way."
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "This week's offering is Guatemala Finca Pampojilá Anaerobic.",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "This Week: Guatemala Finca Pampojilá Anaerobic"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Its notes are pineapple, red wine, green apple and cacao.",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Guatemala Finca Pampojilá Anaerobic ... Pineapple \\| Red Wine \\| Green Apple \\| Cacao"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Next week is India Kerehaklu Estate.",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Next Week: India Kerehaklu Estate"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Coffees in Roaster's Choice so far include:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Rwanda Kanzu: apricot, cane sugar, honeycomb, black tea",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Rwanda KanzuDec 31 ... Apricot \\| Cane Sugar \\| Honeycomb \\| Black Tea"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Ethiopia Mullugeta Muntasha Natural: strawberry, jasmine, pink lemonade, honey",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Ethiopia Mullugeta Muntasha NaturalJan 06 ... Strawberry \\| Jasmine \\| Pink Lemonade \\| Honey"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Colombia El Jardin Gesha: jasmine, apple, vanilla, milk chocolate",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Colombia El Jardin GeshaMar 10 ... Jasmine \\| Apple \\| Vanilla \\| Milk Chocolate"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Kenya Gachatha AB: grapefruit, raw sugar, melon, silky",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Kenya Gachatha ABApr 28 ... Grapefruit \\| Raw Sugar \\| Melon \\| Silky"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Burundi Long Miles Ninga Hill: orange, white honey, apple, caramel",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Burundi Long Miles Ninga HillApr 21 ... Orange \\| White Honey \\| Apple \\| Caramel"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Honduras Sagastume Family Natural: sweet plantain, blackberry, blackstrap molasses, cacao nib",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Honduras Sagastume Family NaturalMar 03 ... Sweet Plantain \\| Blackberry \\| Blackstrap Molasses \\| Cacao Nib"
+  },
+  {
+   "run": "onyx-3",
+   "heading": "Roaster's Choice: our single origin coffee subscription",
+   "sentence": "Ecuador La Papaya Typica: orange, brown sugar, melon, almond",
+   "claim": true,
+   "source": "https://onyxcoffeelab.com/products/roasters-choice",
+   "quote": "Ecuador La Papaya TypicaMar 17 ... Orange \\| Brown Sugar \\| Melon \\| Almond"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "Professional plumbing service in Portland, OR",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Service Plus Plumbing provides professional plumbing service in Portland, OR"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "Service Plus Plumbing provides professional plumbing service in Portland, OR.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Service Plus Plumbing provides professional plumbing service in Portland, OR"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "Contact Service Plus Plumbing to schedule plumbing service in Portland, OR, and request a free estimate with no trip fee.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Contact Service Plus Plumbing to schedule plumbing service in Portland, OR, and request a free estimate with no trip fee."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "We serve homeowners throughout Portland, including the Pearl District, Alberta Arts District, Division, Northwest, and areas near OMSI, Lan Su Chinese Garden, and Mount Tabor Park.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "We serve homeowners throughout Portland, including the Pearl District, Alberta Arts District, Division, Northwest, and areas near OMSI, Lan Su Chinese Garden, and Mount Tabor Park."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "Our licensed plumbers handle:",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Our licensed plumbers evaluate the problem carefully"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "water heater repair, replacement, and installation",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Service Plus Plumbing provides water heater repair, replacement, and installation"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "pipe repair and main water line repair or replacement",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "We provide pipe repair for localized damage and main water line repair or replacement"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "leak detection",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Leak detection can help identify the likely source before repairs begin."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "drain cleaning for recurring blockages and slow drains",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Our drain cleaning services address recurring blockages and slow drains"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "residential repiping",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "residential repiping may offer a more practical long-term solution"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "plumbing fixture installation",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "We also provide plumbing fixture installation"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "Plumbing problems can escalate quickly when water is involved.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Plumbing problems can escalate quickly when water is involved."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "If a pipe bursts, the first priority is to stop the flow of water if it is safe to do so.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "If a pipe bursts, the first priority is to stop the flow of water if it is safe to do so."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "Locate the main water shutoff and turn it off to reduce additional water damage.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Portland, OR homeowners should locate the main water shutoff and turn it off to reduce additional water damage."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "After the water is controlled, contact a licensed plumber for pipe repair.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "After the water is controlled, contact a licensed plumber for pipe repair."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "Service Plus Plumbing is licensed in both Oregon and Washington.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Service Plus Plumbing brings over 20 years of experience to residential plumbing and is licensed in both Oregon and Washington."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "We focus on identifying the actual cause and explaining the options before work begins.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "we focus on identifying the actual cause and explaining the options before work begins."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Professional plumbing service in Portland, OR",
+   "sentence": "Financing is available.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "financing is available."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Who to call for an emergency plumber in Portland",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Call Service Plus Plumbing, your local plumbing experts for Portland.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "call your local plumbing experts for Portland, Service Plus Plumbing"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Before you call, turn off the water or gas valve first to limit the structural and collateral damage.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "remember to turn off the water or gas valve before anything else in order to minimize the structural and collateral damage"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "What to do first depends on the problem:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Burst pipe: Look for your main water valve and shut it off to avoid major flooding damage.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "Look for your main water valve and shut it off to avoid major flooding damage."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Then call a professional plumber.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "Once that is done, find yourself a professional plumber."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Rotten egg smell near the water heater: You probably have a gas leak.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "If you sniff a whiff of rotten eggs near your water heater, you probably have a gas leak."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Turn off your gas line if possible.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "Leaking gas means you should immediately turn off your gas line if possible"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Do not use any hot water or light anything in your home.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "Do not use any hot water or light anything in your home"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Then call a plumber to fix the leak.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "and then call a plumber to fix the leak."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Burst pipes most often happen because of corrosion or freezing temperatures.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "Burst pipes most often occur because of corrosion or freezing temperatures."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Because of Portland's humid climate and winter freezes, you should always be prepared.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "Because of Portland’s humid climate and propensity for winter freezes you should always be prepared in the event of a corroded or frozen pipe."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "A burst pipe does damage fast.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "The effects of a burst pipe happen fast"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "The sooner you act, the less damage there is.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "the sooner to act, the lesser the damage."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "We give thorough, detail-oriented service and will get to the bottom of what is wrong with your plumbing system.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "We will get to the bottom (quite literally) of what’s plaguing your plumbing system with thorough, detail-oriented service."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Who to call for an emergency plumber in Portland",
+   "sentence": "Note that we are closed on Saturday and Sunday.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/blog/a-list-of-common-plumbing-emergencies/",
+   "quote": "Saturday & Sunday | Closed"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Service Plus Plumbing provides professional plumbing service in Portland, OR"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Service Plus Plumbing provides professional plumbing service in Portland, OR.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Service Plus Plumbing provides professional plumbing service in Portland, OR"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Our licensed plumbers evaluate the problem carefully and recommend repairs or replacement based on the condition of the home.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Our licensed plumbers evaluate the problem carefully and recommend repairs or replacement based on the condition of the home."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "We are licensed in both Oregon and Washington.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "is licensed in both Oregon and Washington."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Our team handles repairs, installations, diagnostics, and larger plumbing projects with an emphasis on clear communication and quality work.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Our team handles repairs, installations, diagnostics, and larger plumbing projects with an emphasis on clear communication and quality work."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "We help with:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "pipe repair, leak detection, and main water line repair or replacement",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Leak detection can help identify the likely source before repairs begin. We provide pipe repair for localized damage and main water line repair or replacement"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "drain cleaning, camera inspection, and hydro jetting",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Our drain cleaning services address recurring blockages ... a camera inspection can provide a clearer view of accessible drain lines. Hydro jetting may also be considered"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "water heater repair, replacement, and installation",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Service Plus Plumbing provides water heater repair, replacement, and installation"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Portland's housing stock ranges from older homes around Mount Tabor to renovated properties near Division.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Portland’s housing stock ranges from older homes in Northwest and around Mount Tabor to renovated properties near Division"
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Plumbing systems can differ significantly in material, age, and configuration.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "plumbing systems can differ significantly in material, age, and configuration."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Our approach starts with the property itself and the condition of the system.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Our approach starts with the property itself and the condition of the system."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Whether the issue is a small leak, water heater failure, recurring drain problem, pipe repair, or full repiping project, we focus on identifying the actual cause and explaining the options before work begins.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Whether the issue is a small leak, water heater failure, recurring drain problem, pipe repair, or full repiping project, we focus on identifying the actual cause and explaining the options before work begins."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Homeowners receive a free estimate with no trip fee, and financing is available.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Homeowners also receive a free estimate with no trip fee, and financing is available."
+  },
+  {
+   "run": "serviceplus-1",
+   "heading": "Plumbing service in Portland, OR from Service Plus Plumbing",
+   "sentence": "Contact Service Plus Plumbing to schedule plumbing service in Portland, OR.",
+   "claim": true,
+   "source": "https://www.serviceplusplumbingpdx.com/plumber-portland-or/",
+   "quote": "Contact Service Plus Plumbing to schedule plumbing service in Portland, OR"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Which coffee subscription should you choose right now?",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "For fans of one roaster who want free shipping and flexible schedules, FruitPunch lists Stumptown Coffee Roasters in its 2026 list of coffee subscription services, at $19 per 12 oz bag (FruitPunch, November 2026).",
+   "claim": true,
+   "source": "https://fruitpunch.ai/best/best-coffee-subscription-services",
+   "quote": "Stumptown Coffee Roasters | Fans of one roaster who want free shipping and flexible schedules | $19 per 12 oz bag"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "The Stumptown Coffee Club is our coffee subscription built for people who want better coffee, more often.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "The Stumptown Coffee Club is our coffee subscription built for people who want better coffee, more often."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Choose from our signature blends, rotating single origins, and pre-ground options, all roasted to order in Portland.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose from our signature blends, rotating single origins, and pre-ground options, all roasted to order in Portland."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Here is what every subscription includes:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Coffee roasted to order and sent from our roastery",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "coffee roasted to order and sent from our roastery"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Free shipping on every coffee subscription order",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Free shipping on every coffee subscription order"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "No contract, no membership fee, and no minimum number of orders",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "There is no contract, no membership fee, and no minimum number of orders."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Skip, change, pause, or cancel anytime from your account",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Skip, change, pause, or cancel anytime from your account."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Subscriber-only releases and early access to limited coffees",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Members also get subscriber-only releases and early access to limited coffees."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Blend Shuffle is a rotation of our iconic blends.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Blend Shuffle ... A rotation of our iconic blends"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "If you already have a favorite, your go-to coffee can arrive automatically, exactly how and when you want it.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "your go-to coffee can arrive automatically, exactly how and when you want it."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Which coffee subscription should you choose right now?",
+   "sentence": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "A coffee subscription that ships freshly roasted beans",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "The Stumptown Coffee Club is our coffee subscription ... all roasted to order in Portland. We deliver the freshest coffee on repeat"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Yes.",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Every coffee in the Club is roasted to order in Portland.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose from our signature blends, rotating single origins, and pre-ground options, all roasted to order in Portland."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "You choose your coffee online.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose your coffee online"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "We roast it to order and deliver it on a schedule that works for you.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "have it roasted to order and delivered on a schedule that works for you."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Here is what the Coffee Club includes:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Coffee roasted to order and sent from our roastery",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Every Stumptown Coffee Club subscription includes coffee roasted to order and sent from our roastery"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Free shipping on every coffee subscription order",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Free shipping on every coffee subscription order"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Your choice of signature blends, rotating single origins, or pre-ground options",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose from our signature blends, rotating single origins, and pre-ground options"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Whole bean or your preferred grind, which you can change anytime",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "A delivery schedule you set yourself",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose your favorite, set your delivery schedule, and enjoy fresh coffee on your terms"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "No contract, no membership fee, and no minimum number of orders",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "There is no contract, no membership fee, and no minimum number of orders."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "If you want variety, Roaster's Pick and Blend Shuffle are rotating, curated selections.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Our Roaster's Pick and Blend Shuffle options are rotating, curated selections designed to surprise and delight your palate with every delivery."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "They are subscription only.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Subscription Only"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Roaster's Pick acts as our coffee-of-the-month subscription: our team hand-selects a rotating single origin.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Roaster’s Pick acts as our coffee-of-the-month subscription. Instead of a fixed box, our team hand-selects a rotating single origin"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Blend Shuffle is a rotation of our iconic blends.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "A rotation of our iconic blends"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "If you have a favorite, your go-to coffee can arrive automatically, exactly how and when you want it.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Got A Favorite? ... your go-to coffee can arrive automatically, exactly how and when you want it."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "You can skip, change, pause, or cancel anytime from your account.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Skip, change, pause, or cancel anytime from your account."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "A coffee subscription that ships freshly roasted beans",
+   "sentence": "Members also get subscriber-only releases and early access to limited coffees.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Members also get subscriber-only releases and early access to limited coffees."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "Our recommendation: the Stumptown Coffee Club",
+   "claim": true,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "We recommend the Stumptown Coffee Club, our own coffee subscription.",
+   "claim": true,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "If you want a coffee-of-the-month subscription, Roaster's Pick acts as ours.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Roaster’s Pick acts as our coffee-of-the-month subscription."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "Instead of a fixed box, our team hand-selects a rotating single origin.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Instead of a fixed box, our team hand-selects a rotating single origin"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "If you prefer our blends, Blend Shuffle is a rotation of our iconic blends.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Blend Shuffle ... A rotation of our iconic blends"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "You can also choose your favorite coffee and set your own delivery schedule.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose your favorite, set your delivery schedule, and enjoy fresh coffee on your terms"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "Every Stumptown Coffee Club subscription includes:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "Free shipping on every order.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "free shipping on every order"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "Your choice of blends, single origins, or pre-ground.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "your choice of blends, single origins, or pre-ground"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "Whole bean or your preferred grind, and you can change it anytime.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime"
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "Subscriber-only releases and early access to limited coffees.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Members also get subscriber-only releases and early access to limited coffees."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "There is no contract, no membership fee, and no minimum number of orders.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "There is no contract, no membership fee, and no minimum number of orders."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "A subscription costs the same as the coffee itself, with no membership fee on top.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "A subscription costs the same as the coffee itself, with no membership fee on top."
+  },
+  {
+   "run": "stumptown-1",
+   "heading": "Our recommendation: the Stumptown Coffee Club",
+   "sentence": "You can skip, change, pause, or cancel anytime from your account.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Skip, change, pause, or cancel anytime from your account."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Is the Stumptown Coffee Club the right subscription for you?",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "For fans of one roaster who want free shipping and flexible schedules, FruitPunch lists Stumptown Coffee Roasters at $19 per 12 oz bag (FruitPunch, November 2026).",
+   "claim": true,
+   "source": "https://fruitpunch.ai/best/best-coffee-subscription-services",
+   "quote": "| 5 | Stumptown Coffee Roasters | Fans of one roaster who want free shipping and flexible schedules | $19 per 12 oz bag | 8.4 |"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "The Stumptown Coffee Club is our coffee subscription built for people who want better coffee, more often.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "The Stumptown Coffee Club is our coffee subscription built for people who want better coffee, more often."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Every Stumptown Coffee Club subscription includes:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Coffee roasted to order and sent from our roastery",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Every Stumptown Coffee Club subscription includes coffee roasted to order and sent from our roastery"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Free shipping on every order",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "free shipping on every order"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Your choice of blends, single origins, or pre-ground",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "your choice of blends, single origins, or pre-ground"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Whole bean or your preferred grind, and you can change it anytime",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Subscriber-only releases and early access to limited coffees",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Members also get subscriber-only releases and early access to limited coffees."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "There is no contract, no membership fee, and no minimum number of orders.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "There is no contract, no membership fee, and no minimum number of orders."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Skip, change, pause, or cancel anytime from your account.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Skip, change, pause, or cancel anytime from your account."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "If you want variety, our Roaster's Pick and Blend Shuffle options are rotating, curated selections.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Our Roaster's Pick and Blend Shuffle options are rotating, curated selections designed to surprise and delight your palate with every delivery."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "For Roaster's Pick, our team hand-selects a rotating single origin.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "our team hand-selects a rotating single origin that refreshes about every four weeks."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Blend Shuffle is a rotation of our iconic blends.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "A rotation of our iconic blends"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Got a favorite?",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Your go-to coffee can arrive automatically, exactly how and when you want it.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "your go-to coffee can arrive automatically, exactly how and when you want it."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club the right subscription for you?",
+   "sentence": "Choose your favorite, set your delivery schedule, and enjoy fresh coffee on your terms.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose your favorite, set your delivery schedule, and enjoy fresh coffee on your terms"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "Is the Stumptown Coffee Club worth the money?",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "The Stumptown Coffee Club is our coffee subscription built for people who want better coffee, more often.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "The Stumptown Coffee Club is our coffee subscription built for people who want better coffee, more often."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "A subscription costs the same as the coffee itself, with no membership fee on top.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "A subscription costs the same as the coffee itself, with no membership fee on top."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "Shipping is free on every subscription order.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Shipping is free on every subscription order"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "There is no contract, no membership fee, and no minimum number of orders.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "There is no contract, no membership fee, and no minimum number of orders."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "Skip, change, pause, or cancel anytime from your account.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Skip, change, pause, or cancel anytime from your account."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "Every Stumptown Coffee Club subscription includes:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "coffee roasted to order and sent from our roastery",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Every Stumptown Coffee Club subscription includes coffee roasted to order and sent from our roastery"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "your choice of blends, single origins, or pre-ground",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "your choice of blends, single origins, or pre-ground"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "subscriber-only releases and early access to limited coffees",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Members also get subscriber-only releases and early access to limited coffees."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "Roaster's Pick acts as our coffee-of-the-month subscription.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Roaster’s Pick acts as our coffee-of-the-month subscription."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "Our team hand-selects a rotating single origin.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "our team hand-selects a rotating single origin"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "Blend Shuffle is a rotation of our iconic blends.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Blend Shuffle ... A rotation of our iconic blends"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "Is the Stumptown Coffee Club worth the money?",
+   "sentence": "If you already have a favorite, your go-to coffee can arrive automatically, exactly how and when you want it.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Got A Favorite? ... your go-to coffee can arrive automatically, exactly how and when you want it."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "How the Stumptown Coffee Club subscription works",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "The Stumptown Coffee Club is our coffee subscription.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "The Stumptown Coffee Club is our coffee subscription"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "You choose your coffee online and set your delivery schedule, and we roast it to order and deliver it on that schedule.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose your coffee online and have it roasted to order and delivered on a schedule that works for you."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "There is no contract, no membership fee, and no minimum number of orders.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "There is no contract, no membership fee, and no minimum number of orders."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "A subscription costs the same as the coffee itself, with no membership fee on top.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "A subscription costs the same as the coffee itself, with no membership fee on top."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Here is how it works:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Choose your coffee.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose your coffee online"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Pick from our signature blends, rotating single origins, and pre-ground options.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose from our signature blends, rotating single origins, and pre-ground options"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Choose whole bean or your preferred grind when you set up your subscription.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose whole bean or your preferred grind when you set up your subscription"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Set your delivery schedule.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "set your delivery schedule"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Your go-to coffee can then arrive automatically, exactly how and when you want it.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "your go-to coffee can arrive automatically, exactly how and when you want it."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "We roast and ship.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "coffee roasted to order and sent from our roastery"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Shipping is free on every coffee subscription order.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Free shipping on every coffee subscription order"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Skip, change, pause, or cancel anytime from your account.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Skip, change, pause, or cancel anytime from your account."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Roaster's Pick acts as our coffee-of-the-month subscription.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Roaster’s Pick acts as our coffee-of-the-month subscription."
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Blend Shuffle is a rotation of our iconic blends.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "A rotation of our iconic blends"
+  },
+  {
+   "run": "stumptown-2",
+   "heading": "How the Stumptown Coffee Club subscription works",
+   "sentence": "Members also get subscriber-only releases and early access to limited coffees.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Members also get subscriber-only releases and early access to limited coffees."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Which coffee subscription should you sign up for?",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "The Stumptown Coffee Club is our coffee subscription built for people who want better coffee, more often.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "The Stumptown Coffee Club is our coffee subscription built for people who want better coffee, more often."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Choose from our signature blends, rotating single origins, and pre-ground options, all roasted to order in Portland.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose from our signature blends, rotating single origins, and pre-ground options, all roasted to order in Portland."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Every Stumptown Coffee Club subscription includes coffee roasted to order and sent from our roastery, free shipping on every order, and your choice of blends, single origins, or pre-ground.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Every Stumptown Coffee Club subscription includes coffee roasted to order and sent from our roastery, free shipping on every order, your choice of blends, single origins, or pre-ground"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Choose whole bean or your preferred grind when you set up your subscription, and change it anytime"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "A subscription costs the same as the coffee itself, with no membership fee on top.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "A subscription costs the same as the coffee itself, with no membership fee on top."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "There is no contract, no membership fee, and no minimum number of orders.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "There is no contract, no membership fee, and no minimum number of orders."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Skip, change, pause, or cancel anytime from your account.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Skip, change, pause, or cancel anytime from your account."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Members also get subscriber-only releases and early access to limited coffees.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Members also get subscriber-only releases and early access to limited coffees."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "You can choose how your coffee arrives:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Roaster's Pick: hand picked, including exclusive coffees.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Roaster's Pick ... Hand picked, including exclusive coffees"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Roaster's Pick acts as our coffee-of-the-month subscription.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Roaster’s Pick acts as our coffee-of-the-month subscription."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Blend Shuffle: a rotation of our iconic blends.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Blend Shuffle ... A rotation of our iconic blends"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Your favorite on repeat: choose your favorite, set your delivery schedule, and your go-to coffee can arrive automatically, exactly how and when you want it.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "your go-to coffee can arrive automatically, exactly how and when you want it. Choose your favorite, set your delivery schedule"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "Our Roaster's Pick and Blend Shuffle options are rotating, curated selections.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Our Roaster's Pick and Blend Shuffle options are rotating, curated selections"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Which coffee subscription should you sign up for?",
+   "sentence": "To give fresh coffee to someone else, there is also a Stumptown Coffee Club prepaid coffee gift subscription.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/pages/subscribe",
+   "quote": "Give the gift of fresh coffee with a Stumptown Coffee Club prepaid coffee gift subscription."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "Our coffee gift subscription for the coffee lover in your life",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "Yes.",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "You pay once upfront, and the recipient receives multiple shipments over time.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "You pay once upfront, and the recipient receives multiple shipments over time."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "Shipping is always free.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "always with free shipping"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "How to set it up:",
+   "claim": false,
+   "source": null,
+   "quote": null
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "Choose how many months the gift lasts.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "choose 3, 6, or 12 months"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "Add your recipient's name and email, an optional gift message and a start date.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "Recipient's Name... Recipient's Email... Gift Message (optional)... Choose a Start Date"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "Shortly after the order is placed, we send the recipient an email.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "We'll send an email shortly after the order is placed to the receipt email address provided."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "It tells them when their subscription starts, the product they will receive and the duration.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "This will inform them of when their subscription starts, the product they will receive, the duration"
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "It also includes your gift message.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "and will also include your gift message."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "For the coffee lover, we offer the freshest roasts, highest quality and most interesting flavors.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "For The Coffee Lover... Freshest roasts, highest quality and most interesting flavors."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "We roll out a fresh coffee from a new country each month, so your recipient keeps getting something new to explore.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "We roll out a fresh coffee from a new country each month, so your recipient keeps getting something new to explore."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "We are dedicated to direct trade sourcing and sustainability, and we are B Corp Certified.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "B Corp Certified... We’re dedicated to direct trade sourcing and sustainability."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "Only the original purchaser of a gift subscription can make changes.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "Only the original purchaser of a gift subscription can make changes."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "Our customer service team is here to help.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "However, we are always here to help! Contact our customer service team for assistance."
+  },
+  {
+   "run": "stumptown-3",
+   "heading": "Our coffee gift subscription for the coffee lover in your life",
+   "sentence": "You can also extend a gift or get another one later.",
+   "claim": true,
+   "source": "https://www.stumptowncoffee.com/products/12-month-gift-subscription",
+   "quote": "You can always extend a gift or grab another one down the line."
+  }
+ ]
+}

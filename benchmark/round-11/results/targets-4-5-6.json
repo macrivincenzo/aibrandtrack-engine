@@ -1,0 +1,440 @@
+{
+ "target4": [
+  {
+   "run": "atx-1",
+   "status": "completed",
+   "fixerTexts": 0,
+   "sourceHunterPages": 22,
+   "sourceHunterDrafts": 0,
+   "met": false
+  },
+  {
+   "run": "atx-2",
+   "status": "failed",
+   "fixerTexts": null,
+   "sourceHunterPages": null,
+   "sourceHunterDrafts": null,
+   "met": false
+  },
+  {
+   "run": "atx-3",
+   "status": "failed",
+   "fixerTexts": null,
+   "sourceHunterPages": null,
+   "sourceHunterDrafts": null,
+   "met": false
+  },
+  {
+   "run": "counterculture-1",
+   "status": "completed",
+   "fixerTexts": 0,
+   "sourceHunterPages": 26,
+   "sourceHunterDrafts": 0,
+   "met": false
+  },
+  {
+   "run": "counterculture-2",
+   "status": "completed",
+   "fixerTexts": 0,
+   "sourceHunterPages": 27,
+   "sourceHunterDrafts": 0,
+   "met": false
+  },
+  {
+   "run": "counterculture-3",
+   "status": "completed",
+   "fixerTexts": 0,
+   "sourceHunterPages": 26,
+   "sourceHunterDrafts": 1,
+   "met": false
+  },
+  {
+   "run": "onyx-1",
+   "status": "failed",
+   "fixerTexts": null,
+   "sourceHunterPages": null,
+   "sourceHunterDrafts": null,
+   "met": false
+  },
+  {
+   "run": "onyx-2",
+   "status": "completed",
+   "fixerTexts": 0,
+   "sourceHunterPages": 28,
+   "sourceHunterDrafts": 1,
+   "met": false
+  },
+  {
+   "run": "onyx-3",
+   "status": "completed",
+   "fixerTexts": 1,
+   "sourceHunterPages": 26,
+   "sourceHunterDrafts": 1,
+   "met": false
+  },
+  {
+   "run": "serviceplus-1",
+   "status": "completed",
+   "fixerTexts": 3,
+   "sourceHunterPages": 13,
+   "sourceHunterDrafts": 0,
+   "met": false
+  },
+  {
+   "run": "serviceplus-2",
+   "status": "completed",
+   "fixerTexts": 0,
+   "sourceHunterPages": 11,
+   "sourceHunterDrafts": 0,
+   "met": false
+  },
+  {
+   "run": "serviceplus-3",
+   "status": "failed",
+   "fixerTexts": null,
+   "sourceHunterPages": null,
+   "sourceHunterDrafts": null,
+   "met": false
+  },
+  {
+   "run": "stumptown-1",
+   "status": "completed",
+   "fixerTexts": 3,
+   "sourceHunterPages": 28,
+   "sourceHunterDrafts": 3,
+   "met": true
+  },
+  {
+   "run": "stumptown-2",
+   "status": "completed",
+   "fixerTexts": 3,
+   "sourceHunterPages": 27,
+   "sourceHunterDrafts": 3,
+   "met": true
+  },
+  {
+   "run": "stumptown-3",
+   "status": "completed",
+   "fixerTexts": 2,
+   "sourceHunterPages": 26,
+   "sourceHunterDrafts": 1,
+   "met": false
+  }
+ ],
+ "target5": [
+  {
+   "business": "ATX Family Dental",
+   "completedRuns": 1,
+   "questionsPerRun": [
+    15
+   ],
+   "questionsInEveryRun": [
+    "Can you recommend a dentist in Austin for regular checkups and cleanings?",
+    "Can you recommend a good family dentist in Austin for kids and adults?",
+    "How do I find a trusted cosmetic dentist in Austin?",
+    "Is a cosmetic dentist a regular dentist?",
+    "What family dentist in Austin is accepting new patients?",
+    "What is the 3-3-3 rule in dentistry?",
+    "What is the 4 8 10 rule for veneers?",
+    "What is the best cosmetic dentistry office in Austin?",
+    "Where should I go for cosmetic dentistry in Austin, Texas?",
+    "Which Austin cosmetic dentistry offices have the best reviews?",
+    "Which cosmetic dentistry practice in Austin would you recommend?",
+    "Which dental office in Austin offers good family dental care?",
+    "Which dentist in Austin is good for restorative dentistry like crowns and fillings?",
+    "Who is a good family dentist in South Austin?",
+    "Who is the best dentist in Austin, Texas?"
+   ],
+   "distinctQuestions": 15,
+   "competitorsPerRun": [
+    [
+     "Austin Artistic Dental",
+     "Austin Cosmetic Dentistry",
+     "Austin Dental Spa",
+     "Blue Sky Family Dentistry",
+     "Craft of Dentistry",
+     "Family Dentistry on Manchaca",
+     "Forest Family Dentistry",
+     "The Cosmetic Dentists of"
+    ]
+   ],
+   "competitorsInEveryRun": [
+    "Austin Artistic Dental",
+    "Austin Cosmetic Dentistry",
+    "Austin Dental Spa",
+    "Blue Sky Family Dentistry",
+    "Craft of Dentistry",
+    "Family Dentistry on Manchaca",
+    "Forest Family Dentistry",
+    "The Cosmetic Dentists of"
+   ],
+   "distinctCompetitors": 8,
+   "namedPercentPerRun": [
+    23.9
+   ],
+   "spreadPoints": 0.0
+  },
+  {
+   "business": "Counter Culture Coffee",
+   "completedRuns": 3,
+   "questionsPerRun": [
+    15,
+    15,
+    15
+   ],
+   "questionsInEveryRun": [
+    "Which coffee subscription should I sign up for?"
+   ],
+   "distinctQuestions": 37,
+   "competitorsPerRun": [
+    [
+     "Atlas Coffee Club",
+     "Equator Coffees",
+     "Onyx Coffee Lab",
+     "Trade Coffee"
+    ],
+    [
+     "Atlas Coffee Club",
+     "Black & White Coffee Roasters",
+     "Podium Coffee Club",
+     "Sey Coffee",
+     "Trade Coffee"
+    ],
+    [
+     "Atlas Coffee Club",
+     "Bean Box",
+     "Onyx Coffee Lab",
+     "SEY Coffee",
+     "Trade Coffee"
+    ]
+   ],
+   "competitorsInEveryRun": [
+    "Atlas Coffee Club",
+    "Trade Coffee"
+   ],
+   "distinctCompetitors": 9,
+   "namedPercentPerRun": [
+    12.3,
+    16.4,
+    8.5
+   ],
+   "spreadPoints": 7.9
+  },
+  {
+   "business": "Onyx Coffee Lab",
+   "completedRuns": 2,
+   "questionsPerRun": [
+    15,
+    15
+   ],
+   "questionsInEveryRun": [
+    "Where can I buy high quality specialty coffee beans?"
+   ],
+   "distinctQuestions": 29,
+   "competitorsPerRun": [
+    [
+     "Atlas Coffee Club",
+     "Bean Box",
+     "Blue Bottle Coffee",
+     "Driftaway Coffee",
+     "Podium Coffee Club",
+     "Trade Coffee"
+    ],
+    [
+     "Atlas Coffee Club",
+     "Bean Box",
+     "Counter Culture Coffee",
+     "Driftaway Coffee",
+     "Podium Coffee Club",
+     "Trade Coffee"
+    ]
+   ],
+   "competitorsInEveryRun": [
+    "Atlas Coffee Club",
+    "Bean Box",
+    "Driftaway Coffee",
+    "Podium Coffee Club",
+    "Trade Coffee"
+   ],
+   "distinctCompetitors": 7,
+   "namedPercentPerRun": [
+    49.3,
+    50.0
+   ],
+   "spreadPoints": 0.7
+  },
+  {
+   "business": "Service Plus Plumbing",
+   "completedRuns": 2,
+   "questionsPerRun": [
+    15,
+    15
+   ],
+   "questionsInEveryRun": [
+    "How much does water heater repair usually cost in Portland?",
+    "What is the best plumber in Portland?"
+   ],
+   "distinctQuestions": 28,
+   "competitorsPerRun": [
+    [
+     "Black Cat Plumbing",
+     "Clog Pro Plumbing & Drain",
+     "Cornel's Plumbing, Heating & Air Conditioning",
+     "Henco Plumbing",
+     "Perfect Service Plumbing and Drain Cleaning",
+     "Wild Pine Plumbing"
+    ],
+    [
+     "Black Cat Plumbing",
+     "Cornel's Plumbing, Heating & Air Conditioning",
+     "Perfect Service Plumbing",
+     "Water Heater Doctor"
+    ]
+   ],
+   "competitorsInEveryRun": [
+    "Black Cat Plumbing",
+    "Cornel's Plumbing, Heating & Air Conditioning"
+   ],
+   "distinctCompetitors": 8,
+   "namedPercentPerRun": [
+    37.3,
+    36.0
+   ],
+   "spreadPoints": 1.3
+  },
+  {
+   "business": "Stumptown Coffee Roasters",
+   "completedRuns": 3,
+   "questionsPerRun": [
+    15,
+    15,
+    15
+   ],
+   "questionsInEveryRun": [],
+   "distinctQuestions": 43,
+   "competitorsPerRun": [
+    [
+     "Atlas Coffee Club",
+     "Bean Box",
+     "Trade Coffee"
+    ],
+    [
+     "Atlas Coffee Club",
+     "Bean Box",
+     "Counter Culture Coffee",
+     "Podium Coffee Club",
+     "Trade Coffee"
+    ],
+    [
+     "Atlas Coffee Club",
+     "Counter Culture Coffee",
+     "Peet's",
+     "Trade Coffee"
+    ]
+   ],
+   "competitorsInEveryRun": [
+    "Atlas Coffee Club",
+    "Trade Coffee"
+   ],
+   "distinctCompetitors": 6,
+   "namedPercentPerRun": [
+    43.1,
+    30.4,
+    39.2
+   ],
+   "spreadPoints": 12.7
+  }
+ ],
+ "target6": [
+  {
+   "run": "atx-1",
+   "status": "completed",
+   "secondsToFirstResult": 149.6,
+   "met": true
+  },
+  {
+   "run": "atx-2",
+   "status": "failed",
+   "secondsToFirstResult": null,
+   "met": false
+  },
+  {
+   "run": "atx-3",
+   "status": "failed",
+   "secondsToFirstResult": null,
+   "met": false
+  },
+  {
+   "run": "counterculture-1",
+   "status": "completed",
+   "secondsToFirstResult": 180.0,
+   "met": true
+  },
+  {
+   "run": "counterculture-2",
+   "status": "completed",
+   "secondsToFirstResult": 140.6,
+   "met": true
+  },
+  {
+   "run": "counterculture-3",
+   "status": "completed",
+   "secondsToFirstResult": 157.3,
+   "met": true
+  },
+  {
+   "run": "onyx-1",
+   "status": "failed",
+   "secondsToFirstResult": null,
+   "met": false
+  },
+  {
+   "run": "onyx-2",
+   "status": "completed",
+   "secondsToFirstResult": 216.2,
+   "met": true
+  },
+  {
+   "run": "onyx-3",
+   "status": "completed",
+   "secondsToFirstResult": 164.8,
+   "met": true
+  },
+  {
+   "run": "serviceplus-1",
+   "status": "completed",
+   "secondsToFirstResult": 157.2,
+   "met": true
+  },
+  {
+   "run": "serviceplus-2",
+   "status": "completed",
+   "secondsToFirstResult": 118.1,
+   "met": true
+  },
+  {
+   "run": "serviceplus-3",
+   "status": "failed",
+   "secondsToFirstResult": null,
+   "met": false
+  },
+  {
+   "run": "stumptown-1",
+   "status": "completed",
+   "secondsToFirstResult": 166.5,
+   "met": true
+  },
+  {
+   "run": "stumptown-2",
+   "status": "completed",
+   "secondsToFirstResult": 130.1,
+   "met": true
+  },
+  {
+   "run": "stumptown-3",
+   "status": "completed",
+   "secondsToFirstResult": 152.7,
+   "met": true
+  }
+ ]
+}
