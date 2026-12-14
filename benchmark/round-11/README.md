@@ -143,7 +143,7 @@ Which sentence "makes a claim" is the product's own flag, not our judgment, so w
 
 Each sentence with the link to its source and the words quoted from it:
 [`results/target-3-fixer-sentences.md`](results/target-3-fixer-sentences.md). The product's code checked each quote
-against the page text when it wrote the text. In 21 sentences the saved quote is shortened with "…", so it cannot be
+against the page text when it wrote the text. In 21 sentences the saved quote is shortened with "...", so it cannot be
 compared word for word. We could not open the pages again from the test machine (its network allows only the test
 server), so the links are there for anyone to check.
 
@@ -170,9 +170,9 @@ server), so the links are there for anyone to check.
 
 2 of 15 runs met the target. In the runs with 0 Fixer texts, the product said only "Read the site: 6 unanswered
 questions, 0 texts written." (in `serviceplus-2`: "Read the site: 0 unanswered questions, 0 texts written.", where
-its record shows the step that finds them failed). It gave no reason. Its own record shows those runs used 181 to 214
-seconds (`fixer.secondsUsed` in `data/runs.json`); the limit is 200. Source Hunter gave no reason for 0 drafts
-either.
+its record shows the step that finds them failed). It gave no reason. Its own record shows Fixer used 181 to 214 seconds
+in those runs (`fixer.secondsUsed` in `data/runs.json`); whether time ran out is not in the record. Source Hunter gave
+no reason for 0 drafts either.
 
 ## Target 5: stability
 
