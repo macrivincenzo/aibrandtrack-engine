@@ -27,6 +27,25 @@ export type {
   CallCounter,
   DfsTask,
 } from './screen/screen.js';
+
+// Asking Claude and Perplexity through their own APIs (your own keys)
+export {
+  createApiEngine,
+  askApi,
+  apiAnswers,
+  API_ENGINES,
+  API_PROVIDER,
+  API_MODELS,
+  API_KEY_ENV,
+  READER_MODEL,
+  RATE_LIMIT_RETRY,
+  readerPrompt,
+} from './api/api.js';
+export type { ApiEngine, ApiEngineOptions, ApiEngineClient, ApiRun } from './api/api.js';
+
+// The one counting rule for the own brand, also for answers saved earlier (no key needed)
+export { linksToOwnSite, ownSiteHost, ownBrandNamedIn, recountOwnBrand, brandNamesFor } from './detection/own-site.js';
+export type { OwnBrand } from './detection/own-site.js';
 export { DataUnavailableError, isDataUnavailable, DFS_FUNDS_CODES, DFS_OUTAGE_CODES } from './screen/data-unavailable.js';
 export type { DataUnavailableReason } from './screen/data-unavailable.js';
 

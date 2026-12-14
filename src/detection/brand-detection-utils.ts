@@ -12,8 +12,8 @@ import { getBrandDetectionConfig } from './brand-detection-config.js';
 import { WORD_START as S, WORD_END as E } from '../words.js';
 
 /**
- * Patterns with Unicode classes take about twice as long to build, and the same name's patterns are built for every
- * answer it is checked against (one run reads dozens of answers for several names), so each is built once and reused.
+ * Patterns with Unicode classes cost about twice as much to build, and the same name's patterns are built for every
+ * answer it is checked against (a weekly check reads ~40 answers for ~9 names), so each is built once and reused.
  * lastIndex is reset on every hand-out, so a global pattern always starts from the beginning.
  */
 const compiled = new Map<string, RegExp>();
@@ -134,18 +134,36 @@ export function isAbbreviationOf(short: string, long: string): boolean {
   return false;
 }
 
-/**
- * Strips markdown formatting from text for cleaner brand matching
- * Removes: **bold**, *italic*, `code`, [links](url), # headers, etc.
- */
-export function stripMarkdown(text: string): string {
+/** Company-form and generic last words: "Notion Labs" is also written "Notion" (smartBrandMatch, step 7). */
+const COMMON_SUFFIXES = [
+  'platform', 'services', 'solutions', 'cloud', 'tech', 'technologies',
+  'software', 'systems', 'app', 'apps', 'inc', 'incorporated', 'llc', 
+  'ltd', 'limited', 'corp', 'corporation', 'co', 'company', 'group',
+  'labs', 'studio', 'studios', 'digital', 'online', 'web', 'net',
+  'shop', 'store', 'market', 'hub', 'center', 'centre', 'pro', 'plus',
+  // Swedish company forms (AB, HB, KB): dropped from the end of a name like the English ones.
+  'ab', 'aktiebolag', 'hb', 'handelsbolag', 'kb', 'kommanditbolag',
+];
+
+/** A link or image keeps its words, and a space where it touches a letter: "Plausible[Plausible](url)" is two words. */
+function spaced(text: string, offset: number, whole: string, inner: string): string {
+  const before = text[offset - 1];
+  const after = text[offset + whole.length];
+  const isWord = (c: string | undefined) => !!c && /[\p{L}\p{N}]/u.test(c);
+  return `${isWord(before) ? ' ' : ''}${inner}${isWord(after) ? ' ' : ''}`;
+}
+
+function stripMarkdownOnce(text: string): string {
   return text
+    // Images, also inside links ("[![ Name ](img)](link)"): the alt text stays, the picture address goes. Done first,
+    // in one pass, so no half link ("](link)") is left behind for the link rule below.
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, (m, alt: string, o: number, t: string) => spaced(t, o, m, alt))
+    // Remove links: [text](url), "Plausible[Plausible](url)" keeps the two words apart
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, (m, label: string, o: number, t: string) => spaced(t, o, m, label))
     // Remove bold/italic: **text** or *text* or ***text***
     .replace(/\*{1,3}([^*]+)\*{1,3}/g, '$1')
     // Remove code blocks: `code`
     .replace(/`([^`]+)`/g, '$1')
-    // Remove links: [text](url)
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     // Remove headers: # Header
     .replace(/^#{1,6}\s+/gm, '')
     // Remove horizontal rules
@@ -159,6 +177,64 @@ export function stripMarkdown(text: string): string {
     // Clean up extra whitespace
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+/**
+ * Strips markdown formatting from text for cleaner brand matching
+ * Removes: **bold**, *italic*, `code`, [links](url), ![images](url), # headers, etc.
+ * Idempotent: the text is cleaned until nothing changes, because the counter cleans it again (and again).
+ */
+export function stripMarkdown(text: string): string {
+  let out = text;
+  for (let i = 0; i < 5; i++) {
+    const next = stripMarkdownOnce(out);
+    if (next === out) break;
+    out = next;
+  }
+  return out;
+}
+
+/**
+ * Brand names that are also ordinary words ("Plausible", "Notion", "Slack", "Stripe").
+ *
+ * The rule, predictable and with no word list: a name of ONE capitalised word ("Plausible": a capital, then only
+ * lowercase letters, 3+ letters) counts only when the answer writes it with a capital first letter. "It is plausible
+ * that..." and "I have no notion of..." are then not mentions. A lowercase name followed by a domain ending
+ * ("plausible.io") still counts. Names with several words, inner capitals ("HubSpot"), capitals only ("IBM"),
+ * digits, or typed in lowercase are matched without regard to case, as before.
+ *
+ * Known limits (they count wrong): a sentence that starts with the ordinary word ("Plausible evidence says...",
+ * "Notion of time...") or a title-case heading counts as a mention; a brand an answer writes entirely in lowercase
+ * ("slack is good") is not counted.
+ */
+export function isCaseSensitiveName(brandName: string): boolean {
+  return /^\p{Lu}\p{Ll}{2,}$/u.test(brandName.trim());
+}
+
+/**
+ * The short form of a name that is one capitalised word plus a company form or generic last word ("Notion Labs",
+ * "Apple Inc", "Stripe, Inc."): the word and what was dropped. The short form gets the same case rule as a one-word name.
+ */
+export function shortFormOf(brandName: string): { short: string; dropped: string } | null {
+  const m = /^(\p{Lu}\p{Ll}{2,})[,\s]+(\p{L}+)\.?$/u.exec(brandName.trim());
+  if (!m) return null;
+  const dropped = m[2].toLowerCase();
+  const known = new Set<string>([...COMMON_SUFFIXES, ...getBrandDetectionConfig().ignoredSuffixes]);
+  return known.has(dropped) ? { short: m[1], dropped: m[2] } : null;
+}
+
+const blank = (text: string, re: RegExp) => text.replace(re, (m) => (/^\p{Ll}/u.test(m) ? '\u00b7'.repeat(m.length) : m));
+
+/** The text with the lowercase uses of such a name blanked out (same length, so positions stay). */
+export function maskOrdinaryUse(text: string, brandName: string): string {
+  const name = brandName.trim();
+  let out = text;
+  if (isCaseSensitiveName(name)) out = blank(out, rx(`${S}${escapeRegex(name)}${E}(?!\\.\\p{L}{2,})`, 'giu'));
+  // "Notion Labs": the short form "Notion" is matched too, so a lowercase "notion" is as ordinary here as for "Notion".
+  // A lowercase use of the whole name ("notion labs") is left alone.
+  const short = shortFormOf(name);
+  if (short) out = blank(out, rx(`${S}${escapeRegex(short.short)}${E}(?!\\.\\p{L}{2,})(?![,\\s]+${escapeRegex(short.dropped)}${E})`, 'giu'));
+  return out;
 }
 
 /**
@@ -182,7 +258,7 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   confidence: number;
 } {
   // IMPORTANT: Strip markdown formatting first!
-  const cleanText = stripMarkdown(text);
+  const cleanText = opts.freeText ? maskOrdinaryUse(stripMarkdown(text), brandName) : stripMarkdown(text);
   const textLower = cleanText.toLowerCase();
   const brandLower = brandName.toLowerCase().trim();
   const brandClean = brandLower.replace(rx('[^\\p{L}\\p{N}\\s]', 'gu'), '').trim();
@@ -227,7 +303,7 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   // ============================================================
   // Use cleaned text for parentheses extraction
   // "Name (ABBR)" pairs are guesses too: in free text "SEO-and-AI" became "and (AI)" and counted as a
-  // mention of an unrelated brand. Only when comparing names.
+  // mention of a brand whose name holds those words. Only when comparing names.
   const parenthesesVariations = opts.freeText ? [] : extractParenthesesVariations(cleanText);
   for (const variation of parenthesesVariations) {
     const fullNameLower = variation.fullName.toLowerCase();
@@ -357,20 +433,12 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   // Try brand + common business suffixes
   // "Google Cloud" → try "Google Cloud Platform", "Google Cloud Services", etc.
   // ============================================================
-  const commonSuffixes = [
-    'platform', 'services', 'solutions', 'cloud', 'tech', 'technologies',
-    'software', 'systems', 'app', 'apps', 'inc', 'incorporated', 'llc', 
-    'ltd', 'limited', 'corp', 'corporation', 'co', 'company', 'group',
-    'labs', 'studio', 'studios', 'digital', 'online', 'web', 'net',
-    'shop', 'store', 'market', 'hub', 'center', 'centre', 'pro', 'plus',
-    // Nordic company forms: "Example Service AB" is written "Example Service" in an answer.
-    'ab', 'aktiebolag', 'hb', 'handelsbolag', 'kb', 'kommanditbolag',
-  ];
+  const commonSuffixes = COMMON_SUFFIXES;
   
   for (const suffix of commonSuffixes) {
     // Try brand + suffix
     const withSuffix = `${brandClean} ${suffix}`;
-    if (!textLower.includes(withSuffix)) continue; // quick test first: most suffixes are not in the answer
+    if (!textLower.includes(withSuffix)) continue; // cheap test first: most suffixes are not in the answer
     const withSuffixPattern = rx(`${S}${escapeRegex(withSuffix)}${E}`, 'iu');
     if (withSuffixPattern.test(cleanText)) {
       const match = cleanText.match(withSuffixPattern);
@@ -378,8 +446,8 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
     }
   }
   
-  // Remove suffix from brand and search. Only a whole last word: as a bare ending, a name ending in "net" lost it
-  // and was counted wherever an answer named the shorter word.
+  // Remove suffix from brand and search. Only a whole last word: as a bare ending, a name ending in "net" lost it and
+  // was counted wherever an answer named the rest, and "Disco" became "dis".
   for (const suffix of commonSuffixes) {
     if (brandLower.endsWith(` ${suffix}`)) {
       const withoutSuffix = brandLower.slice(0, -suffix.length).trim();
@@ -490,6 +558,8 @@ export function normalizeBrandName(name: string): string {
     .replace(rx(`'s${E}`, 'gu'), '')
     // Remove configured suffixes
     .replace(suffixPattern, '')
+    // "Stripe, Inc." leaves "stripe," behind: the comma before the removed company form goes with it
+    .replace(/[,\s]+$/u, '')
     .trim();
 }
 
@@ -544,9 +614,9 @@ export function generateBrandVariations(brandName: string): string[] {
     variations.add(normalized.replace(/\+/g, ''));
   }
   
-  // Handle numbers written as words, in every supported language: an answer in Swedish writes a digit in a name as
-  // its Swedish number word, not the English one. The name has no language of its own here, so each list adds its own
-  // variation; a variation only counts when it stands as the whole name in the answer. A new language adds its own row.
+  // Handle numbers written as words, in every language we sell in: a Swedish answer writes "3 Bröder" as
+  // "Tre Bröder", not "Three Bröder". The name has no language of its own here, so each list adds its own variation;
+  // a variation only counts when it stands as the whole name in the answer. A new language adds its own row.
   const numberWords: Record<string, string[]> = {
     en: ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'],
     sv: ['noll', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio'],
@@ -684,13 +754,14 @@ export function detectBrandMention(
   } = options;
   
   // Strip markdown formatting for cleaner matching
-  const cleanedText = stripMarkdown(text);
+  const cleanedText = maskOrdinaryUse(stripMarkdown(text), brandName);
   const searchText = caseSensitive ? cleanedText : cleanedText.toLowerCase();
   const matches: BrandDetectionResult['matches'] = [];
   
   // FIRST: Try smart brand matching (handles abbreviations, parentheses, etc.)
   // Pass original text - smartBrandMatch handles markdown stripping internally
   const smartMatch = smartBrandMatch(text, brandName, { freeText: true });
+  
   
   if (smartMatch.found && smartMatch.matchedText) {
     const matchIndex = cleanedText.toLowerCase().indexOf(smartMatch.matchedText.toLowerCase());
@@ -703,7 +774,7 @@ export function detectBrandMention(
   }
   
   // THEN: Also try traditional pattern matching for additional matches
-  // A whole-word pattern is only run when its text is in the answer at all (quick test first).
+  // A whole-word pattern is only run when its text is in the answer at all (cheap test first).
   const lowerText = cleanedText.toLowerCase();
   const patterns = wholeWordOnly
     ? brandPatterns(brandName, customVariations).filter((p) => lowerText.includes(p.key)).map((p) => p.re)

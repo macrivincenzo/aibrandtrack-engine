@@ -1,15 +1,33 @@
 # aibrandtrack-engine
 
-An open-source engine that measures whether and how AI engines (ChatGPT, Gemini and Google AI Overviews) name a brand.
-It reads the answers the way a person sees them, through DataForSEO's screen reads, and turns them into a 0-100
-**AI Brand Strength** score. Built and used by [AI Brand Track](https://www.aibrandtrack.com). Not affiliated with
-DataForSEO.
+An open-source engine that measures whether and how five AI engines (ChatGPT, Gemini, Google AI Overviews, Claude and
+Perplexity) name a brand, and turns the answers into a 0-100 **AI Brand Strength** score. It is the measuring part of
+[AI Brand Track](https://www.aibrandtrack.com): the same engines, asked the same way, counted by the same rule. Not
+affiliated with DataForSEO, Anthropic, Perplexity or OpenAI.
 
-**v0.1 reads three engines through DataForSEO; bring your own adapter for others.** Scoring accepts `AIResponse[]` from
-any source, so answers you collect from Claude, Perplexity or any other engine can be scored the same way. The exported
-`AnswerProvider` type (`(prompt) => Promise<AIResponse | null>`) is the shape to write such an adapter in.
+- **ChatGPT, Gemini and Google AI Overviews** are read the way a person sees them, through DataForSEO's screen reads.
+- **Claude and Perplexity** are asked through their own APIs, with the product's models and settings (v1.1).
 
-Planned for v1.1: Claude and Perplexity adapters.
+Scoring accepts `AIResponse[]` from any source, so answers you collect from another engine can be scored the same way.
+The exported `AnswerProvider` type (`(prompt) => Promise<AIResponse | null>`) is the shape to write such an adapter in.
+
+## Keys: you run it, you pay for it
+
+The engine has no account of its own. Whoever runs it uses their own keys, and every call is billed by that provider to
+the owner of the key. Keys are read from the environment when a call is made (or passed in code), never stored and
+never logged.
+
+| Engine | What you need | Environment variables |
+| --- | --- | --- |
+| ChatGPT, Gemini, Google AI Overviews | A DataForSEO account with API access | `DATAFORSEO_LOGIN`, `DATAFORSEO_PASSWORD` |
+| Claude | An Anthropic API key | `ANTHROPIC_API_KEY` |
+| Perplexity | A Perplexity API key | `PERPLEXITY_API_KEY` |
+| Position and tone of Claude and Perplexity answers (the reader model, OpenAI gpt-4o-mini) | An OpenAI API key | `OPENAI_API_KEY` |
+| Counting and scoring answers you saved earlier | **Nothing.** No key, no network call | none |
+
+An engine whose key is missing is skipped and reported (`run.skipped`), never counted as "not named". Without an
+OpenAI key, Claude and Perplexity answers are still asked and counted; they just get no position and count as neutral,
+like the screen reads.
 
 ## How the 0-100 score is computed
 
@@ -25,8 +43,18 @@ AI Brand Strength = round(0.35 x Visibility + 0.25 x Sentiment + 0.20 x Share of
 - **Ranking**, from the average position: 1 → 100, up to 3 → 80, up to 5 → 60, up to 10 → 40, worse or no
   position → 20. No position = 20.
 
-Position and sentiment only exist for answers where a reader model ranks the brands (in the AI Brand Track product:
-Claude and Perplexity answers). Screen reads get no position and count as neutral, so their Ranking is 20.
+Position and sentiment only exist for answers a reader model ranks: Claude and Perplexity answers, when an OpenAI key
+is set. Screen reads get no position and count as neutral, so their Ranking is 20.
+
+### Who counts as named
+
+One rule for every engine, the product's rule: an answer names you when one of your names (your name, and any alias
+you give, such as a short name) stands as a whole word in the words a person reads, or when the answer links to your
+own site (in its text, or among the pages it cites). Link addresses and citation markers are taken out before the
+names are looked for. A one-word name only counts with its capital letter, so "a northwind of a place" is not
+"Northwind". A link counts only for a site of your own: a page on a shared host (facebook.com/…, sites.google.com/…)
+does not, and neither does your address inside another address or an e-mail address. A reader model never decides who
+is named.
 
 ### Worked example
 
@@ -61,33 +89,41 @@ Neither score predicts traffic, clicks or sales. They describe what the answers 
 
 ```sh
 npm install github:macrivincenzo/aibrandtrack-engine
-export DATAFORSEO_LOGIN=your-login
-export DATAFORSEO_PASSWORD=your-password
+export DATAFORSEO_LOGIN=your-login DATAFORSEO_PASSWORD=your-password
+export ANTHROPIC_API_KEY=... PERPLEXITY_API_KEY=... OPENAI_API_KEY=...
 ```
 
 ```ts
-import { screenAnswers, analyzeCompetitors, calculateAIBrandStrength } from 'aibrandtrack-engine';
+import { screenAnswers, apiAnswers, analyzeCompetitors, calculateAIBrandStrength } from 'aibrandtrack-engine';
 
-const brand = { name: 'Northwind CRM' };
+const brand = { name: 'Northwind CRM', site: 'https://northwindcrm.example' };
 const competitors = ['Contoso', 'Fabrikam CRM'];
 const questions = ['What is the best CRM for a small sales team?', 'Which CRM is easiest to set up?'];
+const ctx = { brandNames: [brand.name], competitors, siteUrl: brand.site };
 
-// Reads ChatGPT, Gemini and Google AI Overviews for each question (United States, English by default).
-const run = await screenAnswers(questions, { brandNames: [brand.name], competitors });
-console.log(`${run.responses.length} answers, failed reads:`, run.failed);
+// ChatGPT, Gemini and Google AI Overviews, read from the screen (United States, English by default) ...
+const screen = await screenAnswers(questions, ctx);
+// ... and Claude and Perplexity, asked through their APIs.
+const api = await apiAnswers(questions, ctx);
 
-const rows = analyzeCompetitors(brand, run.responses, competitors);
+const rows = analyzeCompetitors({ name: brand.name }, [...screen.responses, ...api.responses], competitors);
 const own = rows.find((r) => r.isOwn)!;
 console.log(`Visibility ${own.visibilityScore}%, share of voice ${own.shareOfVoice}%`);
 console.log('AI Brand Strength:', calculateAIBrandStrength(own).score);
 ```
 
-This is `examples/quickstart.ts`, type-checked with the package. To score answers without any network call, run
-`npx tsx examples/score.ts`.
+This is `examples/quickstart.ts`, type-checked with the package. Put other names the brand goes by after the first one
+in `brandNames` (`['Northwind CRM', 'Northwind']`).
+
+**Without any key:** `npx tsx examples/score.ts` scores answers, and `npx tsx examples/recount.ts [run.json]` counts
+saved answers again with today's rule (`recountOwnBrand(responses, { name, aliases, url })`) and scores them.
 
 More:
 
-- One question on one engine: `askScreen('chatgpt' | 'gemini' | 'google_ai', prompt, ctx)`. It returns `null` when Google
+- One question on Claude or Perplexity: `askApi('claude' | 'perplexity', prompt, ctx)`. Keys, fetch and logging:
+  `createApiEngine({ anthropicApiKey, perplexityApiKey, openaiApiKey, fetch, logger })`. A failed call is missing for that
+  engine (`run.failed`), not counted.
+- One question on one screen engine: `askScreen('chatgpt' | 'gemini' | 'google_ai', prompt, ctx)`. It returns `null` when Google
   shows no AI Overview for the question, which is a fact about the question, not a failure.
 - Another market: pass `market: { locationCode, languageCode }` in the context. `COUNTRIES` lists the supported codes
   (for example `{ locationCode: COUNTRIES.GB.code, languageCode: 'en' }`).
@@ -112,13 +148,17 @@ More:
   is not read.
 - **Redirect links hide some addresses.** Unless the slower read for real addresses is asked for and back in time, a
   cited page can stay without its address and is then in no count per site.
-- **Three engines in v0.1.** Claude, Perplexity and others need an adapter of your own.
+- **Claude is asked through the API, without web search.** The Claude app can search the web; this call does not.
+  Claude and Perplexity are not localized to a country.
+- **Position and tone need the reader model.** Without an OpenAI key, Claude and Perplexity answers get no position and
+  count as neutral.
+- **Not in this package:** writing the questions, Google AI Mode, Microsoft Copilot and other engines (bring an adapter).
 - **No traffic, clicks or sales.** The engine measures what the answers say, not what people do after reading them.
 
 ## Requirements
 
 - Node.js 20.3 or later (the engine uses `AbortSignal.any`). No runtime dependencies.
-- A DataForSEO account with API access. Every read is a DataForSEO API call, billed by DataForSEO to your account.
+- The keys in the table above, for the engines you want. Every call is billed by that provider to your account.
 
 ## Methodology
 
@@ -135,7 +175,10 @@ npm test
 npm run build
 ```
 
-Tests run offline: DataForSEO is mocked with small synthetic responses (`test/fixtures.ts`).
+Tests run offline: DataForSEO, Anthropic, Perplexity and OpenAI are mocked with small synthetic responses
+(`test/fixtures.ts`, `test/api-engines.test.ts`). No test makes a real call or needs a key.
+
+Changes: [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Licence
 

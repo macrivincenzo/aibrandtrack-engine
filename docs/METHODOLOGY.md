@@ -2,10 +2,12 @@
 
 This is the methodology of AI Brand Track, as published at
 <https://www.aibrandtrack.com/methodology> (text taken on 2026-12-02). It describes the whole product. This package
-contains the parts that read ChatGPT, Gemini and Google AI Overviews through DataForSEO, detect who is named, and
-compute the scores. Claude and Perplexity are asked through their own APIs in the product; those adapters are not in
-this package (bring your own: scoring accepts answers from any source). A few product-specific sentences (about
-account features and notifications) are left out; everything else in sections 1 to 8 is the page's own words.
+contains the parts that read ChatGPT, Gemini and Google AI Overviews through DataForSEO, ask Claude and Perplexity
+through their APIs (from v1.1, with the product's models and settings), detect who is named, and compute the scores. It
+does not write the questions (section 2), run weekly checks or keep history: you bring the questions and store the
+answers. A few product-specific sentences (about account features and notifications) are left out; sections 1 to 8 are
+otherwise the page's own words, except section 3, which is updated to the counting rule in use since 2026-12-13 (see
+"Changes since the page was taken" at the end).
 
 A score is only worth something if you can check how it was made. So we publish how ours works: which engines we read
 and how, which questions we ask, the formula behind every number, what counts as a citation, what happens when a read
@@ -51,10 +53,15 @@ most 5 questions are asked again per check, at most 2 of them on Claude, losses 
 
 ## 3. How each answer is read
 
-You are named in an answer when your brand name, or a spelling variant of it, stands in the text of the answer as a
-whole word. For answers read from the screen, link addresses and citation markers are taken out first, so a page of
-yours that is only cited is not counted as being named. Competitors are found the same way. The text alone decides,
-and the same rule is used for the scores of the report and the numbers per engine.
+You are named in an answer when your brand name, a spelling variant of it, or another name you go by (for example a
+short name you have confirmed) stands in the text of the answer as a whole word, or when the answer links to your own
+site, in its text or among the pages it cites. Link addresses and citation markers are taken out before the names are
+looked for, so a page of yours that is only cited is not counted as a mention of the name; a link to your own site
+counts by the link rule. A one-word name only counts with its capital letter, so an ordinary word is not taken for the
+brand. A link counts only for a site of your own: a page on a shared host (a social network, a website builder's
+address, a directory) does not, and neither does your address inside another address or in an e-mail address.
+Competitors are found by their names. The text alone decides, the same rule is used for every engine, and the same rule
+is used for the scores of the report and the numbers per engine.
 
 For Claude and Perplexity answers, a small AI model (OpenAI gpt-4o-mini) also reads the answer for the order brands are
 listed in and whether each mention is positive, neutral or negative. Answers read from the screen get no position and
@@ -217,3 +224,23 @@ Every number is from our dated test logs, and each is already published on the m
   from another.
 
 The latest internal test round is in [`benchmark/ROUND-10.md`](../benchmark/ROUND-10.md).
+
+## Changes since the page was taken (this package)
+
+- **v1.1 (2026-12-14): Claude and Perplexity.** `askApi` and `apiAnswers` ask them the way the product does: Claude
+  through Anthropic's API, model claude-sonnet-5-5 (then claude-sonnet-5 and claude-haiku-5-5 if a model is retired), at
+  most 3000 tokens, no temperature, no web search; Perplexity through its API, model sonar (then sonar-pro), temperature
+  0.7, at most 800 tokens, its returned citations as the answer's sources. The question is sent exactly as written, with
+  no system prompt. The reader model (OpenAI gpt-4o-mini, temperature 0) gets the product's instruction word for word
+  and returns the brands in order and their tone. A position is kept only when the brand's own name is in the answer.
+  The request bodies were checked against the product's client library. Each runner pays with their own keys.
+- **The own-brand counter (2026-12-13 in the product, 2026-12-14 here).** Until v1.1 this package counted an answer as
+  naming the brand only when the full name (or a variant) stood in it. That was an error: it missed a short name the
+  answers use ("Northwind" for "Northwind Coffee Roasters"), it missed answers that only link to the brand's own site,
+  and a one-word name could be counted on an ordinary lowercase word. The product found this in a test on 2026-12-13
+  (an answer set where 5 of 75 answers were counted as naming the brand and 27 of 75 did). The same rule is now in this
+  package for every engine: names and aliases, the case rule for a one-word name, and links to the own site. Saved
+  answers can be counted again with `recountOwnBrand`, without any key.
+- **Not done yet.** The short name is not proposed by this package: the product proposes it and counts it only after
+  the brand's owner says yes; here you pass it yourself as an alias. Claude and Perplexity are not localized. The
+  question writing, weekly checks and history of the product are not in this package.
