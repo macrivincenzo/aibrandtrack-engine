@@ -1,9 +1,10 @@
 // Claude and Perplexity through their APIs, without a real call: fetch is mocked. Every brand, site and answer is made up.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createApiEngine, RATE_LIMIT_RETRY, recountOwnBrand, analyzeCompetitors, type ApiEngineOptions } from '../src/index.js';
+import { createApiEngine, RATE_LIMIT_RETRY, CALL_RETRY, recountOwnBrand, analyzeCompetitors, type ApiEngineOptions } from '../src/index.js';
 
 RATE_LIMIT_RETRY.pausesMs = [1, 1];
+CALL_RETRY.pausesMs = [1, 1];
 
 const CTX = { brandNames: ['Northwind CRM', 'Northwind'], competitors: ['Contoso', 'Fabrikam CRM', 'Litware'], siteUrl: 'https://northwindcrm.com' };
 const Q = 'What is the best CRM for a small sales team?';
@@ -168,9 +169,37 @@ test('a rate limit is waited out on the same model; an empty balance (quota) is 
   await api.askApi('perplexity', Q, CTX);
   assert.deepEqual(calls.filter((c) => c.url.includes('perplexity')).map((c) => c.body.model), ['sonar', 'sonar']);
 
+  // An empty balance: the client library's two retries (it retries every 429), but none of the product's extra waits.
   const broke = engine(() => ({ status: 429, text: '{"error":"insufficient_quota"}' }));
   await assert.rejects(broke.api.askApi('perplexity', Q, CTX), /HTTP 429/);
-  assert.equal(broke.calls.length, 1);
+  assert.equal(broke.calls.length, 3);
+});
+
+test('a server error (Anthropic 529 "overloaded") is tried twice more, as the product\'s client library does', async () => {
+  const { api, calls } = engine((url, _b, n) => (url.includes('anthropic') ? (n < 3 ? { status: 529, text: 'overloaded' } : claudeReply(ANSWER)) : readerReply(READ)));
+  assert.equal((await api.askApi('claude', Q, CTX)).brandMentioned, true);
+  assert.equal(calls.filter((c) => c.url.includes('anthropic')).length, 3);
+});
+
+test('a reader answer that does not fit the schema is not asked again', async () => {
+  const { api, calls } = engine((url) => (url.includes('anthropic') ? claudeReply(ANSWER) : readerReply({ nonsense: true })));
+  const a = await api.askApi('claude', Q, CTX);
+  assert.equal(calls.filter((c) => c.url.includes('openai')).length, 1);
+  assert.equal(a.sentiment, 'neutral');
+});
+
+test('questions are asked three at a time, as in the product', async () => {
+  let inFlight = 0;
+  let most = 0;
+  const m = mockFetch((url) => (url.includes('anthropic') ? claudeReply(ANSWER) : readerReply(READ)));
+  const slow = (async (input: any, init: any) => {
+    if (String(input).includes('anthropic')) { inFlight++; most = Math.max(most, inFlight); await new Promise((r) => setTimeout(r, 5)); inFlight--; }
+    return m.fetchImpl(input, init);
+  }) as typeof fetch;
+  const api = createApiEngine({ anthropicApiKey: 'k', openaiApiKey: 'o', fetch: slow });
+  const run = await api.apiAnswers(['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7'], CTX, { engines: ['claude'] });
+  assert.equal(run.responses.length, 7);
+  assert.equal(most, 3);
 });
 
 test('a missing key: askApi says which variable; apiAnswers skips that engine and asks nothing for it', async () => {

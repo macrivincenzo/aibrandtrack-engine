@@ -9,10 +9,10 @@
  */
 import { screenAnswers, apiAnswers, analyzeCompetitors, calculateAIBrandStrength } from '../src/index.js';
 
-const brand = { name: 'Northwind CRM', site: 'https://northwindcrm.example' };
+const brand = { name: 'Northwind CRM', aliases: ['Northwind'], site: 'https://northwindcrm.example' };
 const competitors = ['Contoso', 'Fabrikam CRM'];
 const questions = ['What is the best CRM for a small sales team?', 'Which CRM is easiest to set up?'];
-const ctx = { brandNames: [brand.name], competitors, siteUrl: brand.site };
+const ctx = { brandNames: [brand.name, ...brand.aliases], competitors, siteUrl: brand.site };
 
 // ChatGPT, Gemini and Google AI Overviews, read from the screen (United States, English by default) ...
 const screen = await screenAnswers(questions, ctx);
@@ -20,7 +20,7 @@ const screen = await screenAnswers(questions, ctx);
 const api = await apiAnswers(questions, ctx);
 console.log(`${screen.responses.length + api.responses.length} answers; failed:`, { ...screen.failed, ...api.failed }, 'skipped (no key):', api.skipped);
 
-const rows = analyzeCompetitors({ name: brand.name }, [...screen.responses, ...api.responses], competitors);
+const rows = analyzeCompetitors({ name: brand.name, aliases: brand.aliases }, [...screen.responses, ...api.responses], competitors);
 const own = rows.find((r) => r.isOwn)!;
 console.log(`Visibility ${own.visibilityScore}%, share of voice ${own.shareOfVoice}%`);
 console.log('AI Brand Strength:', calculateAIBrandStrength(own).score);

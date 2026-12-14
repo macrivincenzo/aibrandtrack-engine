@@ -237,10 +237,15 @@ The latest internal test round is in [`benchmark/ROUND-10.md`](../benchmark/ROUN
 - **The own-brand counter (2026-12-13 in the product, 2026-12-14 here).** Until v1.1 this package counted an answer as
   naming the brand only when the full name (or a variant) stood in it. That was an error: it missed a short name the
   answers use ("Northwind" for "Northwind Coffee Roasters"), it missed answers that only link to the brand's own site,
-  and a one-word name could be counted on an ordinary lowercase word. The product found this in a test on 2026-12-13
-  (an answer set where 5 of 75 answers were counted as naming the brand and 27 of 75 did). The same rule is now in this
+  and a one-word name could be counted on an ordinary lowercase word. The product found this in its own test on
+  2026-12-13, where most of the answers that used the short name had been counted as not naming the brand. The same rule is now in this
   package for every engine: names and aliases, the case rule for a one-word name, and links to the own site. Saved
   answers can be counted again with `recountOwnBrand`, without any key.
+- **Known difference from the product.** When an answer cites no pages of its own (Claude always, Perplexity when it
+  returns no citations), the product also saves bare domains and e-mail addresses written in the text as the answer's
+  sources, so an e-mail address on the brand's own domain ("info@example.com") can count as a link to its own site there.
+  This package keeps the rule as written and only takes full http(s) links from the text, so such an answer counts as
+  not naming the brand here. Found in the review of v1.1; the product side is to be fixed, not copied.
 - **Not done yet.** The short name is not proposed by this package: the product proposes it and counts it only after
   the brand's owner says yes; here you pass it yourself as an alias. Claude and Perplexity are not localized. The
   question writing, weekly checks and history of the product are not in this package.

@@ -11,7 +11,9 @@
  * The question is sent exactly as written: no system prompt and nothing added in front of it. The request bodies are
  * the ones the product's client library sends (checked against it byte for byte, see test/api-engines.test.ts).
  *
- * Who is named is decided by the answer text (ownBrandNamedIn, the same rule as for the screen reads). A small reader
+ * Who is named is decided by the answer text (ownBrandNamedIn, the same rule as for the screen reads). One known
+ * difference: without citations, the product also saves bare domains and e-mail addresses from the text as sources;
+ * this package takes only full http(s) links (see the README). A small reader
  * model (OpenAI gpt-4o-mini) then reads the answer for the order the brands are listed in and their tone. It never
  * decides who is named. Without an OpenAI key there is no reader: the answer gets no position and counts as neutral.
  *
@@ -54,6 +56,16 @@ export const API_KEY_ENV = {
 /** Pauses before a rate-limited call (HTTP 429) is tried again on the same model. An object so tests can shorten them. */
 export const RATE_LIMIT_RETRY = { pausesMs: [3_000, 8_000] };
 
+/**
+ * The client library's own retries, which the product gets on every call: a call that fails with 408, 409, 429 or a
+ * server error (5xx, such as Anthropic's 529 "overloaded"), or on the network, is tried twice more, after 2 s and 4 s.
+ * An object so tests can shorten them.
+ */
+export const CALL_RETRY = { pausesMs: [2_000, 4_000] };
+
+/** Questions asked at the same time, as in the product (every engine gets each question of a batch at once). */
+export const QUESTION_BATCH = 3;
+
 const ANTHROPIC_URL = 'https://api.anthropic.com/v1/messages';
 const PERPLEXITY_URL = 'https://api.perplexity.ai/chat/completions';
 const OPENAI_URL = 'https://api.openai.com/v1/chat/completions';
@@ -61,7 +73,6 @@ const CALL_TIMEOUT_MS = 120_000;
 /** At most this many Perplexity calls at once, as in the product: the rest wait their turn instead of being refused. */
 const PERPLEXITY_MAX_IN_FLIGHT = 2;
 /** The reader is tried this many extra times on an error, as the product's client does. */
-const READER_RETRIES = 2;
 
 export interface ApiEngineOptions {
   /** Default: process.env.ANTHROPIC_API_KEY. */
@@ -113,6 +124,12 @@ export function isRetiredModelError(err: unknown): boolean {
     text.includes('not supported for') ||
     text.includes('does not exist')
   );
+}
+
+/** What the client library tries again: 408, 409, 429, a server error, or a network error (no HTTP status at all). */
+function isRetryableCall(err: unknown): boolean {
+  if (err instanceof ApiCallError) return err.status === 408 || err.status === 409 || err.status === 429 || err.status >= 500;
+  return !(err instanceof Error && (err.name === 'TimeoutError' || err.name === 'AbortError'));
 }
 
 /** A 429 that waiting can fix. An empty balance ("quota", "no credits") is answered with 429 too, and is not retried. */
@@ -275,35 +292,32 @@ export function createApiEngine(options: ApiEngineOptions = {}): ApiEngineClient
     }
   }
 
-  /** One model, with the product's retries on a rate limit. */
-  async function callModel(engine: ApiEngine, model: string, prompt: string, key: string): Promise<{ text: string; cited: string[] }> {
+  /** One call with the client library's retries (CALL_RETRY). */
+  async function withCallRetries<T>(what: string, fn: () => Promise<T>): Promise<T> {
     for (let attempt = 0; ; attempt++) {
       try {
-        if (engine === 'claude') {
-          const json = await postJson(
-            ANTHROPIC_URL,
-            { 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-            { model, max_tokens: 3000, messages: [{ role: 'user', content: [{ type: 'text', text: prompt }] }] },
-          );
-          const text = (Array.isArray(json?.content) ? json.content : [])
-            .filter((b: any) => b?.type === 'text' && typeof b.text === 'string')
-            .map((b: any) => b.text)
-            .join('');
-          return { text, cited: [] };
-        }
-        const json = await perplexitySlot(() =>
-          postJson(
-            PERPLEXITY_URL,
-            { authorization: `Bearer ${key}` },
-            { model, max_tokens: 800, temperature: 0.7, messages: [{ role: 'user', content: prompt }] },
-          ),
-        );
-        const text = typeof json?.choices?.[0]?.message?.content === 'string' ? json.choices[0].message.content : '';
-        const cited = Array.isArray(json?.citations) ? json.citations.filter((c: unknown): c is string => typeof c === 'string') : [];
-        return { text, cited };
+        return await fn();
       } catch (err) {
-        const pauseMs = RATE_LIMIT_RETRY.pausesMs[attempt];
+        const pauseMs = CALL_RETRY.pausesMs[attempt];
+        if (pauseMs === undefined || !isRetryableCall(err)) throw err;
+        logger.warn(LOG_PREFIX, `${what}: ${(err as Error)?.message}, trying again in ${pauseMs / 1000}s`);
+        await pause(pauseMs);
+      }
+    }
+  }
+
+  /**
+   * One model, with the product's extra waits on a rate limit (RATE_LIMIT_RETRY). The count of those waits is shared
+   * over the whole model chain (`limits`), as in the product.
+   */
+  async function callModel(engine: ApiEngine, model: string, prompt: string, key: string, limits: { used: number }): Promise<{ text: string; cited: string[] }> {
+    for (;;) {
+      try {
+        return await withCallRetries(`${API_PROVIDER[engine]} ${model}`, () => callOnce(engine, model, prompt, key));
+      } catch (err) {
+        const pauseMs = RATE_LIMIT_RETRY.pausesMs[limits.used];
         if (isRateLimitError(err) && pauseMs !== undefined) {
+          limits.used += 1;
           logger.warn(LOG_PREFIX, `${API_PROVIDER[engine]} ${model}: rate limited, trying again in ${pauseMs / 1000}s`);
           await pause(pauseMs);
           continue;
@@ -311,6 +325,31 @@ export function createApiEngine(options: ApiEngineOptions = {}): ApiEngineClient
         throw err;
       }
     }
+  }
+
+  async function callOnce(engine: ApiEngine, model: string, prompt: string, key: string): Promise<{ text: string; cited: string[] }> {
+    if (engine === 'claude') {
+      const json = await postJson(
+        ANTHROPIC_URL,
+        { 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+        { model, max_tokens: 3000, messages: [{ role: 'user', content: [{ type: 'text', text: prompt }] }] },
+      );
+      const text = (Array.isArray(json?.content) ? json.content : [])
+        .filter((b: any) => b?.type === 'text' && typeof b.text === 'string')
+        .map((b: any) => b.text)
+        .join('');
+      return { text, cited: [] };
+    }
+    const json = await perplexitySlot(() =>
+      postJson(
+        PERPLEXITY_URL,
+        { authorization: `Bearer ${key}` },
+        { model, max_tokens: 800, temperature: 0.7, messages: [{ role: 'user', content: prompt }] },
+      ),
+    );
+    const text = typeof json?.choices?.[0]?.message?.content === 'string' ? json.choices[0].message.content : '';
+    const cited = Array.isArray(json?.citations) ? json.citations.filter((c: unknown): c is string => typeof c === 'string') : [];
+    return { text, cited };
   }
 
   async function read(text: string, brandName: string, competitors: string[], key: string): Promise<ReaderResult | null> {
@@ -324,19 +363,16 @@ export function createApiEngine(options: ApiEngineOptions = {}): ApiEngineClient
       tool_choice: { type: 'function', function: { name: 'json' } },
       tools: [{ type: 'function', function: { name: 'json', description: 'Respond with a JSON object.', parameters: RANKING_SCHEMA } }],
     };
-    let lastError: unknown;
-    for (let attempt = 0; attempt <= READER_RETRIES; attempt++) {
-      try {
-        const json = await postJson(OPENAI_URL, { authorization: `Bearer ${key}` }, body);
-        const args = json?.choices?.[0]?.message?.tool_calls?.[0]?.function?.arguments;
-        const parsed = parseReader(typeof args === 'string' ? JSON.parse(args) : null);
-        if (parsed) return parsed;
-        lastError = new Error('the reader gave no valid result');
-      } catch (err) {
-        lastError = err;
-      }
+    // Call errors are tried again as the client library does; a result that does not fit the schema is not (the same).
+    try {
+      const json = await withCallRetries('the reader model', () => postJson(OPENAI_URL, { authorization: `Bearer ${key}` }, body));
+      const args = json?.choices?.[0]?.message?.tool_calls?.[0]?.function?.arguments;
+      const parsed = parseReader(typeof args === 'string' ? JSON.parse(args) : null);
+      if (parsed) return parsed;
+      logger.warn(LOG_PREFIX, 'the reader gave no valid result; this answer gets no position and counts as neutral');
+    } catch (err) {
+      logger.warn(LOG_PREFIX, 'the reader model failed; this answer gets no position and counts as neutral', (err as Error)?.message);
     }
-    logger.warn(LOG_PREFIX, 'the reader model failed; this answer gets no position and counts as neutral', (lastError as Error)?.message);
     return null;
   }
 
@@ -349,9 +385,10 @@ export function createApiEngine(options: ApiEngineOptions = {}): ApiEngineClient
     // The product's model fallback chain: the next model only when this one is retired.
     const chain = API_MODELS[engine];
     let answer: { text: string; cited: string[] } | null = null;
+    const limits = { used: 0 };
     for (let i = 0; i < chain.length; i++) {
       try {
-        answer = await callModel(engine, chain[i], prompt, key);
+        answer = await callModel(engine, chain[i], prompt, key, limits);
         break;
       } catch (err) {
         if (isRetiredModelError(err) && chain[i + 1]) {
@@ -414,19 +451,26 @@ export function createApiEngine(options: ApiEngineOptions = {}): ApiEngineClient
     const engines = wanted.filter((e) => keyOf(e));
     const skipped = wanted.filter((e) => !keyOf(e));
     const failed: ApiRun['failed'] = {};
-    const results = await Promise.all(
-      engines.flatMap((engine) =>
-        questions.map(async (q) => {
-          try {
-            return await askApi(engine, q, ctx);
-          } catch (err) {
-            failed[engine] = (failed[engine] ?? 0) + 1;
-            logger.error(LOG_PREFIX, `${API_PROVIDER[engine]} failed for a question`, (err as Error)?.message);
-            return null;
-          }
-        }),
-      ),
-    );
+    const results: (AIResponse | null)[] = [];
+    // As in the product: a few questions at a time, each asked of every engine at once.
+    for (let start = 0; start < questions.length; start += QUESTION_BATCH) {
+      const batch = questions.slice(start, start + QUESTION_BATCH);
+      results.push(
+        ...(await Promise.all(
+          batch.flatMap((q) =>
+            engines.map(async (engine) => {
+              try {
+                return await askApi(engine, q, ctx);
+              } catch (err) {
+                failed[engine] = (failed[engine] ?? 0) + 1;
+                logger.error(LOG_PREFIX, `${API_PROVIDER[engine]} failed for a question`, (err as Error)?.message);
+                return null;
+              }
+            }),
+          ),
+        )),
+      );
+    }
     return { responses: results.filter((r): r is AIResponse => r !== null), failed, skipped, readerUsed: !!keyOf('reader') };
   }
 

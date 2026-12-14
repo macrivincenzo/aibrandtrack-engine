@@ -56,6 +56,12 @@ names are looked for. A one-word name only counts with its capital letter, so "a
 does not, and neither does your address inside another address or an e-mail address. A reader model never decides who
 is named.
 
+Known difference from the product: when an answer cites no pages of its own (Claude always, Perplexity when it
+returns no citations), the product also saves bare domains and e-mail addresses written in the text as the answer's
+sources, so an e-mail address on the brand's own domain ("info@example.com") can count as a link to its own site there.
+This package keeps the rule as written and only takes full http(s) links from the text, so such an answer counts as
+not naming the brand here. Found in the review of v1.1; the product side is to be fixed, not copied.
+
 ### Worked example
 
 10 screen-read answers. Your brand is named in 4, a competitor in 6, another competitor in 2.
@@ -96,24 +102,24 @@ export ANTHROPIC_API_KEY=... PERPLEXITY_API_KEY=... OPENAI_API_KEY=...
 ```ts
 import { screenAnswers, apiAnswers, analyzeCompetitors, calculateAIBrandStrength } from 'aibrandtrack-engine';
 
-const brand = { name: 'Northwind CRM', site: 'https://northwindcrm.example' };
+const brand = { name: 'Northwind CRM', aliases: ['Northwind'], site: 'https://northwindcrm.example' };
 const competitors = ['Contoso', 'Fabrikam CRM'];
 const questions = ['What is the best CRM for a small sales team?', 'Which CRM is easiest to set up?'];
-const ctx = { brandNames: [brand.name], competitors, siteUrl: brand.site };
+const ctx = { brandNames: [brand.name, ...brand.aliases], competitors, siteUrl: brand.site };
 
 // ChatGPT, Gemini and Google AI Overviews, read from the screen (United States, English by default) ...
 const screen = await screenAnswers(questions, ctx);
 // ... and Claude and Perplexity, asked through their APIs.
 const api = await apiAnswers(questions, ctx);
 
-const rows = analyzeCompetitors({ name: brand.name }, [...screen.responses, ...api.responses], competitors);
+const rows = analyzeCompetitors({ name: brand.name, aliases: brand.aliases }, [...screen.responses, ...api.responses], competitors);
 const own = rows.find((r) => r.isOwn)!;
 console.log(`Visibility ${own.visibilityScore}%, share of voice ${own.shareOfVoice}%`);
 console.log('AI Brand Strength:', calculateAIBrandStrength(own).score);
 ```
 
-This is `examples/quickstart.ts`, type-checked with the package. Put other names the brand goes by after the first one
-in `brandNames` (`['Northwind CRM', 'Northwind']`).
+This is `examples/quickstart.ts`, type-checked with the package. Other names the brand goes by (here the short name
+"Northwind") go after the first one in `brandNames`, and in `aliases` for scoring.
 
 **Without any key:** `npx tsx examples/score.ts` scores answers, and `npx tsx examples/recount.ts [run.json]` counts
 saved answers again with today's rule (`recountOwnBrand(responses, { name, aliases, url })`) and scores them.

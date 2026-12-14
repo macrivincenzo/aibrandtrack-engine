@@ -39,6 +39,8 @@ export {
   API_KEY_ENV,
   READER_MODEL,
   RATE_LIMIT_RETRY,
+  CALL_RETRY,
+  QUESTION_BATCH,
   readerPrompt,
 } from './api/api.js';
 export type { ApiEngine, ApiEngineOptions, ApiEngineClient, ApiRun } from './api/api.js';

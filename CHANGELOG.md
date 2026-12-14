@@ -14,6 +14,8 @@
 - **Counting saved answers again without a key:** `recountOwnBrand`, `ownBrandNamedIn`, `brandNamesFor`, and
   `examples/recount.ts`.
 - `siteUrl` in the context: an answer that links to your own site, or cites a page on it, names you.
+- The product's call retries: 408, 409, 429 and server errors are tried twice more (2 s, 4 s), a rate limit gets
+  extra waits (3 s, 8 s), and questions are asked three at a time.
 - Tests for both engines (mocked, no real call) and for the counter.
 
 ### Fixed
@@ -29,6 +31,11 @@
 - docs/METHODOLOGY.md: section 3 follows the new counting rule; a section on what changed and what is not done.
 
 ### Not done yet
+- Known difference from the product: when an answer cites no pages of its own (Claude always, Perplexity when it
+  returns no citations), the product also saves bare domains and e-mail addresses written in the text as the answer's
+  sources, so an e-mail address on the brand's own domain ("info@example.com") can count as a link to its own site there.
+  This package keeps the rule as written and only takes full http(s) links from the text, so such an answer counts as
+  not naming the brand here. Found in the review of v1.1; the product side is to be fixed, not copied.
 - The short name is not proposed here (the product proposes it and counts it only after the owner says yes): pass it
   yourself as an alias.
 - Claude and Perplexity are not localized to a country. Claude is asked without web search.
