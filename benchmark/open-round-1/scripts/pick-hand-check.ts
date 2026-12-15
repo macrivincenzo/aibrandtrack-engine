@@ -1,8 +1,8 @@
 // Copyright 2026 AI Brand Track. Licensed under the Apache License, Version 2.0. See LICENSE.
 /**
- * Round 11, target 1: the 20 answers for the hand check. The compared answers sorted by id, shuffled with Fisher-Yates
+ * Open round 1, target 1: the 20 answers for the hand check. The compared answers sorted by id, shuffled with Fisher-Yates
  * and mulberry32(20261214), the first 20 taken. Same input, same 20, on any machine.
- * Run from the repository root: npx tsx benchmark/round-11/scripts/pick-hand-check.ts
+ * Run from the repository root: npx tsx benchmark/open-round-1/scripts/pick-hand-check.ts
  */
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -29,7 +29,7 @@ for (let i = ids.length - 1; i > 0; i--) {
 const picked = ids.slice(0, 20);
 const byId = new Map(answers().map((a) => [a.id, a]));
 const lines = [
-  '# Round 11: hand check (20 answers)',
+  '# Open round 1: hand check (20 answers)',
   '',
   `Picked by \`scripts/pick-hand-check.ts\`: the ${ids.length} compared answers sorted by id, shuffled with Fisher-Yates and mulberry32, seed ${SEED}, the first 20.`,
   '',

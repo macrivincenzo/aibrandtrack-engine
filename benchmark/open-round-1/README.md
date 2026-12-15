@@ -1,6 +1,8 @@
-# Round 11: results
+# Open round 1: results
 
-Our own quality test of the whole AI Brand Track product, round 11, the first that is open for anyone to check. The
+Earlier internal rounds (1–10) were not open to check. This protocol was first published on 2026-12-14 as round 11.
+
+Our own quality test of the whole AI Brand Track product, open round 1, the first that is open for anyone to check. The
 test was decided in [`PROTOCOL.md`](PROTOCOL.md) and pushed before anything was run (commit `08e46e6`,
 14 December 2026 20:01 UTC). The 15 test accounts were made between 20:08 and 20:57 UTC the same evening, the first
 checks ran between 20:17 and 20:55 UTC, and the product's last work on them (Fixer, Source Hunter) ended 21:03 UTC.
@@ -193,8 +195,8 @@ no reason for 0 drafts either.
   cut-off name, "The Cosmetic Dentists of", as the product saved it.
 
 Each run asks the product to find questions from scratch, and it found different ones each time. The number then
-moves with the questions. No pass mark in this round; the limit for round 12 is set from this and published here
-before round 12. Computed by [`scripts/targets.ts`](scripts/targets.ts).
+moves with the questions. No pass mark in this round; the limit for open round 2 is set from this and published here
+before open round 2. Computed by [`scripts/targets.ts`](scripts/targets.ts).
 
 ## Target 6: speed
 
@@ -274,7 +276,7 @@ stopped at "I couldn’t open that site" never did, so the target "in every run"
 | [`facit.jsonl`](facit.jsonl), [`facit-instruction.md`](facit-instruction.md), [`facit-input/`](facit-input/) | The reference reading, its instruction, and exactly what each reading session was given |
 | [`hand-check.md`](hand-check.md) | 20 answers for the hand check |
 | [`results/`](results/) | Per target: the numbers and every difference |
-| [`scripts/`](scripts/) | The code: `npx tsx benchmark/round-11/scripts/engine-vs-product.ts`, `… pick-hand-check.ts`, `… targets.ts` (targets 2 to 6 from the files above). No key needed |
+| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-1/scripts/engine-vs-product.ts`, `… pick-hand-check.ts`, `… targets.ts` (targets 2 to 6 from the files above). No key needed |
 
 ## Who judged what
 

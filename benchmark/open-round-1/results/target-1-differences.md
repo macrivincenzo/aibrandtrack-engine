@@ -1,4 +1,4 @@
-# Round 11, target 1: every difference between the product and the reference reading
+# Open round 1, target 1: every difference between the product and the reference reading
 
 71 of 792 answers. Each: the product's reading, the reference reading (Claude Opus 5.5) with the words that decided it and its reason, and the answer word for word.
 

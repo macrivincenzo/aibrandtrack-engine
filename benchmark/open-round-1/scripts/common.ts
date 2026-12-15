@@ -1,5 +1,5 @@
 // Copyright 2026 AI Brand Track. Licensed under the Apache License, Version 2.0. See LICENSE.
-// Round 11: reading the published files. No key, no network.
+// Open round 1: reading the published files. No key, no network.
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';

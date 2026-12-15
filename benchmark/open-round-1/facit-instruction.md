@@ -1,4 +1,6 @@
-# Reference reading (facit), round 11: the instruction, word for word
+# Reference reading (facit), open round 1: the instruction, word for word
+
+(The copy the reading sessions were given had "round 11" in this title. The round was renamed afterwards; nothing else differs.)
 
 You read AI answers and say, for each answer, whether it names one business.
 

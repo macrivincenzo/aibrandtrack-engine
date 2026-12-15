@@ -1,10 +1,12 @@
-# Round 11: protocol (written before the run)
+# Open round 1: protocol (written before the run)
 
-This file was committed and pushed **before any part of round 11 was run**. The commit time on GitHub is the proof.
+Earlier internal rounds (1–10) were not open to check. This protocol was first published on 2026-12-14 as round 11.
+
+This file was committed and pushed **before any part of open round 1 was run**. The commit time on GitHub is the proof.
 After the run, results go in this folder next to this file. This protocol is not changed after it is pushed; if the
 run had to differ from it, the results say where and why.
 
-Round 11 is the first round of AI Brand Track's own quality test that is open for anyone to check: the targets (this
+Open round 1 is the first round of AI Brand Track's own quality test that is open for anyone to check: the targets (this
 file), every AI answer word for word, the reference reading of each answer, and the code that counts are published.
 It tests **the whole AI Brand Track product** as a customer gets it, not only this engine.
 
@@ -115,7 +117,7 @@ is then reported.
 - **What:** across the three runs of each business: how many questions are the same (exact wording, and the share in
   common), how many competitors are the same, and how much the number moves ("named in X of Y", as a percent:
   highest minus lowest).
-- **No pass mark in this round.** The limit is set from this measurement and published here **before round 12**.
+- **No pass mark in this round.** The limit is set from this measurement and published here **before open round 2**.
 
 ### Target 6: speed
 

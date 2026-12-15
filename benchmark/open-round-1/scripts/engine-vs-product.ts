@@ -1,8 +1,8 @@
 // Copyright 2026 AI Brand Track. Licensed under the Apache License, Version 2.0. See LICENSE.
 /**
- * Round 11, target 1 (last part): this engine counts every saved answer again and must give the product's yes/no on
+ * Open round 1, target 1 (last part): this engine counts every saved answer again and must give the product's yes/no on
  * every answer, and the product's "named in X of Y" in every run.
- * Run from the repository root: npx tsx benchmark/round-11/scripts/engine-vs-product.ts
+ * Run from the repository root: npx tsx benchmark/open-round-1/scripts/engine-vs-product.ts
  */
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';

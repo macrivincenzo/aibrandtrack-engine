@@ -1,4 +1,4 @@
-# Round 11, target 3: every sentence Fixer wrote, with its source
+# Open round 1, target 3: every sentence Fixer wrote, with its source
 
 **168 of 191 sentences have a source (88.0 %).** Of the 170 sentences that make a claim, 168 have a source (98.8 %). Target: 100 %.
 

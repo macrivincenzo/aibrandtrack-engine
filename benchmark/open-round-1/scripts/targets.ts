@@ -1,7 +1,7 @@
 // Copyright 2026 AI Brand Track. Licensed under the Apache License, Version 2.0. See LICENSE.
 /**
- * Round 11, targets 2 to 6, counted from the published files only. No key, no network.
- * Run from the repository root: npx tsx benchmark/round-11/scripts/targets.ts
+ * Open round 1, targets 2 to 6, counted from the published files only. No key, no network.
+ * Run from the repository root: npx tsx benchmark/open-round-1/scripts/targets.ts
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';

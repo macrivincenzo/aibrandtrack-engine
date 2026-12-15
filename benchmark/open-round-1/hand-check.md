@@ -1,4 +1,4 @@
-# Round 11: hand check (20 answers)
+# Open round 1: hand check (20 answers)
 
 Picked by `scripts/pick-hand-check.ts`: the 792 compared answers sorted by id, shuffled with Fisher-Yates and mulberry32, seed 20261214, the first 20.
 
