@@ -134,14 +134,21 @@ test('4. Google AI 40101 is tried again automatically: 4 hiccups then the answer
   assert.equal(log.live, 5);
 
   log = mock(() => hiccup());
-  const e = await dfsPost('serp/google/organic/live/advanced', {}, cost()).then(() => assert.fail('expected a failure'), (err) => err);
+  const e = await askScreen('google_ai', Q, ctx, cost()).then(() => assert.fail('expected a failure'), (err) => err);
   assert.ok(isDataUnavailable(e));
   assert.equal(log.live, 5, '5 tries in all, then down');
 
-  // Other failures keep their 3 tries (HTTP 500 three times).
-  log = mock(() => new Response('oops', { status: 500 }));
+  // Only Google's AI Overview read: every other call keeps its 3 tries after a 40101, and other failures (HTTP 500,
+  // a rate limit) keep their 3 tries too, also on the Google read.
+  log = mock(() => hiccup());
   await dfsPost('serp/google/organic/live/advanced', {}, cost()).catch(() => undefined);
+  assert.equal(log.live, 3, 'keyword and other SERP calls: 3 tries, as before');
+  log = mock(() => new Response('oops', { status: 500 }));
+  await askScreen('google_ai', Q, ctx, cost()).catch(() => undefined);
   assert.equal(log.live, 3);
+  log = mock(() => failedTask(40202));
+  await askScreen('google_ai', Q, ctx, cost()).catch(() => undefined);
+  assert.equal(log.live, 3, 'a rate limit is not tried more often');
 });
 
 test('Google live reads: at most LIVE_CALLS_AT_ONCE at once, the rest wait their turn and are all answered', async () => {
@@ -157,4 +164,39 @@ test('Google live reads: at most LIVE_CALLS_AT_ONCE at once, the rest wait their
   const answers = await Promise.all(Array.from({ length: 40 }, (_, i) => askScreen('google_ai', `${Q} ${i}`, ctx, cost())));
   assert.equal(answers.filter(Boolean).length, 40);
   assert.equal(most, LIVE_CALLS_AT_ONCE);
+});
+
+test('review 1: Gemini 40102 near the cap: no new task is set (nothing billed for an answer never read), a plain failed read', async () => {
+  const cap = TASK_READ.capMs;
+  const min = TASK_READ.minRetryMs;
+  TASK_READ.capMs = 300;
+  TASK_READ.minRetryMs = 200;
+  try {
+    // The 40102 arrives when less than minRetryMs of the cap is left.
+    const log = mock((kind, n) => {
+      if (kind === 'post') return created(`id-${n}`);
+      return n < 20 ? pending() : json({ status_code: 20000, tasks: [{ status_code: 40102, status_message: 'No Search Results.', cost: 0 }] });
+    });
+    TASK_READ.pollMs = 10;
+    const e = await askScreen('gemini', Q, ctx, cost()).then(() => assert.fail('expected a failed read'), (err) => err);
+    assert.equal(log.post, 1, 'no second task');
+    assert.ok(!isDataUnavailable(e), 'a 40102 stays a failed read, not "DataForSEO down"');
+    assert.match((e as Error).message, /^DataForSEO 40102/);
+  } finally {
+    TASK_READ.capMs = cap;
+    TASK_READ.minRetryMs = min;
+    TASK_READ.pollMs = 1;
+  }
+});
+
+test('review 5: out of funds or a bad request at task_get stops at once', async () => {
+  let log = mock((kind, n) => (kind === 'post' ? created(`id-${n}`) : new Response('{}', { status: 402 })));
+  let e = await askScreen('chatgpt', Q, ctx, cost()).then(() => assert.fail('expected a failure'), (err) => err);
+  assert.equal((e as DataUnavailableError).reason, 'out_of_funds');
+  assert.equal(log.get, 1);
+
+  log = mock((kind, n) => (kind === 'post' ? created(`id-${n}`) : new Response('bad', { status: 404 })));
+  e = await askScreen('chatgpt', Q, ctx, cost()).then(() => assert.fail('expected a failure'), (err) => err);
+  assert.match((e as Error).message, /^DataForSEO 404/);
+  assert.equal(log.get, 1, 'not looked at again for the whole cap');
 });
