@@ -240,7 +240,19 @@ stopped at "I couldn’t open that site" never did, so the target "in every run"
 - **Weekly e-mail (target 2):** "Run now" works only 24 hours after the first check, so the weekly checks are run on
   15 December 2026 (within the protocol's dates) and added here then. Until then, the weekly e-mail part of target 2
   is not done.
-- **Approve (live test):** not done. See "Not reached".
+- **Approve (live test):** done on 15 December 2026 07:12 UTC, on `stumptown-1`, after a small test-only change in
+  the product (staging only, approved by its owner, AI Brand Track pull request 65):
+  1. one of Source Hunter's drafts (to the editors of homegrounds.co) had its recipient replaced with AI Brand Track's
+     own test address, a tool that works only on the test server, only for test accounts, and only for that one
+     address;
+  2. the site was marked as confirmed with the test server's own tool (such a proof never counts in production);
+  3. the real "Approve and send" was pressed on the account's team page.
+
+  The product answered "Sent", the draft is saved as sent, and nothing went to homegrounds.co. Whether the e-mail
+  arrived, and arrived right, is checked by the owner of AI Brand Track in that inbox.
+  - One difference from a real send: replies go to the test address, because a test account's own address cannot
+    receive mail. The card and the e-mail's footer still name the test account's address.
+  - Screenshots and the log are kept internally (they show the test address).
 - **Cost** is measured for AI Brand Track internally and is not published, by decision of its owner.
 
 ## Not reached
@@ -248,10 +260,7 @@ stopped at "I couldn’t open that site" never did, so the target "in every run"
 - Targets 1 (counting), 2 (truth: 12 false and 10 partly true lines), 3 (sources), 4 (delivery) and 6 (speed in
   every run) are not met.
 - **The weekly e-mail** is not yet checked (see above).
-- **Approve was not tested live.** The protocol says the recipient of one draft is changed to AI Brand Track's own
-  test address before Approve is pressed. The product has no way to change a draft's recipient, and sending also
-  requires an account that can receive replies and proof that the account owns the site (it does not own any of these
-  sites). Doing it needs a small test-only change in the product. That waits for the owner's decision.
+- **Approve: the e-mail's arrival** is confirmed by the owner, not by us (see "How the run went").
 - **The quotes behind Fixer's sources** were checked by the product, not again by us (see target 3).
 - **Not checked by anyone outside AI Brand Track** yet. The hand check is the first step.
 
