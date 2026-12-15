@@ -43,10 +43,12 @@ test('credentials passed in: sent as HTTP Basic auth, to the DataForSEO endpoint
   const answer = await engine.askScreen('chatgpt', QUESTION, CTX, counter);
   assert.ok(answer);
   assert.equal(counter.calls, 1);
-  assert.equal(mock.sent[0].url, 'https://api.dataforseo.com/v3/ai_optimization/chat_gpt/llm_scraper/live/advanced');
+  // ChatGPT is read as a task: set with task_post (normal priority), its answer fetched with task_get.
+  assert.equal(mock.sent[0].url, 'https://api.dataforseo.com/v3/ai_optimization/chat_gpt/llm_scraper/task_post');
+  assert.equal(mock.gets[0], 'https://api.dataforseo.com/v3/ai_optimization/chat_gpt/llm_scraper/task_get/advanced/task-1');
   const headers = mock.sent[0].headers as Record<string, string>;
   assert.equal(headers.Authorization, `Basic ${Buffer.from('user@example.com:s3cret-test').toString('base64')}`);
-  assert.deepEqual(mock.sent[0].body, { location_code: 2840, language_code: 'en', keyword: QUESTION });
+  assert.deepEqual(mock.sent[0].body, { location_code: 2840, language_code: 'en', keyword: QUESTION, priority: 1 });
 });
 
 test('credentials from the environment, read when the call is made; the global fetch is used when none is passed', async () => {
@@ -66,10 +68,10 @@ test('credentials from the environment, read when the call is made; the global f
   }
 });
 
-test('the task handed back holds only status and result: nothing else DataForSEO sends is kept', async () => {
+test('the task handed back holds only its id, status and result: nothing else DataForSEO sends is kept', async () => {
   const mock = mockDfs(() => ({ ...scraped(), id: 'task-1', time: '1.2 sec.', extra_field: 1 }));
-  const task = await testEngine(mock.fetch).dfsPost('ai_optimization/chat_gpt/llm_scraper/live/advanced', {});
-  assert.deepEqual(Object.keys(task).sort(), ['result', 'status_code', 'status_message']);
+  const task = await testEngine(mock.fetch).dfsPost('serp/google/organic/live/advanced', {});
+  assert.deepEqual(Object.keys(task).sort(), ['id', 'result', 'status_code', 'status_message']);
 });
 
 test('logging is silent by default and goes to the logger passed in', async () => {

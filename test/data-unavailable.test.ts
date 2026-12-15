@@ -12,9 +12,11 @@ import { failure, mockDfs, testEngine } from './fixtures.js';
 const saved = { pauses: DFS_RETRY.pausesMs };
 before(() => {
   DFS_RETRY.pausesMs = [1, 1];
+  DFS_RETRY.engineErrorPausesMs = [1, 1, 1, 1];
 });
 after(() => {
   DFS_RETRY.pausesMs = saved.pauses;
+  DFS_RETRY.engineErrorPausesMs = [1_000, 2_000, 4_000, 7_000];
 });
 
 const ok = (task: Record<string, unknown> = {}) => ({ status_code: 20000, result: [{ items: [] }], ...task });

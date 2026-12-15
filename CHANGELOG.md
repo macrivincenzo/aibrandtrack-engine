@@ -1,5 +1,20 @@
 # Changelog
 
+## Unreleased (2026-12-15)
+
+### Changed
+- **ChatGPT and Gemini are read as DataForSEO tasks** (`task_post`, then `task_get/advanced/$id`), no longer through
+  the live endpoint, which fails when DataForSEO's scraper needs more than 120 s (50401, 40101). The engine asks for the
+  answer itself every 5 s (first after 10 s) and waits at most 3 minutes per question and engine, every try together
+  (`TASK_READ`). A task the engine's side failed is set again, at most 3 tasks per question. Normal priority.
+- **Google's AI Overview: 40101 is tried 5 times** (was 3), with short pauses of 1, 2, 4 and 7 s
+  (`DFS_RETRY.engineErrorPausesMs`). Only that read: every other call, and every other failure, keeps its 3 tries.
+- A bad request or out of funds at `task_get` stops at once;
+  Gemini's "No Search Results" is read again only when a new task could still be back inside the cap.
+- `screenAnswers` reads 15 questions at a time (was 8). Google's live reads are limited to 15 at once per process
+  (`LIVE_CALLS_AT_ONCE`).
+- `dfsPost` keeps the task's `id`.
+
 ## 1.1.0 (2026-12-14)
 
 ### Added

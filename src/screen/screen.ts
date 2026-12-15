@@ -81,12 +81,67 @@ const MISSING_CREDENTIALS =
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 const PATHS: Record<ScreenEngine, string> = {
-  chatgpt: 'ai_optimization/chat_gpt/llm_scraper/live/advanced',
-  gemini: 'ai_optimization/gemini/llm_scraper/live/advanced',
+  chatgpt: 'ai_optimization/chat_gpt/llm_scraper',
+  gemini: 'ai_optimization/gemini/llm_scraper',
   google_ai: 'serp/google/organic/live/advanced',
 };
 
+/**
+ * ChatGPT and Gemini are read as tasks, not live (2026-12-15). DataForSEO's live call must be done in 120 s on their
+ * side; when their scraper is slow it fails with 50401 or 40101 and a whole engine goes missing from a run. DataForSEO
+ * recommends the task flow: task_post sets the task (billed then, nothing else is), task_get/advanced/$id gives the
+ * answer when it is ready (median ~21 s, most 10-60 s). The engine asks for it itself (polling): no server is needed
+ * to receive a postback.
+ *
+ * The cap: one question on one engine waits at most `capMs`, all its tries together. A task that failed on the
+ * engine's side (40101, 50xxx) is set again while at least `minRetryMs` of the cap is left, at most `attempts` times.
+ * Past the cap the read is a failed read ("DataForSEO down"). The cap stops new work: a read under way can overrun it
+ * by one task_get call (callTimeoutMs) and the setting of a task. An object so tests can shorten the times.
+ */
+export const TASK_READ = {
+  /** The first look at a task, after it was set: few answers are ready sooner. */
+  firstPollMs: 10_000,
+  /** Then every this often. task_get costs nothing. */
+  pollMs: 5_000,
+  /** The most one question on one engine waits, every try together. */
+  capMs: 180_000,
+  /** A failed task is set again only with this much of the cap left. */
+  minRetryMs: 30_000,
+  /** Tasks set per question at most (the first and the ones set again after the engine's side failed). */
+  attempts: 3,
+  /** One task_post or task_get call; they answer in about a second. */
+  callTimeoutMs: 30_000,
+};
+
+/** Still being worked on at DataForSEO: Task Handed, Task In Queue. */
+const TASK_PENDING = new Set([40601, 40602]);
+
+/** Screen reads at once in one run (screenAnswers). */
+export const SCREEN_CONCURRENCY = 15;
+
+/**
+ * Google's fast AI Overview reads are live calls. DataForSEO says 15 live calls at once are fine (support, 2026-12-15):
+ * at most this many of these reads run at once in one process, the others wait their turn. Only these reads: the reads
+ * for real addresses (ADDRESS_READ) are not counted here. ChatGPT and Gemini are tasks.
+ */
+export const LIVE_CALLS_AT_ONCE = 15;
+let liveActive = 0;
+const liveWaiting: Array<() => void> = [];
+async function liveSlot<T>(call: () => Promise<T>): Promise<T> {
+  if (liveActive >= LIVE_CALLS_AT_ONCE) await new Promise<void>((resolve) => liveWaiting.push(resolve));
+  else liveActive += 1;
+  try {
+    return await call();
+  } finally {
+    const next = liveWaiting.shift();
+    if (next) next(); // the slot passes straight on
+    else liveActive -= 1;
+  }
+}
+
 export interface DfsTask {
+  /** The task's id (a task set with task_post). */
+  id?: string;
   status_code?: number;
   status_message?: string;
   result?: Array<Record<string, unknown>> | null;
@@ -96,7 +151,18 @@ export interface DfsTask {
  * dfsPost's calm retries: the pauses between tries, and the time after which no new try starts, so a caller's own time
  * limit never ends the run first. An object so tests can shorten the pauses.
  */
-export const DFS_RETRY = { pausesMs: [4_000, 12_000], budgetMs: 30_000 };
+export const DFS_RETRY = {
+  pausesMs: [4_000, 12_000],
+  budgetMs: 30_000,
+  /**
+   * Google's AI Overview read only (askScreen passes `googleRetries`): when Google's side failed the task with 40101,
+   * the pauses before each new try, 5 tries in all. Every other call and every other failure keeps the 3 tries above.
+   * Google's AI Overview read failed with 40101 on about 1 call in 4 the week of 8 Dec, evenly spread, and the same
+   * question sent again usually works (DataForSEO support, 2026-12-15). With 3 tries 1 question in 64 still failed;
+   * with 5, about 1 in 1,000. Short: a Google read takes 2-15 s.
+   */
+  engineErrorPausesMs: [1_000, 2_000, 4_000, 7_000],
+};
 /** Connection errors where nothing reached DataForSEO, so sending again can't be served twice. */
 const NOT_SENT = /ENOTFOUND|EAI_AGAIN|ECONNREFUSED|UND_ERR_CONNECT_TIMEOUT|ENETUNREACH|EHOSTUNREACH/;
 
@@ -296,7 +362,7 @@ export const ADDRESS_READ = {
 };
 
 /** A read on each engine takes about this long (measured 2026-11-05, top of this file), until this run has measured its own. */
-const TYPICAL_READ_MS: Record<ScreenEngine, number> = { chatgpt: 37_000, gemini: 27_000, google_ai: 6_000 };
+const TYPICAL_READ_MS: Record<ScreenEngine, number> = { chatgpt: 37_000, gemini: 40_000, google_ai: 6_000 };
 
 /** What the reads for real addresses did in one run: apart from the run's other reads. */
 export interface AddressReads {
@@ -356,7 +422,7 @@ export function allReadsUnavailable(run: Pick<ScreenRun, 'responses' | 'unavaila
 export interface Engine {
   /** True when DataForSEO credentials are available (passed in, or in the environment). */
   configured(): boolean;
-  dfsPost(path: string, body: Record<string, unknown>, counter?: CallCounter, signal?: AbortSignal, opts?: { timeoutMs?: number }): Promise<DfsTask>;
+  dfsPost(path: string, body: Record<string, unknown>, counter?: CallCounter, signal?: AbortSignal, opts?: { timeoutMs?: number; okCode?: number }): Promise<DfsTask>;
   askScreen(engine: ScreenEngine, prompt: string, ctx: ScreenContext, counter?: CallCounter): Promise<AIResponse | null>;
   screenAnswers(prompts: string[], ctx: ScreenContext, opts?: ScreenAnswersOptions): Promise<ScreenRun>;
 }
@@ -385,7 +451,7 @@ export function createEngine(options: EngineOptions = {}): Engine {
    *   - no answer within 90 s: not sent again (it may have been served), counted as down.
    * Any other answer (a bad request, "no results") is a plain Error.
    */
-  async function dfsPost(path: string, body: Record<string, unknown>, counter: CallCounter = { calls: 0 }, signal?: AbortSignal, opts: { timeoutMs?: number } = {}): Promise<DfsTask> {
+  async function dfsPost(path: string, body: Record<string, unknown>, counter: CallCounter = { calls: 0 }, signal?: AbortSignal, opts: { timeoutMs?: number; okCode?: number; googleRetries?: boolean } = {}): Promise<DfsTask> {
     const user = login();
     const pass = password();
     if (!user || !pass) throw new Error(MISSING_CREDENTIALS);
@@ -397,12 +463,25 @@ export function createEngine(options: EngineOptions = {}): Engine {
     // Only the fast failures (HTTP 5xx, a connection that never got through) count against the 30 s; a task the search
     // engine side failed (40101/50xxx) is tried again however long the read took (a ChatGPT read is ~37 s).
     let budgeted = false;
-    for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
+    // Google's AI Overview read (opts.googleRetries) gets more tries after a 40101 (DFS_RETRY.engineErrorPausesMs);
+    // every other failure, and every other call, keeps its 3 tries in all.
+    let engineError = false;
+    let otherRetries = 0;
+    let engineRetries = 0;
+    for (let attempt = 0; ; attempt++) {
       if (attempt > 0) {
-        const pause = DFS_RETRY.pausesMs[Math.min(attempt - 1, DFS_RETRY.pausesMs.length - 1)];
+        let pause: number;
+        if (engineError) {
+          if (engineRetries >= DFS_RETRY.engineErrorPausesMs.length) break;
+          pause = DFS_RETRY.engineErrorPausesMs[engineRetries++];
+        } else {
+          if (otherRetries >= ATTEMPTS - 1) break;
+          pause = DFS_RETRY.pausesMs[Math.min(otherRetries++, DFS_RETRY.pausesMs.length - 1)];
+        }
         if (budgeted && Date.now() - startedAt + pause > DFS_RETRY.budgetMs) break;
         await sleep(pause);
       }
+      engineError = false;
       signal?.throwIfAborted();
       let res: Response;
       try {
@@ -442,19 +521,80 @@ export function createEngine(options: EngineOptions = {}): Engine {
       const raw = json.tasks?.[0];
       if (!raw) throw new Error('DataForSEO returned no task');
       // Only the fields the engine reads are kept.
-      const task: DfsTask = { status_code: raw.status_code, status_message: raw.status_message, result: raw.result };
+      const task: DfsTask = { id: raw.id, status_code: raw.status_code, status_message: raw.status_message, result: raw.result };
       counter.calls += 1;
       const code = task.status_code ?? 0;
-      if (code === 20000) return task;
+      if (code === (opts.okCode ?? 20000)) return task;
       if (DFS_FUNDS_CODES.has(code)) throw new DataUnavailableError('out_of_funds', `${path}: ${code} ${task.status_message ?? ''}`.trim());
       // 40101/50000: the search engine side hiccuped (seen on 1 in 6 Google reads, 2026-11-05). Worth
       // another calm try. Any other status will not get better.
       if (code === 40101 || code >= 50000 || DFS_OUTAGE_CODES.has(code)) {
         problem = `${path}: ${code} ${task.status_message ?? ''}`.trim();
         budgeted = false;
+        engineError = code === 40101 && opts.googleRetries === true;
         continue;
       }
       throw new Error(`DataForSEO ${code}: ${task.status_message ?? 'failed'}`);
+    }
+    throw new DataUnavailableError('outage', problem);
+  }
+
+  /** One task_get: the task as DataForSEO has it now, or null when the call itself did not get through (look again later). */
+  async function taskGet(path: string): Promise<DfsTask | null> {
+    const auth = Buffer.from(`${login()}:${password()}`).toString('base64');
+    let res: Response;
+    try {
+      res = await doFetch()(API + path, { method: 'GET', headers: { Authorization: `Basic ${auth}` }, signal: AbortSignal.timeout(TASK_READ.callTimeoutMs) });
+    } catch {
+      return null; // a GET only reads: asking again can't be served twice
+    }
+    if (res.status === 402) throw new DataUnavailableError('out_of_funds', `${path}: HTTP 402`);
+    if (res.status >= 500) return null; // DataForSEO hiccuped: look again, inside the cap
+    if (!res.ok) throw new Error(`DataForSEO ${res.status}`); // a wrong request will not get better
+    const json = (await res.json().catch(() => null)) as { status_code?: number; status_message?: string; tasks?: DfsTask[] } | null;
+    if (!json) return null;
+    const top = json.status_code ?? 20000;
+    if (DFS_FUNDS_CODES.has(top)) throw new DataUnavailableError('out_of_funds', `${path}: ${top}`);
+    if (DFS_OUTAGE_CODES.has(top)) return null;
+    if (top !== 20000) throw new Error(`DataForSEO ${top}: ${json.status_message ?? 'failed'}`);
+    const raw = json.tasks?.[0];
+    return raw ? { id: raw.id, status_code: raw.status_code, status_message: raw.status_message, result: raw.result } : null;
+  }
+
+  /**
+   * One ChatGPT or Gemini read as a task (TASK_READ): set it, look until it is done, and set it again when the engine's
+   * side failed it. Returns the finished task (status 20000), like dfsPost. `deadlineAt`: past this, no more looking and
+   * no new task; the read is a failed read counted as DataForSEO down. Any other status (40102 "No Search Results"
+   * among them) throws "DataForSEO <code>", as dfsPost does.
+   */
+  async function dfsTaskRead(engine: 'chatgpt' | 'gemini', body: Record<string, unknown>, counter: CallCounter, deadlineAt: number): Promise<DfsTask> {
+    const base = PATHS[engine];
+    let problem = `${base}: no answer within ${Math.round(TASK_READ.capMs / 1000)} s`;
+    for (let attempt = 0; attempt < TASK_READ.attempts; attempt++) {
+      // A task is set only if it could still be back inside the cap (also the first one, when this is a re-read).
+      if (deadlineAt - Date.now() < TASK_READ.minRetryMs) break;
+      const posted = await dfsPost(`${base}/task_post`, { ...body, priority: 1 }, counter, undefined, { okCode: 20100, timeoutMs: TASK_READ.callTimeoutMs });
+      if (!posted.id) throw new Error(`${base}: task_post gave no task id`);
+      let wait = TASK_READ.firstPollMs;
+      let failedOnEngine = false;
+      while (!failedOnEngine) {
+        const left = deadlineAt - Date.now();
+        if (left <= 0) throw new DataUnavailableError('outage', problem);
+        await sleep(Math.min(wait, left));
+        wait = TASK_READ.pollMs;
+        const task = await taskGet(`${base}/task_get/advanced/${posted.id}`);
+        const code = task?.status_code ?? 0;
+        if (!task || TASK_PENDING.has(code)) continue; // not done yet, or the look did not get through
+        if (code === 20000) return task;
+        if (DFS_FUNDS_CODES.has(code)) throw new DataUnavailableError('out_of_funds', `${base}: ${code} ${task.status_message ?? ''}`.trim());
+        if (code === 40101 || code >= 50000 || DFS_OUTAGE_CODES.has(code)) {
+          problem = `${base}: ${code} ${task.status_message ?? ''}`.trim();
+          failedOnEngine = true;
+          logger().warn(`${LOG_PREFIX} ${SCREEN_PROVIDER[engine]} task failed (${problem}); setting it again`);
+          continue;
+        }
+        throw new Error(`DataForSEO ${code}: ${task.status_message ?? 'failed'}`);
+      }
     }
     throw new DataUnavailableError('outage', problem);
   }
@@ -475,7 +615,7 @@ export function createEngine(options: EngineOptions = {}): Engine {
     let googleLinks: NonNullable<AIResponse['googleLinks']> = [];
 
     if (engine === 'google_ai') {
-      const task = await dfsPost(PATHS.google_ai, { ...base, keyword: keywordFor(prompt, 700), depth: 10, load_async_ai_overview: true }, counter);
+      const task = await liveSlot(() => dfsPost(PATHS.google_ai, { ...base, keyword: keywordFor(prompt, 700), depth: 10, load_async_ai_overview: true }, counter, undefined, { googleRetries: true }));
       const overview = aiOverviewIn(task);
       if (!overview) return null;
       return toAnswer(engine, prompt, ctx, overview);
@@ -484,21 +624,29 @@ export function createEngine(options: EngineOptions = {}): Engine {
       // on roughly one read in three (measured 2026-11-05). A stub would be counted as "doesn't name
       // you", so it is read again, up to three times with a pause, and otherwise treated as a failed read.
       // Gemini's "No Search Results" (40102) is read once more, once per question (GEMINI_NO_RESULTS_RETRY).
+      // Read as a task (TASK_READ). Every read of this question on this engine, the ones below included, shares one cap.
+      const deadlineAt = Date.now() + TASK_READ.capMs;
       let noResultsRetried = false;
       const read = async () => {
         const body = { ...base, keyword: keywordFor(prompt, 2000) };
         try {
-          return await dfsPost(PATHS[engine], body, counter);
+          return await dfsTaskRead(engine, body, counter, deadlineAt);
         } catch (e) {
           if (engine !== 'gemini' || noResultsRetried || !isNoSearchResults(e)) throw e;
+          // Only if a new task could still be back inside the cap; else the 40102 is the failed read, as before.
+          if (deadlineAt - Date.now() < TASK_READ.minRetryMs + GEMINI_NO_RESULTS_RETRY.pauseMs) throw e;
           noResultsRetried = true;
           logger().warn(`${LOG_PREFIX} Gemini 40102 "No Search Results" for "${prompt.slice(0, 60)}"; reading once more`);
           await sleep(GEMINI_NO_RESULTS_RETRY.pauseMs);
-          return dfsPost(PATHS[engine], body, counter);
+          return dfsTaskRead(engine, body, counter, deadlineAt);
         }
       };
       for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
-        if (attempt > 0) await sleep(STUB_RETRY.pausesMs[Math.min(attempt - 1, STUB_RETRY.pausesMs.length - 1)]);
+        if (attempt > 0) {
+          // A stub read again only if a new task could still be back inside the cap; else the stub is the failed read below.
+          if (deadlineAt - Date.now() < TASK_READ.minRetryMs) break;
+          await sleep(STUB_RETRY.pausesMs[Math.min(attempt - 1, STUB_RETRY.pausesMs.length - 1)]);
+        }
         const task = await read();
         const result = task.result?.[0] ?? {};
         const parts = (result.items as Array<Record<string, unknown>> | undefined) ?? [];
@@ -540,7 +688,9 @@ export function createEngine(options: EngineOptions = {}): Engine {
     const counter: CallCounter = { calls: 0 };
     const startedAt = Date.now();
     const deadline = opts.deadlineMs ?? 330_000;
-    const workers = Math.min(opts.concurrency ?? 8, jobs.length);
+    // 15 at once (was 8): a ChatGPT or Gemini task takes 30-90 s in DataForSEO's queue (measured 2026-12-15); waiting
+    // for a task holds no connection, and Google's live reads are limited by liveSlot.
+    const workers = Math.min(opts.concurrency ?? SCREEN_CONCURRENCY, jobs.length);
     let next = 0;
 
     // ---- the reads for real addresses (ADDRESS_READ): beside the other reads, with their own counter, limit and counts.
@@ -700,7 +850,7 @@ export function createEngine(options: EngineOptions = {}): Engine {
 const defaultEngine = createEngine();
 
 /** One DataForSEO live call with the default engine (see Engine.dfsPost). */
-export function dfsPost(path: string, body: Record<string, unknown>, counter?: CallCounter, signal?: AbortSignal, opts?: { timeoutMs?: number }): Promise<DfsTask> {
+export function dfsPost(path: string, body: Record<string, unknown>, counter?: CallCounter, signal?: AbortSignal, opts?: { timeoutMs?: number; okCode?: number }): Promise<DfsTask> {
   return defaultEngine.dfsPost(path, body, counter, signal, opts);
 }
 
