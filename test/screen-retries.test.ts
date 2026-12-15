@@ -15,11 +15,13 @@ import { CTX, failure, LONG_ANSWER, mockDfs, QUESTION, scraped, testEngine } fro
 const saved = { pauses: DFS_RETRY.pausesMs, gemini: GEMINI_NO_RESULTS_RETRY.pauseMs, stub: STUB_RETRY.pausesMs };
 before(() => {
   DFS_RETRY.pausesMs = [1, 1];
+  DFS_RETRY.engineErrorPausesMs = [1, 1, 1, 1];
   GEMINI_NO_RESULTS_RETRY.pauseMs = 1;
   STUB_RETRY.pausesMs = [1, 1];
 });
 after(() => {
   DFS_RETRY.pausesMs = saved.pauses;
+  DFS_RETRY.engineErrorPausesMs = [1_000, 2_000, 4_000, 7_000];
   GEMINI_NO_RESULTS_RETRY.pauseMs = saved.gemini;
   STUB_RETRY.pausesMs = saved.stub;
 });

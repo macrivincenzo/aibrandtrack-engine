@@ -4,7 +4,11 @@
  * Synthetic DataForSEO responses, written by hand in DataForSEO's response shape (status_code 20000,
  * tasks[0].result[0].items[...]). Every brand, site and answer here is made up. No real supplier response is stored.
  */
-import { createEngine, type EngineOptions } from '../src/index.js';
+import { createEngine, TASK_READ, type EngineOptions } from '../src/index.js';
+
+// No test waits for real polling of a task (ChatGPT and Gemini are read as tasks).
+TASK_READ.firstPollMs = 1;
+TASK_READ.pollMs = 1;
 
 /** Our brand and its competitors in these fixtures. "Litware" is tracked but never named in any answer text. */
 export const BRAND = 'Northwind CRM';
@@ -118,17 +122,40 @@ export const ok = (task: unknown) => new Response(JSON.stringify({ status_code: 
 /**
  * A fetch that answers each DataForSEO request with what `answer` returns for it: a task (wrapped in an ok response),
  * or a Response as it is. `answer` may also throw, like a broken connection.
+ *
+ * ChatGPT and Gemini are read as tasks (task_post, then task_get/advanced/$id). `answer` is asked once per task set,
+ * with the task_post URL, and says how the task turns out: an answer that fails at once (HTTP error, an error for the
+ * whole request, out of funds, a thrown connection error) is what task_post gets; any other task status (20000, 40101,
+ * 40102, 50xxx) is the task's outcome, given back at task_get. `sent` holds every request except the task_get looks,
+ * which are in `gets`.
  */
 export function mockDfs(answer: (sent: Sent, n: number) => unknown | Promise<unknown>) {
   const sent: Sent[] = [];
+  const gets: string[] = [];
+  const outcomes = new Map<string, Response>();
+  let ids = 0;
   const fetchImpl = (async (url: string | URL, init?: RequestInit) => {
+    const u = String(url);
+    const got = u.match(/\/task_get\/advanced\/(.+)$/);
+    if (got) {
+      gets.push(u);
+      const res = outcomes.get(got[1]);
+      return res ? res.clone() : ok({ status_code: 40401, status_message: 'Task Not Found.' });
+    }
     const body = (JSON.parse(String(init?.body ?? '[{}]')) as Array<Record<string, unknown>>)[0];
-    const call: Sent = { url: String(url), body, signal: init?.signal, headers: init?.headers };
+    const call: Sent = { url: u, body, signal: init?.signal, headers: init?.headers };
     sent.push(call);
     const task = await answer(call, sent.length);
-    return task instanceof Response ? task : ok(task);
+    const res = task instanceof Response ? task : ok(task);
+    if (!u.endsWith('/task_post') || !res.ok) return res;
+    const json = (await res.clone().json()) as { status_code?: number; tasks?: Array<{ status_code?: number; cost?: number }> };
+    const t = json.tasks?.[0];
+    if ((json.status_code ?? 20000) !== 20000 || !t || [40200, 40201, 40203, 40210].includes(t.status_code ?? 0)) return res;
+    const id = `task-${++ids}`;
+    outcomes.set(id, res);
+    return ok({ id, status_code: 20100, status_message: 'Task Created.' });
   }) as unknown as typeof fetch;
-  return { sent, fetch: fetchImpl };
+  return { sent, gets, fetch: fetchImpl };
 }
 
 /** An engine with dummy credentials (never sent anywhere: fetch is mocked) and the given fetch. */

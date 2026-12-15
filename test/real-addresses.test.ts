@@ -13,11 +13,13 @@ import { AIO_FAST, AIO_WITH_ADDRESSES, CTX, LONG_ANSWER, NO_AIO, ok, QUESTION, s
 const saved = { pauses: DFS_RETRY.pausesMs, address: { ...ADDRESS_READ } };
 before(() => {
   DFS_RETRY.pausesMs = [1, 1];
+  DFS_RETRY.engineErrorPausesMs = [1, 1, 1, 1];
   // The tests run in milliseconds; "enough time left to start such a read" is tested on its own below.
   ADDRESS_READ.minMs = 0;
 });
 after(() => {
   DFS_RETRY.pausesMs = saved.pauses;
+  DFS_RETRY.engineErrorPausesMs = [1_000, 2_000, 4_000, 7_000];
   Object.assign(ADDRESS_READ, saved.address);
 });
 
@@ -35,13 +37,15 @@ interface Scenario {
 function mockScenario(s: Scenario) {
   const log = { sent: [] as Sent[], addressRequests: 0, addressCutOff: 0 };
   const fetchImpl = (async (url: string | URL, init?: RequestInit) => {
-    const body = (JSON.parse(String(init?.body ?? '[{}]')) as Array<Record<string, unknown>>)[0];
-    const sent: Sent = { url: String(url), body, signal: init?.signal };
-    log.sent.push(sent);
-    if (!sent.url.includes('serp/google/organic')) {
+    // ChatGPT is read as a task: the task is set at once, and its answer takes chatgptMs to be ready.
+    if (String(url).includes('/task_get/')) {
       await sleep(s.chatgptMs ?? 60);
       return ok({ status_code: 20000, result: [{ markdown: LONG_ANSWER, items: [], sources: [] }] });
     }
+    const body = (JSON.parse(String(init?.body ?? '[{}]')) as Array<Record<string, unknown>>)[0];
+    const sent: Sent = { url: String(url), body, signal: init?.signal };
+    log.sent.push(sent);
+    if (!sent.url.includes('serp/google/organic')) return ok({ id: `task-${log.sent.length}`, status_code: 20100, status_message: 'Task Created.' });
     if (body.resolve_goto_urls !== true) {
       const task = s.fast ? s.fast(sent) : AIO_FAST;
       return task instanceof Response ? task : ok(task);
