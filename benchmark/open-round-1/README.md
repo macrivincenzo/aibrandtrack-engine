@@ -20,7 +20,7 @@ word, the reference reading, the code that counts, and the 20 answers for a hand
 | --- | --- | --- | --- |
 | 1 | We count right: product = reference reading on every answer | 721 of 792 answers the same (91.0 %). 70 of the 71 differences are one business: answers that write "Counter Culture" are not counted for Counter Culture Coffee | **No** |
 | 1 | Engine = product on every answer and every run | 792 of 792 answers and 11 of 11 runs the same | **Yes** |
-| 2 | Only the truth: 0 false and 0 partly true sentences | Tracy's messages in 11 runs, 84 lines: 62 true, **10 partly true, 12 false**. Weekly e-mail: not yet (see below) | **No** |
+| 2 | Only the truth: 0 false and 0 partly true sentences | Tracy's messages in 11 runs, 84 lines: 62 true, **10 partly true, 12 false**. Weekly e-mails (5), 20 lines: 12 true, **8 partly true**, 0 false | **No** |
 | 3 | Every sentence Fixer wrote has a source | 168 of 191 sentences (88.0 %) | **No** |
 | 4 | At least 2 Fixer texts and 2 Source Hunter drafts in every run | 2 of 15 runs (both Stumptown) | **No** |
 | 5 | Stability (measured, no pass mark) | 0 to 2 of 15 questions the same in every run of a business; the share named moved up to 12.6 points | measured |
@@ -128,7 +128,46 @@ One correction during marking: the marking session called 3 cells of the Onyx ta
 AI Overviews) partly true. The product's saved record shows that Google's answer for those questions failed to read,
 so "Could not be read" is true, and they were marked true.
 
-**The weekly e-mail** is not marked yet: see "How the run went".
+### The weekly e-mail
+
+One weekly check per business, on one account each (`stumptown-1`, `onyx-2`, `counterculture-1`, `serviceplus-1`,
+`atx-1`), as the protocol says; how they were run is under "The weekly check". Each e-mail is short: a headline that
+is also the subject, the date of the check, a link to the report, and a footer. Every line, word for word:
+[`data/weekly.json`](data/weekly.json) (`weeklyEmail`).
+
+Marked the same way as above, by Claude Opus 5.5 in a separate session: against the product's own data (both checks,
+and the product's second asks of changed questions), and against the answers themselves, read by the marking session.
+The answers of the weekly check are in [`data/weekly-answers.jsonl`](data/weekly-answers.jsonl); those of the first
+check in `data/answers.jsonl`.
+
+**5 e-mails, 20 lines: 12 true, 8 partly true, 0 false.** All marks and reasons, and what each e-mail leaves out:
+[`results/target-2-weekly-marks.jsonl`](results/target-2-weekly-marks.jsonl).
+
+- **True in all 5:** the date ("Check of 15 Dec 2026") and the footer ("You get this because the weekly check is on").
+  ATX Family Dental's e-mail is true in every line ("Perplexity stopped naming you for one question").
+- **Partly true, 4 e-mails** (the subject and the headline, which say the same thing):
+  - `onyx-2`: "Perplexity stopped naming you for one question." It stopped for 2 questions, both confirmed by asking
+    again, and the answers agree.
+  - `serviceplus-1`: "Google AI stopped naming you for one question, but named you for another." The product
+    confirmed 2 lost questions (the answers show 3); "named you for another" is true.
+  - `counterculture-1`: "Gemini stopped naming you for one question." The product confirmed 2. In one of them Gemini's
+    answer still writes "Counter Culture" (the short-name gap of target 1); read by the answers, Gemini stopped for 4
+    questions and started for 3.
+  - `stumptown-1`: "Google AI named you in fewer answers." True for this week's Google AI answers (0 of 11, last week
+    4 of 12), but the product's own second asks named Stumptown again in 2 of the 3, and it does not count the change
+    as confirmed.
+
+**What the e-mails leave out** (not counted as marks, listed in the file):
+- **ChatGPT could not be read in any of the 5 weekly checks** (15 of 15 reads failed in each). No e-mail says so. On
+  the first check ChatGPT named the business 4 to 7 times in each of these five runs.
+- The headline is one change; bigger or good changes are not mentioned: Onyx Coffee Lab was up overall, with Gemini naming it
+  for 5 more questions; Service Plus Plumbing got 3 new Gemini answers; Stumptown a confirmed new Perplexity answer; ATX
+  Family Dental's overall number fell more than the one Perplexity question.
+- Counter Culture Coffee: by the answers, the business gained this week (Claude writes "Counter Culture" in all 15
+  answers both weeks), but the product counts almost none of them.
+
+Tracy's messages after the weekly check were not marked: by the time they were read, the test server ran newer code
+(see "The weekly check"), so they would not be this round's product.
 
 ## Target 3: Fixer's sentences have a source
 
@@ -239,9 +278,7 @@ stopped at "I couldn’t open that site" never did, so the target "in every run"
   timed from that click.
 - **Short names:** asked about "Stumptown" (3 runs, Yes) and "Onyx" (2 runs, Yes). Never asked about anything for
   Counter Culture Coffee, Service Plus Plumbing or ATX Family Dental.
-- **Weekly e-mail (target 2):** "Run now" works only 24 hours after the first check, so the weekly checks are run on
-  15 December 2026 (within the protocol's dates) and added here then. Until then, the weekly e-mail part of target 2
-  is not done.
+- **The weekly check** (for target 2): run on 15 December 2026, see the next section.
 - **Approve (live test):** done on 15 December 2026 07:12 UTC, on `stumptown-1`, after a small test-only change in
   the product (staging only, approved by its owner, AI Brand Track pull request 65):
   1. one of Source Hunter's drafts (to the editors of homegrounds.co) had its recipient replaced with AI Brand Track's
@@ -257,11 +294,41 @@ stopped at "I couldn’t open that site" never did, so the target "in every run"
   - Screenshots and the log are kept internally (they show the test address).
 - **Cost** is measured for AI Brand Track internally and is not published, by decision of its owner.
 
+## The weekly check
+
+"Run now" runs a weekly check at most once in 24 hours. To run it the morning after the first check (the owner's
+decision, 15 December 2026), a staging-only tool moved each of the 5 test accounts' last check time 25 hours back.
+The tool works only on the test server and only for test accounts; it changes nothing else, and not the rule.
+
+- **Product version:** commit `3aafc76` on the test server (the product code of `0f2425c` plus staging-only test
+  tools), live from 08:05:21 UTC. All 5 checks were started at 08:05:37 UTC and saved between 08:11:21 and 08:12:28 UTC
+  (344 to 410 seconds) on that version. At 08:10:03 UTC another work session put newer code on the test server
+  (`892ec3b`, fixes that come after this round). A check that has started finishes on the version it started on, so
+  the checks are this round's. Everything read after 08:10 (the e-mails the test server sent, Tracy's messages) came
+  from the newer code, so the weekly e-mails published and marked here are made by the product's own functions at
+  `3aafc76` from the saved checks. Their subjects are the same as the e-mails the test server sent.
+- **The once-a-day rule, measured on all 5 accounts** ([`data/weekly.json`](data/weekly.json), `onceADayRule`):
+  - before the clock was moved: refused, "This check already ran in the last 24 hours." (5 of 5);
+  - during the check, 5 minutes in: refused (5 of 5);
+  - after the check was saved, 08:31 UTC: refused (5 of 5).
+  It held every time. The last two were answered by the newer code; the rule's code (`app/api/monitors/[id]/run`)
+  is the same in both versions.
+- **The test machine saw no answer** to "Run now": its network cuts a request after 300 seconds (502). The checks ran
+  on and were saved; the results were read afterwards.
+- **ChatGPT failed** in all 5 checks (0 of 15 read); Google's AI Overview failed in 1 or 2 questions in 3 of them. So
+  the weekly checks have 54 to 59 answers, against 71 to 75 on the first check.
+- **Engine = product on the weekly answers:** [`scripts/weekly.ts`](scripts/weekly.ts) counts all 280 again with this
+  engine and the names the product counted with: the same yes/no on 280 of 280
+  ([`results/weekly.json`](results/weekly.json)). One answer (`serviceplus-1`, Perplexity, "How does professional
+  leak detection work in a Portland home?") is counted as naming the business only because it cites the business's
+  own site; that is the product's rule.
+
 ## Not reached
 
-- Targets 1 (counting), 2 (truth: 12 false and 10 partly true lines), 3 (sources), 4 (delivery) and 6 (speed in
+- Targets 1 (counting), 2 (truth: 12 false and 18 partly true lines), 3 (sources), 4 (delivery) and 6 (speed in
   every run) are not met.
-- **The weekly e-mail** is not yet checked (see above).
+- **ChatGPT in the weekly check:** not read in any of the 5 (see "The weekly check").
+- **Tracy's messages after the weekly check** were not marked (newer code on the test server by then).
 - **Approve: the e-mail's arrival** is confirmed by the owner, not by us (see "How the run went").
 - **The quotes behind Fixer's sources** were checked by the product, not again by us (see target 3).
 - **Not checked by anyone outside AI Brand Track** yet. The hand check is the first step.
@@ -273,16 +340,18 @@ stopped at "I couldn’t open that site" never did, so the target "in every run"
 | [`PROTOCOL.md`](PROTOCOL.md) | The test, written before the run |
 | [`data/answers.jsonl`](data/answers.jsonl) | Every answer word for word: run, engine, how it was read (screen or API), question, time saved, the cited pages, and the product's reading. Also the 33 that are in no count (`usable: false`, with the reason: Google showed no AI Overview, or the read failed) |
 | [`data/runs.json`](data/runs.json) | Every run: market, questions, competitors, times, the product's count, Tracy's texts word for word, the team log, Fixer's texts with their sentence proofs and seconds used, Source Hunter's pages and drafts. Test account names and addresses are replaced |
+| [`data/weekly.json`](data/weekly.json), [`data/weekly-answers.jsonl`](data/weekly-answers.jsonl) | The weekly checks: the once-a-day rule as measured, times, failed reads, the second asks, the weekly e-mail word for word; and every weekly answer |
 | [`facit.jsonl`](facit.jsonl), [`facit-instruction.md`](facit-instruction.md), [`facit-input/`](facit-input/) | The reference reading, its instruction, and exactly what each reading session was given |
 | [`hand-check.md`](hand-check.md) | 20 answers for the hand check |
 | [`results/`](results/) | Per target: the numbers and every difference |
-| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-1/scripts/engine-vs-product.ts`, `… pick-hand-check.ts`, `… targets.ts` (targets 2 to 6 from the files above). No key needed |
+| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-1/scripts/engine-vs-product.ts`, `… pick-hand-check.ts`, `… targets.ts` (targets 2 to 6 from the files above), `… weekly.ts` (the weekly answers). No key needed |
 
 ## Who judged what
 
 - Run, collection, counting: Claude Code (Claude Opus 5.5) for AI Brand Track.
 - Reference reading (target 1): Claude Opus 5.5 in four separate sessions that did not see the product's readings.
-- Sentence marks (target 2): Claude Opus 5.5 in a separate session, against the saved data; then against the
+- Sentence marks (target 2): Claude Opus 5.5 in a separate session, against the saved data (the weekly e-mails in
+  another separate session, against the data and the answers); then against the
   reference reading, and the Onyx correction above, by Claude Code.
 - A separate reviewer session checked these results against the protocol before publishing.
 - Hand check: the owner of AI Brand Track, next.
