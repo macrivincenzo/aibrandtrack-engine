@@ -1,0 +1,66 @@
+{
+ "answersCompared": 280,
+ "differentAnswers": 0,
+ "runs": [
+  {
+   "run": "stumptown-1",
+   "answers": 56,
+   "engine": 24,
+   "product": 24,
+   "same": true,
+   "onceADayRule": {
+    "beforeClockMoved": 400,
+    "duringTheCheck": 400,
+    "afterTheCheck": 400
+   }
+  },
+  {
+   "run": "onyx-2",
+   "answers": 55,
+   "engine": 30,
+   "product": 30,
+   "same": true,
+   "onceADayRule": {
+    "beforeClockMoved": 400,
+    "duringTheCheck": 400,
+    "afterTheCheck": 400
+   }
+  },
+  {
+   "run": "counterculture-1",
+   "answers": 56,
+   "engine": 4,
+   "product": 4,
+   "same": true,
+   "onceADayRule": {
+    "beforeClockMoved": 400,
+    "duringTheCheck": 400,
+    "afterTheCheck": 400
+   }
+  },
+  {
+   "run": "serviceplus-1",
+   "answers": 54,
+   "engine": 19,
+   "product": 19,
+   "same": true,
+   "onceADayRule": {
+    "beforeClockMoved": 400,
+    "duringTheCheck": 400,
+    "afterTheCheck": 400
+   }
+  },
+  {
+   "run": "atx-1",
+   "answers": 59,
+   "engine": 8,
+   "product": 8,
+   "same": true,
+   "onceADayRule": {
+    "beforeClockMoved": 400,
+    "duringTheCheck": 400,
+    "afterTheCheck": 400
+   }
+  }
+ ]
+}

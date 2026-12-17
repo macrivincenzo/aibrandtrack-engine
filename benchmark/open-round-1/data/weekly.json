@@ -1,0 +1,458 @@
+[
+ {
+  "run": "stumptown-1",
+  "productCommit": "3aafc76 (staging; product code the same as main 0f2425c plus staging-only test tools)",
+  "onceADayRule": {
+   "beforeClockMoved": {
+    "at": "2026-12-15T08:05:36.507Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "clockMoved": {
+    "lastCheckWas": "2026-12-14T20:19:53.323Z",
+    "setTo": "2026-12-13T19:19:53.323Z",
+    "hours": 25
+   },
+   "duringTheCheck": {
+    "at": "2026-12-15T08:10:37.567Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "afterTheCheck": {
+    "at": "2026-12-15T08:31:13.750Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   }
+  },
+  "weeklyCheck": {
+   "pressedAt": "2026-12-15T08:05:37.414Z",
+   "savedAt": "2026-12-15T08:11:21.457Z",
+   "secondsToSaved": 344,
+   "httpAnswerSeen": "none: the test machine's network cut the connection after 300 s (502); the check went on and was saved",
+   "countedWith": "2:stumptown|stumptown coffee roasters@stumptowncoffee.com",
+   "readsFailed": {
+    "chatgpt": 15,
+    "google_ai": 1
+   },
+   "totals": {
+    "raw": {
+     "answered": 56,
+     "mentioned": 24
+    },
+    "confirmedOnly": {
+     "answered": 56,
+     "reverted": 3,
+     "mentioned": 27
+    }
+   },
+   "reasks": [
+    {
+     "prompt": "Which roasters make the best house blends coffee?",
+     "provider": "Google AI Overview",
+     "agreed": false,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Where can I buy good single origin coffee beans?",
+     "provider": "Google AI Overview",
+     "agreed": false,
+     "noAnswer": true
+    },
+    {
+     "prompt": "Which coffee blends are worth buying?",
+     "provider": "Google AI Overview",
+     "agreed": false,
+     "noAnswer": null
+    },
+    {
+     "prompt": "What's the best coffee subscription box?",
+     "provider": "Perplexity",
+     "agreed": true,
+     "noAnswer": null
+    }
+   ]
+  },
+  "weeklyEmail": {
+   "subject": "Stumptown Coffee Roasters: Google AI named you in fewer answers",
+   "bodyLines": [
+    "Tracy · Lead",
+    "Google AI named you in fewer answers.",
+    "Check of 15 Dec 2026",
+    "Open the report",
+    "AI Brand Track · You get this because the weekly check is on. To stop these emails, write to",
+    "support@aibrandtrack.com",
+    "."
+   ],
+   "text": "Tracy · Lead\n\nGoogle AI named you in fewer answers.\nCheck of 15 Dec 2026\n\nOpen the report: https://www.aibrandtrack.com/report/(link)\n\nAI Brand Track · You get this because the weekly check is on. To stop these emails, write to support@aibrandtrack.com.",
+   "renderedWith": "the product's own functions at commit 3aafc76, from the saved checks (see README)"
+  }
+ },
+ {
+  "run": "onyx-2",
+  "productCommit": "3aafc76 (staging; product code the same as main 0f2425c plus staging-only test tools)",
+  "onceADayRule": {
+   "beforeClockMoved": {
+    "at": "2026-12-15T08:05:36.380Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "clockMoved": {
+    "lastCheckWas": "2026-12-14T20:41:05.141Z",
+    "setTo": "2026-12-13T19:41:05.141Z",
+    "hours": 25
+   },
+   "duringTheCheck": {
+    "at": "2026-12-15T08:10:37.695Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "afterTheCheck": {
+    "at": "2026-12-15T08:31:14.266Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   }
+  },
+  "weeklyCheck": {
+   "pressedAt": "2026-12-15T08:05:37.589Z",
+   "savedAt": "2026-12-15T08:12:02.938Z",
+   "secondsToSaved": 385,
+   "httpAnswerSeen": "none: the test machine's network cut the connection after 300 s (502); the check went on and was saved",
+   "countedWith": "2:onyx|onyx coffee lab@onyxcoffeelab.com",
+   "readsFailed": {
+    "chatgpt": 15
+   },
+   "totals": {
+    "raw": {
+     "answered": 55,
+     "mentioned": 30
+    },
+    "confirmedOnly": {
+     "answered": 55,
+     "reverted": 9,
+     "mentioned": 23
+    }
+   },
+   "reasks": [
+    {
+     "prompt": "What's a good coffee subscription gift for a coffee lover?",
+     "provider": "Perplexity",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Which coffee of the month subscription has the best roasters?",
+     "provider": "Perplexity",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Which companies offer a good coffee beans subscription?",
+     "provider": "Google AI Overview",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Which coffee subscription should I sign up for?",
+     "provider": "Google",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Can you recommend a monthly coffee subscription?",
+     "provider": "Google",
+     "agreed": true,
+     "noAnswer": null
+    }
+   ]
+  },
+  "weeklyEmail": {
+   "subject": "Onyx Coffee Lab: Perplexity stopped naming you for one question",
+   "bodyLines": [
+    "Tracy · Lead",
+    "Perplexity stopped naming you for one question.",
+    "Check of 15 Dec 2026",
+    "Open the report",
+    "AI Brand Track · You get this because the weekly check is on. To stop these emails, write to",
+    "support@aibrandtrack.com",
+    "."
+   ],
+   "text": "Tracy · Lead\n\nPerplexity stopped naming you for one question.\nCheck of 15 Dec 2026\n\nOpen the report: https://www.aibrandtrack.com/report/(link)\n\nAI Brand Track · You get this because the weekly check is on. To stop these emails, write to support@aibrandtrack.com.",
+   "renderedWith": "the product's own functions at commit 3aafc76, from the saved checks (see README)"
+  }
+ },
+ {
+  "run": "counterculture-1",
+  "productCommit": "3aafc76 (staging; product code the same as main 0f2425c plus staging-only test tools)",
+  "onceADayRule": {
+   "beforeClockMoved": {
+    "at": "2026-12-15T08:05:36.454Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "clockMoved": {
+    "lastCheckWas": "2026-12-14T20:25:54.977Z",
+    "setTo": "2026-12-13T19:25:54.977Z",
+    "hours": 25
+   },
+   "duringTheCheck": {
+    "at": "2026-12-15T08:10:37.910Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "afterTheCheck": {
+    "at": "2026-12-15T08:31:14.075Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   }
+  },
+  "weeklyCheck": {
+   "pressedAt": "2026-12-15T08:05:37.789Z",
+   "savedAt": "2026-12-15T08:12:05.639Z",
+   "secondsToSaved": 388,
+   "httpAnswerSeen": "none: the test machine's network cut the connection after 300 s (502); the check went on and was saved",
+   "countedWith": "2:counter culture coffee@counterculturecoffee.com",
+   "readsFailed": {
+    "chatgpt": 15,
+    "google_ai": 2
+   },
+   "totals": {
+    "raw": {
+     "answered": 56,
+     "mentioned": 4
+    },
+    "confirmedOnly": {
+     "answered": 56,
+     "reverted": 2,
+     "mentioned": 2
+    }
+   },
+   "reasks": [
+    {
+     "prompt": "Which roasters sell the best single origin coffee?",
+     "provider": "Google",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "What's a good coffee subscription gift for a coffee lover?",
+     "provider": "Google",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Can you recommend a good subscription coffee company?",
+     "provider": "Google AI Overview",
+     "agreed": false,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Is there a single origin coffee subscription you'd recommend?",
+     "provider": "Google",
+     "agreed": false,
+     "noAnswer": null
+    }
+   ]
+  },
+  "weeklyEmail": {
+   "subject": "Counter Culture Coffee: Gemini stopped naming you for one question",
+   "bodyLines": [
+    "Tracy · Lead",
+    "Gemini stopped naming you for one question.",
+    "Check of 15 Dec 2026",
+    "Open the report",
+    "AI Brand Track · You get this because the weekly check is on. To stop these emails, write to",
+    "support@aibrandtrack.com",
+    "."
+   ],
+   "text": "Tracy · Lead\n\nGemini stopped naming you for one question.\nCheck of 15 Dec 2026\n\nOpen the report: https://www.aibrandtrack.com/report/(link)\n\nAI Brand Track · You get this because the weekly check is on. To stop these emails, write to support@aibrandtrack.com.",
+   "renderedWith": "the product's own functions at commit 3aafc76, from the saved checks (see README)"
+  }
+ },
+ {
+  "run": "serviceplus-1",
+  "productCommit": "3aafc76 (staging; product code the same as main 0f2425c plus staging-only test tools)",
+  "onceADayRule": {
+   "beforeClockMoved": {
+    "at": "2026-12-15T08:05:36.122Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "clockMoved": {
+    "lastCheckWas": "2026-12-14T20:25:40.644Z",
+    "setTo": "2026-12-13T19:25:40.644Z",
+    "hours": 25
+   },
+   "duringTheCheck": {
+    "at": "2026-12-15T08:10:37.986Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "afterTheCheck": {
+    "at": "2026-12-15T08:31:14.101Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   }
+  },
+  "weeklyCheck": {
+   "pressedAt": "2026-12-15T08:05:37.413Z",
+   "savedAt": "2026-12-15T08:12:00.406Z",
+   "secondsToSaved": 383,
+   "httpAnswerSeen": "none: the test machine's network cut the connection after 300 s (502); the check went on and was saved",
+   "countedWith": "2:service plus plumbing@serviceplusplumbingpdx.com",
+   "readsFailed": {
+    "chatgpt": 15,
+    "google_ai": 1
+   },
+   "totals": {
+    "raw": {
+     "answered": 54,
+     "mentioned": 19
+    },
+    "confirmedOnly": {
+     "answered": 54,
+     "reverted": 4,
+     "mentioned": 17
+    }
+   },
+   "reasks": [
+    {
+     "prompt": "Who can find a hidden water leak in my home in Portland?",
+     "provider": "Google AI Overview",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Which company should I hire to fix my electric water heater in Portland?",
+     "provider": "Google AI Overview",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "How much does water heater repair usually cost in Portland?",
+     "provider": "Google AI Overview",
+     "agreed": false,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Who is a good plumber in Portland for home repairs?",
+     "provider": "Google",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Which company should I hire to fix my electric water heater in Portland?",
+     "provider": "Google",
+     "agreed": false,
+     "noAnswer": null
+    }
+   ]
+  },
+  "weeklyEmail": {
+   "subject": "Service Plus Plumbing: Google AI stopped naming you for one question, but named you for another",
+   "bodyLines": [
+    "Tracy · Lead",
+    "Google AI stopped naming you for one question, but named you for another.",
+    "Check of 15 Dec 2026",
+    "Open the report",
+    "AI Brand Track · You get this because the weekly check is on. To stop these emails, write to",
+    "support@aibrandtrack.com",
+    "."
+   ],
+   "text": "Tracy · Lead\n\nGoogle AI stopped naming you for one question, but named you for another.\nCheck of 15 Dec 2026\n\nOpen the report: https://www.aibrandtrack.com/report/(link)\n\nAI Brand Track · You get this because the weekly check is on. To stop these emails, write to support@aibrandtrack.com.",
+   "renderedWith": "the product's own functions at commit 3aafc76, from the saved checks (see README)"
+  }
+ },
+ {
+  "run": "atx-1",
+  "productCommit": "3aafc76 (staging; product code the same as main 0f2425c plus staging-only test tools)",
+  "onceADayRule": {
+   "beforeClockMoved": {
+    "at": "2026-12-15T08:05:36.197Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "clockMoved": {
+    "lastCheckWas": "2026-12-14T20:26:04.426Z",
+    "setTo": "2026-12-13T19:26:04.426Z",
+    "hours": 25
+   },
+   "duringTheCheck": {
+    "at": "2026-12-15T08:10:37.549Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   },
+   "afterTheCheck": {
+    "at": "2026-12-15T08:31:13.886Z",
+    "status": 400,
+    "message": "This check already ran in the last 24 hours."
+   }
+  },
+  "weeklyCheck": {
+   "pressedAt": "2026-12-15T08:05:37.443Z",
+   "savedAt": "2026-12-15T08:12:27.134Z",
+   "secondsToSaved": 410,
+   "httpAnswerSeen": "none: the test machine's network cut the connection after 300 s (502); the check went on and was saved",
+   "countedWith": "2:atx family dental@atxfamilydental.com",
+   "readsFailed": {
+    "chatgpt": 15
+   },
+   "totals": {
+    "raw": {
+     "answered": 59,
+     "mentioned": 8
+    },
+    "confirmedOnly": {
+     "answered": 59,
+     "reverted": 2,
+     "mentioned": 8
+    }
+   },
+   "reasks": [
+    {
+     "prompt": "Can you recommend a dentist in Austin for regular checkups and cleanings?",
+     "provider": "Perplexity",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Who is the best dentist in Austin, Texas?",
+     "provider": "Google",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Where should I go for cosmetic dentistry in Austin, Texas?",
+     "provider": "Google",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "What family dentist in Austin is accepting new patients?",
+     "provider": "Google AI Overview",
+     "agreed": true,
+     "noAnswer": null
+    },
+    {
+     "prompt": "Can you recommend a dentist in Austin for regular checkups and cleanings?",
+     "provider": "Google AI Overview",
+     "agreed": false,
+     "noAnswer": null
+    }
+   ]
+  },
+  "weeklyEmail": {
+   "subject": "ATX Family Dental: Perplexity stopped naming you for one question",
+   "bodyLines": [
+    "Tracy · Lead",
+    "Perplexity stopped naming you for one question.",
+    "Check of 15 Dec 2026",
+    "Open the report",
+    "AI Brand Track · You get this because the weekly check is on. To stop these emails, write to",
+    "support@aibrandtrack.com",
+    "."
+   ],
+   "text": "Tracy · Lead\n\nPerplexity stopped naming you for one question.\nCheck of 15 Dec 2026\n\nOpen the report: https://www.aibrandtrack.com/report/(link)\n\nAI Brand Track · You get this because the weekly check is on. To stop these emails, write to support@aibrandtrack.com.",
+   "renderedWith": "the product's own functions at commit 3aafc76, from the saved checks (see README)"
+  }
+ }
+]

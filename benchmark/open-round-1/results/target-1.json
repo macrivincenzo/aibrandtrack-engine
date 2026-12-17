@@ -1,0 +1,148 @@
+{
+ "compared": 792,
+ "agree": 721,
+ "agreementPercent": 91.0,
+ "productYesFacitNo": 1,
+ "productNoFacitYes": 70,
+ "perRun": {
+  "atx-1": {
+   "answers": 71,
+   "agree": 70,
+   "productNamed": 17,
+   "facitNamed": 16
+  },
+  "counterculture-1": {
+   "answers": 73,
+   "agree": 49,
+   "productNamed": 9,
+   "facitNamed": 33
+  },
+  "counterculture-2": {
+   "answers": 73,
+   "agree": 50,
+   "productNamed": 12,
+   "facitNamed": 35
+  },
+  "counterculture-3": {
+   "answers": 71,
+   "agree": 48,
+   "productNamed": 6,
+   "facitNamed": 29
+  },
+  "onyx-2": {
+   "answers": 71,
+   "agree": 71,
+   "productNamed": 35,
+   "facitNamed": 35
+  },
+  "onyx-3": {
+   "answers": 68,
+   "agree": 68,
+   "productNamed": 34,
+   "facitNamed": 34
+  },
+  "serviceplus-1": {
+   "answers": 75,
+   "agree": 75,
+   "productNamed": 28,
+   "facitNamed": 28
+  },
+  "serviceplus-2": {
+   "answers": 75,
+   "agree": 75,
+   "productNamed": 27,
+   "facitNamed": 27
+  },
+  "stumptown-1": {
+   "answers": 72,
+   "agree": 72,
+   "productNamed": 31,
+   "facitNamed": 31
+  },
+  "stumptown-2": {
+   "answers": 69,
+   "agree": 69,
+   "productNamed": 21,
+   "facitNamed": 21
+  },
+  "stumptown-3": {
+   "answers": 74,
+   "agree": 74,
+   "productNamed": 29,
+   "facitNamed": 29
+  }
+ },
+ "differences": [
+  "atx-1-43",
+  "counterculture-1-00",
+  "counterculture-1-02",
+  "counterculture-1-03",
+  "counterculture-1-04",
+  "counterculture-1-05",
+  "counterculture-1-07",
+  "counterculture-1-09",
+  "counterculture-1-11",
+  "counterculture-1-12",
+  "counterculture-1-14",
+  "counterculture-1-15",
+  "counterculture-1-16",
+  "counterculture-1-19",
+  "counterculture-1-20",
+  "counterculture-1-22",
+  "counterculture-1-23",
+  "counterculture-1-28",
+  "counterculture-1-29",
+  "counterculture-1-32",
+  "counterculture-1-47",
+  "counterculture-1-55",
+  "counterculture-1-56",
+  "counterculture-1-59",
+  "counterculture-1-62",
+  "counterculture-2-00",
+  "counterculture-2-02",
+  "counterculture-2-03",
+  "counterculture-2-04",
+  "counterculture-2-05",
+  "counterculture-2-09",
+  "counterculture-2-10",
+  "counterculture-2-11",
+  "counterculture-2-12",
+  "counterculture-2-14",
+  "counterculture-2-16",
+  "counterculture-2-17",
+  "counterculture-2-20",
+  "counterculture-2-21",
+  "counterculture-2-25",
+  "counterculture-2-28",
+  "counterculture-2-29",
+  "counterculture-2-30",
+  "counterculture-2-38",
+  "counterculture-2-43",
+  "counterculture-2-44",
+  "counterculture-2-56",
+  "counterculture-2-71",
+  "counterculture-3-00",
+  "counterculture-3-02",
+  "counterculture-3-03",
+  "counterculture-3-04",
+  "counterculture-3-05",
+  "counterculture-3-09",
+  "counterculture-3-10",
+  "counterculture-3-11",
+  "counterculture-3-12",
+  "counterculture-3-15",
+  "counterculture-3-16",
+  "counterculture-3-17",
+  "counterculture-3-21",
+  "counterculture-3-23",
+  "counterculture-3-24",
+  "counterculture-3-27",
+  "counterculture-3-28",
+  "counterculture-3-29",
+  "counterculture-3-34",
+  "counterculture-3-46",
+  "counterculture-3-54",
+  "counterculture-3-60",
+  "counterculture-3-68"
+ ]
+}

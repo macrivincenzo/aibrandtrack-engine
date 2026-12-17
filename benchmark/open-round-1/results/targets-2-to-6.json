@@ -1,0 +1,301 @@
+{
+ "target2": {
+  "lines": 84,
+  "final": {
+   "partly true": 10,
+   "true": 62,
+   "false": 12
+  },
+  "againstProductData": {
+   "true": 78,
+   "partly true": 6
+  },
+  "againstAnswers": {
+   "partly true": 4,
+   "true": 68,
+   "false": 12
+  },
+  "tableCells": {
+   "checked": 825,
+   "matchProduct": 825,
+   "matchReference": 754,
+   "mismatchesProduct": []
+  }
+ },
+ "target3": {
+  "texts": 12,
+  "sentences": 191,
+  "withSource": 168,
+  "claims": 170,
+  "claimsWithSource": 168
+ },
+ "target4": {
+  "met": 2,
+  "of": 15,
+  "runs": [
+   {
+    "run": "atx-1",
+    "fixerTexts": 0,
+    "drafts": 0,
+    "met": false
+   },
+   {
+    "run": "atx-2",
+    "fixerTexts": null,
+    "drafts": null,
+    "met": false
+   },
+   {
+    "run": "atx-3",
+    "fixerTexts": null,
+    "drafts": null,
+    "met": false
+   },
+   {
+    "run": "counterculture-1",
+    "fixerTexts": 0,
+    "drafts": 0,
+    "met": false
+   },
+   {
+    "run": "counterculture-2",
+    "fixerTexts": 0,
+    "drafts": 0,
+    "met": false
+   },
+   {
+    "run": "counterculture-3",
+    "fixerTexts": 0,
+    "drafts": 1,
+    "met": false
+   },
+   {
+    "run": "onyx-1",
+    "fixerTexts": null,
+    "drafts": null,
+    "met": false
+   },
+   {
+    "run": "onyx-2",
+    "fixerTexts": 0,
+    "drafts": 1,
+    "met": false
+   },
+   {
+    "run": "onyx-3",
+    "fixerTexts": 1,
+    "drafts": 1,
+    "met": false
+   },
+   {
+    "run": "serviceplus-1",
+    "fixerTexts": 3,
+    "drafts": 0,
+    "met": false
+   },
+   {
+    "run": "serviceplus-2",
+    "fixerTexts": 0,
+    "drafts": 0,
+    "met": false
+   },
+   {
+    "run": "serviceplus-3",
+    "fixerTexts": null,
+    "drafts": null,
+    "met": false
+   },
+   {
+    "run": "stumptown-1",
+    "fixerTexts": 3,
+    "drafts": 3,
+    "met": true
+   },
+   {
+    "run": "stumptown-2",
+    "fixerTexts": 3,
+    "drafts": 3,
+    "met": true
+   },
+   {
+    "run": "stumptown-3",
+    "fixerTexts": 2,
+    "drafts": 1,
+    "met": false
+   }
+  ]
+ },
+ "target5": [
+  {
+   "business": "ATX Family Dental",
+   "runs": 1,
+   "questionsInEveryRun": 15,
+   "distinctQuestions": 15,
+   "competitorsInEveryRun": [
+    "Austin Cosmetic Dentistry",
+    "The Cosmetic Dentists of",
+    "Austin Artistic Dental",
+    "Austin Dental Spa",
+    "Blue Sky Family Dentistry",
+    "Craft of Dentistry",
+    "Family Dentistry on Manchaca",
+    "Forest Family Dentistry"
+   ],
+   "distinctCompetitors": 8,
+   "namedPercent": [
+    23.9
+   ],
+   "spreadPoints": null
+  },
+  {
+   "business": "Counter Culture Coffee",
+   "runs": 3,
+   "questionsInEveryRun": 1,
+   "distinctQuestions": 37,
+   "competitorsInEveryRun": [
+    "Atlas Coffee Club",
+    "Trade Coffee"
+   ],
+   "distinctCompetitors": 9,
+   "namedPercent": [
+    12.3,
+    16.4,
+    8.5
+   ],
+   "spreadPoints": 8
+  },
+  {
+   "business": "Onyx Coffee Lab",
+   "runs": 2,
+   "questionsInEveryRun": 1,
+   "distinctQuestions": 29,
+   "competitorsInEveryRun": [
+    "Atlas Coffee Club",
+    "Trade Coffee",
+    "Podium Coffee Club",
+    "Bean Box",
+    "Driftaway Coffee"
+   ],
+   "distinctCompetitors": 7,
+   "namedPercent": [
+    49.3,
+    50
+   ],
+   "spreadPoints": 0.7
+  },
+  {
+   "business": "Service Plus Plumbing",
+   "runs": 2,
+   "questionsInEveryRun": 2,
+   "distinctQuestions": 28,
+   "competitorsInEveryRun": [
+    "Cornel's Plumbing, Heating & Air Conditioning",
+    "Black Cat Plumbing"
+   ],
+   "distinctCompetitors": 8,
+   "namedPercent": [
+    37.3,
+    36
+   ],
+   "spreadPoints": 1.3
+  },
+  {
+   "business": "Stumptown Coffee Roasters",
+   "runs": 3,
+   "questionsInEveryRun": 0,
+   "distinctQuestions": 43,
+   "competitorsInEveryRun": [
+    "Atlas Coffee Club",
+    "Trade Coffee"
+   ],
+   "distinctCompetitors": 6,
+   "namedPercent": [
+    43.1,
+    30.4,
+    39.2
+   ],
+   "spreadPoints": 12.6
+  }
+ ],
+ "target6": {
+  "met": 11,
+  "of": 15,
+  "runs": [
+   {
+    "run": "atx-1",
+    "seconds": 149.6,
+    "met": true
+   },
+   {
+    "run": "atx-2",
+    "seconds": null,
+    "met": false
+   },
+   {
+    "run": "atx-3",
+    "seconds": null,
+    "met": false
+   },
+   {
+    "run": "counterculture-1",
+    "seconds": 180,
+    "met": true
+   },
+   {
+    "run": "counterculture-2",
+    "seconds": 140.6,
+    "met": true
+   },
+   {
+    "run": "counterculture-3",
+    "seconds": 157.3,
+    "met": true
+   },
+   {
+    "run": "onyx-1",
+    "seconds": null,
+    "met": false
+   },
+   {
+    "run": "onyx-2",
+    "seconds": 216.2,
+    "met": true
+   },
+   {
+    "run": "onyx-3",
+    "seconds": 164.8,
+    "met": true
+   },
+   {
+    "run": "serviceplus-1",
+    "seconds": 157.2,
+    "met": true
+   },
+   {
+    "run": "serviceplus-2",
+    "seconds": 118.1,
+    "met": true
+   },
+   {
+    "run": "serviceplus-3",
+    "seconds": null,
+    "met": false
+   },
+   {
+    "run": "stumptown-1",
+    "seconds": 166.5,
+    "met": true
+   },
+   {
+    "run": "stumptown-2",
+    "seconds": 130.1,
+    "met": true
+   },
+   {
+    "run": "stumptown-3",
+    "seconds": 152.7,
+    "met": true
+   }
+  ]
+ }
+}
