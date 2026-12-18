@@ -31,7 +31,7 @@ English-language software company; it is not a customer of AI Brand Track).
 | 4 | Both | 10 of 15. Drafts alone: 8 of 15 | **No** | 2 of 15 |
 | 4 | New: how each page read ended | 0 refused for too many requests (429), 0 refused for no credits (402) in all 22 runs | measured | not measured |
 | 5 | Same questions week to week | 15 of 15 in 5 of 5 weekly checks | **Yes** | – (no limit set) |
-| 5 | Named share moves at most 15 points between three new accounts | at most 11.0 points (Onyx Coffee Lab) | **Yes** | up to 12.6, no limit set |
+| 5 | Named share moves at most 15 points between three new accounts | at most 11.0 points (Onyx Coffee Lab); runs 3b used for the three run-3s that stopped | **Yes** | up to 12.6, no limit set |
 | 6 | First result in under 5 minutes in every run | 12 of 12 runs that reached a check (82 to 248 s). 3 runs stopped when AI Brand Track's AI account ran out of credit | **No** (3 runs) | 11 of 11 reached; 4 of 15 never did |
 
 **The other two sets:**
@@ -67,7 +67,8 @@ All runs together (22): [`results/targets-2-to-6.json`](results/targets-2-to-6.j
    was working). See "The credit outage".
 2. **Tracy sometimes leaves out that a step failed** ("Fixer found 6 questions it doesn't answer" when it then wrote 0
    texts; "Source Hunter looked and found no page" when it could not look at all).
-3. **The weekly e-mail leaves out other confirmed changes** in 3 of 6 e-mails (in round 1: 4 of 5 partly true).
+3. **The weekly e-mail leaves out other confirmed changes** in 2 of 5 e-mails, and in Plausible's (round 1: 4 of 5
+   partly true).
 4. **The software company got too few e-mail drafts** (1, 0 and 1).
 
 ## The credit outage
@@ -269,7 +270,7 @@ sentence in them comes from"), as target 3 asks.
   recorded). Round 1 gave no reason.
 - **Why fewer drafts:** the product gives no reason. Our reading of its record, not the product's words: for the
   software company it found 7, 13 and 4 pages AI trusts and had a role address to write to on 1, 0 and 1 of them;
-  `onyx-3b` found 1 page with an address.
+  `onyx-3b` found 2 pages, 1 with a role address.
 - **Totals:** 15 planned runs: 4a 10, 4b 11, both 10 of 15 (drafts alone 8). 4 reruns: 4a 4, 4b 3, both 3 of 4.
   Plausible Analytics: 4a 2, 4b 0, both 0 of 3.
 - **How each read ended** (the product's own record, `readOutcomes`): Fixer 231 read, 3 other errors; Source Hunter
