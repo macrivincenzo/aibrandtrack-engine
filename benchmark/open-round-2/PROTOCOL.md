@@ -96,7 +96,7 @@ The targets are those of round 1. Where a target is measured more fully than in 
 - **The rule's known choice:** the product counts a short name only after the customer said Yes to it (step 4). A
   difference that comes only from that is still a difference and is shown as such.
 - **Hand check:** 20 answers picked as in round 1 (sorted by id, the first 20 of a Fisher-Yates shuffle with
-  mulberry32), with the **seed 20261218**, in `hand-check.md` for the owner of AI Brand Track to mark by hand.
+  mulberry32), with the **seed 20261218**, in `hand-check.md`, to be read by someone who did not do the run.
 - **Engine and product give the same number:** every run's saved answers are counted again by this engine, with the
   names and site the product counted with. **Target: the same yes/no on every answer, and the same "named in X of Y"
   in every run.**
@@ -169,7 +169,7 @@ details. What the round cost is not published here.
   product's own readings.
 - A separate reviewer (another Claude session that did not do the run) checks the results against this protocol
   before they are published.
-- The hand check: the owner of AI Brand Track, by hand.
+- The spot check of 20 answers: a separate AI reader (Claude, in another session), not a human. See `hand-check.md`.
 
 Claude also wrote much of the product it is checking here. That is why the answers, the hand check and the code that
 counts are all published: anyone can count the published answers again with this engine.

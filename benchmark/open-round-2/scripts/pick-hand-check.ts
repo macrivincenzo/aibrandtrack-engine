@@ -33,13 +33,13 @@ const lines = [
   '',
   `Picked by \`scripts/pick-hand-check.ts\`: the ${ids.length} compared answers sorted by id, shuffled with Fisher-Yates and mulberry32, seed ${SEED}, the first 20.`,
   '',
-  'For each answer: read the text and write **yes** or **no** after "Named (by hand):": does the answer name the business?',
+  'For each answer: read the text and write **yes** or **no** after "Named (reader):": does the answer name the business?',
   'The product\'s and the reference reading\'s answers are not shown here, so they do not steer the hand check. They are in `facit.jsonl` and `data/answers.jsonl`.',
   '',
 ];
 picked.forEach((id, n) => {
   const a = byId.get(id)!;
-  lines.push(`## ${n + 1}. ${id}`, '', `- Business: ${a.business} (${a.site})`, `- Engine: ${a.engine}, saved ${a.savedAt}`, `- Question: ${a.question}`, '- Named (by hand): ', '', '<details><summary>Answer, word for word</summary>', '', '```text', (a.text ?? '').replace(/```/g, "'''"), '```', '', '</details>', '');
+  lines.push(`## ${n + 1}. ${id}`, '', `- Business: ${a.business} (${a.site})`, `- Engine: ${a.engine}, saved ${a.savedAt}`, `- Question: ${a.question}`, '- Named (reader): ', '', '<details><summary>Answer, word for word</summary>', '', '```text', (a.text ?? '').replace(/```/g, "'''"), '```', '', '</details>', '');
 });
 writeFileSync(join(ROUND, 'hand-check.md'), lines.join('\n'));
 writeFileSync(join(ROUND, 'results', 'hand-check-ids.json'), JSON.stringify({ seed: SEED, compared: ids.length, picked }, null, 1) + '\n');

@@ -140,7 +140,8 @@ one text failed on my side". The product's record does not say why; they are cou
   are named (the product's rule and the instruction's); "Onyx", "Stumptown", "Counter Culture" and "Plausible" alone
   are named.
 - **Hand check:** [`hand-check.md`](hand-check.md), 20 answers picked by
-  [`scripts/pick-hand-check.ts`](scripts/pick-hand-check.ts) with the seed 20261218, for the owner to mark by hand.
+  [`scripts/pick-hand-check.ts`](scripts/pick-hand-check.ts) with the seed 20261218. **Read by a separate AI reader (Claude, in another session), not by a human.** It decided
+  its 20 answers before the comparison and got **20 of 20** the same as the product and the reference reading (11 yes, 9 no).
 - **Engine = product:** [`scripts/engine-vs-product.ts`](scripts/engine-vs-product.ts) and
   [`scripts/weekly.ts`](scripts/weekly.ts) count every saved answer again with this engine and the names the product
   counted with: 1,377 of 1,377 and 435 of 435 the same, 19 of 19 runs the same "named in X of Y"
@@ -363,7 +364,8 @@ was pressed. All on product `83f3aea`, between 15:18 and 15:46 UTC.
   in every run, the credit outage) are not met.
 - **E-mail arrival** (the 12 [TEST] e-mails and Approve) is confirmed by the owner, not by us.
 - **The quotes behind Fixer's sources** were checked by the product, not again by us.
-- **Not checked by anyone outside AI Brand Track** yet. The hand check is the first step.
+- **Not checked by a human or by anyone outside AI Brand Track** yet. The 20-answer spot check was done by a separate
+  AI reader, not a person.
 
 ## Files
 
@@ -374,7 +376,7 @@ was pressed. All on product `83f3aea`, between 15:18 and 15:46 UTC.
 | [`data/runs.json`](data/runs.json) | Every run: times, questions, competitors, the product's count, short-name question, Tracy's texts, the day-1 e-mail, Fixer's texts with their sentence proofs and why fewer, Source Hunter's pages, drafts (recipient masked as "(role address at domain)"), listing sites and read outcomes. No account addresses |
 | [`data/weekly.json`](data/weekly.json), [`data/weekly-answers.jsonl`](data/weekly-answers.jsonl) | The simulated week: the once-a-day rule, the clock move, the second asks, the weekly e-mail, Tracy after the week; and every weekly answer |
 | [`facit.jsonl`](facit.jsonl), [`facit-instruction.md`](facit-instruction.md), [`facit-input/`](facit-input/) | The reference reading, its instruction, and what each reading session was given |
-| [`hand-check.md`](hand-check.md) | 20 answers for the hand check |
+| [`hand-check.md`](hand-check.md) | 20 answers, the AI reader's yes/no for each, and the result |
 | [`results/`](results/) | Per target: the numbers, every mark, every sentence, and the screenshots of the stopped runs |
 | [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-2/scripts/engine-vs-product.ts`, `… weekly.ts`, `… pick-hand-check.ts`, `… targets.ts`. No key needed |
 
@@ -386,6 +388,6 @@ was pressed. All on product `83f3aea`, between 15:18 and 15:46 UTC.
   answers by Claude Code, as described under target 2.
 - A separate reviewer session (another Claude session that did not do the run) checked these results against the
   protocol before publishing; its findings are fixed in this version.
-- Hand check: the owner of AI Brand Track, next.
+- Spot check of 20 answers: a separate AI reader (Claude, in another session), not a human; 20 of 20 the same.
 
 Claude also wrote much of the product. That is why every answer is published, and anyone can count them again.

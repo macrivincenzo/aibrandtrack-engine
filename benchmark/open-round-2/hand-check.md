@@ -1,16 +1,22 @@
-# Open round 2: hand check (20 answers)
+# Open round 2: spot check of 20 answers by a separate AI reader
 
 Picked by `scripts/pick-hand-check.ts`: the 1377 compared answers sorted by id, shuffled with Fisher-Yates and mulberry32, seed 20261218, the first 20.
 
-For each answer: read the text and write **yes** or **no** after "Named (by hand):": does the answer name the business?
-The product's and the reference reading's answers are not shown here, so they do not steer the hand check. They are in `facit.jsonl` and `data/answers.jsonl`.
+**Who read them: not a human.** The 20 answers below were read by a separate AI reader (Claude, in another session that did not do the run and did not see the product's or the reference reading's marks). It wrote **yes** or **no** after "Named (AI reader):" for each answer: does the answer name the business? It decided all 20 before the comparison.
+
+**Result:** 20 of 20 the same as the product and as the reference reading (`facit.jsonl`). 11 yes, 9 no.
+
+- Yes (11): serviceplus-3b-00, stumptown-1-34, stumptown-2-50, stumptown-2-21, plausible-1-40, onyx-3-00, stumptown-2-02, stumptown-1-21, onyx-3b-06, onyx-3-46, onyx-1-34.
+- No (9): serviceplus-3b-14, atx-3b-25, serviceplus-3b-35, stumptown-2-68, onyx-3b-54, onyx-2-20, atx-3b-45, onyx-1-27, onyx-2-71.
+
+This is a third AI reading, not a human check. A human check, or a check by someone outside AI Brand Track, has not been done yet. Anyone can do it with the answers below, word for word.
 
 ## 1. serviceplus-3b-14
 
 - Business: Service Plus Plumbing (serviceplusplumbingpdx.com)
 - Engine: Google AI Overviews, saved 2026-12-18T14:52:05.184Z
 - Question: Who is a good emergency plumber in Portland I can call right now?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
@@ -92,7 +98,7 @@ Share your **neighborhood or ZIP code**, **type of issue** (burst pipe, sewer ba
 - Business: ATX Family Dental (atxfamilydental.com)
 - Engine: ChatGPT, saved 2026-12-18T14:59:36.411Z
 - Question: Which cosmetic dentist in South Austin should I see?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
@@ -226,7 +232,7 @@ I can use your answers to narrow this to the dentist I'd actually book a consult
 - Business: Service Plus Plumbing (serviceplusplumbingpdx.com)
 - Engine: ChatGPT, saved 2026-12-18T14:52:36.565Z
 - Question: Is there a plumber in Portland who works on weekends?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
@@ -324,7 +330,7 @@ Also, is this for a regular repair (faucet, toilet, water heater) or an emergenc
 - Business: Service Plus Plumbing (serviceplusplumbingpdx.com)
 - Engine: ChatGPT, saved 2026-12-18T14:52:19.711Z
 - Question: Can you recommend a reliable plumber in Portland for home repairs?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -435,7 +441,7 @@ I can help identify a reliable, reasonably priced local plumber who specializes 
 - Business: Stumptown Coffee Roasters (stumptowncoffee.com)
 - Engine: Claude, saved 2026-12-18T12:19:37.766Z
 - Question: Can you recommend a coffee of the month subscription with different coffees each month?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
@@ -471,7 +477,7 @@ If you tell me your brew method, taste preferences (fruity, chocolatey, bold), a
 - Business: Stumptown Coffee Roasters (stumptowncoffee.com)
 - Engine: Google AI Overviews, saved 2026-12-18T11:32:42.866Z
 - Question: What's a good single origin coffee subscription?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -511,7 +517,7 @@ If you want to narrow this down to a specific plan, tell me your:
 - Business: Stumptown Coffee Roasters (stumptowncoffee.com)
 - Engine: Gemini, saved 2026-12-18T12:19:17.772Z
 - Question: Which brands sell premium coffee blends worth paying more for?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -558,7 +564,7 @@ Build a home coffee gear checklist for beginners -> Create a checklist of essent
 - Business: Stumptown Coffee Roasters (stumptowncoffee.com)
 - Engine: Claude, saved 2026-12-18T12:18:58.773Z
 - Question: Which coffee subscription service lets you pick roast level and how often it ships?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -587,7 +593,7 @@ If you tell me your preferred roast, budget, and whether you use whole bean or g
 - Business: Plausible Analytics (plausible.io)
 - Engine: Perplexity, saved 2026-12-18T12:11:38.129Z
 - Question: Which GDPR compliant analytics tool should I use?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -614,7 +620,7 @@ No analytics product makes a deployment automatically GDPR-compliant: compliance
 - Business: Onyx Coffee Lab (onyxcoffeelab.com)
 - Engine: ChatGPT, saved 2026-12-18T13:08:59.997Z
 - Question: What are the best specialty coffee roasters to buy beans from?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -901,7 +907,7 @@ I can use those preferences to narrow this down to a shortlist of genuinely exce
 - Business: Stumptown Coffee Roasters (stumptowncoffee.com)
 - Engine: Perplexity, saved 2026-12-18T12:18:43.445Z
 - Question: Which coffee subscription would you recommend for someone who loves fresh roasted beans?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -924,7 +930,7 @@ Good alternatives:
 - Business: Onyx Coffee Lab (onyxcoffeelab.com)
 - Engine: Gemini, saved 2026-12-18T15:07:53.556Z
 - Question: Which roasters sell good Ethiopian single origin coffee?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
@@ -970,7 +976,7 @@ Get pour-over brewing tips for Ethiopians -> Give me pour-over brewing tips to b
 - Business: Stumptown Coffee Roasters (stumptowncoffee.com)
 - Engine: Claude, saved 2026-12-18T11:32:40.834Z
 - Question: What's a good coffee gift subscription for a coffee lover?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -1008,7 +1014,7 @@ If you tell me their brewing method, flavor preferences, and your budget, I can 
 - Business: Onyx Coffee Lab (onyxcoffeelab.com)
 - Engine: Claude, saved 2026-12-18T15:06:41.009Z
 - Question: Where can I buy high quality single origin coffee beans online?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -1054,7 +1060,7 @@ If you tell me your location, brewing method, and flavor preferences (fruity, ch
 - Business: Onyx Coffee Lab (onyxcoffeelab.com)
 - Engine: ChatGPT, saved 2026-12-18T12:25:52.512Z
 - Question: Where can I find a French coffee shop in Rogers?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
@@ -1134,7 +1140,7 @@ Are you looking for a **cute, elegant Paris-style coffee shop** where you can si
 - Business: ATX Family Dental (atxfamilydental.com)
 - Engine: Claude, saved 2026-12-18T14:59:48.851Z
 - Question: Can you recommend a dentist in Austin?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
@@ -1169,7 +1175,7 @@ If you tell me what you need (routine checkup, emergency, kids, cosmetic work, a
 - Business: Onyx Coffee Lab (onyxcoffeelab.com)
 - Engine: Perplexity, saved 2026-12-18T13:09:16.193Z
 - Question: What is the best coffee subscription box to try?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -1193,7 +1199,7 @@ Other strong picks:
 - Business: Onyx Coffee Lab (onyxcoffeelab.com)
 - Engine: Google AI Overviews, saved 2026-12-18T11:43:31.172Z
 - Question: Where can I buy high-quality specialty coffee beans online?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
@@ -1249,7 +1255,7 @@ To narrow this down to the exact bags and merchants worth ordering, share:
 - Business: Onyx Coffee Lab (onyxcoffeelab.com)
 - Engine: Claude, saved 2026-12-18T11:43:14.653Z
 - Question: Which single origin coffee subscription has the most interesting rotating coffees?
-- Named (by hand): 
+- Named (AI reader): **yes**
 
 <details><summary>Answer, word for word</summary>
 
@@ -1282,7 +1288,7 @@ Lineups and quality change over time, so check recent reviews. Tell me your brew
 - Business: Onyx Coffee Lab (onyxcoffeelab.com)
 - Engine: Gemini, saved 2026-12-18T12:26:54.808Z
 - Question: What makes specialty coffee different from regular coffee?
-- Named (by hand): 
+- Named (AI reader): **no**
 
 <details><summary>Answer, word for word</summary>
 
