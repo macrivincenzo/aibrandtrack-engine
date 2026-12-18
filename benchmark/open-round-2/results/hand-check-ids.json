@@ -1,0 +1,26 @@
+{
+ "seed": 20261218,
+ "compared": 1377,
+ "picked": [
+  "serviceplus-3b-14",
+  "atx-3b-25",
+  "serviceplus-3b-35",
+  "serviceplus-3b-00",
+  "stumptown-2-68",
+  "stumptown-1-34",
+  "stumptown-2-50",
+  "stumptown-2-21",
+  "plausible-1-40",
+  "onyx-3-00",
+  "stumptown-2-02",
+  "onyx-3b-54",
+  "stumptown-1-21",
+  "onyx-3b-06",
+  "onyx-2-20",
+  "atx-3b-45",
+  "onyx-3-46",
+  "onyx-1-27",
+  "onyx-1-34",
+  "onyx-2-71"
+ ]
+}

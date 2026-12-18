@@ -1,0 +1,72 @@
+{
+ "answersCompared": 435,
+ "differentAnswers": 0,
+ "runs": [
+  {
+   "run": "stumptown-1",
+   "answers": 70,
+   "engine": 16,
+   "product": 16,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "onyx-1",
+   "answers": 71,
+   "engine": 33,
+   "product": 33,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "counterculture-1",
+   "answers": 72,
+   "engine": 22,
+   "product": 22,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "serviceplus-1",
+   "answers": 73,
+   "engine": 25,
+   "product": 25,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "atx-1",
+   "answers": 74,
+   "engine": 12,
+   "product": 12,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "plausible-1",
+   "answers": 75,
+   "engine": 58,
+   "product": 58,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  }
+ ]
+}

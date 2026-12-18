@@ -1,0 +1,120 @@
+{
+ "answersCompared": 1377,
+ "differentAnswers": [],
+ "runs": [
+  {
+   "run": "stumptown-1",
+   "engine": "named in 19 of 72",
+   "product": "named in 19 of 72",
+   "same": true
+  },
+  {
+   "run": "onyx-1",
+   "engine": "named in 30 of 73",
+   "product": "named in 30 of 73",
+   "same": true
+  },
+  {
+   "run": "counterculture-1",
+   "engine": "named in 30 of 72",
+   "product": "named in 30 of 72",
+   "same": true
+  },
+  {
+   "run": "serviceplus-1",
+   "engine": "named in 23 of 74",
+   "product": "named in 23 of 74",
+   "same": true
+  },
+  {
+   "run": "atx-1",
+   "engine": "named in 12 of 72",
+   "product": "named in 12 of 72",
+   "same": true
+  },
+  {
+   "run": "plausible-1",
+   "engine": "named in 58 of 73",
+   "product": "named in 58 of 73",
+   "same": true
+  },
+  {
+   "run": "stumptown-2",
+   "engine": "named in 25 of 72",
+   "product": "named in 25 of 72",
+   "same": true
+  },
+  {
+   "run": "onyx-2",
+   "engine": "named in 38 of 73",
+   "product": "named in 38 of 73",
+   "same": true
+  },
+  {
+   "run": "counterculture-2",
+   "engine": "named in 22 of 70",
+   "product": "named in 22 of 70",
+   "same": true
+  },
+  {
+   "run": "serviceplus-2",
+   "engine": "named in 27 of 75",
+   "product": "named in 27 of 75",
+   "same": true
+  },
+  {
+   "run": "atx-2",
+   "engine": "named in 10 of 73",
+   "product": "named in 10 of 73",
+   "same": true
+  },
+  {
+   "run": "plausible-2",
+   "engine": "named in 64 of 75",
+   "product": "named in 64 of 75",
+   "same": true
+  },
+  {
+   "run": "stumptown-3",
+   "engine": "named in 25 of 67",
+   "product": "named in 25 of 67",
+   "same": true
+  },
+  {
+   "run": "onyx-3",
+   "engine": "named in 34 of 73",
+   "product": "named in 34 of 73",
+   "same": true
+  },
+  {
+   "run": "plausible-3",
+   "engine": "named in 61 of 74",
+   "product": "named in 61 of 74",
+   "same": true
+  },
+  {
+   "run": "counterculture-3b",
+   "engine": "named in 24 of 71",
+   "product": "named in 24 of 71",
+   "same": true
+  },
+  {
+   "run": "serviceplus-3b",
+   "engine": "named in 26 of 74",
+   "product": "named in 26 of 74",
+   "same": true
+  },
+  {
+   "run": "atx-3b",
+   "engine": "named in 8 of 74",
+   "product": "named in 8 of 74",
+   "same": true
+  },
+  {
+   "run": "onyx-3b",
+   "engine": "named in 23 of 70",
+   "product": "named in 23 of 70",
+   "same": true
+  }
+ ]
+}
