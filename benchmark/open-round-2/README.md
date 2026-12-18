@@ -14,51 +14,67 @@ word, the reference reading, every mark with its reason, the code that counts, a
 
 ## In short
 
-Round 1 is in [`../open-round-1/`](../open-round-1/README.md).
+Round 1 is in [`../open-round-1/`](../open-round-1/README.md). As the protocol says, the comparison with round 1 uses
+the **five businesses of round 1 and their 15 planned runs**. Two other sets are given on their own: the 4 runs that
+were run again after the credit outage (see below), and the **sixth business, Plausible Analytics** (a small
+English-language software company; it is not a customer of AI Brand Track).
 
-| # | Target | Round 2 | Met? | Round 1 |
+| # | Target | Round 2: the 15 planned runs | Met? | Round 1: 15 runs |
 | --- | --- | --- | --- | --- |
-| 1 | We count right: product = reference reading on every answer | **1,377 of 1,377** answers of the first checks the same, and 435 of 435 of the weekly checks | **Yes** | 721 of 792 (91.0 %), no |
-| 1 | Engine = product on every answer and every run | 1,377 of 1,377 answers and 19 of 19 runs; weekly 435 of 435 | **Yes** | 792 of 792, 11 of 11, yes |
-| 2 | Only the truth: 0 false and 0 partly true lines | Tracy after the first check: 152 lines, 146 true, **5 partly true, 1 false**. Weekly e-mails: 24 lines, 18 true, **6 partly true**. New: day-1 e-mail 131 lines, 111 true, **20 partly true**; Tracy after the weekly check 58 lines, 57 true, **1 partly true**. 18 of the 32 partly true come from the test accounts (see target 2) | **No** | Tracy: 84 lines, 62 true, 10 partly true, 12 false. Weekly e-mails: 20 lines, 12 true, 8 partly true |
-| 3 | Every sentence Fixer wrote has a source | 608 of 675 (90.1 %). The 67 without are headings, lead-ins and questions; every sentence the product marks as a claim has one | **No** | 168 of 191 (88.0 %) |
-| 4a | At least 2 Fixer texts in every run | 16 of 22 runs (16 of 18 outside the vendor outage) | **No** | 4 of 15 |
-| 4b | At least 2 Source Hunter drafts (local businesses: drafts or listing sites) | 14 of 22 runs (14 of 18 outside the outage). Drafts alone: 10 of 22 | **No** | drafts alone: 2 of 15 |
-| 4 | Both | 13 of 22 runs (13 of 18 outside the outage). Drafts alone: 10 of 22 | **No** | 2 of 15 |
-| 4 | New, measured: how each page read ended | 0 refused for too many requests (429), 0 refused for no credits (402), in 483 reads | measured | not measured |
-| 5 | Same questions week to week | 15 of 15 in 6 of 6 weekly checks | **Yes** | – (no limit set) |
+| 1 | We count right: product = reference reading on every answer | **866 of 866** (12 runs with a check); weekly 360 of 360 | **Yes** | 721 of 792 (91.0 %), no |
+| 1 | Engine = product on every answer and every run | 866 of 866, 12 of 12 runs; weekly 360 of 360 | **Yes** | 792 of 792, 11 of 11, yes |
+| 2 | Only the truth: 0 false and 0 partly true lines | Tracy after the first check: 101 lines, 98 true, **2 partly true, 1 false**. Weekly e-mails: 20 lines, 16 true, **4 partly true** | **No** | Tracy: 84 lines, 62 true, 10 partly true, 12 false. Weekly e-mails: 20 lines, 12 true, 8 partly true |
+| 2 | New: day-1 e-mail, Tracy after the weekly check | Day-1 e-mail: 81 lines, 68 true, **13 partly true** (12 of them about e-mails the test accounts could not send). Tracy after the week: 50 lines, 50 true | **No** | not measured |
+| 3 | Every sentence Fixer wrote has a source | 408 of 452 (90.3 %). The 44 without are headings, lead-ins and questions, some of which say something (target 3) | **No** | 168 of 191 (88.0 %) |
+| 4a | At least 2 Fixer texts in every run | 10 of 15 | **No** | 4 of 15 |
+| 4b | At least 2 Source Hunter drafts (local businesses: drafts or listing sites, new) | 11 of 15. Drafts alone: 8 of 15 | **No** | drafts alone: 2 of 15 |
+| 4 | Both | 10 of 15. Drafts alone: 8 of 15 | **No** | 2 of 15 |
+| 4 | New: how each page read ended | 0 refused for too many requests (429), 0 refused for no credits (402) in all 22 runs | measured | not measured |
+| 5 | Same questions week to week | 15 of 15 in 5 of 5 weekly checks | **Yes** | – (no limit set) |
 | 5 | Named share moves at most 15 points between three new accounts | at most 11.0 points (Onyx Coffee Lab) | **Yes** | up to 12.6, no limit set |
-| 6 | First result in under 5 minutes in every run | 19 of 19 runs that reached a check: 82 to 248 seconds. 3 runs stopped in the vendor outage | **No** (3 runs) | 11 of 11 reached; 4 of 15 never did |
+| 6 | First result in under 5 minutes in every run | 12 of 12 runs that reached a check (82 to 248 s). 3 runs stopped when AI Brand Track's AI account ran out of credit | **No** (3 runs) | 11 of 11 reached; 4 of 15 never did |
 
-The **sixth business, Plausible Analytics** (a small English-language software company; it is not a customer of AI
-Brand Track), is included in the numbers above and shown on its own lines in every table below.
+**The other two sets:**
+
+| Target | The 4 reruns (`counterculture-3b`, `serviceplus-3b`, `atx-3b`, `onyx-3b`) | Plausible Analytics (3 runs) |
+| --- | --- | --- |
+| 1 | 289 of 289 | 222 of 222; weekly 75 of 75 |
+| 2 | Tracy 30 of 30 true; day-1 e-mail 28 lines, 24 true, 4 partly true (all about e-mails the test accounts could not send) | Tracy 21 lines, 18 true, 3 partly true; day-1 e-mail 22 lines, 19 true, 3 partly true; weekly e-mail 4 lines, 2 true, 2 partly true; Tracy after the week 8 lines, 7 true, 1 partly true |
+| 3 | 128 of 142 | 72 of 81 |
+| 4 | 4a 4 of 4; 4b 3 of 4; both 3 of 4 | 4a 2 of 3; 4b 0 of 3; both 0 of 3 |
+| 5 | – | moves 5.9 points; weekly questions 15 of 15 |
+| 6 | 4 of 4 | 3 of 3 |
+
+All runs together (22): [`results/targets-2-to-6.json`](results/targets-2-to-6.json) (`byGroup` splits them as above).
 
 **What went well, in plain words:**
 
-1. **The count is right.** The product, the reference reading and this engine say the same yes/no on every one of the
-   1,812 answers, including Counter Culture Coffee, which round 1 missed (the product now asks about "Counter
+1. **The count is right.** The product, the reference reading and this engine give the same yes/no on every one of
+   the 1,812 answers, including Counter Culture Coffee, which round 1 missed (the product now asks about "Counter
    Culture" and counts it after the customer's Yes).
-2. **No run stopped because a site could not be read** (4 of 15 in round 1).
-3. **Fixer and Source Hunter deliver more:** both targets met in 13 runs (2 in round 1). Fixer wrote 0 texts in 6 of 11
-   runs in round 1; here only in the outage and in `atx-2`.
-4. **The weekly check asks the same questions** and the once-a-day rule held in all 6 accounts. ChatGPT was read in
+2. **No run stopped because a site could not be read** (4 of 15 in round 1). 3 runs stopped for another reason: AI
+   Brand Track's AI account ran out of credit (below).
+3. **Fixer and Source Hunter deliver more:** both targets met in 10 of 15 planned runs (2 of 15 in round 1). Fixer
+   wrote 0 texts in 6 of 11 runs in round 1; here in 2 runs (`onyx-3`, in the credit outage, and `atx-2`).
+4. **The weekly check asks the same questions**, and the once-a-day rule held in all 6 accounts. ChatGPT was read in
    every weekly check (it failed in all 5 in round 1).
 
 **What did not work, in plain words:**
 
-1. **The AI vendor account ran out of credit during the round** (13:05 to 14:40 UTC). One run lost Fixer and Source
-   Hunter, three runs stopped before the check. See "The vendor outage". The owner ordered those runs again; both the
-   stopped runs and the reruns are reported.
+1. **AI Brand Track's own AI account ran out of credit during the round.** It is our operations failure, and a real
+   customer would have hit it: 3 runs stopped before the check, and in one run Fixer and Source Hunter did nothing.
+   The message the customer saw, "I couldn't get real search data", named the wrong cause (the search data vendor
+   was working). See "The credit outage".
 2. **Tracy sometimes leaves out that a step failed** ("Fixer found 6 questions it doesn't answer" when it then wrote 0
    texts; "Source Hunter looked and found no page" when it could not look at all).
-3. **The weekly e-mail names one change and leaves out bigger ones** in 3 of 6 e-mails.
-4. **The software company got too few e-mail drafts** (0 or 1 in all 3 runs).
+3. **The weekly e-mail leaves out other confirmed changes** in 3 of 6 e-mails (in round 1: 4 of 5 partly true).
+4. **The software company got too few e-mail drafts** (1, 0 and 1).
 
-## The vendor outage
+## The credit outage
 
-What stopped, and when (UTC, 18 December 2026):
+What stopped, and when (UTC, 18 December 2026). When the credit ran out is not known exactly: the last run that worked
+normally was `stumptown-3` (Fixer at 13:05), the first that failed `onyx-3` (13:11).
 
-- **13:05:** `stumptown-3`: Fixer wrote its texts normally.
 - **13:11:10:** `onyx-3`: the check itself was saved (34 of 73), but Fixer said "Writing 6 texts failed on my side."
   Source Hunter finished 0.6 seconds later with 0 pages read.
 - **13:14:22, 13:24:22, 13:34:20:** `counterculture-3`, `serviceplus-3` and `atx-3` stopped in the guide, right after
@@ -67,10 +83,13 @@ What stopped, and when (UTC, 18 December 2026):
   [`results/screenshots/`](results/screenshots/).
 - **13:38:03:** a separate diagnosis account got the same failure from the step that writes the questions (it uses
   the AI vendor's model). The search data vendor was working.
-- **Cause:** the AI vendor account (Anthropic) had no credit left. The owner topped it up. At 14:40:41 one cheap call
-  answered normally.
+- **Cause:** AI Brand Track's account with its AI vendor (Anthropic) had no credit left: an operations failure of
+  AI Brand Track, not of the vendor. The owner topped it up. At 14:40:41 one cheap call answered normally.
+- **The stop message was wrong about the cause:** it says "real search data"; the search data vendor was working and
+  the step that failed uses the AI model.
 - **Reruns, ordered by the owner** (not in the protocol): `counterculture-3b` (started 14:40:54), `serviceplus-3b`,
-  `atx-3b`, `onyx-3b`, each at least 5 minutes after the previous check started, then `plausible-3` as planned.
+  `atx-3b`, `onyx-3b`, each at least 5 minutes after the previous check started. `plausible-3`, planned after `atx-3`, was started last
+  (15:11:53), after the reruns.
   `onyx-3` had reached a check, so it stays in target 1, 5 and 6; its rerun is reported next to it.
 
 Earlier, at 12:50, `atx-2`'s Fixer said "Writing 2 texts failed on my side", and at 15:16 `plausible-3`'s "Writing
@@ -82,7 +101,8 @@ one text failed on my side". The product's record does not say why; they are cou
   (4) and questions where Google showed no AI Overview (44; weekly 15) are in no count, on both sides.
 - **The product's reading:** the yes/no it saved for each answer, after the short-name answer of the protocol (Yes to
   "Stumptown", "Onyx" and "Counter Culture" in all their runs; nothing was asked for Service Plus Plumbing, ATX Family
-  Dental or Plausible Analytics).
+  Dental or Plausible Analytics). For Plausible Analytics the product read the brand name from the site as
+  "Plausible" (`brandNameUsed`), so "Plausible" counts without a short-name question.
 - **The reference reading:** Claude Opus 5.5 in separate Claude Code sessions that saw the business, its site, the
   answer and the cited pages, never the product's reading. The instruction is round 1's, word for word
   ([`facit-instruction.md`](facit-instruction.md), its title still says "open round 1"). Readings with the deciding
@@ -139,36 +159,47 @@ one text failed on my side". The product's record does not say why; they are cou
 - The weekly e-mail of the 6 simulated weeks, and **new:** Tracy's inbox and replies after the weekly check.
 
 **How:** Claude Opus 5.5, in a separate session that did not see the reference reading, marked each line against the
-data the product saved (the answers and the product's readings, the saved checks, Fixer's and Source Hunter's records).
-The second mark, against the answers themselves, was set by Claude Code: the reference reading agrees with the product
-on every answer (target 1), so every count and table cell keeps its mark; one line that speaks about the answers
-(`onyx-3-002`, below) is false against them. The final mark is the worse of the two. Every table cell (1,875 in 25
-tables) was also checked by a script against the product's reading and the reference reading: all match.
+data the product saved (the answers and the product's readings, the saved checks with their second asks, Fixer's and
+Source Hunter's records).
+
+**The second mark, against the answers, was not made as the protocol says** (a separate Claude Opus 5.5 session). It
+was set by Claude Code, the session that did the run, and covers less:
+- **Counts of the business and table cells:** the reference reading gives the same yes/no as the product on every
+  answer (target 1), so these keep their mark. Every table cell (1,875 in 25 tables) was also checked by a script
+  against both readings: all match.
+- **One line that speaks about the answers** (`onyx-3-002`, below) was read against them and is false.
+- **Not read against the answers:** lines about competitors (for example "Atlas Coffee Club (49 answers)"), about
+  changes confirmed by second asks, and about Fixer and Source Hunter. They keep their mark against the product data.
+  The reviewer spot-checked competitor counts and weekly changes against the answers and found no error.
+
+The final mark is the worse of the two.
 
 **365 lines: 332 true, 32 partly true, 1 false.** All marks with both reasons:
 [`results/target-2-marks.jsonl`](results/target-2-marks.jsonl).
 
-| What | Lines | True | Partly true | False |
+| What | 15 planned runs | 4 reruns | Plausible Analytics | All |
 | --- | --- | --- | --- | --- |
-| Tracy after the first check | 152 | 146 | 5 | 1 |
-| Weekly e-mail | 24 | 18 | 6 | 0 |
-| **New:** day-1 e-mail | 131 | 111 | 20 | 0 |
-| **New:** Tracy after the weekly check | 58 | 57 | 1 | 0 |
+| Tracy after the first check | 101: 98 true, 2 partly, 1 false | 30: 30 true | 21: 18 true, 3 partly | 152: 146, 5, 1 |
+| Weekly e-mail | 20: 16 true, 4 partly | – | 4: 2 true, 2 partly | 24: 18, 6, 0 |
+| **New:** day-1 e-mail | 81: 68 true, 13 partly | 28: 24 true, 4 partly | 22: 19 true, 3 partly | 131: 111, 20, 0 |
+| **New:** Tracy after the weekly check | 50: 50 true | – | 8: 7 true, 1 partly | 58: 57, 1, 0 |
 
-**Partly true because of the test accounts (18 lines):** "Source Hunter wrote 3 emails to sites AI trusts, ready for
-you to send" in the day-1 e-mail (17 runs) and "press Send on the ones you like" (`atx-2`). The numbers are right, but
-the product will not send from these accounts, because their example.com addresses cannot receive replies, and the
-page says so. A real customer's address can. They are counted as marked; without them: 14 partly true, 1 false.
+**About e-mails the test accounts could not send (18 lines):** "Source Hunter wrote 3 emails to sites AI trusts,
+ready for you to send" in the day-1 e-mail (17 runs) and "press Send on the ones you like" (`atx-2`). The numbers are
+right, but the product will not send from these accounts, because their example.com addresses cannot receive replies,
+and the page says so. A real customer would also have to confirm the site before sending (the Approve test below did
+that with a staging tool). Sending from a real customer's account was not tested in this round. The lines count as
+marked.
 
 **The false line:** `onyx-3`, Tracy: "Source Hunter looked and found no page AI trusts when it recommends others
-instead of you." Source Hunter made no reads and no model calls (the outage); the answers of that run cite 345
+instead of you." Source Hunter made no reads and no model calls (the credit outage); the answers of that run cite 345
 sources (241 different pages).
 
 **The other partly true lines:**
 - **Fixer's failures left out** (`atx-2`, `onyx-3`, `plausible-3`, 4 lines): "Fixer went through your site and found 6
   questions it doesn't answer" when it then wrote 0 texts ("Writing 2 texts failed", "Writing 6 texts failed"); "Fixer
   has 1 text ready" without "Writing one text failed". Round 1 had the same finding in 5 runs.
-- **Weekly e-mails that name one change and leave out bigger ones** (6 lines, subject and headline):
+- **Weekly e-mails that leave out other confirmed changes** (6 lines, subject and headline):
   - `onyx-1`: "Perplexity stopped mentioning you for one question." Gemini also lost 2 questions, both confirmed by a
     second ask, and the total rose from 30 of 73 to 33 of 71.
   - `counterculture-1`: the Perplexity part is right, but the total fell from 30 of 72 to 22 of 72 (Gemini 5 to 1,
@@ -179,6 +210,8 @@ sources (241 different pages).
 - **A failed read not said** (`plausible-1`, `plausible-3`, 3 lines): "AI mentions you in 58 of 73 answers" is right,
   but Google's AI could not be read for 1 or 2 questions and the line does not say so (it does for `atx-1`: "Gemini
   answered 14 of the 15 questions").
+- **Tracy after the weekly check, 1 line** (`plausible-1-018`): the day-1 card about failed reads, still shown in the
+  history, so it is the same statement as `plausible-1-000`, counted twice. The new lines after the week were all true.
 - **A cut-off name** (`atx-1`, day-1 e-mail): "The Cosmetic Dentists of (15 answers)"; the answers say "The Cosmetic
   Dentists of Austin". Round 1 saved the same cut-off name.
 
@@ -187,14 +220,15 @@ simulated week"), not from the product, and is marked true.
 
 ## Target 3: Fixer's sentences have a source
 
-Fixer's texts shown to the customer: 44 texts in 17 runs, 675 sentences. **608 of 675 have a source (90.1 %).**
-Target 100 %: not met.
+Fixer's texts shown to the customer, every sentence: **15 planned runs 408 of 452 (90.3 %)**; the 4 reruns 128 of 142;
+Plausible Analytics 72 of 81; all 608 of 675 (90.1 %). Target 100 %: not met (round 1: 168 of 191, 88.0 %).
 
 All 67 without a source are headings, lead-ins ending in a colon, or questions ("Every Stumptown Coffee Club
-subscription includes:", "Can't decide?"). Two headings do say something: "Cosmetic dentistry at ATX Family Dental in
-Austin" (`atx-1`) and "Which coffee subscription to choose: the Stumptown Coffee Club" (`stumptown-2`). Every
-sentence the product marks as a claim (608) has a page address and a quote; in round 1, 2 claims had none. As in round
-1 the claim flag is the product's own, so the result counts every sentence.
+subscription includes:", "Can't decide?"). Many of the headings do say something about the business, for example
+"Why the Stumptown Coffee Club is worth joining", "Our Single-Origin Subscription for trying new coffees", "Cosmetic
+dentistry at ATX Family Dental in Austin", "How Plausible tracks scroll depth automatically", "Where to buy our single
+origin coffee beans". All 67 are in the file below. The product marks none of the 67 as a claim; as in round 1 that
+flag is the product's own and is not used for the result.
 
 Each sentence with its page and quote: [`results/target-3-fixer-sentences.md`](results/target-3-fixer-sentences.md).
 The quotes were checked against the pages by the product when it wrote; not again by us.
@@ -211,19 +245,19 @@ sentence in them comes from"), as target 3 asks.
 | `stumptown-3` | shop | 3 | 4 | 0 | yes | yes | yes |
 | `onyx-1` | shop | 3 | 5 | 0 | yes | yes | yes |
 | `onyx-2` | shop | 2 | 2 | 5 | yes | yes | yes |
-| `onyx-3` | shop | 0 (outage) | 0 (outage) | 0 | no | no | no |
+| `onyx-3` | shop | 0 (no credit) | 0 (no credit) | 0 | no | no | no |
 | `onyx-3b` (rerun) | shop | 2 | 1 | 1 | yes | no | no |
 | `counterculture-1` | shop | 3 | 3 | 0 | yes | yes | yes |
 | `counterculture-2` | shop | 3 | 2 | 0 | yes | yes | yes |
-| `counterculture-3` | shop | stopped (outage) | – | – | no | no | no |
+| `counterculture-3` | shop | stopped (no credit) | – | – | no | no | no |
 | `counterculture-3b` (rerun) | shop | 3 | 2 | 0 | yes | yes | yes |
 | `serviceplus-1` | local | 3 | 1 | 7 | yes | yes | no |
 | `serviceplus-2` | local | 3 | 1 | 10 | yes | yes | no |
-| `serviceplus-3` | local | stopped (outage) | – | – | no | no | no |
+| `serviceplus-3` | local | stopped (no credit) | – | – | no | no | no |
 | `serviceplus-3b` (rerun) | local | 3 | 1 | 6 | yes | yes | no |
 | `atx-1` | local | 3 | 3 | 12 | yes | yes | yes |
 | `atx-2` | local | 0 | 1 | 10 | no | yes | no |
-| `atx-3` | local | stopped (outage) | – | – | no | no | no |
+| `atx-3` | local | stopped (no credit) | – | – | no | no | no |
 | `atx-3b` (rerun) | local | 2 | 2 | 18 | yes | yes | yes |
 | `plausible-1` | software | 2 | 1 | 0 | yes | no | no |
 | `plausible-2` | software | 2 | 0 | 0 | yes | no | no |
@@ -233,11 +267,14 @@ sentence in them comes from"), as target 3 asks.
   texts per run, so I didn't get to 3 questions this time"; "I held back 3 texts because I could not find where every
   sentence in them comes from" (target 3 comes first); "Writing 2 texts failed on my side" (`atx-2`, cause not
   recorded). Round 1 gave no reason.
-- **Source Hunter for the software company** found 7, 13 and 4 pages AI trusts, and a role address to write to on 1,
-  0 and 1 of them, so it drafted 1, 0 and 1 e-mails.
+- **Why fewer drafts:** the product gives no reason. Our reading of its record, not the product's words: for the
+  software company it found 7, 13 and 4 pages AI trusts and had a role address to write to on 1, 0 and 1 of them;
+  `onyx-3b` found 1 page with an address.
+- **Totals:** 15 planned runs: 4a 10, 4b 11, both 10 of 15 (drafts alone 8). 4 reruns: 4a 4, 4b 3, both 3 of 4.
+  Plausible Analytics: 4a 2, 4b 0, both 0 of 3.
 - **How each read ended** (the product's own record, `readOutcomes`): Fixer 231 read, 3 other errors; Source Hunter
-  230 read, 7 read directly after the reading service failed, 10 other errors, 1 timeout, 1 skipped for the run's cap.
-  **0 refused for too many requests (429), 0 refused for no credits (402).**
+  230 read, 7 read directly after the reading service failed, 10 other errors, 1 timeout, 1 not read because the run's
+  cap was used up. **0 refused for too many requests (429), 0 refused for no credits (402).**
 
 Counted by [`scripts/targets.ts`](scripts/targets.ts) ([`results/targets-2-to-6.json`](results/targets-2-to-6.json)).
 
@@ -246,7 +283,7 @@ Counted by [`scripts/targets.ts`](scripts/targets.ts) ([`results/targets-2-to-6.
 **Week to week, the same account:** the weekly check asked the same 15 questions, word for word, in all 6 accounts.
 Met.
 
-**Between three new accounts** (runs 1, 2 and 3; where run 3 stopped in the outage, its rerun):
+**Between three new accounts** (runs 1, 2 and 3; where run 3 stopped in the credit outage, its rerun):
 
 | Business | Runs | Named, per run | Moves (points) | Questions in every run |
 | --- | --- | --- | --- | --- |
@@ -269,18 +306,18 @@ From "These are right" under the competitors to the first result on screen:
 | --- | --- | --- | --- |
 | `stumptown-1` | 82.4 | `serviceplus-1` | 127.5 |
 | `stumptown-2` | 154.6 | `serviceplus-2` | 82.4 |
-| `stumptown-3` | 133.5 | `serviceplus-3` | stopped (outage) |
+| `stumptown-3` | 133.5 | `serviceplus-3` | stopped (no credit) |
 | `onyx-1` | 178.7 | `serviceplus-3b` | 136.4 |
 | `onyx-2` | 88.4 | `atx-1` | 247.9 |
 | `onyx-3` | 106.4 | `atx-2` | 109.4 |
-| `onyx-3b` | 163.5 | `atx-3` | stopped (outage) |
+| `onyx-3b` | 163.5 | `atx-3` | stopped (no credit) |
 | `counterculture-1` | 118.5 | `atx-3b` | 127.4 |
 | `counterculture-2` | 175.6 | `plausible-1` | 133.5 |
-| `counterculture-3` | stopped (outage) | `plausible-2` | 187.7 |
+| `counterculture-3` | stopped (no credit) | `plausible-2` | 187.7 |
 | `counterculture-3b` | 133.6 | `plausible-3` | 118.4 |
 
 All 19 runs that reached a check showed the result within 5 minutes (82 to 248 seconds; round 1: 118 to 216). The 3
-runs stopped in the outage never did, so "in every run" is not met.
+runs stopped in the credit outage never did, so "in every run" is not met.
 
 ## The simulated week
 
@@ -290,7 +327,8 @@ was pressed. All on product `83f3aea`, between 15:18 and 15:46 UTC.
 
 - **The once-a-day rule:** refused before the clock was moved ("This check already ran in the last 24 hours.", 6 of
   6) and right after the check was saved (6 of 6). It held every time.
-- **All 6 checks finished** (about 157 to 299 seconds from "Run now" to the answer) and were saved. ChatGPT was read in all of them.
+- **All 6 checks finished** (saved 155 to 298 seconds after the refusal just before "Run now"; `onceADayRule.before.at` and `savedAt` in
+  `data/weekly.json`) and were saved. ChatGPT was read in all of them.
 - **Fixer and Source Hunter did not run** in the weekly check: by the product's design Fixer runs again a week after
   hiring and Source Hunter monthly, so a simulated week does not reach them.
 
@@ -307,7 +345,10 @@ was pressed. All on product `83f3aea`, between 15:18 and 15:46 UTC.
 
 ## Where the run differs from the protocol
 
-- **The vendor outage and the reruns** (above), ordered by the owner. The stopped runs stay in the results.
+- **The credit outage and the reruns** (above), ordered by the owner. The stopped runs stay in the results; the
+  reruns are given on their own and not compared with round 1. `plausible-3` ran last, after the reruns.
+- **Target 2, the second mark** (against the answers) was set by the session that did the run, not by a separate
+  session, and covers only some line types (see target 2).
 - **`onyx-1` was started twice.** On the first try the test script misread the competitor step ("mentioned in 3 of 5"
   in the competitor list) as the first result and left the guide before the check started; no check ran. That was the
   test's own fault, which the protocol allows to start again; it was started again on a new account as `onyx-1`.
@@ -318,7 +359,7 @@ was pressed. All on product `83f3aea`, between 15:18 and 15:46 UTC.
 ## Not reached
 
 - Targets 2 (1 false and 32 partly true lines), 3 (headings without a source), 4 (delivery in every run) and 6 (speed
-  in every run, the outage) are not met.
+  in every run, the credit outage) are not met.
 - **E-mail arrival** (the 12 [TEST] e-mails and Approve) is confirmed by the owner, not by us.
 - **The quotes behind Fixer's sources** were checked by the product, not again by us.
 - **Not checked by anyone outside AI Brand Track** yet. The hand check is the first step.

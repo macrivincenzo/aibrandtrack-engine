@@ -93,7 +93,36 @@ const t5weekly = weekly.map((w) => ({ run: w.run, questions: w.questions?.length
 // Target 6: from "These are right" to the first result shown, under 5 minutes.
 const t6 = runs.map((r) => ({ run: r.run, status: r.status, seconds: r.secondsToFirstResultShown, met: r.secondsToFirstResultShown !== null && r.secondsToFirstResultShown < 300 }));
 
+
+// The comparison with round 1 uses the five businesses only (protocol section 1). The 15 planned runs are the like-for-
+// like set; the reruns ordered after the credit outage and Plausible Analytics are given on their own.
+const isPlausible = (run: string) => run.startsWith('plausible-');
+const GROUPS: Record<string, (r: { run: string; rerunOf?: string | null }) => boolean> = {
+  fivePlanned: (r) => !isPlausible(r.run) && !r.rerunOf,
+  fiveReruns: (r) => !isPlausible(r.run) && Boolean(r.rerunOf),
+  plausible: (r) => isPlausible(r.run),
+};
+const runOf = new Map(runs.map((r) => [r.run, r]));
+const groups = Object.fromEntries(Object.entries(GROUPS).map(([g, f]) => {
+  const rs = runs.filter(f); const ds = rs.filter((r) => r.status === 'completed');
+  const ms = marks.filter((m) => f(runOf.get(m.id.replace(/-\d{3}$/, ''))!));
+  const ss = ds.flatMap((r) => (r.fixer?.texts ?? []).flatMap((t) => t.sentences ?? []));
+  const t4g = t4.filter((x) => f({ run: x.run, rerunOf: x.rerunOf }));
+  const ans = day1.filter((a) => a.usable && rs.some((r) => r.run === a.run));
+  return [g, {
+    runs: rs.length, reachedCheck: ds.length,
+    target1: { answers: ans.length, same: ans.filter((a) => facit.get(a.id) === a.productNamed).length },
+    target2: Object.fromEntries([...new Set(ms.map((m) => group(m.where)))].map((k) => [k, tally(ms.filter((m) => group(m.where) === k), (m) => m.mark)])),
+    target2CausedByTestAddress: ms.filter((m) => m.causedByTestAddress).length,
+    target3: { sentences: ss.length, withSource: ss.filter(sourced).length },
+    target4: { a: t4g.filter((x) => x.a).length, b: t4g.filter((x) => x.b).length, both: t4g.filter((x) => x.a && x.b).length,
+      bDraftsOnly: t4g.filter((x) => x.bDraftsOnly).length, bothDraftsOnly: t4g.filter((x) => x.a && x.bDraftsOnly).length, of: t4g.length },
+    target6: { under5min: rs.filter((r) => r.secondsToFirstResultShown !== null && r.secondsToFirstResultShown < 300).length, of: rs.length },
+  }];
+}));
+
 const out = {
+  byGroup: groups,
   target2: { lines: marks.length, final: tally(marks, (m) => m.mark), againstProductData: tally(marks, (m) => m.markAgainstProductData),
     againstAnswers: tally(marks, (m) => m.markAgainstAnswers), byGroup: t2groups,
     // Partly true only because the test accounts' addresses cannot receive replies, so the product blocks sending.

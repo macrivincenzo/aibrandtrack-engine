@@ -1,4 +1,126 @@
 {
+ "byGroup": {
+  "fivePlanned": {
+   "runs": 15,
+   "reachedCheck": 12,
+   "target1": {
+    "answers": 866,
+    "same": 866
+   },
+   "target2": {
+    "tracyDay1": {
+     "true": 98,
+     "partly true": 2,
+     "false": 1
+    },
+    "dayOneEmail (new)": {
+     "true": 68,
+     "partly true": 13
+    },
+    "weeklyEmail": {
+     "true": 16,
+     "partly true": 4
+    },
+    "tracyAfterWeek (new)": {
+     "true": 50
+    }
+   },
+   "target2CausedByTestAddress": 12,
+   "target3": {
+    "sentences": 452,
+    "withSource": 408
+   },
+   "target4": {
+    "a": 10,
+    "b": 11,
+    "both": 10,
+    "bDraftsOnly": 8,
+    "bothDraftsOnly": 8,
+    "of": 15
+   },
+   "target6": {
+    "under5min": 12,
+    "of": 15
+   }
+  },
+  "fiveReruns": {
+   "runs": 4,
+   "reachedCheck": 4,
+   "target1": {
+    "answers": 289,
+    "same": 289
+   },
+   "target2": {
+    "tracyDay1": {
+     "true": 30
+    },
+    "dayOneEmail (new)": {
+     "true": 24,
+     "partly true": 4
+    }
+   },
+   "target2CausedByTestAddress": 4,
+   "target3": {
+    "sentences": 142,
+    "withSource": 128
+   },
+   "target4": {
+    "a": 4,
+    "b": 3,
+    "both": 3,
+    "bDraftsOnly": 2,
+    "bothDraftsOnly": 2,
+    "of": 4
+   },
+   "target6": {
+    "under5min": 4,
+    "of": 4
+   }
+  },
+  "plausible": {
+   "runs": 3,
+   "reachedCheck": 3,
+   "target1": {
+    "answers": 222,
+    "same": 222
+   },
+   "target2": {
+    "tracyDay1": {
+     "partly true": 3,
+     "true": 18
+    },
+    "dayOneEmail (new)": {
+     "true": 19,
+     "partly true": 3
+    },
+    "weeklyEmail": {
+     "partly true": 2,
+     "true": 2
+    },
+    "tracyAfterWeek (new)": {
+     "partly true": 1,
+     "true": 7
+    }
+   },
+   "target2CausedByTestAddress": 2,
+   "target3": {
+    "sentences": 81,
+    "withSource": 72
+   },
+   "target4": {
+    "a": 2,
+    "b": 0,
+    "both": 0,
+    "bDraftsOnly": 0,
+    "bothDraftsOnly": 0,
+    "of": 3
+   },
+   "target6": {
+    "under5min": 3,
+    "of": 3
+   }
+  }
+ },
  "target2": {
   "lines": 365,
   "final": {
