@@ -1,0 +1,695 @@
+{
+ "target2": {
+  "lines": 365,
+  "final": {
+   "true": 332,
+   "partly true": 32,
+   "false": 1
+  },
+  "againstProductData": {
+   "true": 332,
+   "partly true": 33
+  },
+  "againstAnswers": {
+   "true": 332,
+   "partly true": 32,
+   "false": 1
+  },
+  "byGroup": {
+   "tracyDay1": {
+    "true": 146,
+    "partly true": 5,
+    "false": 1
+   },
+   "dayOneEmail (new)": {
+    "true": 111,
+    "partly true": 20
+   },
+   "weeklyEmail": {
+    "true": 18,
+    "partly true": 6
+   },
+   "tracyAfterWeek (new)": {
+    "true": 57,
+    "partly true": 1
+   }
+  },
+  "partlyTrueCausedByTestAddress": 18,
+  "tableCells": {
+   "checked": 1875,
+   "matchProduct": 1875,
+   "matchReference": 1875,
+   "mismatches": []
+  }
+ },
+ "target3": {
+  "texts": 44,
+  "sentences": 675,
+  "withSource": 608,
+  "productMarksNoClaim": 67,
+  "productMarksClaim": 608,
+  "claimsWithSource": 608
+ },
+ "target4": {
+  "a": {
+   "met": 16,
+   "of": 22
+  },
+  "b": {
+   "met": 14,
+   "of": 22
+  },
+  "bDraftsOnly": {
+   "met": 10,
+   "of": 22
+  },
+  "both": {
+   "met": 13,
+   "of": 22
+  },
+  "bothDraftsOnly": {
+   "met": 10,
+   "of": 22
+  },
+  "readOutcomes": {
+   "fixer": {
+    "ok": 231,
+    "other": 3,
+    "direct": 0,
+    "noTime": 0,
+    "rate429": 0,
+    "timeout": 0,
+    "noBudget": 0,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   },
+   "sourceHunter": {
+    "ok": 230,
+    "other": 10,
+    "direct": 7,
+    "noTime": 0,
+    "rate429": 0,
+    "timeout": 1,
+    "noBudget": 1,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   }
+  },
+  "runs": [
+   {
+    "run": "stumptown-1",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 3,
+    "listingSites": 0,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "onyx-1",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 5,
+    "listingSites": 0,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "counterculture-1",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 3,
+    "listingSites": 0,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "serviceplus-1",
+    "kind": "local",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 1,
+    "listingSites": 7,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 2 questions this time."
+    ]
+   },
+   {
+    "run": "atx-1",
+    "kind": "local",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 3,
+    "listingSites": 12,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "plausible-1",
+    "kind": "software",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 2,
+    "drafts": 1,
+    "listingSites": 0,
+    "a": true,
+    "b": false,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "I held back 4 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "stumptown-2",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 4,
+    "listingSites": 0,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "onyx-2",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 2,
+    "drafts": 2,
+    "listingSites": 5,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 4 questions this time."
+    ]
+   },
+   {
+    "run": "counterculture-2",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 2,
+    "listingSites": 0,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "serviceplus-2",
+    "kind": "local",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 1,
+    "listingSites": 10,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "atx-2",
+    "kind": "local",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 0,
+    "drafts": 1,
+    "listingSites": 10,
+    "a": false,
+    "b": true,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "I held back 3 texts because I could not find where every sentence in them comes from.",
+     "Writing 2 texts failed on my side."
+    ]
+   },
+   {
+    "run": "plausible-2",
+    "kind": "software",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 2,
+    "drafts": 0,
+    "listingSites": 0,
+    "a": true,
+    "b": false,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "I held back 3 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "stumptown-3",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 3,
+    "drafts": 4,
+    "listingSites": 0,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I held back one text because I could not find where every sentence in it comes from.",
+     "I write only a few texts per run, so I didn’t get to 2 questions this time."
+    ]
+   },
+   {
+    "run": "onyx-3",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 0,
+    "drafts": 0,
+    "listingSites": 0,
+    "a": false,
+    "b": false,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "Writing 6 texts failed on my side."
+    ]
+   },
+   {
+    "run": "counterculture-3",
+    "kind": "shop",
+    "status": "stopped",
+    "rerunOf": null,
+    "fixerTexts": 0,
+    "drafts": 0,
+    "listingSites": 0,
+    "a": false,
+    "b": false,
+    "bDraftsOnly": false,
+    "fixerNoText": null
+   },
+   {
+    "run": "serviceplus-3",
+    "kind": "local",
+    "status": "stopped",
+    "rerunOf": null,
+    "fixerTexts": 0,
+    "drafts": 0,
+    "listingSites": 0,
+    "a": false,
+    "b": false,
+    "bDraftsOnly": false,
+    "fixerNoText": null
+   },
+   {
+    "run": "atx-3",
+    "kind": "local",
+    "status": "stopped",
+    "rerunOf": null,
+    "fixerTexts": 0,
+    "drafts": 0,
+    "listingSites": 0,
+    "a": false,
+    "b": false,
+    "bDraftsOnly": false,
+    "fixerNoText": null
+   },
+   {
+    "run": "plausible-3",
+    "kind": "software",
+    "status": "completed",
+    "rerunOf": null,
+    "fixerTexts": 1,
+    "drafts": 1,
+    "listingSites": 0,
+    "a": false,
+    "b": false,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "I held back one text because I could not find where every sentence in it comes from.",
+     "Writing one text failed on my side."
+    ]
+   },
+   {
+    "run": "counterculture-3b",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": "counterculture-3",
+    "fixerTexts": 3,
+    "drafts": 2,
+    "listingSites": 0,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "serviceplus-3b",
+    "kind": "local",
+    "status": "completed",
+    "rerunOf": "serviceplus-3",
+    "fixerTexts": 3,
+    "drafts": 1,
+    "listingSites": 6,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "I held back one text because I could not find where every sentence in it comes from.",
+     "I write only a few texts per run, so I didn’t get to 2 questions this time."
+    ]
+   },
+   {
+    "run": "atx-3b",
+    "kind": "local",
+    "status": "completed",
+    "rerunOf": "atx-3",
+    "fixerTexts": 2,
+    "drafts": 2,
+    "listingSites": 18,
+    "a": true,
+    "b": true,
+    "bDraftsOnly": true,
+    "fixerNoText": [
+     "I held back 3 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "onyx-3b",
+    "kind": "shop",
+    "status": "completed",
+    "rerunOf": "onyx-3",
+    "fixerTexts": 2,
+    "drafts": 1,
+    "listingSites": 1,
+    "a": true,
+    "b": false,
+    "bDraftsOnly": false,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 4 questions this time."
+    ]
+   }
+  ]
+ },
+ "target5": {
+  "weekly": [
+   {
+    "run": "stumptown-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "onyx-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "counterculture-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "serviceplus-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "atx-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "plausible-1",
+    "questions": 15,
+    "sameAsDay1": true
+   }
+  ],
+  "betweenAccounts": [
+   {
+    "business": "Stumptown Coffee Roasters",
+    "runs": [
+     "stumptown-1",
+     "stumptown-2",
+     "stumptown-3"
+    ],
+    "namedPercent": [
+     26.4,
+     34.7,
+     37.3
+    ],
+    "spreadPoints": 10.9,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "Onyx Coffee Lab",
+    "runs": [
+     "onyx-1",
+     "onyx-2",
+     "onyx-3"
+    ],
+    "namedPercent": [
+     41.1,
+     52.1,
+     46.6
+    ],
+    "spreadPoints": 11,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "Counter Culture Coffee",
+    "runs": [
+     "counterculture-1",
+     "counterculture-2",
+     "counterculture-3b"
+    ],
+    "namedPercent": [
+     41.7,
+     31.4,
+     33.8
+    ],
+    "spreadPoints": 10.2,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "Service Plus Plumbing",
+    "runs": [
+     "serviceplus-1",
+     "serviceplus-2",
+     "serviceplus-3b"
+    ],
+    "namedPercent": [
+     31.1,
+     36,
+     35.1
+    ],
+    "spreadPoints": 4.9,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "ATX Family Dental",
+    "runs": [
+     "atx-1",
+     "atx-2",
+     "atx-3b"
+    ],
+    "namedPercent": [
+     16.7,
+     13.7,
+     10.8
+    ],
+    "spreadPoints": 5.9,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "Plausible Analytics",
+    "runs": [
+     "plausible-1",
+     "plausible-2",
+     "plausible-3"
+    ],
+    "namedPercent": [
+     79.5,
+     85.3,
+     82.4
+    ],
+    "spreadPoints": 5.9,
+    "questionsInEveryRun": 0
+   }
+  ]
+ },
+ "target6": {
+  "met": 19,
+  "of": 22,
+  "runs": [
+   {
+    "run": "stumptown-1",
+    "status": "completed",
+    "seconds": 82.4,
+    "met": true
+   },
+   {
+    "run": "onyx-1",
+    "status": "completed",
+    "seconds": 178.7,
+    "met": true
+   },
+   {
+    "run": "counterculture-1",
+    "status": "completed",
+    "seconds": 118.5,
+    "met": true
+   },
+   {
+    "run": "serviceplus-1",
+    "status": "completed",
+    "seconds": 127.5,
+    "met": true
+   },
+   {
+    "run": "atx-1",
+    "status": "completed",
+    "seconds": 247.9,
+    "met": true
+   },
+   {
+    "run": "plausible-1",
+    "status": "completed",
+    "seconds": 133.5,
+    "met": true
+   },
+   {
+    "run": "stumptown-2",
+    "status": "completed",
+    "seconds": 154.6,
+    "met": true
+   },
+   {
+    "run": "onyx-2",
+    "status": "completed",
+    "seconds": 88.4,
+    "met": true
+   },
+   {
+    "run": "counterculture-2",
+    "status": "completed",
+    "seconds": 175.6,
+    "met": true
+   },
+   {
+    "run": "serviceplus-2",
+    "status": "completed",
+    "seconds": 82.4,
+    "met": true
+   },
+   {
+    "run": "atx-2",
+    "status": "completed",
+    "seconds": 109.4,
+    "met": true
+   },
+   {
+    "run": "plausible-2",
+    "status": "completed",
+    "seconds": 187.7,
+    "met": true
+   },
+   {
+    "run": "stumptown-3",
+    "status": "completed",
+    "seconds": 133.5,
+    "met": true
+   },
+   {
+    "run": "onyx-3",
+    "status": "completed",
+    "seconds": 106.4,
+    "met": true
+   },
+   {
+    "run": "counterculture-3",
+    "status": "stopped",
+    "seconds": null,
+    "met": false
+   },
+   {
+    "run": "serviceplus-3",
+    "status": "stopped",
+    "seconds": null,
+    "met": false
+   },
+   {
+    "run": "atx-3",
+    "status": "stopped",
+    "seconds": null,
+    "met": false
+   },
+   {
+    "run": "plausible-3",
+    "status": "completed",
+    "seconds": 118.4,
+    "met": true
+   },
+   {
+    "run": "counterculture-3b",
+    "status": "completed",
+    "seconds": 133.6,
+    "met": true
+   },
+   {
+    "run": "serviceplus-3b",
+    "status": "completed",
+    "seconds": 136.4,
+    "met": true
+   },
+   {
+    "run": "atx-3b",
+    "status": "completed",
+    "seconds": 127.4,
+    "met": true
+   },
+   {
+    "run": "onyx-3b",
+    "status": "completed",
+    "seconds": 163.5,
+    "met": true
+   }
+  ]
+ }
+}
