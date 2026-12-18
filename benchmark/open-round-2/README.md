@@ -383,7 +383,8 @@ was pressed. All on product `83f3aea`, between 15:18 and 15:46 UTC.
 - Reference reading (target 1): Claude Opus 5.5 in separate sessions that did not see the product's readings.
 - Line marks (target 2): Claude Opus 5.5 in a separate session, against the saved data; the second mark against the
   answers by Claude Code, as described under target 2.
-- A separate reviewer session checks these results against the protocol before publishing.
+- A separate reviewer session (another Claude session that did not do the run) checked these results against the
+  protocol before publishing; its findings are fixed in this version.
 - Hand check: the owner of AI Brand Track, next.
 
 Claude also wrote much of the product. That is why every answer is published, and anyone can count them again.
