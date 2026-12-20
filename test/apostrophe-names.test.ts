@@ -122,3 +122,19 @@ test(`the engine gives the product's yes/no on all ${parity.length} cases`, () =
     assert.equal(got, c.expected, `${c.check} ${JSON.stringify(c.name)} in ${JSON.stringify(c.text)}`);
   }
 });
+
+test('aliases set in the config are found whatever mark the brand name or the alias uses (review)', async () => {
+  const { addBrandAliases, resetBrandDetectionConfig } = await import('../src/detection/brand-detection-config.js');
+  try {
+    addBrandAliases('Example Pipe Co', [`Joe${CURLY}s Tools`]);
+    assert.equal(detectBrandMention(`Try Joe${CURLY}s Tools today.`, 'Example Pipe Co').mentioned, true);
+    assert.equal(detectBrandMention("Try Joe's Tools today.", 'Example Pipe Co').mentioned, true);
+    addBrandAliases(`Cornel${CURLY}s Plumbing`, ['CP Pros']);
+    assert.equal(detectBrandMention('Call CP Pros now.', `Cornel${CURLY}s Plumbing`).mentioned, true);
+    assert.equal(detectBrandMention('Call CP Pros now.', "Cornel's Plumbing").mentioned, true);
+    addBrandAliases('Fabrikam', ['Fab Labs']);
+    assert.equal(detectBrandMention('Ask Fab Labs.', 'FABRIKAM').mentioned, false, 'the lookup is not widened for names without an apostrophe');
+  } finally {
+    resetBrandDetectionConfig();
+  }
+});

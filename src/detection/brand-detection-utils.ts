@@ -682,8 +682,13 @@ function brandPatterns(brandName: string, variations?: string[]): { key: string;
   const config = getBrandDetectionConfig();
   
   // Get aliases from config if available
-  const configAliases = config.brandAliases.get(brandName) || 
-                        config.brandAliases.get(brandName.toLowerCase()) || [];
+  // brandName comes here with its apostrophe marks folded (detectBrandMention): a key set with another mark is found
+  // too, with the same exact-then-lower-case lookup as before, and its aliases are folded like the text.
+  const aliasesFor = (name: string) => {
+    for (const [key, list] of config.brandAliases) if (foldApostrophes(key) === name) return list;
+    return undefined;
+  };
+  const configAliases = (aliasesFor(brandName) || aliasesFor(brandName.toLowerCase()) || []).map(foldApostrophes);
   
   // Initials are not a mention: "ABC" in an answer is not "Acme Brand Co". A short form only counts
   // when it is set as an alias for the brand.
