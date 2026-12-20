@@ -20,6 +20,37 @@ export function escapeRegex(s: string): string {
 }
 
 /**
+ * Names: the one place where the apostrophe marks count as the same mark. An answer can write "Cornel’s" (U+2019) where
+ * the competitor list has "Cornel's": every name comparison goes through these, in both directions. Only the comparison
+ * changes: the text shown and quoted from answers keeps the mark it was written with. The marks: ' (U+0027), ‘ (U+2018),
+ * ’ (U+2019). Each is one UTF-16 unit, so folding keeps every position. Not ʼ (U+02BC): it is a letter in Unicode, so
+ * folding it would make a word edge where there was none and change names without an apostrophe.
+ * Same rule as the AI Brand Track product.
+ */
+const APOSTROPHE_MARKS = /['\u2018\u2019]/g;
+const APOSTROPHE_CLASS = "['\u2018\u2019]";
+
+/** Every apostrophe mark as ' : for comparing, never for showing. Same length as the input. */
+export function foldApostrophes(s: string): string {
+  return s.replace(APOSTROPHE_MARKS, "'");
+}
+
+/** A plain-text name as a regex fragment (escaped) where any apostrophe mark matches any other. */
+export function nameSource(name: string): string {
+  return escapeRegex(name).replace(APOSTROPHE_MARKS, APOSTROPHE_CLASS);
+}
+
+/** A name as a comparison key: trimmed, lower case, every apostrophe mark as ' . */
+export function nameKey(name: string): string {
+  return foldApostrophes(name).trim().toLowerCase();
+}
+
+/** True when two names are the same name, whatever apostrophe mark each one uses. Case-insensitive. */
+export function sameName(a: string, b: string): boolean {
+  return nameKey(a) === nameKey(b);
+}
+
+/**
  * A regex for a whole word or phrase. `source` is a regex fragment (use escapeRegex for plain text).
  * `prefix: true` only needs the start to be a word start ("skyrocket" also matches "skyrocketing").
  */

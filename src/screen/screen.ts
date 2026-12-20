@@ -14,6 +14,7 @@
 import type { AIResponse, AiOverviewRead } from '../types.js';
 import { detectBrandMention } from '../detection/brand-detection-utils.js';
 import { linksToOwnSite, readableText } from '../detection/own-site.js';
+import { sameName } from '../words.js';
 export { readableText } from '../detection/own-site.js';
 import { getBrandDetectionOptions } from '../detection/brand-detection-config.js';
 import { DataUnavailableError, DFS_FUNDS_CODES, DFS_OUTAGE_CODES, isDataUnavailable, type DataUnavailableReason } from './data-unavailable.js';
@@ -315,7 +316,7 @@ function aiOverviewIn(task: DfsTask): ReadAnswer | null {
 function toAnswer(engine: ScreenEngine, prompt: string, ctx: ScreenContext, read: ReadAnswer): AIResponse {
   const text = readableText(read.markdown);
   const brandMentioned = ctx.brandNames.some((n) => mentions(text, n)) || linksToOwnSite(read.markdown, ctx.siteUrl, read.sources);
-  const competitors = ctx.competitors.filter((c) => !ctx.brandNames.includes(c) && mentions(text, c));
+  const competitors = ctx.competitors.filter((c) => !ctx.brandNames.some((b) => sameName(b, c)) && mentions(text, c));
 
   return {
     provider: SCREEN_PROVIDER[engine],

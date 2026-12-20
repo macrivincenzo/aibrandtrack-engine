@@ -6,7 +6,7 @@
  */
 import { detectBrandMention, stripMarkdown } from './brand-detection-utils.js';
 import { getBrandDetectionOptions } from './brand-detection-config.js';
-import { escapeRegex } from '../words.js';
+import { escapeRegex, sameName } from '../words.js';
 
 /** "https://www.example.com/x" -> "example.com". Null when there is no usable address. */
 export function ownDomainOf(url: string | null | undefined): string | null {
@@ -66,13 +66,13 @@ export interface OwnBrand {
   url?: string | null;
 }
 
-/** Every name an answer is counted on: the name and its aliases, each once (compared without case). */
+/** Every name an answer is counted on: the name and its aliases, each once (compared without case or apostrophe mark). */
 export function brandNamesFor(brand: OwnBrand): string[] {
   const out: string[] = [];
   const push = (n: unknown) => {
     if (typeof n !== 'string') return;
     const t = n.trim();
-    if (t.length > 1 && !out.some((o) => o.toLowerCase() === t.toLowerCase())) out.push(t);
+    if (t.length > 1 && !out.some((o) => sameName(o, t))) out.push(t);
   };
   push(brand.name);
   (brand.aliases ?? []).forEach(push);

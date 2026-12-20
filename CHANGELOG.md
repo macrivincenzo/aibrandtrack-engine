@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased (2026-12-15)
+## 1.2.0 (not released; changes from 2026-12-15 and 2026-12-20)
+
+### Fixed
+- **Apostrophe marks in names count as one mark** (' ‘ ’), in both directions, in every name comparison: the own brand,
+  aliases, competitors and the alias and tracked-name matches in scoring. "Cornel’s Plumbing" in an answer is now "Cornel's
+  Plumbing" on the list, and the other way round. Only the comparison changes; answer text is untouched. ʼ (U+02BC) is not
+  folded. Same rule as the AI Brand Track product (`foldApostrophes`, `nameSource`, `nameKey`, `sameName`, exported).
 
 ### Changed
 - **ChatGPT and Gemini are read as DataForSEO tasks** (`task_post`, then `task_get/advanced/$id`), no longer through

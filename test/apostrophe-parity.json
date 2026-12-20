@@ -1,0 +1,1148 @@
+[
+ {
+  "check": "own",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel's",
+  "text": "Shop at Cornel's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel's",
+  "text": "Shop at Cornel’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel's Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel's",
+  "text": "Shop at Cornel‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel’s",
+  "text": "Shop at Cornel's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel’s",
+  "text": "Shop at Cornel’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel’s Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel’s",
+  "text": "Shop at Cornel‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel‘s",
+  "text": "Shop at Cornel's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel‘s",
+  "text": "Shop at Cornel’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel‘s Plumbing",
+  "text": "For a leak, call **Cornel‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel‘s",
+  "text": "Shop at Cornel‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe's",
+  "text": "Shop at Joe's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe's",
+  "text": "Shop at Joe’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe's Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe's",
+  "text": "Shop at Joe‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe’s",
+  "text": "Shop at Joe's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe’s",
+  "text": "Shop at Joe’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe’s Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe’s",
+  "text": "Shop at Joe‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe‘s",
+  "text": "Shop at Joe's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe‘s",
+  "text": "Shop at Joe’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe‘s Plumbing",
+  "text": "For a leak, call **Joe‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe‘s",
+  "text": "Shop at Joe‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy's",
+  "text": "Shop at Macy's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy's",
+  "text": "Shop at Macy’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy's Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy's",
+  "text": "Shop at Macy‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy’s",
+  "text": "Shop at Macy's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy’s",
+  "text": "Shop at Macy’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy’s Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy’s",
+  "text": "Shop at Macy‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy's Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy‘s",
+  "text": "Shop at Macy's downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy’s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy‘s",
+  "text": "Shop at Macy’s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy‘s Plumbing",
+  "text": "For a leak, call **Macy‘s Plumbing** in Portland. They answer the phone at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy‘s",
+  "text": "Shop at Macy‘s downtown.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Joe's Plumbing",
+  "text": "Call Joe`s Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "alias",
+  "name": "Joe's Plumbing",
+  "text": "Call Joe`s Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Joe's Plumbing",
+  "text": "Call Joe`s Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Joe's Plumbing",
+  "text": "Call Joe`s Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Joe's Plumbing",
+  "text": "Call Joe′s Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "alias",
+  "name": "Joe's Plumbing",
+  "text": "Call Joe′s Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Joe's Plumbing",
+  "text": "Call Joe′s Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Joe's Plumbing",
+  "text": "Call Joe′s Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Joe's Plumbing",
+  "text": "Call Joeʼs Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "alias",
+  "name": "Joe's Plumbing",
+  "text": "Call Joeʼs Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Joe's Plumbing",
+  "text": "Call Joeʼs Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Joe's Plumbing",
+  "text": "Call Joeʼs Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Joe",
+  "text": "Try Joeʼs Pizza today.",
+  "expected": false
+ },
+ {
+  "check": "alias",
+  "name": "Joe",
+  "text": "Try Joeʼs Pizza today.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Joe",
+  "text": "Try Joeʼs Pizza today.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Joe",
+  "text": "Try Joeʼs Pizza today.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Macy's",
+  "text": "Macy Gray sings.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Macy's",
+  "text": "Macy Gray sings.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Macy's",
+  "text": "Macy Gray sings.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Macy's",
+  "text": "Macy Gray sings.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Joe's Plumbing",
+  "text": "Call Joes Plumbing.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Joe's Plumbing",
+  "text": "Call Joes Plumbing.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Joe's Plumbing",
+  "text": "Call Joes Plumbing.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Joe's Plumbing",
+  "text": "Call Joes Plumbing.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Example Plus Plumbing",
+  "text": "Example Plus Plumbing and Cornel’s both answer at night.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Example Plus Plumbing",
+  "text": "Example Plus Plumbing and Cornel’s both answer at night.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Example Plus Plumbing",
+  "text": "Example Plus Plumbing and Cornel’s both answer at night.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Example Plus Plumbing",
+  "text": "Example Plus Plumbing and Cornel’s both answer at night.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Example Plus Plumbing",
+  "text": "Call ExamplePlus Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "alias",
+  "name": "Example Plus Plumbing",
+  "text": "Call ExamplePlus Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Example Plus Plumbing",
+  "text": "Call ExamplePlus Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Example Plus Plumbing",
+  "text": "Call ExamplePlus Plumbing.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Rosie",
+  "text": "Rosie’s on Main Street bakes bread.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Rosie",
+  "text": "Rosie’s on Main Street bakes bread.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Rosie",
+  "text": "Rosie’s on Main Street bakes bread.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Rosie",
+  "text": "Rosie’s on Main Street bakes bread.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Main Street",
+  "text": "Rosie’s on Main Street bakes bread.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Main Street",
+  "text": "Rosie’s on Main Street bakes bread.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Main Street",
+  "text": "Rosie’s on Main Street bakes bread.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Main Street",
+  "text": "Rosie’s on Main Street bakes bread.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Fabrikam",
+  "text": "Fabrikam or Contoso? It depends.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Fabrikam",
+  "text": "Fabrikam or Contoso? It depends.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Fabrikam",
+  "text": "Fabrikam or Contoso? It depends.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Fabrikam",
+  "text": "Fabrikam or Contoso? It depends.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Contoso",
+  "text": "Fabrikam or Contoso? It depends.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Contoso",
+  "text": "Fabrikam or Contoso? It depends.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Contoso",
+  "text": "Fabrikam or Contoso? It depends.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Contoso",
+  "text": "Fabrikam or Contoso? It depends.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Harbor",
+  "text": "Find harbor here.",
+  "expected": false
+ },
+ {
+  "check": "alias",
+  "name": "Harbor",
+  "text": "Find harbor here.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Harbor",
+  "text": "Find harbor here.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Harbor",
+  "text": "Find harbor here.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Cornel",
+  "text": "Cornel’s Plumbing fixed it.",
+  "expected": true
+ },
+ {
+  "check": "alias",
+  "name": "Cornel",
+  "text": "Cornel’s Plumbing fixed it.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Cornel",
+  "text": "Cornel’s Plumbing fixed it.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Cornel",
+  "text": "Cornel’s Plumbing fixed it.",
+  "expected": true
+ }
+]

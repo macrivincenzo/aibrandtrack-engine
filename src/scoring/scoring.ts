@@ -7,6 +7,7 @@
  */
 import type { AIResponse, Company, CompetitorRanking, Sentiment } from '../types.js';
 import { smartBrandMatch } from '../detection/brand-detection-utils.js';
+import { sameName } from '../words.js';
 
 /**
  * Find the matching tracked company name for a given company string.
@@ -23,7 +24,7 @@ export function findMatchingTrackedCompany(
   // Check aliases first (e.g. "Acme Tools" -> "Acme")
   if (aliasMap) {
     for (const [alias, canonical] of aliasMap) {
-      if (alias.toLowerCase() === companyNameLower) return canonical;
+      if (sameName(alias, companyName)) return canonical;
       const match = smartBrandMatch(companyName, alias);
       if (match.found && match.confidence >= 0.7) return canonical;
     }
@@ -31,7 +32,7 @@ export function findMatchingTrackedCompany(
 
   // First try exact match
   for (const tracked of trackedCompanies) {
-    if (tracked.toLowerCase() === companyNameLower) {
+    if (sameName(tracked, companyName)) {
       return tracked;
     }
   }
