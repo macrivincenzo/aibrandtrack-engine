@@ -9,7 +9,7 @@
 import { getBrandDetectionConfig } from './brand-detection-config.js';
 // Word edges in every language: JavaScript's \b and \w only know a-z, so a name starting with Å, Ä or Ö was never
 // found, a short name was found inside a longer word, and the cleaned name lost its non-ASCII letters.
-import { WORD_START as S, WORD_END as E, foldApostrophes } from '../words.js';
+import { WORD_START as S, WORD_END as E, foldApostrophes, spellEdgeSymbols } from '../words.js';
 
 /**
  * Patterns with Unicode classes cost about twice as much to build, and the same name's patterns are built for every
@@ -145,6 +145,26 @@ const COMMON_SUFFIXES = [
   'ab', 'aktiebolag', 'hb', 'handelsbolag', 'kb', 'kommanditbolag',
 ];
 
+/**
+ * The edges of a name that begins or ends with a free-standing symbol (src/words.ts NAME_SYMBOLS). "& Other Stories"
+ * counts only with no word right before the "&" ("Bread & other stories" is ordinary words), and a name ending in
+ * " &" ("Oak &") only with no word right after it ("Oak & pine"). Every other name keeps the plain word edges.
+ */
+const LEAD = '(?<![\\p{L}\\p{N}]\\s*)';
+const TRAIL = '(?![\\p{L}\\p{N}]|\\s+[\\p{L}\\p{N}])';
+function nameEdges(name: string): { start: string; end: string } {
+  const n = name.trim();
+  return { start: /^[&+@]\s/.test(n) ? LEAD : S, end: /\s[&+@]$/.test(n) ? TRAIL : E };
+}
+
+/** True when `found` starts its first letter in the case `name` does, if the name's first letter is a capital. */
+function sameCapital(found: string, name: string): boolean {
+  const want = /\p{L}/u.exec(name)?.[0];
+  if (!want || want === want.toLowerCase()) return true;
+  const got = /\p{L}/u.exec(found)?.[0];
+  return !!got && got !== got.toLowerCase();
+}
+
 /** A link or image keeps its words, and a space where it touches a letter: "Plausible[Plausible](url)" is two words. */
 function spaced(text: string, offset: number, whole: string, inner: string): string {
   const before = text[offset - 1];
@@ -266,26 +286,50 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   const cleanText = opts.freeText ? maskOrdinaryUse(stripMarkdown(text), brandName) : stripMarkdown(text);
   const textLower = cleanText.toLowerCase();
   const brandLower = brandName.toLowerCase().trim();
-  const brandClean = brandLower.replace(rx('[^\\p{L}\\p{N}\\s]', 'gu'), '').trim();
+  // Symbols that stand for a word stay ("oak&", "h&m"): without them the name is ordinary words (src/words.ts NAME_SYMBOLS).
+  const brandClean = brandLower.replace(rx('[^\\p{L}\\p{N}\\s&+@]', 'gu'), '').trim();
   const brandWords = brandClean.split(/\s+/).filter(w => w.length > 0);
   
   // ============================================================
   // 1. EXACT MATCH (highest confidence)
   // ============================================================
   // First try exact match with word boundaries
-  const exactPattern = rx(`${S}${escapeRegex(brandLower)}${E}`, 'iu');
+  const { start, end } = nameEdges(brandLower);
+  // A name ending in a free-standing symbol ("Oak &") is never read on past: a word after it is ordinary text.
+  const freeEnd = end !== E;
+  const exactPattern = rx(`${start}${escapeRegex(brandLower)}${end}`, 'iu');
   if (exactPattern.test(cleanText)) {
     const match = cleanText.match(exactPattern);
-    return { found: true, matchedText: match?.[0] || brandName, matchType: 'exact', confidence: 1.0 };
+    // "Oak &" stored with its space: only with the name's own capital, as for the spaced form below.
+    if (!freeEnd || sameCapital(match?.[0] ?? '', brandName)) return { found: true, matchedText: match?.[0] || brandName, matchType: 'exact', confidence: 1.0 };
+  }
+
+  // "& Other Stories" after a word ("at & Other Stories", a list item after another, which the clean text joins): counted
+  // when the word after the symbol has the name's own capital. "Bread & other stories" is ordinary words.
+  if (start === LEAD) {
+    const after = rx(`${S}${escapeRegex(brandName.trim())}${E}`, 'giu');
+    for (const m of cleanText.matchAll(after)) {
+      if (sameCapital(m[0], brandName)) return { found: true, matchedText: m[0], matchType: 'exact', confidence: 0.9 };
+    }
+  }
+
+  // "Oak &" for "Oak&": the name with a space before the symbol it ends with. Counted only where no word follows the
+  // symbol, and with the name's own capital: "Oak & pine" and "solid oak &" are ordinary words, not the company.
+  const glued = rx('^(.*[\\p{L}\\p{N}])([&+])$', 'u').exec(brandName.trim());
+  if (glued) {
+    const spaced = rx(`${S}${escapeRegex(glued[1])}\\s+${escapeRegex(glued[2])}${TRAIL}`, 'giu');
+    for (const m of cleanText.matchAll(spaced)) {
+      if (sameCapital(m[0], glued[1])) return { found: true, matchedText: m[0], matchType: 'exact', confidence: 0.9 };
+    }
   }
   
   // Also try exact match when brand is followed by special characters (+, &, etc.)
   // This handles cases like "Java Burn + Control Coffee" where brand is "Java Burn"
   // Pattern: brand name followed by optional whitespace and then special char or capital letter
-  const exactWithSpecialChars = rx(`${S}${escapeRegex(brandLower)}(?:\\s*[+&]|\\s+[A-Z]|\\s*[+&]\\s*[A-Z])`, 'iu');
-  if (exactWithSpecialChars.test(cleanText)) {
+  const exactWithSpecialChars = rx(`${start}${escapeRegex(brandLower)}(?:\\s*[+&]|\\s+[A-Z]|\\s*[+&]\\s*[A-Z])`, 'iu');
+  if (!freeEnd && exactWithSpecialChars.test(cleanText)) {
     // Extract just the brand name part
-    const match = cleanText.match(rx(`${S}${escapeRegex(brandLower)}`, 'iu'));
+    const match = cleanText.match(rx(`${start}${escapeRegex(brandLower)}`, 'iu'));
     if (match) {
       return { found: true, matchedText: match[0], matchType: 'exact', confidence: 1.0 };
     }
@@ -293,9 +337,9 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   
   // Additional check: brand name as complete phrase even when followed by special chars
   // This catches "Java Burn + Control Coffee" by matching "Java Burn" as a complete phrase
-  const brandPhrasePattern = new RegExp(`(?:^|\\s)${escapeRegex(brandLower)}(?:\\s*[+&]|\\s+[^\\s]|$)`, 'i');
-  if (brandPhrasePattern.test(cleanText)) {
-    const match = cleanText.match(rx(`${S}${escapeRegex(brandLower)}`, 'iu'));
+  const brandPhrasePattern = rx(`(?:^|\\s)${start}${escapeRegex(brandLower)}(?:\\s*[+&]|\\s+[^\\s]|$)`, 'iu');
+  if (!freeEnd && brandPhrasePattern.test(cleanText)) {
+    const match = cleanText.match(rx(`${start}${escapeRegex(brandLower)}`, 'iu'));
     if (match) {
       return { found: true, matchedText: match[0], matchType: 'exact', confidence: 0.95 };
     }
@@ -339,10 +383,11 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   // "Java Burn" should match "Java Burn + Control Coffee"
   // ============================================================
   // Strategy: Find phrases in text that START with the brand name
-  if (brandWords.length >= 1 && brandClean.length >= 3) {
+  const cleanStart = nameEdges(brandClean).start;
+  if (!freeEnd && brandWords.length >= 1 && brandClean.length >= 3) {
     // Look for brand as start of a longer phrase
     // Updated pattern to handle special characters like +, &, etc.
-    const containsPattern = rx(`${S}${escapeRegex(brandClean)}(?:\\s*[+&]\\s*[\\p{L}\\p{N}_]+|\\s+[\\p{L}\\p{N}_+&]+)*`, 'giu');
+    const containsPattern = rx(`${cleanStart}${escapeRegex(brandClean)}(?:\\s*[+&]\\s*[\\p{L}\\p{N}_]+|\\s+[\\p{L}\\p{N}_+&]+)*`, 'giu');
     const containsMatches = cleanText.match(containsPattern);
     if (containsMatches && containsMatches.length > 0) {
       // Find the best (longest) match
@@ -354,7 +399,7 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
     
     // Also try a simpler pattern: brand name followed by any characters (including special chars)
     // This catches cases like "Java Burn + Control Coffee"
-    const simpleContainsPattern = rx(`${S}${escapeRegex(brandClean)}(?:\\s*[+&]|\\s+[^\\s]+)*`, 'giu');
+    const simpleContainsPattern = rx(`${cleanStart}${escapeRegex(brandClean)}(?:\\s*[+&]|\\s+[^\\s]+)*`, 'giu');
     const simpleMatches = cleanText.match(simpleContainsPattern);
     if (simpleMatches && simpleMatches.length > 0) {
       const bestMatch = simpleMatches.reduce((a, b) => a.length > b.length ? a : b);
@@ -440,11 +485,11 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   // ============================================================
   const commonSuffixes = COMMON_SUFFIXES;
   
-  for (const suffix of commonSuffixes) {
+  for (const suffix of freeEnd ? [] : commonSuffixes) {
     // Try brand + suffix
     const withSuffix = `${brandClean} ${suffix}`;
     if (!textLower.includes(withSuffix)) continue; // cheap test first: most suffixes are not in the answer
-    const withSuffixPattern = rx(`${S}${escapeRegex(withSuffix)}${E}`, 'iu');
+    const withSuffixPattern = rx(`${cleanStart}${escapeRegex(withSuffix)}${E}`, 'iu');
     if (withSuffixPattern.test(cleanText)) {
       const match = cleanText.match(withSuffixPattern);
       return { found: true, matchedText: match?.[0] || withSuffix, matchType: 'fuzzy', confidence: 0.82 };
@@ -482,9 +527,11 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   
   for (const variation of fuzzyVariations) {
     if (variation.length < 2 || !textLower.includes(variation)) continue;
-    const fuzzyPattern = rx(`${S}${escapeRegex(variation)}${E}`, 'iu');
+    const edge = nameEdges(variation);
+    const fuzzyPattern = rx(`${edge.start}${escapeRegex(variation)}${edge.end}`, 'iu');
     if (fuzzyPattern.test(cleanText)) {
       const match = cleanText.match(fuzzyPattern);
+      if (edge.end !== E && !sameCapital(match?.[0] ?? '', brandName)) continue;
       return { found: true, matchedText: match?.[0] || variation, matchType: 'fuzzy', confidence: 0.70 };
     }
   }
@@ -606,17 +653,25 @@ export function generateBrandVariations(brandName: string): string[] {
     variations.add(words.map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ').toLowerCase());
   }
   
-  // Handle special characters
-  if (brandName.includes('&')) {
-    variations.add(normalized.replace(/&/g, 'and'));
-    variations.add(normalized.replace(/&/g, 'n'));
-    variations.add(normalized.replace(/&/g, ''));
-  }
-  
-  if (brandName.includes('+')) {
-    variations.add(normalized.replace(/\+/g, 'plus'));
-    variations.add(normalized.replace(/\+/g, 'and'));
-    variations.add(normalized.replace(/\+/g, ''));
+  // Symbols that stand for a word ("&", "+"): spelled out, never dropped (src/words.ts NAME_SYMBOLS). Dropped, "Oak&"
+  // was the word "oak" and "oak and pine" counted as the company (found 2026-12-20). Between two parts of the name
+  // the symbol is written several ways ("bluefrog Plumbing + Drain" as "bluefrog Plumbing and Drain" and "Plumbing &
+  // Drain", open round 2), so it may be any of them. Glued to one word at the edge it is spelled into that word only
+  // ("Oak&" → "oakand", "Disney+" → "disneyplus"). A symbol with no word next to it ("& Other Stories") gets no
+  // other spelling: "and other stories" is ordinary words.
+  const spelledEdge = spellEdgeSymbols(normalized);
+  if (spelledEdge !== normalized) variations.add(spelledEdge);
+  // A word ("and", "n", "plus") only where the symbol stands alone between two words: inside a word it makes another
+  // word ("P&G" → "png", "H&S" → "hands", "S&S" → "sands"). The other symbol may stand in either place ("H+M").
+  const inner = (word: string, symbol: RegExp) => normalized.replace(symbol, (m: string, at: number) => {
+    const gap = /^[&+]$/.test(word) ? '\\s*' : '\\s+';
+    return rx(`[\\p{L}\\p{N}]${gap}$`, 'u').test(normalized.slice(0, at)) && rx(`^${gap}[\\p{L}\\p{N}]`, 'u').test(normalized.slice(at + 1)) ? word : m;
+  });
+  for (const [symbol, words] of [[/&/g, ['and', 'n', '+']], [/\+/g, ['plus', 'and', '&']]] as const) {
+    for (const word of words) {
+      const spelled = inner(word, symbol);
+      if (spelled !== normalized) variations.add(spelled);
+    }
   }
   
   // Handle numbers written as words, in every language we sell in: a Swedish answer writes "3 Bröder" as
@@ -704,19 +759,23 @@ function brandPatterns(brandName: string, variations?: string[]): { key: string;
     // Escape special regex characters
     const escaped = variation.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const key = variation.toLowerCase();
+    // A name that begins or ends with a free-standing symbol has its own edges (nameEdges).
+    const { start, end } = nameEdges(variation);
+    // A name ending in a free-standing symbol ("Oak &") is only matched with its capital (smartBrandMatch): here, without case, never.
+    if (end !== E) return;
 
     // Create patterns with word boundaries
     // Basic word boundary pattern
-    patterns.push({ key, re: rx(`${S}${escaped}${E}`, 'iu') });
+    patterns.push({ key, re: rx(`${start}${escaped}${end}`, 'iu') });
 
     // Pattern for hyphenated compounds (e.g., "brand-name-based")
-    patterns.push({ key, re: rx(`${S}${escaped}(?:-[\\p{L}\\p{N}_]+)*${E}`, 'iu') });
+    patterns.push({ key, re: rx(`${start}${escaped}(?:-[\\p{L}\\p{N}_]+)*${end}`, 'iu') });
 
     // Pattern for possessive forms
-    patterns.push({ key, re: rx(`${S}${escaped}'s?${E}`, 'iu') });
+    patterns.push({ key, re: rx(`${start}${escaped}'s?${E}`, 'iu') });
 
     // Pattern allowing for common suffixes
-    patterns.push({ key, re: rx(`${S}${escaped}(?:\\s+(?:inc|llc|ltd|corp|corporation|company|co)\\.?)?${E}`, 'iu') });
+    if (end === E) patterns.push({ key, re: rx(`${start}${escaped}(?:\\s+(?:inc|llc|ltd|corp|corporation|company|co)\\.?)?${E}`, 'iu') });
   });
   
   return patterns;

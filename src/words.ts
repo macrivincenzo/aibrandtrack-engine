@@ -51,6 +51,28 @@ export function sameName(a: string, b: string): boolean {
 }
 
 /**
+ * Symbols that stand for a word in a name: "&" (and), "+" (plus), "@" (at). They are part of the name and are never
+ * dropped to make another spelling of it: without its "&", "Oak&" is the ordinary word "oak" and "oak and pine"
+ * counted as the company (found 2026-12-20); "AT&T" became the Swedish word "att", "H&M" the "hm" of "Hm, ...".
+ */
+export const NAME_SYMBOLS = /[&+@]/;
+
+const SPELLED_SYMBOL: Record<string, string> = { '&': 'and', '+': 'plus', '@': 'at' };
+
+/**
+ * A name with each "&", "+" and "@" that is glued to a word on one side only spelled out: "Oak&" → "Oakand" (its site would be
+ * oakand.com), "Disney+" → "Disneyplus", "@Home" → "atHome". A symbol inside a word ("H&M", "AT&T") or standing alone ("Barnes & Noble")
+ * stays as it is. For spellings that have no symbols: host labels and spelled variations of a name.
+ */
+export function spellEdgeSymbols(name: string): string {
+  return name.replace(/[&+@]/g, (m: string, at: number) => {
+    const left = /[\p{L}\p{N}]$/u.test(name.slice(0, at));
+    const right = /^[\p{L}\p{N}]/u.test(name.slice(at + 1));
+    return left !== right ? SPELLED_SYMBOL[m] : m;
+  });
+}
+
+/**
  * A regex for a whole word or phrase. `source` is a regex fragment (use escapeRegex for plain text).
  * `prefix: true` only needs the start to be a word start ("skyrocket" also matches "skyrocketing").
  */

@@ -7,6 +7,17 @@
   aliases, competitors and the alias and tracked-name matches in scoring. "Cornel’s Plumbing" in an answer is now "Cornel's
   Plumbing" on the list, and the other way round. Only the comparison changes; answer text is untouched. ʼ (U+02BC) is not
   folded. Same rule as the AI Brand Track product (`foldApostrophes`, `nameSource`, `nameKey`, `sameName`, exported).
+- **A symbol in a name is never dropped** (`&`, `+`, `@`). Dropped, a name that ends with one became an ordinary word:
+  "Oak&" was "oak", so "oak and pine" and "solid oak & pine" counted as the company; "AT&T" was the Swedish word "att"
+  and "H&M" the "hm" of "Hm, ...". Now a symbol between two parts of a name may be written "&", "+" or "and"
+  ("Plumbing & Drain" = "Plumbing + Drain" = "Plumbing and Drain"); inside a word it is never spelled out ("P&G" was
+  "png", "H&S" "hands"), only & and + swap ("H+M"); a symbol glued to one word at the edge is spelled into it ("Oak&"
+  → "oakand", "Disney+" → "disneyplus", "@Home" → "athome"); "Oak &" with a space counts only where no word follows and
+  with the name's own capital; a name that starts with a free-standing symbol ("& Other Stories") counts with the
+  name's own capital ("bread & other stories" does not). Rather missed than counted: "Disney Plus", "Tom and Co" for
+  "Tom & Co", and "Oak &" at the end of a list line. Same rule as the AI Brand Track product
+  (`NAME_SYMBOLS`, `spellEdgeSymbols`, exported; `test/symbol-parity.json`, 219 cases). Recounting open rounds 1 and 2 changes no
+  answer; their published results are not rewritten.
 
 ### Changed
 - **ChatGPT and Gemini are read as DataForSEO tasks** (`task_post`, then `task_get/advanced/$id`), no longer through
