@@ -9,7 +9,7 @@
 import { getBrandDetectionConfig } from './brand-detection-config.js';
 // Word edges in every language: JavaScript's \b and \w only know a-z, so a name starting with Å, Ä or Ö was never
 // found, a short name was found inside a longer word, and the cleaned name lost its non-ASCII letters.
-import { WORD_START as S, WORD_END as E } from '../words.js';
+import { WORD_START as S, WORD_END as E, foldApostrophes } from '../words.js';
 
 /**
  * Patterns with Unicode classes cost about twice as much to build, and the same name's patterns are built for every
@@ -227,8 +227,9 @@ const blank = (text: string, re: RegExp) => text.replace(re, (m) => (/^\p{Ll}/u.
 
 /** The text with the lowercase uses of such a name blanked out (same length, so positions stay). */
 export function maskOrdinaryUse(text: string, brandName: string): string {
-  const name = brandName.trim();
-  let out = text;
+  // Apostrophe marks as one (words.ts): this text is only compared, never shown.
+  const name = foldApostrophes(brandName).trim();
+  let out = foldApostrophes(text);
   if (isCaseSensitiveName(name)) out = blank(out, rx(`${S}${escapeRegex(name)}${E}(?!\\.\\p{L}{2,})`, 'giu'));
   // "Notion Labs": the short form "Notion" is matched too, so a lowercase "notion" is as ordinary here as for "Notion".
   // A lowercase use of the whole name ("notion labs") is left alone.
@@ -257,6 +258,10 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   matchType: 'exact' | 'abbreviation' | 'fullname' | 'parentheses' | 'contains' | 'prefix' | 'overlap' | 'fuzzy' | 'none';
   confidence: number;
 } {
+  // Apostrophe marks as one, in the answer and in the name (words.ts): "Cornel's" is "Cornel’s". Same length, so
+  // positions hold; the text is only compared here.
+  text = foldApostrophes(text);
+  brandName = foldApostrophes(brandName);
   // IMPORTANT: Strip markdown formatting first!
   const cleanText = opts.freeText ? maskOrdinaryUse(stripMarkdown(text), brandName) : stripMarkdown(text);
   const textLower = cleanText.toLowerCase();
@@ -677,8 +682,13 @@ function brandPatterns(brandName: string, variations?: string[]): { key: string;
   const config = getBrandDetectionConfig();
   
   // Get aliases from config if available
-  const configAliases = config.brandAliases.get(brandName) || 
-                        config.brandAliases.get(brandName.toLowerCase()) || [];
+  // brandName comes here with its apostrophe marks folded (detectBrandMention): a key set with another mark is found
+  // too, with the same exact-then-lower-case lookup as before, and its aliases are folded like the text.
+  const aliasesFor = (name: string) => {
+    for (const [key, list] of config.brandAliases) if (foldApostrophes(key) === name) return list;
+    return undefined;
+  };
+  const configAliases = (aliasesFor(brandName) || aliasesFor(brandName.toLowerCase()) || []).map(foldApostrophes);
   
   // Initials are not a mention: "ABC" in an answer is not "Acme Brand Co". A short form only counts
   // when it is set as an alias for the brand.
@@ -752,6 +762,10 @@ export function detectBrandMention(
     customVariations = [],
     excludeNegativeContext = false
   } = options;
+  // Apostrophe marks as one, in the answer, the name and its spellings (words.ts). Only compared, never shown.
+  text = foldApostrophes(text);
+  brandName = foldApostrophes(brandName);
+  const variationsGiven = customVariations.map(foldApostrophes);
   
   // Strip markdown formatting for cleaner matching
   const cleanedText = maskOrdinaryUse(stripMarkdown(text), brandName);
@@ -777,7 +791,7 @@ export function detectBrandMention(
   // A whole-word pattern is only run when its text is in the answer at all (cheap test first).
   const lowerText = cleanedText.toLowerCase();
   const patterns = wholeWordOnly
-    ? brandPatterns(brandName, customVariations).filter((p) => lowerText.includes(p.key)).map((p) => p.re)
+    ? brandPatterns(brandName, variationsGiven).filter((p) => lowerText.includes(p.key)).map((p) => p.re)
     : [new RegExp(escapeRegex(brandName), caseSensitive ? 'g' : 'gi')];
   
   // Search with each pattern

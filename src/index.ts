@@ -71,7 +71,7 @@ export {
   addBrandAliases,
   resetBrandDetectionConfig,
 } from './detection/brand-detection-config.js';
-export { WORD_START, WORD_END, escapeRegex, wholeWord, hasWholePhrase } from './words.js';
+export { WORD_START, WORD_END, escapeRegex, wholeWord, hasWholePhrase, foldApostrophes, nameSource, nameKey, sameName } from './words.js';
 
 // Engines and citations
 export {

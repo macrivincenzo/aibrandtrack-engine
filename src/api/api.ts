@@ -24,6 +24,7 @@ import type { AIResponse, CompanyRanking, Sentiment } from '../types.js';
 import { detectBrandMention } from '../detection/brand-detection-utils.js';
 import { getBrandDetectionOptions } from '../detection/brand-detection-config.js';
 import { ownBrandNamedIn, ownDomainOf } from '../detection/own-site.js';
+import { sameName } from '../words.js';
 import { LOG_PREFIX, silentLogger, type Logger } from '../logger.js';
 import type { ScreenContext } from '../screen/screen.js';
 
@@ -414,7 +415,7 @@ export function createApiEngine(options: ApiEngineOptions = {}): ApiEngineClient
     // Who is named: the text decides, by the one rule (names, aliases, links to the own site).
     const brandMentioned = ownBrandNamedIn(text, brand, sources);
     const competitors = ctx.competitors.filter(
-      (c) => c !== brandName && !ctx.brandNames.includes(c) && detectBrandMention(text, c, getBrandDetectionOptions(c)).mentioned,
+      (c) => !sameName(c, brandName) && !ctx.brandNames.some((b) => sameName(b, c)) && detectBrandMention(text, c, getBrandDetectionOptions(c)).mentioned,
     );
 
     const readerKey = keyOf('reader');
