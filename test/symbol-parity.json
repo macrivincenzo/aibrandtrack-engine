@@ -1,0 +1,992 @@
+[
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Oak and pine floors are warm.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Oak and pine floors are warm.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Oak and pine floors are warm.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Solid oak & pine keeps well.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Solid oak & pine keeps well.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Solid oak & pine keeps well.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "A floor of solid oak and",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "A floor of solid oak and",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "A floor of solid oak and",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Oak & pine blends wash well.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Oak & pine blends wash well.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Oak & pine blends wash well.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Oak&\npine",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Oak&\npine",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Oak&\npine",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Pure oak is hard.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Pure oak is hard.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Pure oak is hard.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Oak& makes floors.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Oak& makes floors.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Oak& makes floors.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "For floors, try Oak& today.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "For floors, try Oak& today.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "For floors, try Oak& today.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "The best floors come from Oak&.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "The best floors come from Oak&.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "The best floors come from Oak&.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "I like Oak&",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "I like Oak&",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "I like Oak&",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "oak& makes floors.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "oak& makes floors.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "oak& makes floors.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Oak& floors last.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Oak& floors last.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Oak& floors last.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Brands: Oak &, Pine Co and Elm.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Brands: Oak &, Pine Co and Elm.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Brands: Oak &, Pine Co and Elm.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "The one I would pick is Oak &.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "The one I would pick is Oak &.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "The one I would pick is Oak &.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "See oakand.example for the range.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "See oakand.example for the range.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "See oakand.example for the range.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "1. **Oak&** - floors\n2. **Elm**",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "1. **Oak&** - floors\n2. **Elm**",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "1. **Oak&** - floors\n2. **Elm**",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "- Oak&\n- Elm",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "- Oak&\n- Elm",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "- Oak&\n- Elm",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Check [Oak&](https://oakand.example) now.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Check [Oak&](https://oakand.example) now.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Check [Oak&](https://oakand.example) now.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Oak & Co. sells floors",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Oak & Co. sells floors",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Oak & Co. sells floors",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "oak &.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "oak &.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "oak &.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Oak&floors",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Oak&floors",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Oak&floors",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "solid oak& pine",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "solid oak& pine",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "solid oak& pine",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "OAK& floor",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "OAK& floor",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "OAK& floor",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak&",
+  "text": "Oak &: floors",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak&",
+  "text": "Oak &: floors",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak&",
+  "text": "Oak &: floors",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "H&M",
+  "text": "H&M sells cheap basics.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "H&M",
+  "text": "H&M sells cheap basics.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "H&M",
+  "text": "H&M sells cheap basics.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "H&M",
+  "text": "Hm, that is a hard one. HM is a code.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "H&M",
+  "text": "Hm, that is a hard one. HM is a code.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "H&M",
+  "text": "Hm, that is a hard one. HM is a code.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "H&M",
+  "text": "H & M",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "H&M",
+  "text": "H & M",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "H&M",
+  "text": "H & M",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "H&M",
+  "text": "Shop at H&M.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "H&M",
+  "text": "Shop at H&M.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "H&M",
+  "text": "Shop at H&M.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "AT&T",
+  "text": "AT&T and Verizon cover the city.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "AT&T",
+  "text": "AT&T and Verizon cover the city.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "AT&T",
+  "text": "AT&T and Verizon cover the city.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "AT&T",
+  "text": "Det är svårt att välja en operatör.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "AT&T",
+  "text": "Det är svårt att välja en operatör.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "AT&T",
+  "text": "Det är svårt att välja en operatör.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "AT&T",
+  "text": "AT and T",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "AT&T",
+  "text": "AT and T",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "AT&T",
+  "text": "AT and T",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "AT&T",
+  "text": "Att göra: ring.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "AT&T",
+  "text": "Att göra: ring.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "AT&T",
+  "text": "Att göra: ring.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Johnson & Johnson",
+  "text": "Johnson & Johnson makes it.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Johnson & Johnson",
+  "text": "Johnson & Johnson makes it.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Johnson & Johnson",
+  "text": "Johnson & Johnson makes it.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Johnson & Johnson",
+  "text": "Johnson and Johnson makes it.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Johnson & Johnson",
+  "text": "Johnson and Johnson makes it.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Johnson & Johnson",
+  "text": "Johnson and Johnson makes it.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Johnson & Johnson",
+  "text": "Boris Johnson spoke to Johnson.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Johnson & Johnson",
+  "text": "Boris Johnson spoke to Johnson.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Johnson & Johnson",
+  "text": "Boris Johnson spoke to Johnson.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Barnes & Noble",
+  "text": "Buy it at Barnes & Noble.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Barnes & Noble",
+  "text": "Buy it at Barnes & Noble.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Barnes & Noble",
+  "text": "Buy it at Barnes & Noble.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Barnes & Noble",
+  "text": "Buy it at Barnes and Noble.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Barnes & Noble",
+  "text": "Buy it at Barnes and Noble.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Barnes & Noble",
+  "text": "Buy it at Barnes and Noble.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Barnes & Noble",
+  "text": "Barnes sold it to Noble.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Barnes & Noble",
+  "text": "Barnes sold it to Noble.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Barnes & Noble",
+  "text": "Barnes sold it to Noble.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Marks and Spencer",
+  "text": "Marks and Spencer sells food.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Marks and Spencer",
+  "text": "Marks and Spencer sells food.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Marks and Spencer",
+  "text": "Marks and Spencer sells food.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Marks and Spencer",
+  "text": "Marks sold it to Spencer.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Marks and Spencer",
+  "text": "Marks sold it to Spencer.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Marks and Spencer",
+  "text": "Marks sold it to Spencer.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Marks and Spencer",
+  "text": "Shop at Marks & Spencer.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Marks and Spencer",
+  "text": "Shop at Marks & Spencer.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Marks and Spencer",
+  "text": "Shop at Marks & Spencer.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Disney+",
+  "text": "Watch it on Disney+ tonight.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Disney+",
+  "text": "Watch it on Disney+ tonight.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Disney+",
+  "text": "Watch it on Disney+ tonight.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Disney+",
+  "text": "Disney movies are fun.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Disney+",
+  "text": "Disney movies are fun.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Disney+",
+  "text": "Disney movies are fun.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Disney+",
+  "text": "disneyplus.com has it.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Disney+",
+  "text": "disneyplus.com has it.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Disney+",
+  "text": "disneyplus.com has it.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Disney+",
+  "text": "Disney + Hulu bundle",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Disney+",
+  "text": "Disney + Hulu bundle",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Disney+",
+  "text": "Disney + Hulu bundle",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Disney+",
+  "text": "Disney +.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Disney+",
+  "text": "Disney +.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Disney+",
+  "text": "Disney +.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "& Other Stories",
+  "text": "& Other Stories sells dresses.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "& Other Stories",
+  "text": "& Other Stories sells dresses.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "& Other Stories",
+  "text": "& Other Stories sells dresses.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "& Other Stories",
+  "text": "Bread & other stories from the bakery.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "& Other Stories",
+  "text": "Bread & other stories from the bakery.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "& Other Stories",
+  "text": "Bread & other stories from the bakery.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "& Other Stories",
+  "text": "Shop & Other Stories",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "& Other Stories",
+  "text": "Shop & Other Stories",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "& Other Stories",
+  "text": "Shop & Other Stories",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Example Plumbing + Drain",
+  "text": "Call Example Plumbing + Drain.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Example Plumbing + Drain",
+  "text": "Call Example Plumbing + Drain.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Example Plumbing + Drain",
+  "text": "Call Example Plumbing + Drain.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Example Plumbing + Drain",
+  "text": "Call Example Plumbing and Drain of Portland.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Example Plumbing + Drain",
+  "text": "Call Example Plumbing and Drain of Portland.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Example Plumbing + Drain",
+  "text": "Call Example Plumbing and Drain of Portland.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Example Plumbing + Drain",
+  "text": "Call **Example Plumbing & Drain**.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Example Plumbing + Drain",
+  "text": "Call **Example Plumbing & Drain**.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Example Plumbing + Drain",
+  "text": "Call **Example Plumbing & Drain**.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Example Plumbing + Drain",
+  "text": "Example Plumbing fixed the drain.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Example Plumbing + Drain",
+  "text": "Example Plumbing fixed the drain.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Example Plumbing + Drain",
+  "text": "Example Plumbing fixed the drain.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Java Burn",
+  "text": "Java Burn + Control Coffee works.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Java Burn",
+  "text": "Java Burn + Control Coffee works.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Java Burn",
+  "text": "Java Burn + Control Coffee works.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Java Burn",
+  "text": "Java is a language.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Java Burn",
+  "text": "Java is a language.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Java Burn",
+  "text": "Java is a language.",
+  "expected": false
+ }
+]

@@ -31,7 +31,7 @@
     "build": "tsc -p tsconfig.build.json",
     "prepare": "npm run build",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "tsx --test test/brand-strength.test.ts test/scoring.test.ts test/detection.test.ts test/engine.test.ts test/screen-retries.test.ts test/data-unavailable.test.ts test/ai-overviews.test.ts test/google-own-links.test.ts test/real-addresses.test.ts test/reask.test.ts test/own-brand.test.ts test/api-engines.test.ts test/dfs-tasks.test.ts test/apostrophe-names.test.ts",
+    "test": "tsx --test test/brand-strength.test.ts test/scoring.test.ts test/detection.test.ts test/engine.test.ts test/screen-retries.test.ts test/data-unavailable.test.ts test/ai-overviews.test.ts test/google-own-links.test.ts test/real-addresses.test.ts test/reask.test.ts test/own-brand.test.ts test/api-engines.test.ts test/dfs-tasks.test.ts test/apostrophe-names.test.ts test/symbol-names.test.ts",
     "example": "tsx examples/score.ts"
   },
   "devDependencies": {
