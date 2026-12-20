@@ -867,13 +867,13 @@
   "check": "own",
   "name": "& Other Stories",
   "text": "Shop & Other Stories",
-  "expected": false
+  "expected": true
  },
  {
   "check": "detect",
   "name": "& Other Stories",
   "text": "Shop & Other Stories",
-  "expected": false
+  "expected": true
  },
  {
   "check": "smart",
@@ -987,6 +987,330 @@
   "check": "smart",
   "name": "Java Burn",
   "text": "Java is a language.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak &",
+  "text": "Brands: Oak &, Elm",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "Oak &",
+  "text": "Brands: Oak &, Elm",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "Oak &",
+  "text": "Brands: Oak &, Elm",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "Oak &",
+  "text": "Look for solid oak &.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak &",
+  "text": "Look for solid oak &.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak &",
+  "text": "Look for solid oak &.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "Oak &",
+  "text": "Oak & pine",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "Oak &",
+  "text": "Oak & pine",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "Oak &",
+  "text": "Oak & pine",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "& Other Stories",
+  "text": "I bought it at & Other Stories.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "& Other Stories",
+  "text": "I bought it at & Other Stories.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "& Other Stories",
+  "text": "I bought it at & Other Stories.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "& Other Stories",
+  "text": "- Kotn\n- & Other Stories",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "& Other Stories",
+  "text": "- Kotn\n- & Other Stories",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "& Other Stories",
+  "text": "- Kotn\n- & Other Stories",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "& Other Stories",
+  "text": "Try **& Other Stories** now",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "& Other Stories",
+  "text": "Try **& Other Stories** now",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "& Other Stories",
+  "text": "Try **& Other Stories** now",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "& Other Stories",
+  "text": "Visit [& Other Stories](https://stories.example)",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "& Other Stories",
+  "text": "Visit [& Other Stories](https://stories.example)",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "& Other Stories",
+  "text": "Visit [& Other Stories](https://stories.example)",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "&Tradition",
+  "text": "Chairs by &Tradition are iconic.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "&Tradition",
+  "text": "Chairs by &Tradition are iconic.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "&Tradition",
+  "text": "Chairs by &Tradition are iconic.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "&Tradition",
+  "text": "- Hay\n- &Tradition",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "&Tradition",
+  "text": "- Hay\n- &Tradition",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "&Tradition",
+  "text": "- Hay\n- &Tradition",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "&Tradition",
+  "text": "A long tradition of chairs.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "&Tradition",
+  "text": "A long tradition of chairs.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "&Tradition",
+  "text": "A long tradition of chairs.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "@Home",
+  "text": "Shop at @Home today.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "@Home",
+  "text": "Shop at @Home today.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "@Home",
+  "text": "Shop at @Home today.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "@Home",
+  "text": "Work from home today.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "@Home",
+  "text": "Work from home today.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "@Home",
+  "text": "Work from home today.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "@Home",
+  "text": "See athome.example",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "@Home",
+  "text": "See athome.example",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "@Home",
+  "text": "See athome.example",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "P&G",
+  "text": "Save the image as PNG.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "P&G",
+  "text": "Save the image as PNG.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "P&G",
+  "text": "Save the image as PNG.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "P&G",
+  "text": "P&G makes soap.",
+  "expected": true
+ },
+ {
+  "check": "detect",
+  "name": "P&G",
+  "text": "P&G makes soap.",
+  "expected": true
+ },
+ {
+  "check": "smart",
+  "name": "P&G",
+  "text": "P&G makes soap.",
+  "expected": true
+ },
+ {
+  "check": "own",
+  "name": "H&S",
+  "text": "Wash your hands often.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "H&S",
+  "text": "Wash your hands often.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "H&S",
+  "text": "Wash your hands often.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "S&S",
+  "text": "The sands of time.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "S&S",
+  "text": "The sands of time.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "S&S",
+  "text": "The sands of time.",
+  "expected": false
+ },
+ {
+  "check": "own",
+  "name": "C&A",
+  "text": "She works as a CNA.",
+  "expected": false
+ },
+ {
+  "check": "detect",
+  "name": "C&A",
+  "text": "She works as a CNA.",
+  "expected": false
+ },
+ {
+  "check": "smart",
+  "name": "C&A",
+  "text": "She works as a CNA.",
   "expected": false
  }
 ]

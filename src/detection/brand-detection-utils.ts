@@ -154,7 +154,15 @@ const LEAD = '(?<![\\p{L}\\p{N}]\\s*)';
 const TRAIL = '(?![\\p{L}\\p{N}]|\\s+[\\p{L}\\p{N}])';
 function nameEdges(name: string): { start: string; end: string } {
   const n = name.trim();
-  return { start: /^[&+@]/.test(n) ? LEAD : S, end: /\s[&+@]$/.test(n) ? TRAIL : E };
+  return { start: /^[&+@]\s/.test(n) ? LEAD : S, end: /\s[&+@]$/.test(n) ? TRAIL : E };
+}
+
+/** True when `found` starts its first letter in the case `name` does, if the name's first letter is a capital. */
+function sameCapital(found: string, name: string): boolean {
+  const want = /\p{L}/u.exec(name)?.[0];
+  if (!want || want === want.toLowerCase()) return true;
+  const got = /\p{L}/u.exec(found)?.[0];
+  return !!got && got !== got.toLowerCase();
 }
 
 /** A link or image keeps its words, and a space where it touches a letter: "Plausible[Plausible](url)" is two words. */
@@ -292,7 +300,17 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   const exactPattern = rx(`${start}${escapeRegex(brandLower)}${end}`, 'iu');
   if (exactPattern.test(cleanText)) {
     const match = cleanText.match(exactPattern);
-    return { found: true, matchedText: match?.[0] || brandName, matchType: 'exact', confidence: 1.0 };
+    // "Oak &" stored with its space: only with the name's own capital, as for the spaced form below.
+    if (!freeEnd || sameCapital(match?.[0] ?? '', brandName)) return { found: true, matchedText: match?.[0] || brandName, matchType: 'exact', confidence: 1.0 };
+  }
+
+  // "& Other Stories" after a word ("at & Other Stories", a list item after another, which the clean text joins): counted
+  // when the word after the symbol has the name's own capital. "Bread & other stories" is ordinary words.
+  if (start === LEAD) {
+    const after = rx(`${S}${escapeRegex(brandName.trim())}${E}`, 'giu');
+    for (const m of cleanText.matchAll(after)) {
+      if (sameCapital(m[0], brandName)) return { found: true, matchedText: m[0], matchType: 'exact', confidence: 0.9 };
+    }
   }
 
   // "Oak &" for "Oak&": the name with a space before the symbol it ends with. Counted only where no word follows the
@@ -300,9 +318,8 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
   const glued = rx('^(.*[\\p{L}\\p{N}])([&+])$', 'u').exec(brandName.trim());
   if (glued) {
     const spaced = rx(`${S}${escapeRegex(glued[1])}\\s+${escapeRegex(glued[2])}${TRAIL}`, 'giu');
-    const capital = /^\p{Lu}/u.test(glued[1]);
     for (const m of cleanText.matchAll(spaced)) {
-      if (!capital || /^\p{Lu}/u.test(m[0])) return { found: true, matchedText: m[0], matchType: 'exact', confidence: 0.9 };
+      if (sameCapital(m[0], glued[1])) return { found: true, matchedText: m[0], matchType: 'exact', confidence: 0.9 };
     }
   }
   
@@ -514,6 +531,7 @@ export function smartBrandMatch(text: string, brandName: string, opts: { freeTex
     const fuzzyPattern = rx(`${edge.start}${escapeRegex(variation)}${edge.end}`, 'iu');
     if (fuzzyPattern.test(cleanText)) {
       const match = cleanText.match(fuzzyPattern);
+      if (edge.end !== E && !sameCapital(match?.[0] ?? '', brandName)) continue;
       return { found: true, matchedText: match?.[0] || variation, matchType: 'fuzzy', confidence: 0.70 };
     }
   }
@@ -643,8 +661,12 @@ export function generateBrandVariations(brandName: string): string[] {
   // other spelling: "and other stories" is ordinary words.
   const spelledEdge = spellEdgeSymbols(normalized);
   if (spelledEdge !== normalized) variations.add(spelledEdge);
-  const inner = (word: string, symbol: RegExp) => normalized.replace(symbol, (m: string, at: number) =>
-    rx('[\\p{L}\\p{N}]\\s*$', 'u').test(normalized.slice(0, at)) && rx('^\\s*[\\p{L}\\p{N}]', 'u').test(normalized.slice(at + 1)) ? word : m);
+  // A word ("and", "n", "plus") only where the symbol stands alone between two words: inside a word it makes another
+  // word ("P&G" → "png", "H&S" → "hands", "S&S" → "sands"). The other symbol may stand in either place ("H+M").
+  const inner = (word: string, symbol: RegExp) => normalized.replace(symbol, (m: string, at: number) => {
+    const gap = /^[&+]$/.test(word) ? '\\s*' : '\\s+';
+    return rx(`[\\p{L}\\p{N}]${gap}$`, 'u').test(normalized.slice(0, at)) && rx(`^${gap}[\\p{L}\\p{N}]`, 'u').test(normalized.slice(at + 1)) ? word : m;
+  });
   for (const [symbol, words] of [[/&/g, ['and', 'n', '+']], [/\+/g, ['plus', 'and', '&']]] as const) {
     for (const word of words) {
       const spelled = inner(word, symbol);
@@ -739,6 +761,8 @@ function brandPatterns(brandName: string, variations?: string[]): { key: string;
     const key = variation.toLowerCase();
     // A name that begins or ends with a free-standing symbol has its own edges (nameEdges).
     const { start, end } = nameEdges(variation);
+    // A name ending in a free-standing symbol ("Oak &") is only matched with its capital (smartBrandMatch): here, without case, never.
+    if (end !== E) return;
 
     // Create patterns with word boundaries
     // Basic word boundary pattern

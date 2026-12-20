@@ -57,15 +57,15 @@ export function sameName(a: string, b: string): boolean {
  */
 export const NAME_SYMBOLS = /[&+@]/;
 
-const SPELLED_SYMBOL: Record<string, string> = { '&': 'and', '+': 'plus' };
+const SPELLED_SYMBOL: Record<string, string> = { '&': 'and', '+': 'plus', '@': 'at' };
 
 /**
- * A name with each "&" and "+" that is glued to a word on one side only spelled out: "Oak&" → "Oakand" (its site would be
- * oakand.com), "Disney+" → "Disneyplus". A symbol inside a word ("H&M", "AT&T") or standing alone ("Barnes & Noble")
+ * A name with each "&", "+" and "@" that is glued to a word on one side only spelled out: "Oak&" → "Oakand" (its site would be
+ * oakand.com), "Disney+" → "Disneyplus", "@Home" → "atHome". A symbol inside a word ("H&M", "AT&T") or standing alone ("Barnes & Noble")
  * stays as it is. For spellings that have no symbols: host labels and spelled variations of a name.
  */
 export function spellEdgeSymbols(name: string): string {
-  return name.replace(/[&+]/g, (m: string, at: number) => {
+  return name.replace(/[&+@]/g, (m: string, at: number) => {
     const left = /[\p{L}\p{N}]$/u.test(name.slice(0, at));
     const right = /^[\p{L}\p{N}]/u.test(name.slice(at + 1));
     return left !== right ? SPELLED_SYMBOL[m] : m;

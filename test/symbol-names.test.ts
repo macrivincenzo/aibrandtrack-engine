@@ -33,7 +33,7 @@ test('ordinary words are never a name with a symbol', () => {
 });
 
 test('a symbol is never dropped to make another spelling of the name', () => {
-  for (const [name, plain] of [['Oak&', 'oak'], ['AT&T', 'att'], ['H&M', 'hm'], ['Disney+', 'disney'], ['& Other Stories', 'other stories']]) {
+  for (const [name, plain] of [['Oak&', 'oak'], ['AT&T', 'att'], ['H&M', 'hm'], ['Disney+', 'disney'], ['& Other Stories', 'other stories'], ['P&G', 'png'], ['P&G', 'pandg'], ['H&S', 'hands'], ['@Home', 'home']]) {
     assert.equal(generateBrandVariations(name).map((v) => v.trim()).includes(plain), false, `${name} → ${plain}`);
   }
   assert.ok(generateBrandVariations('Oak&').includes('oakand'));
@@ -44,6 +44,7 @@ test('a symbol is never dropped to make another spelling of the name', () => {
 test('spellEdgeSymbols spells only a symbol glued to one word', () => {
   assert.equal(spellEdgeSymbols('Oak&'), 'Oakand');
   assert.equal(spellEdgeSymbols('Disney+'), 'Disneyplus');
+  assert.equal(spellEdgeSymbols('@Home'), 'atHome');
   assert.equal(spellEdgeSymbols('H&M'), 'H&M');
   assert.equal(spellEdgeSymbols('Barnes & Noble'), 'Barnes & Noble');
 });
