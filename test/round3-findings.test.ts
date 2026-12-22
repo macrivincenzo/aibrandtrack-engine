@@ -10,7 +10,7 @@ import { decodeHtmlEntities } from '../src/words.js';
 const WOOL = { name: 'Wool&', aliases: [], url: 'https://wooland.com' };
 
 test('F4: HTML codes are read as the character ("Wool&amp; Harlowe" names Wool&)', () => {
-  assert.equal(decodeHtmlEntities('Wool&amp; Harlowe &#39;x&#x27; &quot;y&quot; &amp;lt;'), 'Wool& Harlowe \'x\' "y" &lt;');
+  assert.equal(decodeHtmlEntities('Wool&amp; Harlowe &#39;x&#x27; &quot;y&quot; &amp;amp;'), 'Wool& Harlowe \'x\' "y" &');
   const week38 = '## 4\\. Best for a comfortable, stylish ribbed look: Wool&amp; Harlowe\n\n![Harlowe Ribbed Dress](https://images.openai.com/static-rsc-1/x)';
   assert.equal(ownBrandNamedIn(week38, WOOL, []), true);
 });

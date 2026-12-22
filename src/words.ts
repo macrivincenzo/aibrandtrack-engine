@@ -86,16 +86,25 @@ export function hasWholePhrase(text: string, phrase: string): boolean {
 }
 
 /**
- * HTML character codes decoded the way a browser shows them, in one pass ("Wool&amp; Harlowe" is "Wool& Harlowe", round 3
- * F4): &amp; &lt; &gt; &quot; &apos; &nbsp;, a few typographic ones, and any numeric code (&#39; &#x27;). One pass, so
- * "&amp;lt;" becomes "&lt;" as a browser shows it, never "<". An unknown name is left as written.
+ * HTML character codes decoded ("Wool&amp; Harlowe" is "Wool& Harlowe", round 3 F4): &amp; &lt; &gt; &quot; &apos; &nbsp;,
+ * a few typographic ones, and any numeric code (&#39; &#x27;). Decoded until none is left, so a code written twice over
+ * ("&amp;amp;") reads as its character too, and decoding again changes nothing (the counter cleans a text more than once).
+ * An unknown name is left as written.
  */
 const HTML_NAMED: Record<string, string> = {
   amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
   lsquo: '\u2018', rsquo: '\u2019', ldquo: '\u201c', rdquo: '\u201d', ndash: '\u2013', mdash: '\u2014', hellip: '\u2026',
 };
 export function decodeHtmlEntities(text: string): string {
-  if (!text.includes('&')) return text;
+  let out = text;
+  for (let i = 0; i < 5 && out.includes('&'); i++) {
+    const next = decodeOnce(out);
+    if (next === out) break;
+    out = next;
+  }
+  return out;
+}
+function decodeOnce(text: string): string {
   return text.replace(/&(#\d{1,7}|#x[0-9a-f]{1,6}|[a-z]{2,8});/gi, (m, code: string) => {
     if (code[0] === '#') {
       const n = code[1] === 'x' || code[1] === 'X' ? parseInt(code.slice(2), 16) : parseInt(code.slice(1), 10);
