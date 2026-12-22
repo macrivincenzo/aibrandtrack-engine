@@ -84,3 +84,24 @@ export function wholeWord(source: string, opts: { prefix?: boolean; flags?: stri
 export function hasWholePhrase(text: string, phrase: string): boolean {
   return wholeWord(escapeRegex(phrase)).test(text);
 }
+
+/**
+ * HTML character codes decoded the way a browser shows them, in one pass ("Wool&amp; Harlowe" is "Wool& Harlowe", round 3
+ * F4): &amp; &lt; &gt; &quot; &apos; &nbsp;, a few typographic ones, and any numeric code (&#39; &#x27;). One pass, so
+ * "&amp;lt;" becomes "&lt;" as a browser shows it, never "<". An unknown name is left as written.
+ */
+const HTML_NAMED: Record<string, string> = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  lsquo: '\u2018', rsquo: '\u2019', ldquo: '\u201c', rdquo: '\u201d', ndash: '\u2013', mdash: '\u2014', hellip: '\u2026',
+};
+export function decodeHtmlEntities(text: string): string {
+  if (!text.includes('&')) return text;
+  return text.replace(/&(#\d{1,7}|#x[0-9a-f]{1,6}|[a-z]{2,8});/gi, (m, code: string) => {
+    if (code[0] === '#') {
+      const n = code[1] === 'x' || code[1] === 'X' ? parseInt(code.slice(2), 16) : parseInt(code.slice(1), 10);
+      return Number.isFinite(n) && n > 0 && n <= 0x10ffff && !(n >= 0xd800 && n <= 0xdfff) ? String.fromCodePoint(n) : m;
+    }
+    return HTML_NAMED[code.toLowerCase()] ?? m;
+  });
+}
+
