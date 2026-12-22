@@ -9,7 +9,7 @@
 import { getBrandDetectionConfig } from './brand-detection-config.js';
 // Word edges in every language: JavaScript's \b and \w only know a-z, so a name starting with Å, Ä or Ö was never
 // found, a short name was found inside a longer word, and the cleaned name lost its non-ASCII letters.
-import { WORD_START as S, WORD_END as E, foldApostrophes, spellEdgeSymbols } from '../words.js';
+import { WORD_START as S, WORD_END as E, decodeHtmlEntities, foldApostrophes, spellEdgeSymbols } from '../words.js';
 
 /**
  * Patterns with Unicode classes cost about twice as much to build, and the same name's patterns are built for every
@@ -175,9 +175,10 @@ function spaced(text: string, offset: number, whole: string, inner: string): str
 
 function stripMarkdownOnce(text: string): string {
   return text
-    // Images, also inside links ("[![ Name ](img)](link)"): the alt text stays, the picture address goes. Done first,
-    // in one pass, so no half link ("](link)") is left behind for the link rule below.
-    .replace(/!\[([^\]]*)\]\([^)]*\)/g, (m, alt: string, o: number, t: string) => spaced(t, o, m, alt))
+    // Images, also inside links ("[![ Name ](img)](link)"): the whole picture goes, its alt text too. A reader sees the
+    // picture, not the words behind it, so a name only there is not a mention (round 3 F2, owner's decision 2026-12-22).
+    // Done first, in one pass, so no half link ("](link)") is left behind for the link rule below.
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
     // Remove links: [text](url), "Plausible[Plausible](url)" keeps the two words apart
     .replace(/\[([^\]]+)\]\([^)]*\)/g, (m, label: string, o: number, t: string) => spaced(t, o, m, label))
     // Remove bold/italic: **text** or *text* or ***text***
@@ -205,7 +206,8 @@ function stripMarkdownOnce(text: string): string {
  * Idempotent: the text is cleaned until nothing changes, because the counter cleans it again (and again).
  */
 export function stripMarkdown(text: string): string {
-  let out = text;
+  // HTML character codes first, as a reader sees them ("Wool&amp;" is "Wool&", round 3 F4).
+  let out = decodeHtmlEntities(text);
   for (let i = 0; i < 5; i++) {
     const next = stripMarkdownOnce(out);
     if (next === out) break;

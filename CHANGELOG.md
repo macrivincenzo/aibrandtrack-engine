@@ -3,6 +3,11 @@
 ## 1.2.0 (not released; changes from 2026-12-15 and 2026-12-20)
 
 ### Fixed
+
+- Round 3 findings F2 and F4 (2026-12-22): HTML codes in an answer ("Wool&amp;amp; Harlowe") are decoded before names are
+  looked for, and a name that stands only in a picture's alt text is no longer counted (a reader does not see it).
+  Before, alt texts were kept, and two glued pictures could run their alt texts together, so such a name was counted
+  in some answers and missed in others by accident.
 - **Apostrophe marks in names count as one mark** (' ‘ ’), in both directions, in every name comparison: the own brand,
   aliases, competitors and the alias and tracked-name matches in scoring. "Cornel’s Plumbing" in an answer is now "Cornel's
   Plumbing" on the list, and the other way round. Only the comparison changes; answer text is untouched. ʼ (U+02BC) is not

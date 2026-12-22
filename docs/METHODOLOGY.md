@@ -57,7 +57,9 @@ You are named in an answer when your brand name, a spelling variant of it, or an
 short name you have confirmed) stands in the text of the answer as a whole word, or when the answer links to your own
 site, in its text or among the pages it cites. Link addresses and citation markers are taken out before the names are
 looked for, so a page of yours that is only cited is not counted as a mention of the name; a link to your own site
-counts by the link rule. A one-word name only counts with its capital letter, so an ordinary word is not taken for the
+counts by the link rule. The text is the words a reader sees: a picture is taken out whole, so a name that stands only
+in a picture's hidden description (its alt text) is not counted, and HTML codes are read as the character they stand
+for ("Wool&amp;amp; Harlowe" is "Wool&amp; Harlowe"). A one-word name only counts with its capital letter, so an ordinary word is not taken for the
 brand. A link counts only for a site of your own: a page on a shared host (a social network, a website builder's
 address, a directory) does not, and neither does your address inside another address or in an e-mail address.
 Competitors are found by their names. The text alone decides, the same rule is used for every engine, and the same rule

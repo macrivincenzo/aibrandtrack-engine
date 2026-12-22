@@ -51,7 +51,9 @@ is set. Screen reads get no position and count as neutral, so their Ranking is 2
 One rule for every engine, the product's rule: an answer names you when one of your names (your name, and any alias
 you give, such as a short name) stands as a whole word in the words a person reads, or when the answer links to your
 own site (in its text, or among the pages it cites). Link addresses and citation markers are taken out before the
-names are looked for. A one-word name only counts with its capital letter, so "a northwind of a place" is not
+names are looked for. A picture is taken out whole, its alt text too: a name only in a picture's hidden description is
+not counted, because a reader does not see it. HTML codes are read as the character they stand for ("Wool&amp;amp;" is
+"Wool&amp;"). A one-word name only counts with its capital letter, so "a northwind of a place" is not
 "Northwind". A link counts only for a site of your own: a page on a shared host (facebook.com/…, sites.google.com/…)
 does not, and neither does your address inside another address or an e-mail address. A reader model never decides who
 is named.
