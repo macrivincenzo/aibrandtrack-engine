@@ -34,9 +34,11 @@ again.
   alt text (F2, F4 of round 3), and "could not be read" said apart from "did not answer" (F5 of round 3).
 - **E-mails:** day-1 and weekly e-mails sent for real, only to the plus addresses in AI Brand Track's own inbox. No
   draft sent to any editor or site owner. WordPress not tested.
-- A limit on the round's measured cost was set before the start (not published).
+- A limit on the round's measured cost was set before the start (not published). The test script's guard counted only
+  the last 30 days, so it missed the moved weeks and would not have stopped the round in time. The limit was not reached.
 
-**What the plan asked for and this round did not do:** the reference reading (target 1); marking every line the
+**What the plan asked for and this round did not do:** the reference reading and counting the answers again with the
+engine (target 1); marking every line the
 customer sees as true, partly true or false (target 2; only the numbers were checked); and target 4b (a draft for every
 good page) was not counted.
 
@@ -110,8 +112,9 @@ or claims) against the businesses' own pages.
 | **All** | **61** | **5** | **0** | **16** |
 
 - **No sentence was made up** where the source could be read.
-- **The 16 that could not be checked** are from outlier.nyc, buttondown.com and ugmonk.com, which the reviewer's
-  network could not reach.
+- **The 16 that could not be checked:** 14 are from outlier.nyc, buttondown.com and ugmonk.com, which the reviewer's
+  network could not reach; 2 (Wool&'s technical change) describe how Fixer fetched and counted the page, which cannot
+  be redone afterwards.
 - **The most serious problems:**
   - **Outlier:** the text moved properties from another shirt's fabric page ("wrinkle resistant … perfect for travel")
     onto the Nylistic shirt, and the text did not say where to buy.
@@ -164,8 +167,10 @@ were free again.
   could not be reached from the reviewer's network).
 - **Does the text answer the question:** yes for 7 of 11; **4 answer only partly** (Outlier answers "best performance
   clothing for men" with one T-shirt; Wool&'s winter text; Ugmonk's two texts on the same page).
-- **The errors of this round did not come back:** no property moved between products (Outlier), no "where can I buy"
-  text that does not say where (Wool&), no "The price includes …" (Buttondown), no mixed-up card holder (Ugmonk).
+- **None of this round's errors showed up in the 11 new texts:** no property moved between products (Outlier), no
+  "where can I buy" text that does not say where (Wool&), no "The price includes …" (Buttondown), no mixed-up card
+  holder (Ugmonk). But Wool&'s "where can I buy" question and Ugmonk's card-holder question were not tried again in this
+  run (Fixer writes at most 3 texts per run), and Outlier's 3 texts held back by the sentence check cannot be seen.
 - No text has menu or template lines, and no text names or recommends another company or a marketplace.
 
 ## Files
@@ -174,7 +179,7 @@ were free again.
 | --- | --- |
 | [`data/answers.jsonl`](data/answers.jsonl) | Every answer of the 18 checks (6 accounts × day 1, week 1, week 2), word for word, exported from the saved checks without new calls: engine, question, how it was read, time, cited pages, the product's yes/no; also those in no count (`usable: false`, with the reason). 1,350 rows, 1,249 counted |
 
-The `savedAt` times are the real times of each answer, all on 22 December 2026. Because the clock was moved, the
+The `savedAt` times are the real times of each counted answer, all on 22 December 2026. Because the clock was moved, the
 product itself now dates the day-1 checks 14 days and the week-1 checks 7 days earlier than they ran.
 
 Not published: what the round cost, the accounts' addresses, and links that open an account.

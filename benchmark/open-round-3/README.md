@@ -1,8 +1,8 @@
 # Open round 3: results
 
 Our own quality test of the whole AI Brand Track product, the third that is open for anyone to check. The test was
-decided in [`PROTOCOL.md`](PROTOCOL.md) and pushed before anything was run (commit `02f11af`, 20 December 2026
-19:59:51 UTC). The first test account was made at 20:21:44 UTC; the last first check started at 22:33:25 UTC; the
+decided in [`PROTOCOL.md`](PROTOCOL.md) and pushed before anything was run (commit `02f11af`, committed 20 December 2026
+20:02:47 UTC, merged 20:05:17 UTC). The first test account was made at 20:21:44 UTC; the last first check started at 22:33:25 UTC; the
 extra weeks ran from 22:58 to 23:48 UTC. The round ended at 23:53 UTC.
 
 The product was the version on AI Brand Track's test server (branch `staging`, exactly the code of the product's main
@@ -92,7 +92,7 @@ Only Onyx Coffee Lab (rounds 1 and 2) and Plausible Analytics (round 2) are comp
 | `savvycal-1` | 73 | 29 | 29 | 73 |
 | `savvycal-2` | 75 | 29 | 29 | 75 |
 | `savvycal-3` | 75 | 36 | 36 | 75 |
-| **Day 1** | **1,293** | **565** | **566** | **1,292** |
+| **Day 1** | **1,293** | **625** | **626** | **1,292** |
 | Weekly checks (6) | 386 | 174 | 175 | **385** |
 
 Weekly checks, run 1 of each business: Onyx 29 of 70, Wool& 14 of 51, Marie Veronique 0 of 56, Plausible 44 of 60,
@@ -342,16 +342,16 @@ between 22:58 and 23:48 UTC.
 No code was changed during the round. These are what the round found; fixes came after it.
 
 - **F1. The day-1 e-mail asks about the short name although the customer had answered** (all three Onyx runs). The
-  day-1 run read the account once when it started; the answer was saved 3.6 to 6.2 seconds later, so the e-mail used the
+  day-1 run read the account once when it started; the answer was saved about 3.6 to 5.0 seconds later (up to 6.2 seconds in all six runs with the question), so the e-mail used the
   old state and asked "Is "Onyx" you?" without numbers. The same order (run started, then answer saved) happened in all six runs with a short-name
   question; Marie Veronique (answered No) still got numbers, likely because "Marie" alone was in no answer. Not
   studied in detail.
-- **F2. A name that stands only in a picture's alt text is not counted** (`wooland-2-32`). 1 answer in target 1, 3
-  lines in target 2.
+- **F2. A name that stands only in a picture's alt text is not counted** (`wooland-2-32`). 1 answer in target 1, 5
+  lines in target 2 (3 of Tracy's, 2 in the e-mail).
 - **F3. Gemini could not be read in three weekly checks in a row** (above).
-- **F4. `&amp;` in an answer is not decoded** (`wooland-1-week-38`). 1 answer in target 1, 3 lines in target 2.
+- **F4. `&amp;` in an answer is not decoded** (`wooland-1-week-38`). 1 answer in target 1, 6 lines in target 2 (3 of Tracy's, 3 in the e-mail).
 - **F5. "X answered 14 of the 15 questions" when the read failed.** A failed read and an AI that did not answer get
-  the same words, in Tracy and in the weekly e-mail. 6 lines in target 2.
+  the same words, in Tracy and in the weekly e-mail. 7 lines in target 2 (4 of Tracy's, 3 in the e-mail).
 - **F6. "The companies it named most" sometimes misses a company named more often.** It counts only each answer's
   saved competitor list; a company in the answer's text but not in the list is not counted. 6 lines in target 2.
 - **F7. The weekly e-mail calls something a change, or not, without support** (`wooland-1`, `transistor-1`). 2 lines.
@@ -380,10 +380,11 @@ No code was changed during the round. These are what the round found; fixes came
 - **Cost:** what the round cost is not published (protocol, section 5).
 - **Addresses:** no account address and no e-mail address except hello@aibrandtrack.com. The test accounts' plus
   addresses are replaced by "(the test account's address)"; every other e-mail address in the saved texts (Source
-  Hunter's recipients, an address in a Fixer text or in Tracy's view) by "(e-mail address at domain)". The answers
+  Hunter's recipients, an address in a Fixer text or in Tracy's view) by "(role address at domain)" or "(e-mail address
+  at domain)". The answers
   are word for word and contain no e-mail address.
 - **Links that open an account:** links in Tracy's view and the product's records that carry a sign-in token (fix,
-  approve) are replaced by "(signed link removed)", and the test server's address by "(test server)".
+  approve) are left out, and so is the test server's address.
 - **Ids** of the product's saved checks are left out of `data/weekly.json`.
 - **The product's own renderings of the e-mails** after the run (see target 2).
 - In `data/runs.json`, Source Hunter's saved record is published as `sourceHunter.record` (`trigger`, `leftOut`,
@@ -410,7 +411,7 @@ No code was changed during the round. These are what the round found; fixes came
 | [`facit.jsonl`](facit.jsonl), [`facit-instruction.md`](facit-instruction.md), [`facit-input/`](facit-input/) | The reference reading, its instruction as used in the run, and what each reading session was given |
 | [`hand-check.md`](hand-check.md) | 20 answers, the AI reader's yes/no for each, and the result |
 | [`results/`](results/) | Per target: the numbers, every mark, the hand-check readings (both seeds), and the e-mails as they arrived |
-| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-3/scripts/engine-vs-product.ts`, `… weekly.ts`, `… pick-hand-check.ts`, `… targets.ts`. No key needed. Run with the engine at `49438b4` |
+| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-3/scripts/engine-vs-product.ts`, `… weekly.ts`, `… pick-hand-check.ts`, `… targets.ts`. No key needed. Run with the engine at `49438b4`. The scripts rewrite their files in `results/` (and `pick-hand-check.ts` rewrites `hand-check.md` without the readings); `git checkout` restores the published versions |
 
 ## Who judged what
 
