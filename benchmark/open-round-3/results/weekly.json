@@ -1,0 +1,72 @@
+{
+ "answersCompared": 386,
+ "differentAnswers": 0,
+ "runs": [
+  {
+   "run": "onyx-1",
+   "answers": 70,
+   "engine": 29,
+   "product": 29,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "wooland-1",
+   "answers": 51,
+   "engine": 14,
+   "product": 14,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "marieveronique-1",
+   "answers": 56,
+   "engine": 0,
+   "product": 0,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "plausible-1",
+   "answers": 60,
+   "engine": 44,
+   "product": 44,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "transistor-1",
+   "answers": 75,
+   "engine": 57,
+   "product": 57,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  },
+  {
+   "run": "savvycal-1",
+   "answers": 74,
+   "engine": 30,
+   "product": 30,
+   "same": true,
+   "onceADayRule": {
+    "before": 400,
+    "after": 400
+   }
+  }
+ ]
+}

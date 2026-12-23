@@ -1,0 +1,114 @@
+{
+ "answersCompared": 1293,
+ "differentAnswers": [],
+ "runs": [
+  {
+   "run": "onyx-1",
+   "engine": "named in 35 of 72",
+   "product": "named in 35 of 72",
+   "same": true
+  },
+  {
+   "run": "wooland-1",
+   "engine": "named in 24 of 68",
+   "product": "named in 24 of 68",
+   "same": true
+  },
+  {
+   "run": "marieveronique-1",
+   "engine": "named in 0 of 69",
+   "product": "named in 0 of 69",
+   "same": true
+  },
+  {
+   "run": "plausible-1",
+   "engine": "named in 57 of 75",
+   "product": "named in 57 of 75",
+   "same": true
+  },
+  {
+   "run": "transistor-1",
+   "engine": "named in 52 of 75",
+   "product": "named in 52 of 75",
+   "same": true
+  },
+  {
+   "run": "savvycal-1",
+   "engine": "named in 29 of 73",
+   "product": "named in 29 of 73",
+   "same": true
+  },
+  {
+   "run": "onyx-2",
+   "engine": "named in 31 of 72",
+   "product": "named in 31 of 72",
+   "same": true
+  },
+  {
+   "run": "wooland-2",
+   "engine": "named in 21 of 68",
+   "product": "named in 21 of 68",
+   "same": true
+  },
+  {
+   "run": "marieveronique-2",
+   "engine": "named in 0 of 67",
+   "product": "named in 0 of 67",
+   "same": true
+  },
+  {
+   "run": "plausible-2",
+   "engine": "named in 57 of 75",
+   "product": "named in 57 of 75",
+   "same": true
+  },
+  {
+   "run": "transistor-2",
+   "engine": "named in 65 of 75",
+   "product": "named in 65 of 75",
+   "same": true
+  },
+  {
+   "run": "savvycal-2",
+   "engine": "named in 29 of 75",
+   "product": "named in 29 of 75",
+   "same": true
+  },
+  {
+   "run": "onyx-3",
+   "engine": "named in 40 of 69",
+   "product": "named in 40 of 69",
+   "same": true
+  },
+  {
+   "run": "wooland-3",
+   "engine": "named in 23 of 70",
+   "product": "named in 23 of 70",
+   "same": true
+  },
+  {
+   "run": "marieveronique-3",
+   "engine": "named in 0 of 65",
+   "product": "named in 0 of 65",
+   "same": true
+  },
+  {
+   "run": "plausible-3",
+   "engine": "named in 59 of 75",
+   "product": "named in 59 of 75",
+   "same": true
+  },
+  {
+   "run": "transistor-3",
+   "engine": "named in 67 of 75",
+   "product": "named in 67 of 75",
+   "same": true
+  },
+  {
+   "run": "savvycal-3",
+   "engine": "named in 36 of 75",
+   "product": "named in 36 of 75",
+   "same": true
+  }
+ ]
+}

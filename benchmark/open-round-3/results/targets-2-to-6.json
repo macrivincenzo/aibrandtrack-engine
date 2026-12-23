@@ -1,0 +1,990 @@
+{
+ "byGroup": {
+  "onyx": {
+   "runs": 3,
+   "reachedCheck": 3,
+   "target1": {
+    "answers": 213,
+    "same": 213
+   },
+   "target2": {
+    "tracyDay1": {
+     "true": 40
+    },
+    "tracyAfterWeek (new)": {
+     "true": 18
+    },
+    "weeklyEmail": {
+     "true": 11
+    },
+    "dayOneEmail (new)": {
+     "false": 6,
+     "true": 3
+    }
+   },
+   "target2CausedByTestAddress": 0,
+   "target3": {
+    "sentences": 141,
+    "withSource": 132
+   },
+   "target4": {
+    "a": 3,
+    "b": 3,
+    "bNothingToWriteTo": 0,
+    "bMiss": 0,
+    "oldTargetTwoDrafts": 2,
+    "of": 3
+   },
+   "target6": {
+    "under5min": 3,
+    "of": 3
+   }
+  },
+  "wooland": {
+   "runs": 3,
+   "reachedCheck": 3,
+   "target1": {
+    "answers": 206,
+    "same": 205
+   },
+   "target2": {
+    "tracyDay1": {
+     "true": 22,
+     "partly true": 3
+    },
+    "tracyAfterWeek (new)": {
+     "true": 7,
+     "partly true": 3
+    },
+    "weeklyEmail": {
+     "partly true": 4,
+     "true": 8
+    },
+    "dayOneEmail (new)": {
+     "true": 15,
+     "partly true": 2
+    }
+   },
+   "target2CausedByTestAddress": 0,
+   "target3": {
+    "sentences": 89,
+    "withSource": 87
+   },
+   "target4": {
+    "a": 2,
+    "b": 3,
+    "bNothingToWriteTo": 0,
+    "bMiss": 0,
+    "oldTargetTwoDrafts": 0,
+    "of": 3
+   },
+   "target6": {
+    "under5min": 3,
+    "of": 3
+   }
+  },
+  "marieveronique": {
+   "runs": 3,
+   "reachedCheck": 3,
+   "target1": {
+    "answers": 201,
+    "same": 201
+   },
+   "target2": {
+    "tracyDay1": {
+     "true": 19,
+     "partly true": 1
+    },
+    "tracyAfterWeek (new)": {
+     "true": 9
+    },
+    "weeklyEmail": {
+     "true": 7,
+     "partly true": 1
+    },
+    "dayOneEmail (new)": {
+     "true": 23,
+     "partly true": 1
+    }
+   },
+   "target2CausedByTestAddress": 0,
+   "target3": {
+    "sentences": 90,
+    "withSource": 86
+   },
+   "target4": {
+    "a": 3,
+    "b": 1,
+    "bNothingToWriteTo": 2,
+    "bMiss": 0,
+    "oldTargetTwoDrafts": 0,
+    "of": 3
+   },
+   "target6": {
+    "under5min": 3,
+    "of": 3
+   }
+  },
+  "plausible": {
+   "runs": 3,
+   "reachedCheck": 3,
+   "target1": {
+    "answers": 225,
+    "same": 225
+   },
+   "target2": {
+    "tracyDay1": {
+     "true": 40
+    },
+    "tracyAfterWeek (new)": {
+     "true": 24
+    },
+    "weeklyEmail": {
+     "true": 8,
+     "partly true": 1
+    },
+    "dayOneEmail (new)": {
+     "true": 21,
+     "partly true": 3
+    }
+   },
+   "target2CausedByTestAddress": 0,
+   "target3": {
+    "sentences": 143,
+    "withSource": 134
+   },
+   "target4": {
+    "a": 3,
+    "b": 3,
+    "bNothingToWriteTo": 0,
+    "bMiss": 0,
+    "oldTargetTwoDrafts": 2,
+    "of": 3
+   },
+   "target6": {
+    "under5min": 3,
+    "of": 3
+   }
+  },
+  "transistor": {
+   "runs": 3,
+   "reachedCheck": 3,
+   "target1": {
+    "answers": 225,
+    "same": 225
+   },
+   "target2": {
+    "tracyDay1": {
+     "true": 22
+    },
+    "tracyAfterWeek (new)": {
+     "true": 9
+    },
+    "weeklyEmail": {
+     "true": 6,
+     "partly true": 1
+    },
+    "dayOneEmail (new)": {
+     "true": 22,
+     "partly true": 1
+    }
+   },
+   "target2CausedByTestAddress": 0,
+   "target3": {
+    "sentences": 87,
+    "withSource": 84
+   },
+   "target4": {
+    "a": 2,
+    "b": 2,
+    "bNothingToWriteTo": 1,
+    "bMiss": 0,
+    "oldTargetTwoDrafts": 0,
+    "of": 3
+   },
+   "target6": {
+    "under5min": 3,
+    "of": 3
+   }
+  },
+  "savvycal": {
+   "runs": 3,
+   "reachedCheck": 3,
+   "target1": {
+    "answers": 223,
+    "same": 223
+   },
+   "target2": {
+    "tracyDay1": {
+     "partly true": 1,
+     "true": 40
+    },
+    "tracyAfterWeek (new)": {
+     "partly true": 1,
+     "true": 12
+    },
+    "weeklyEmail": {
+     "true": 11
+    },
+    "dayOneEmail (new)": {
+     "true": 21,
+     "partly true": 2
+    }
+   },
+   "target2CausedByTestAddress": 0,
+   "target3": {
+    "sentences": 40,
+    "withSource": 36
+   },
+   "target4": {
+    "a": 1,
+    "b": 3,
+    "bNothingToWriteTo": 0,
+    "bMiss": 0,
+    "oldTargetTwoDrafts": 3,
+    "of": 3
+   },
+   "target6": {
+    "under5min": 3,
+    "of": 3
+   }
+  }
+ },
+ "target2": {
+  "lines": 449,
+  "final": {
+   "true": 418,
+   "partly true": 25,
+   "false": 6
+  },
+  "againstProductData": {
+   "true": 433,
+   "partly true": 10,
+   "false": 6
+  },
+  "againstAnswers": {
+   "true": 431,
+   "partly true": 18
+  },
+  "byGroup": {
+   "tracyDay1": {
+    "true": 183,
+    "partly true": 5
+   },
+   "tracyAfterWeek (new)": {
+    "true": 79,
+    "partly true": 4
+   },
+   "weeklyEmail": {
+    "true": 51,
+    "partly true": 7
+   },
+   "dayOneEmail (new)": {
+    "true": 105,
+    "partly true": 9,
+    "false": 6
+   }
+  },
+  "partlyTrueCausedByTestAddress": 0,
+  "tableCells": {
+   "checked": 1800,
+   "matchProduct": 1800,
+   "matchReference": 1798,
+   "mismatches": []
+  }
+ },
+ "target3": {
+  "texts": 38,
+  "sentences": 590,
+  "withSource": 559,
+  "productMarksNoClaim": 31,
+  "productMarksClaim": 559,
+  "claimsWithSource": 559
+ },
+ "target4": {
+  "a": {
+   "met": 14,
+   "of": 18
+  },
+  "b": {
+   "met": 15,
+   "nothingToWriteTo": 3,
+   "miss": 0,
+   "of": 18
+  },
+  "oldTargetTwoDrafts": {
+   "met": 7,
+   "of": 18
+  },
+  "readOutcomes": {
+   "fixer": {
+    "ok": 225,
+    "other": 6,
+    "direct": 0,
+    "noTime": 0,
+    "rate429": 0,
+    "timeout": 0,
+    "noBudget": 0,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   },
+   "sourceHunter": {
+    "ok": 304,
+    "other": 10,
+    "direct": 3,
+    "noTime": 0,
+    "rate429": 0,
+    "timeout": 0,
+    "noBudget": 10,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   }
+  },
+  "runs": [
+   {
+    "run": "onyx-1",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 3,
+    "drafts": 5,
+    "goodPages": 5,
+    "neverLookedAt": {
+     "over_read_cap": 18,
+     "over_list_cap": 5,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": true,
+    "fixerNoText": [
+     "I held back one text because I could not find where every sentence in it comes from.",
+     "I write only a few texts per run, so I didn’t get to 2 questions this time."
+    ]
+   },
+   {
+    "run": "wooland-1",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 1,
+    "drafts": 1,
+    "goodPages": 1,
+    "neverLookedAt": {
+     "over_read_cap": 18,
+     "over_list_cap": 12,
+     "no_time_to_read": 0
+    },
+    "a": false,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back 5 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "marieveronique-1",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 2,
+    "drafts": 1,
+    "goodPages": 1,
+    "neverLookedAt": {
+     "over_read_cap": 18,
+     "over_list_cap": 18,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back 4 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "plausible-1",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 3,
+    "drafts": 8,
+    "goodPages": 8,
+    "neverLookedAt": {
+     "over_read_cap": 7,
+     "over_list_cap": 2,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": true,
+    "fixerNoText": [
+     "I held back one text because I could not find where every sentence in it comes from."
+    ]
+   },
+   {
+    "run": "transistor-1",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 0,
+    "drafts": 1,
+    "goodPages": 1,
+    "neverLookedAt": {
+     "over_read_cap": 17,
+     "over_list_cap": 14,
+     "no_time_to_read": 0
+    },
+    "a": false,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back 4 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "savvycal-1",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 0,
+    "drafts": 3,
+    "goodPages": 3,
+    "neverLookedAt": {
+     "over_read_cap": 17,
+     "over_list_cap": 4,
+     "no_time_to_read": 0
+    },
+    "a": false,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": true,
+    "fixerNoText": [
+     "I held back 4 texts because I could not find where every sentence in them comes from.",
+     "Writing one text failed on my side."
+    ]
+   },
+   {
+    "run": "onyx-2",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 3,
+    "drafts": 5,
+    "goodPages": 5,
+    "neverLookedAt": {
+     "over_read_cap": 16,
+     "over_list_cap": 2,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": true,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 2 questions this time."
+    ]
+   },
+   {
+    "run": "wooland-2",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 3,
+    "drafts": 1,
+    "goodPages": 1,
+    "neverLookedAt": {
+     "over_read_cap": 18,
+     "over_list_cap": 7,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I write only a few texts per run, so I didn’t get to 3 questions this time."
+    ]
+   },
+   {
+    "run": "marieveronique-2",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 2,
+    "drafts": 0,
+    "goodPages": 0,
+    "neverLookedAt": {
+     "over_read_cap": 18,
+     "over_list_cap": 22,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": false,
+    "bNothingToWriteTo": true,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back 4 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "plausible-2",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 3,
+    "drafts": 1,
+    "goodPages": 1,
+    "neverLookedAt": {
+     "over_read_cap": 11,
+     "over_list_cap": 0,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "Writing one text failed on my side.",
+     "I write only a few texts per run, so I didn’t get to 2 questions this time."
+    ]
+   },
+   {
+    "run": "transistor-2",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 3,
+    "drafts": 0,
+    "goodPages": 0,
+    "neverLookedAt": {
+     "over_read_cap": 3,
+     "over_list_cap": 1,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": false,
+    "bNothingToWriteTo": true,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back 2 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "savvycal-2",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 2,
+    "drafts": 6,
+    "goodPages": 6,
+    "neverLookedAt": {
+     "over_read_cap": 13,
+     "over_list_cap": 11,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": true,
+    "fixerNoText": [
+     "I held back 4 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "onyx-3",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 3,
+    "drafts": 1,
+    "goodPages": 1,
+    "neverLookedAt": {
+     "over_read_cap": 0,
+     "over_list_cap": 0,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back one text because I could not find where every sentence in it comes from.",
+     "I write only a few texts per run, so I didn’t get to 2 questions this time."
+    ]
+   },
+   {
+    "run": "wooland-3",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 2,
+    "drafts": 1,
+    "goodPages": 1,
+    "neverLookedAt": {
+     "over_read_cap": 18,
+     "over_list_cap": 4,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back 3 texts because I could not find where every sentence in them comes from.",
+     "I write only a few texts per run, so I didn’t get to one question this time."
+    ]
+   },
+   {
+    "run": "marieveronique-3",
+    "kind": "shop",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 2,
+    "drafts": 0,
+    "goodPages": 0,
+    "neverLookedAt": {
+     "over_read_cap": 18,
+     "over_list_cap": 13,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": false,
+    "bNothingToWriteTo": true,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back 3 texts because I could not find where every sentence in them comes from."
+    ]
+   },
+   {
+    "run": "plausible-3",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 3,
+    "drafts": 2,
+    "goodPages": 2,
+    "neverLookedAt": {
+     "over_read_cap": 4,
+     "over_list_cap": 0,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": true,
+    "fixerNoText": [
+     "I held back one text because I could not find where every sentence in it comes from.",
+     "I write only a few texts per run, so I didn’t get to 2 questions this time."
+    ]
+   },
+   {
+    "run": "transistor-3",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 2,
+    "drafts": 1,
+    "goodPages": 1,
+    "neverLookedAt": {
+     "over_read_cap": 9,
+     "over_list_cap": 1,
+     "no_time_to_read": 0
+    },
+    "a": true,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": false,
+    "fixerNoText": [
+     "I held back one text because I could not find where every sentence in it comes from."
+    ]
+   },
+   {
+    "run": "savvycal-3",
+    "kind": "software",
+    "status": "completed",
+    "trigger": "day1",
+    "fixerTexts": 1,
+    "drafts": 2,
+    "goodPages": 2,
+    "neverLookedAt": {
+     "over_read_cap": 12,
+     "over_list_cap": 5,
+     "no_time_to_read": 0
+    },
+    "a": false,
+    "b": true,
+    "bNothingToWriteTo": false,
+    "bMiss": false,
+    "oldTargetTwoDrafts": true,
+    "fixerNoText": [
+     "I held back 4 texts because I could not find where every sentence in them comes from."
+    ]
+   }
+  ]
+ },
+ "target5": {
+  "weekly": [
+   {
+    "run": "onyx-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "wooland-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "marieveronique-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "plausible-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "transistor-1",
+    "questions": 15,
+    "sameAsDay1": true
+   },
+   {
+    "run": "savvycal-1",
+    "questions": 15,
+    "sameAsDay1": true
+   }
+  ],
+  "betweenAccounts": [
+   {
+    "business": "Onyx Coffee Lab",
+    "runs": [
+     "onyx-1",
+     "onyx-2",
+     "onyx-3"
+    ],
+    "namedPercent": [
+     48.6,
+     43.1,
+     58
+    ],
+    "spreadPoints": 14.9,
+    "questionsInEveryRun": 1
+   },
+   {
+    "business": "Wool&",
+    "runs": [
+     "wooland-1",
+     "wooland-2",
+     "wooland-3"
+    ],
+    "namedPercent": [
+     35.3,
+     30.9,
+     32.9
+    ],
+    "spreadPoints": 4.4,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "Marie Veronique",
+    "runs": [
+     "marieveronique-1",
+     "marieveronique-2",
+     "marieveronique-3"
+    ],
+    "namedPercent": [
+     0,
+     0,
+     0
+    ],
+    "spreadPoints": 0,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "Plausible Analytics",
+    "runs": [
+     "plausible-1",
+     "plausible-2",
+     "plausible-3"
+    ],
+    "namedPercent": [
+     76,
+     76,
+     78.7
+    ],
+    "spreadPoints": 2.7,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "Transistor",
+    "runs": [
+     "transistor-1",
+     "transistor-2",
+     "transistor-3"
+    ],
+    "namedPercent": [
+     69.3,
+     86.7,
+     89.3
+    ],
+    "spreadPoints": 20,
+    "questionsInEveryRun": 0
+   },
+   {
+    "business": "SavvyCal",
+    "runs": [
+     "savvycal-1",
+     "savvycal-2",
+     "savvycal-3"
+    ],
+    "namedPercent": [
+     39.7,
+     38.7,
+     48
+    ],
+    "spreadPoints": 9.3,
+    "questionsInEveryRun": 0
+   }
+  ]
+ },
+ "target6": {
+  "met": 18,
+  "of": 18,
+  "runs": [
+   {
+    "run": "onyx-1",
+    "status": "completed",
+    "seconds": 103.3,
+    "met": true
+   },
+   {
+    "run": "wooland-1",
+    "status": "completed",
+    "seconds": 97.3,
+    "met": true
+   },
+   {
+    "run": "marieveronique-1",
+    "status": "completed",
+    "seconds": 94.3,
+    "met": true
+   },
+   {
+    "run": "plausible-1",
+    "status": "completed",
+    "seconds": 172.4,
+    "met": true
+   },
+   {
+    "run": "transistor-1",
+    "status": "completed",
+    "seconds": 133.4,
+    "met": true
+   },
+   {
+    "run": "savvycal-1",
+    "status": "completed",
+    "seconds": 187.5,
+    "met": true
+   },
+   {
+    "run": "onyx-2",
+    "status": "completed",
+    "seconds": 145.4,
+    "met": true
+   },
+   {
+    "run": "wooland-2",
+    "status": "completed",
+    "seconds": 94.3,
+    "met": true
+   },
+   {
+    "run": "marieveronique-2",
+    "status": "completed",
+    "seconds": 259.7,
+    "met": true
+   },
+   {
+    "run": "plausible-2",
+    "status": "completed",
+    "seconds": 121.3,
+    "met": true
+   },
+   {
+    "run": "transistor-2",
+    "status": "completed",
+    "seconds": 145.4,
+    "met": true
+   },
+   {
+    "run": "savvycal-2",
+    "status": "completed",
+    "seconds": 133.4,
+    "met": true
+   },
+   {
+    "run": "onyx-3",
+    "status": "completed",
+    "seconds": 163.4,
+    "met": true
+   },
+   {
+    "run": "wooland-3",
+    "status": "completed",
+    "seconds": 160.4,
+    "met": true
+   },
+   {
+    "run": "marieveronique-3",
+    "status": "completed",
+    "seconds": 139.4,
+    "met": true
+   },
+   {
+    "run": "plausible-3",
+    "status": "completed",
+    "seconds": 142.4,
+    "met": true
+   },
+   {
+    "run": "transistor-3",
+    "status": "completed",
+    "seconds": 145.4,
+    "met": true
+   },
+   {
+    "run": "savvycal-3",
+    "status": "completed",
+    "seconds": 115.3,
+    "met": true
+   }
+  ]
+ }
+}
