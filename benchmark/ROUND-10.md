@@ -11,7 +11,7 @@ The latest full internal test round of AI Brand Track, as published on <https://
 | English | 9.0/10 |
 | Targets met | 23 of 25 |
 
-A round runs the same businesses with the same scope, after each set of fixes.
+A round runs the same businesses with the same scope, after each set of fixes. The open rounds from 14 December 2026 do not always use the same businesses: round 2 repeated round 1's five and added one, and round 3 used six businesses, two of them from earlier rounds. Each round says which.
 
 Internal quality test, not a customer case, and not a promise of the same result for you.
 
