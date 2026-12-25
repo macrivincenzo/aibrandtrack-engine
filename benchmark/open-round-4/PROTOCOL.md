@@ -193,6 +193,11 @@ In this folder:
 
 These are not published: customer names (there are none in this round), keys and account details. What the round cost is not published here.
 
+**On AI Brand Track's site, after the run:**
+- The outcome is also published on the site's page "How we test ourselves" (aibrandtrack.com/test-rounds) and on its methodology page (aibrandtrack.com/methodology), as an open benchmark, the same way as earlier open rounds.
+- Both pages link to this folder, so every number can be checked here.
+- What the round cost is never published there either.
+
 ## 6. Who does what
 
 - **The run, the collection and the counting:** Claude Code (Claude Opus 5.5), working for AI Brand Track.
@@ -258,4 +263,11 @@ published: anyone can count the published answers again with this engine.
 
 ## 9. Corrections before the start (and after a stopped first run)
 
-None yet. A correction is added here with its date, and the text above stays as it was.
+A correction is added here with its date, and the text above stays as it was.
+
+**25 December 2026, before the start: product commit.**
+- **The change:** the product's main branch moved from `fd05c0a` to **`88d6618`** (merge of its pull request 126).
+- **What changed between them:** only the round's cost script and its tests and report: `scripts/round-cost.ts`, `lib/dev/round-cost.ts`, `tests/round-cost.test.ts` and one internal report. No code that the product runs for a customer changed.
+- **What this means for the round:** it uses `88d6618` wherever section 2 says `fd05c0a`.
+- **Staging:** it was fast-forwarded to `88d6618` (fast-forward only) on 25 December 2026. Just before the first run, the staging deployment is checked again to be exactly `88d6618`.
+  - If main has moved again by then, staging is not started on the new commit: a new correction is written here first.
