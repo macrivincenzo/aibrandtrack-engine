@@ -270,3 +270,9 @@ A correction is added here with its date, and the text above stays as it was.
 - **What this means for the round:** it uses `88d6618` wherever section 2 says `fd05c0a`.
 - **Staging:** it was fast-forwarded to `88d6618` (fast-forward only) on 25 December 2026. Just before the first run, the staging deployment is checked again to be exactly `88d6618`.
   - If main has moved again by then, staging is not started on the new commit: a new correction is written here first.
+
+**25 December 2026, before the start: product commit, second correction.**
+- **The change:** the product's main branch moved from `88d6618` to **`de30876`** (merge of its pull request 128).
+- **What changed between them:** one internal report only (`reports/Runda 5 - förhandskontroll och kostnad.md`). No code changed.
+- **What this means for the round:** it uses `de30876` wherever section 2 or the correction above names a product commit.
+- **Staging:** it is fast-forwarded to `de30876` and checked to be exactly that commit before the first run.
