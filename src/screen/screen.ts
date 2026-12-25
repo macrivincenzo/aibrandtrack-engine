@@ -13,7 +13,7 @@
  */
 import type { AIResponse, AiOverviewRead } from '../types.js';
 import { detectBrandMention } from '../detection/brand-detection-utils.js';
-import { linksToOwnSite, readableText } from '../detection/own-site.js';
+import { linksToOwnSite, ownNameText, readableText } from '../detection/own-site.js';
 import { sameName } from '../words.js';
 export { readableText } from '../detection/own-site.js';
 import { getBrandDetectionOptions } from '../detection/brand-detection-config.js';
@@ -315,7 +315,9 @@ function aiOverviewIn(task: DfsTask): ReadAnswer | null {
 /** The answer as it is returned: who is named in the text a person reads, and the pages it cites. */
 function toAnswer(engine: ScreenEngine, prompt: string, ctx: ScreenContext, read: ReadAnswer): AIResponse {
   const text = readableText(read.markdown);
-  const brandMentioned = ctx.brandNames.some((n) => mentions(text, n)) || linksToOwnSite(read.markdown, ctx.siteUrl, read.sources);
+  // The own name is looked for without source chips (counter 4); competitors in the words a person reads.
+  const ownText = ownNameText(read.markdown);
+  const brandMentioned = ctx.brandNames.some((n) => mentions(ownText, n)) || linksToOwnSite(read.markdown, ctx.siteUrl, read.sources);
   const competitors = ctx.competitors.filter((c) => !ctx.brandNames.some((b) => sameName(b, c)) && mentions(text, c));
 
   return {
