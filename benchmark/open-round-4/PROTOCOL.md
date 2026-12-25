@@ -1,7 +1,6 @@
 # Open round 4: protocol (written before the run)
 
-> **Draft, not approved.** This file is in a pull request and has not been merged. The round may start only after the owner
-> of AI Brand Track has approved it and it is on this repository's main branch. Until then, nothing in it has been run.
+Approved by the owner of AI Brand Track on 25 December 2026, before the run.
 
 This file is committed and pushed **before any part of open round 4 is run**. The commit time on GitHub is the proof.
 After the run, results go in this folder next to this file. This protocol is not changed after the run has started (except
