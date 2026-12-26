@@ -1,0 +1,106 @@
+[
+ {
+  "run": "fellow-1",
+  "business": "Fellow",
+  "site": "fellowproducts.com",
+  "status": "completed",
+  "stoppedText": null,
+  "market": "United States",
+  "secondsToFirstResultShown": 118.3,
+  "shortNameAsked": "Fellow",
+  "shortNameAnswer": "Yes",
+  "brandNameUsed": "Fellow Products",
+  "aliasesCountedWith": [
+   "Fellow"
+  ],
+  "productNamed": 35,
+  "productAnswers": 67,
+  "fixerTexts": 2,
+  "fixerNoText": [
+   "I held back 3 texts because I could not find where every sentence in them comes from."
+  ],
+  "dayOneEmailSubject": "[TEST] Fellow Products: AI mentions you in 35 of 67 answers"
+ },
+ {
+  "run": "tattly-1",
+  "business": "Tattly",
+  "site": "tattly.com",
+  "status": "stopped",
+  "stoppedText": "●Tracy\n\nStep 1 of 5\n\nHi, I’m Tracy, your AI employee. I’ll check every week whether AI mentions your business, and my team does the work when they don’t.\nIs this the website I should look after?\ntattly.com\n\nYes, that’s it\n\nI couldn’t open that site.\nI found nothing on that page that tells me about your business. Try the page that describes what you do, or write to hello@aibrandtrack.com.\nThis did not count as your check, so you can try again.\nTry again\nAnother website",
+  "market": null,
+  "secondsToFirstResultShown": null,
+  "shortNameAsked": null,
+  "shortNameAnswer": null,
+  "brandNameUsed": null,
+  "aliasesCountedWith": null,
+  "productNamed": null,
+  "productAnswers": null,
+  "fixerTexts": null,
+  "fixerNoText": null,
+  "dayOneEmailSubject": null
+ },
+ {
+  "run": "ghost-1",
+  "business": "Ghost",
+  "site": "ghost.org",
+  "status": "completed",
+  "stoppedText": null,
+  "market": "United Kingdom",
+  "secondsToFirstResultShown": 97.3,
+  "shortNameAsked": null,
+  "shortNameAnswer": null,
+  "brandNameUsed": "Ghost",
+  "aliasesCountedWith": [],
+  "productNamed": 53,
+  "productAnswers": 73,
+  "fixerTexts": 0,
+  "fixerNoText": [
+   "I couldn’t find the answer to 2 questions on the pages of your site I read, so I didn’t write texts for them.",
+   "I held back 2 texts because I could not find where every sentence in them comes from."
+  ],
+  "dayOneEmailSubject": "[TEST] Ghost: AI mentions you in 53 of 73 answers"
+ },
+ {
+  "run": "ghost-2",
+  "business": "Ghost",
+  "site": "ghost.org",
+  "status": "completed",
+  "stoppedText": null,
+  "market": "United Kingdom",
+  "secondsToFirstResultShown": 85.3,
+  "shortNameAsked": null,
+  "shortNameAnswer": null,
+  "brandNameUsed": "Ghost",
+  "aliasesCountedWith": [],
+  "productNamed": 37,
+  "productAnswers": 73,
+  "fixerTexts": 1,
+  "fixerNoText": [
+   "I couldn’t find the answer to 3 questions on the pages of your site I read, so I didn’t write texts for them.",
+   "I held back 4 texts because I could not find where every sentence in them comes from.",
+   "I held back one text because it would have made something look free that your pricing page says costs money."
+  ],
+  "dayOneEmailSubject": "[TEST] Ghost: AI mentions you in 37 of 73 answers"
+ },
+ {
+  "run": "simple-1",
+  "business": "Simple Analytics",
+  "site": "simpleanalytics.com",
+  "status": "completed",
+  "stoppedText": null,
+  "market": "United States",
+  "secondsToFirstResultShown": 199.5,
+  "shortNameAsked": null,
+  "shortNameAnswer": null,
+  "brandNameUsed": "Simple Analytics",
+  "aliasesCountedWith": [],
+  "productNamed": 34,
+  "productAnswers": 72,
+  "fixerTexts": 3,
+  "fixerNoText": [
+   "Writing one text failed on my side.",
+   "I write only a few texts per run, so I didn’t get to 2 questions this time."
+  ],
+  "dayOneEmailSubject": "[TEST] Simple Analytics: AI mentions you in 34 of 72 answers"
+ }
+]
