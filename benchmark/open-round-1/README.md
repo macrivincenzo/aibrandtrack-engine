@@ -344,7 +344,7 @@ The tool works only on the test server and only for test accounts; it changes no
 | [`facit.jsonl`](facit.jsonl), [`facit-instruction.md`](facit-instruction.md), [`facit-input/`](facit-input/) | The reference reading, its instruction, and exactly what each reading session was given |
 | [`hand-check.md`](hand-check.md) | 20 answers for the hand check |
 | [`results/`](results/) | Per target: the numbers and every difference |
-| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-1/scripts/engine-vs-product.ts`, `… pick-hand-check.ts`, `… targets.ts` (targets 2 to 6 from the files above), `… weekly.ts` (the weekly answers). No key needed |
+| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-1/scripts/engine-vs-product.ts`, `… pick-hand-check.ts`, `… targets.ts` (targets 2 to 6 from the files above), `… weekly.ts` (the weekly answers). No key needed. To get the published numbers, use this round's counting code: on `main`, run `git checkout a2d23d0 -- src`, then the scripts, then `git checkout main -- src`. The engine's main branch on 26 December 2026 (`c8709ce`) counts 1 of the 792 answers differently (`atx-1-43`), so it gives 791 of 792 for engine = product. The scripts rewrite their files in `results/` (and `pick-hand-check.ts` rewrites `hand-check.md` without the readings); `git checkout` restores the published versions. Target 1 and the weekly e-mail marks come from no script: they are counted in this README from the published files |
 
 ## Who judged what
 

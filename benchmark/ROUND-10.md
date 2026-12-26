@@ -1,6 +1,6 @@
 # Test round 10
 
-The latest full internal test round of AI Brand Track, as published on <https://www.aibrandtrack.com/methodology>.
+The last full internal test round of AI Brand Track with the old score out of 10, as published on <https://www.aibrandtrack.com/methodology>. Later internal rounds exist, such as [`internal-round-2026-12-22`](internal-round-2026-12-22/README.md).
 
 - **Round:** 10
 - **Finished:** 23 November 2026 (2026-11-23)
