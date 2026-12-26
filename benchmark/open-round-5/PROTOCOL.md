@@ -227,25 +227,26 @@ Every account gets **two weekly checks**, in order, after all six first checks a
 1. **The staging tool** moves the account's clock back 7 days. It works on staging only and on test accounts only. It moves the account's last check and its Fixer and Source Hunter runs, so the product sees a week as gone by.
 2. **"Run now"** starts the weekly check. The product then runs Fixer and Source Hunter the way it does in a real week, by its own rules.
 3. **Wait for the saved result (new, round 4 deviation 4).** The test does not rely on one long call. After "Run now" it
-   reads the account's saved data again every minute until the weekly check (its row in `brand_analyses`), Fixer's
-   weekly run (`fix_runs`) and, when due, Source Hunter's run (`source_hunts`) are saved, and the weekly e-mail is known
-   to be sent or given up (checked in the product at `6c603a0a`):
-   - **Sent straight away:** `briefingSent` is true in the answer to the "Run now" call. The product saves no "sent"
-     field for this case; the answer is kept (as in round 4). The wait is then up to 30 minutes for the saved rows.
-   - **Held for late answers:** when the answer has `briefingHeld`, or the saved check has `analysis_data.lateReads.weekly`,
-     the product holds the weekly e-mail for up to 60 minutes and a job that runs every 10 minutes sends it. The wait is
-     then **up to 80 minutes**. It counts as sent only when `lateReads.weekly.mailDone` is true **and** `mailGaveUp` is
-     not true, and the e-mail is in the inbox.
-   - **Given up:** `mailDone` true with `mailGaveUp` true means the product gave the e-mail up and never sent it. It
-     counts as **not sent**, is reported, and that week's e-mail lines are "not marked" (target 2).
-   - **The clock is not moved while a weekly e-mail is held.** The staging tool moves the saved checks' times back 7
-     days, and the product gives up a held e-mail whose check looks older than 24 hours. So the account's next week is
-     never moved before `mailDone` is saved for the week before; the test would otherwise kill its own e-mail.
-   - What is still missing at the end of the wait is reported as missing for that week, with the time of the last read.
-     The next week of that account is not started before the wait ends.
-   - **The 06:00 UTC rule with the longer wait:** an account whose e-mail is held has its clock not moved, so the
-     product's 06:00 run does not see it as due; its wait may go on past 05:45. Its next week is then moved only after
-     06:15 (section 2).
+   reads the account's saved data again every minute, for up to 30 minutes, until the weekly check (its row in
+   `brand_analyses`), Fixer's weekly run (`fix_runs`) and, when due, Source Hunter's run (`source_hunts`) are saved.
+   What is still missing after 30 minutes is reported as missing for that week, with the time of the last read. The
+   next week of that account is not started before this.
+   - **The weekly e-mail of a "Run now" check goes at once and is never held** (product code at `6c603a0a`: "Run now"
+     runs the check as one a customer is waiting for, and only a check that nobody waits for holds its e-mail for late
+     answers). "Sent" means `briefingSent` is true in the answer to the "Run now" call; the product saves no "sent" field
+     for it, so the answer is kept. If the answer is lost (as in round 4, deviation 4), the inbox decides: the e-mail is
+     sent if it arrived.
+   - **Known limit, said plainly:** a "Run now" week is not the same as a week the product starts by itself at 06:00
+     UTC. It does not hold the e-mail for late answers, and it does not wait for the slow reads made for real addresses.
+     So the moved weeks test the weekly check as a customer gets it after pressing "Run now", not exactly the scheduled
+     one.
+   - **A check the product starts by itself** (the 06:00 UTC run) is avoided by the 06:00 rule (section 2). If one
+     happens anyway, it is a deviation and reported. Such a check can hold its e-mail for up to 60 minutes, sent by a job
+     that runs every 10 minutes; for it the test waits up to 80 minutes, does not move that account's clock before the
+     saved check's `analysis_data.lateReads.weekly.mailDone` is true (moving the clock makes the check look older than
+     24 hours, and the product then gives the e-mail up), and counts the e-mail as sent only if `mailDone` is true,
+     `mailGaveUp` is not true, and it is in the inbox. A given-up e-mail counts as not sent, and its lines are "not
+     marked" (target 2).
 4. **Week 3:** the same again, 7 more days back.
 
 This gives each business two weekly checks and two weekly e-mails to check (targets 2 and 5). The cost stop (section 2) runs before every week. A week the stop prevents is reported as not run.
@@ -449,7 +450,9 @@ differ from what was sent. This round marks only the e-mail that arrived:
 4. **Where it goes:** a private folder of AI Brand Track's (not in git), one file per e-mail, named
    `<run>-<day1|week2|week3>.eml`. The session that runs the round lists every file with its received time and size.
 5. **Count check:** the round expects 18 e-mails (6 day-1 and 12 weekly). **Only these 18 are marked in target 2.** The
-   round 4 practice e-mail is also exported, but only to show the export works; it is not marked. The product keeps no
+   round 4 practice e-mail is also exported, but only to show the export works; it is not marked. Any other e-mail the
+   product sends to an `or5` address (for example an address check or a trial reminder) is exported and listed with its
+   subject and time, but not marked. The product keeps no
    saved send log (a send is only written to the server log), so the list of exports is matched against the inbox
    (subject and received time) and against the saved checks: one day-1 e-mail per account, and one weekly e-mail per
    saved weekly check. Every e-mail to an `or5` address has an export, and every saved check has its e-mail, or the gap
@@ -488,10 +491,13 @@ that is not taken from an export; and any e-mail that went to an address outside
 | Deviation 1: the e-mail text marked was a preview fetched later; 2 of 18 bodies read | Every e-mail exported from the inbox as the original `.eml` before marking; only exports are marked; a missing export is "not marked" (section 7) |
 | Deviation 2: the instruction said "partly" for lines the answers cannot settle; 111 lines marked twice after a clarification | "Not settled" is in the instruction from the start (appendix B); no clarification after the first mark (section 6) |
 | Deviation 3: the marker against the saved data read the answers too | That marker gets only the saved data and the e-mails (section 6) |
-| Deviation 4: three weekly checks had no saved response after a 300 s call | The test reads the saved data every minute for up to 30 minutes (section 3) |
+| Deviation 4: three weekly checks had no saved response after a 300 s call | The test reads the saved data every minute for up to 30 minutes; if the "Run now" answer is lost, the inbox decides whether the e-mail was sent (section 3) |
 | Deviation 5: Tracy's day-1 view missing for three runs | Saved before the next run starts; part of "went well"; if missing anyway, its lines are "not marked" and count as not met (section 3) |
 | Deviation 6: the driver script hung once after a Skip | After each Skip the script reads the account from the product, with a 10-minute limit per step (section 3) |
 | Deviation 7: "Approve and send" not pressed | Decided before the start: not tested in this round, because the staging recipient tool accepts only one fixed private address, not the shared inbox (section 7) |
+| Not in round 4's protocol: the product's own 06:00 UTC run could start a check on a moved account | No step between 05:45 and 06:15 UTC, no account left moved but not run across 06:00, and every `or5` account paused after the round, nothing deleted (section 2) |
+| Round 4's protocol asked for a test e-mail to arrive before the start; no e-mail was exported | The export and the extraction script are practised on a round 4 e-mail already in the inbox; failure means no start (section 7) |
+| Round 4's protocol named Claude Opus 5.5 for every reader | The reference reading and the two markers stay Claude Opus 5.5 (comparable with rounds 1 to 4); the other readers' models are named in the results (section 6) |
 | F3: Tattly's site had almost no text and the run stopped | Every site is checked for real text before the start (section 1) |
 | F5: the reference instruction read image alt text, the product does not | Appendix A leaves alt text out, as the product does |
 | Targets 2 to 6 counted without published scripts | A script per target, written before the marking (section 5) |
