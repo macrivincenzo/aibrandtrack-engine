@@ -5,7 +5,8 @@ This is our own quality test of the whole AI Brand Track product, and the fourth
 - **Correction before the start:** `ee81be7`, pushed at 14:48:35 UTC.
 - **Product:** the test server, branch `staging`, at exactly the product's main-branch commit `de30876`, with default settings. Tracy's questions were skipped.
 - **Timing:** the first check started at 14:53:14 UTC and the last first check at 16:09:28 UTC. The two moved weeks ran from 16:34 to 18:13 UTC.
-- **This engine:** commit `c6c3102` (version 1.2.0), the same counting code as this branch.
+- **This engine:** commit `c6c3102` (version 1.2.0). The scripts reproduce engine = product with that counting code. The engine's main branch now has counter version 4, which counts one Ghost answer differently (see "Files").
+- **Before the start:** the vendor balances were read, as protocol section 2 says (amounts not published).
 - **No code was changed** while the round ran.
 - **First run:** Wool& ran first, alone, and went well by the conditions of protocol section 3, so the other runs started.
 
@@ -13,7 +14,7 @@ This is our own quality test of the whole AI Brand Track product, and the fourth
 
 ## In short
 
-Seven businesses were planned, one run each, with two moved weeks per run. Six runs reached a check:
+Six businesses were planned, plus reserves, one run each, with two moved weeks per run. Seven runs were started and six reached a check:
 - **Tattly** stopped before its first check, so it was never checked. The product said: "I couldn't open that site. I found nothing on that page that tells me about your business."
 - **Baggu**, the reserve for shops, replaced Tattly, as protocol section 1 says.
 
