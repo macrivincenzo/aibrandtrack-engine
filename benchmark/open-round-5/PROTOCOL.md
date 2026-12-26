@@ -402,7 +402,7 @@ that is not taken from an export; and any e-mail that went to an address outside
   - Any later change to the product's main branch before the start is listed in section 9 with the commit.
 - **Changed in how two targets are checked (the thresholds are the same):**
   - **Target 1:** the reference reading's instruction has one added rule, that words only in image alt text do not count (appendix A).
-  - **Target 2 is stricter:** lines not marked (no e-mail export, no saved Tracy view) and lines not settled by either marker now count as not met; in round 4 they were left out or marked "partly".
+  - **Target 2 is stricter:** lines not marked (no e-mail export, no saved Tracy view) and lines not settled by either marker now count as not met; in round 4, lines that were not marked were left out of the count (deviation 5), and e-mail lines were marked from a preview (deviation 1).
 - **Unchanged:**
   - the six targets, with 4a and 4b, and their pass marks: every threshold is the same as in round 4;
   - payment in the payment system's test mode;
