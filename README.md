@@ -172,7 +172,8 @@ More:
 
 - Full methodology: <https://www.aibrandtrack.com/methodology>
 - In this repository: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)
-- Latest internal test round: [`benchmark/ROUND-10.md`](benchmark/ROUND-10.md)
+- Last internal test round with the old score out of 10 (23 November 2026): [`benchmark/ROUND-10.md`](benchmark/ROUND-10.md)
+- Internal round of 22 December 2026: [`benchmark/internal-round-2026-12-22`](benchmark/internal-round-2026-12-22/README.md)
 
 ## Development
 
