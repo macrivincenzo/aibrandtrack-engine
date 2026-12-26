@@ -584,6 +584,25 @@ A correction is added here with its date, and the text above stays as it was.
 
 (None yet. The product and engine commits of section 2 are filled in here, with the date, before the start.)
 
+### 26 December 2026, before the start: the commits and the re-check
+
+Nothing above is changed. This fills in what section 2 and section 1 leave to be written here before the start.
+
+- **This engine:** the round uses this repository's main-branch commit **`8c189ea`** (merge of pull request 14, this
+  protocol). `git diff 243a012 8c189ea -- src package.json` is empty (checked at 18:35 UTC), so the counting code is the
+  one frozen in section 2. This correction itself changes only this section.
+- **The product:** its main branch is still at **`6c603a0a`**, the commit named in section 2. Staging was fast-forwarded
+  from `d0514ce2` to exactly `6c603a0a` (fast-forward only) at 18:26 UTC. The staging deployment of `6c603a0a` reported
+  "Deployment has completed" at 18:27 UTC (the deployment status on that commit), and at 18:28 UTC the staging site served
+  text that exists only from `6c603a0a` on (the corrected test-rounds page of the product's pull request 132). The
+  deployed commit is checked again just before the first run and written in the results (section 2).
+- **The readability re-check (section 1):** the published script, 3 tries each on the six and the four reserves
+  (with `--shop` for the five shops), at 18:29, 18:30 and 18:31 UTC: **30 of 30 tries passed** (HTTP 200 with the
+  business's own page, no bot-check page, the same main-text counts as in the table). No business is replaced. The
+  shops' public product lists (`--shop`), which are not part of the pass rule, gave no list on 12 of 15 tries (Bellroy
+  and Tracksmith on none, as in the table, where their product links on the home page are counted instead); on the third
+  try Fellow and Away listed 250 products and Our Place 124. The whole output is published with the results.
+
 ## Appendix A: the reference reading's instruction (target 1)
 
 Round 1's instruction ([`../open-round-4/facit-instruction.md`](../open-round-4/facit-instruction.md)), word for word, with
