@@ -1,6 +1,4 @@
-# Open round 4: results (DRAFT, not published)
-
-> **Draft.** This file has not yet been approved for publishing by the owner of AI Brand Track.
+# Open round 4: results
 
 This is our own quality test of the whole AI Brand Track product, and the fourth round that anyone can check. The test was decided in [`PROTOCOL.md`](PROTOCOL.md) before anything was run:
 - **Approved:** 25 December 2026, merged as `6bdbce2`.
@@ -56,7 +54,7 @@ The short-name question was not asked in any run.
 - In week 2, the Gemini answer to "Which tool should I use to send email newsletters?" only cites narrareach-blog.ghost.io and never names Ghost. The product counted it as a mention.
 - That gave 44 instead of 43, and a change that did not happen: "Gemini stopped mentioning you". Together these explain 7 false and 5 partly true lines.
 
-**F3, Tattly's site could not be read.** Onboarding stopped before the first check. A plain request to the site answered before the run.
+**F3, Tattly's site could not be read.** Onboarding stopped before the first check. A plain request to the site answered before the run. The cause was found after the round (see "After the round" below): the site's home page has almost no text.
 
 **F4, Fixer wrote fewer than 2 texts for Ghost (0) and Baggu (1).** Whether Ghost's 0 was the right stop (no sentence without a source) is checked separately before any change.
 
@@ -72,7 +70,7 @@ The short-name question was not asked in any run.
 
 ## Where the run differs from the protocol
 
-1. **The e-mail text.**
+1. **The e-mail text (target 2).** All 18 subject lines were seen in AI Brand Track's inbox, but only 2 of the 18 e-mail bodies were read in full. The protocol says the marked text must be the text that arrived.
    - **What the protocol says:** the marked e-mail text is the text that arrived.
    - **What was marked:** a preview that the test script fetched later (`/api/dev/send-test-mails`, `preview: true`). It was taken 16–20 minutes after the day-1 e-mail and a few minutes after each weekly e-mail.
    - **The preview changes with the account's state.** Tuple's day-1 e-mail says "2 texts and 1 email" on day 1, but "1 email" when shown again in week 2.
@@ -88,6 +86,77 @@ The short-name question was not asked in any run.
 5. **Tracy's view on day 1 is missing for Wool&, Fellow and SavvyCal.** Their chip replies on day 1 are missing too, so those lines are not marked. Every week's view is there.
 6. **The driver script hung once after a Skip (Wool&).** It was stopped, and the data was read from the product. The product was not affected.
 
+## After the round: fixes and a live test on 25 December 2026
+
+**This part is not part of round 4.** It does not change any result above, and it is not measured against the round's targets. The round was run on the product as it was (`de30876`). What follows happened afterwards, on a changed product, with fewer accounts and a simpler check than the protocol asks for.
+
+### What was fixed
+
+The product was changed after the round. One Claude session built the changes and a separate Claude Fable 5.2 session reviewed them several times until it found nothing important left. The changes were merged in the product's private repository on 25 December 2026 (merge `bc69d8ca`). This engine got the same counting rule (merge `243a012`).
+
+1. **Short names (F1).**
+   - The product can now ask "Do AI answers call you "Fellow"?" when the check's own answers write a short name as a name.
+   - It asks only if the short name appears as a name in at least 3 answers and almost never as an ordinary word.
+   - Nothing is counted with the short name before the owner says yes.
+2. **Source links (F2).**
+   - A link whose text is only its own web address, such as `[narrareach-blog.ghost.io](…)`, is a source, not a mention of the business.
+   - The engine got the same rule (counter version 4).
+3. **Competitors (F6).** A competitor name is dropped when the answers use it only as an ordinary word, such as "pair" in "pair programming".
+4. **Sites that refuse to be read (F3).**
+   - A "verifying your connection" page now counts as a refusal. The product then tries once more with a stronger read.
+   - If the site still refuses, the product says "That site doesn't let me read it."
+5. **Fixer (F4).** Seven smaller changes, among them:
+   - numbers from a pricing table can be used, but only if the same price also stands as a price in the page's plain HTML. Text that a script sets, or that is hidden, does not count;
+   - one extra late round of at most 3 questions when there are fewer texts than places;
+   - a saved reason for every text that is held back.
+6. **Weekly e-mail (F7).** The heading gives a number only when no confirmed change has been left out.
+
+**No truth rule was made weaker.** Two changes that would have let more of Ghost's sentences through were taken back, because the reviewer showed they also let unsupported sentences through.
+
+**Re-run on saved answers, no new calls.** All 7,068 saved answers from the internal round and open rounds 1 to 4 were counted again with the new rules:
+- 96 answers changed: 95 Fellow answers and 1 Ghost answer, all toward the reference reading;
+- no new miscounts;
+- the engine and the product agree on all 7,068.
+
+For Fellow in this round, the product would now find 97 of the reference reading's 100. The other 3 name Fellow only in image alt text, which the product does not read (F5).
+
+### The live test on 25 December 2026
+
+The live test ran on the test server with the changed product, using new test accounts. It is a smaller check than the round:
+- **Accounts:** one run each for Fellow, Tattly, Ghost and a new software business, Simple Analytics.
+- **Ghost was run a second time** after one more fix.
+- **Scope:** day 1 only, with no moved weeks.
+- **Not done:** e-mails were not marked.
+- **The short-name question:** answered yes for Fellow, Tattly and Ghost and no for Simple Analytics. Tracy's questions were skipped.
+
+| Run | Market | Seconds to first result | Named (product) | Fixer texts |
+| --- | --- | --- | --- | --- |
+| Fellow | United States | 118 | 35 of 67 | 2 |
+| Tattly | – | – | stopped before the check | – |
+| Ghost | United Kingdom | 97 | 53 of 73 | 0 |
+| Ghost, second run | United Kingdom | 85 | 37 of 73 | 1 |
+| Simple Analytics | United States | 200 | 34 of 72 | 3 |
+
+**Fellow.**
+- The short-name question came before the first result.
+- A separate reference reading of all 67 answers, using the instruction without image alt text, agrees with the product on 67 of 67.
+- The day-1 e-mail's subject says "35 of 67".
+
+**Tattly** still stopped, with "I couldn't open that site. I found nothing on that page that tells me about your business." The site did not refuse the reader. Its home page has only 11 words of main text, and its shop listed 0 products. The message is true, and this was not changed further.
+
+**Ghost.**
+- The first run gave 0 texts. Looking into it showed three more problems:
+  - the late round had no reads left;
+  - a question meant for physical subscriptions ("what comes in each delivery") was asked to a software business;
+  - most important, the page reader had caught Ghost's price animation mid-frame and read a price that does not exist ("$23").
+- The first two were fixed. For the third, a price must now also stand in the page's plain HTML. Ghost was then run once more and got 1 text.
+
+**Every Fixer sentence was checked.** A separate Claude Fable 5.2 session read each of the 37 claims against its saved quote and fetched the live page:
+- 0 untrue;
+- 34 supported, and 3 partly supported (small shifts in meaning; for example, one sentence turned "allow you to turn" into "turn");
+- Simple Analytics' and Ghost's quotes were all found on the live pages;
+- Fellow's site answered with a bot check, so Fellow's quotes were checked against the page text the product had saved, where all of them stand.
+
 ## Files
 
 - **Day 1:** `data/answers.jsonl`, every answer word for word, with the product's yes/no.
@@ -99,7 +168,8 @@ The short-name question was not asked in any run.
   - `results/target-2-instruction.md` is the instruction the markers got.
 - **Target 3:** `results/fixer-sentences.jsonl` holds each sentence with its page and quote, and `results/fixer-sentences-reading.jsonl` holds the separate reader's marks.
 - **Hand check:** `results/hand-check-input.jsonl` and `results/hand-check-reading.jsonl`.
+- **After the round (not part of the round):** `after-the-round/runs.json` (the five live-test runs), `after-the-round/fellow-answers.jsonl` and `after-the-round/fellow-reference.jsonl` (Fellow's 67 answers and their reference reading), `after-the-round/fixer-texts.jsonl` and `after-the-round/fixer-reading.jsonl` (every Fixer sentence with its quote, and the reviewer's marks). In `runs.json`, `dayOneEmailSubject` is the subject of a preview fetched after the e-mail, the same way as in deviation 1.
 
 ## Who judged what
 
-The reference reading, the hand check, the sentence reader, the three target-2 markers and the results review were separate Claude sessions that did not run the round. They were Claude Opus 5.5, except the results reviewer, who was Claude Fable 5.2. The same company built the product and runs this test, which is why everything needed to check it is published here.
+The reference reading, the hand check, the sentence reader, the three target-2 markers and the results review were separate Claude sessions that did not run the round. They were Claude Opus 5.5, except the results reviewer, who was Claude Fable 5.2. After the round, the Fellow reference reading was a separate Claude Opus 5.5 session, and the Fixer sentence reviewer a separate Claude Fable 5.2 session. The same company built the product and runs this test, which is why everything needed to check it is published here.
