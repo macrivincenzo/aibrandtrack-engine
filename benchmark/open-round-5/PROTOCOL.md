@@ -53,12 +53,14 @@ These are well-known, real businesses that show up in AI answers:
 Done by Claude Code for AI Brand Track, free: a plain `curl` request with a normal browser user agent, from AI Brand
 Track's test network, no product and no paid service. The script is [`scripts/readability-check.py`](scripts/readability-check.py).
 "Main text" = words left after scripts, styles, the page head, menus, header and footer are removed.
-The tries before 13:24 UTC were made with earlier drafts of the same check (the same request); the try at 13:24 UTC was
-made with the published script, which gives every number in the table below (with `--shop` for the shops' product
-counts, and on the pricing page for the software). Nothing in the table was counted by hand.
+**Where the numbers come from:** every number in the "Main text" and "Sells" columns comes from one run of the published
+script at 13:27–13:28 UTC: on each home page, with `--shop` for the shops' product counts, and on each software
+business's pricing page. That run is the last try in each row. The earlier tries were made with earlier drafts of the
+same check (the same request) and count only for "Result". Nothing in the table was counted by hand.
 
 **A site passes when** the home page answers HTTP 200 with the business's own page (not a bot-check page such as
-"Verifying your connection..." or "Just a moment..."), with at least about 100 words of main text, and the site sells on
+"Verifying your connection..." or "Just a moment..."), with **at least 150 words of main text** (`MIN_WORDS` in the
+script, shown as `textpass`), and the site sells on
 its own pages (a shop with products, or a pricing page with paid plans). How many tries must pass:
 - **A new business:** every try, at least 5 tries.
 - **A business kept from round 4 to test a fix made after round 4:** at most 1 bot-check page in at least 12 tries, and
@@ -67,24 +69,24 @@ its own pages (a shop with products, or a pricing page with paid plans). How man
 
 | Business | Tries (UTC, 26 Dec 2026) | Result | Main text | Sells on its own site |
 | --- | --- | --- | --- | --- |
-| Fellow (kept) | 17, 12:47–13:24 | 16 × HTTP 200 with the page; **1 × a "Verifying your connection..." page (about 12:47)** | 1,042 words | Shop: the store's public product list gives 250 products (the most one request returns) |
-| Allbirds | 6, 13:16–13:24 | 6 × HTTP 200 with the page | 863 words | Shop: 250 products in the public product list |
-| Away | 6, 13:16–13:24 | 6 × HTTP 200 with the page | 1,089 words | Shop: 250 products in the public product list |
-| Ghost (kept) | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 663 words | Pricing page (ghost.org/pricing/) with paid plans |
-| Fathom Analytics | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 1,906 words | Pricing page, title "Pricing: plans from $15/month" |
-| Basecamp | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 855 words | Pricing page with monthly plans |
-| Our Place (reserve) | 6, 13:16–13:24 | 6 × HTTP 200 with the page | 260 words | Shop: 124 products in the public product list |
-| Bellroy (reserve) | 17, 12:47–13:24 | 17 × HTTP 200 with the page | 345 words | Shop: 45 product links on the home page |
-| Cal.com (reserve) | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 2,960 words | Pricing page with paid plans |
-| Tally (reserve) | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 1,636 words | Pricing page with paid plans |
+| Fellow (kept) | 18, 12:47–13:28 | 17 × HTTP 200 with the page; **1 × a "Verifying your connection..." page (about 12:47)** | 1,042 words | Shop: the store's public product list gives 250 products (the most one request returns) |
+| Allbirds | 7, 13:16–13:28 | 7 × HTTP 200 with the page | 863 words | Shop: 250 products in the public product list |
+| Away | 7, 13:16–13:28 | 7 × HTTP 200 with the page | 1,089 words | Shop: 250 products in the public product list |
+| Ghost (kept) | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 663 words | Pricing page (ghost.org/pricing/): title "Ghost(Pro) - Official managed hosting for Ghost", prices shown |
+| Fathom Analytics | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 1,906 words | Pricing page, title "Pricing: plans from $15/month" |
+| Basecamp | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 855 words | Pricing page: title "Basecamp — Pricing", monthly prices shown |
+| Our Place (reserve) | 7, 13:16–13:28 | 7 × HTTP 200 with the page | 260 words | Shop: 124 products in the public product list |
+| Bellroy (reserve) | 18, 12:47–13:28 | 18 × HTTP 200 with the page | 345 words | Shop: 45 product links on the home page |
+| Cal.com (reserve) | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 2,960 words | Pricing page: title "Pricing \| Cal.com", prices shown |
+| Tally (reserve) | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 1,636 words | Pricing page: title "Tally Pricing", prices shown |
 
-- **Fellow, said plainly:** one try of 17 got a bot-check page, so Fellow passes only under the rule for a kept business. In round 4's live test Fellow's site also answered a
+- **Fellow, said plainly:** one try of 18 got a bot-check page, so Fellow passes only under the rule for a kept business. In round 4's live test Fellow's site also answered a
   later quote check with a bot check. Fellow is kept because the product read it in round 4 and in the live test, and
   because it is the test of the F1 fix. Since round 4 the product treats such a page as a refusal and tries once more
   (round 4, after the round, fix 4). If the product still cannot read Fellow, Our Place replaces it.
 - **Checked and not picked:** Tattly (22 words of main text, the cause of round 4's F3; the check would have caught it),
   Brooklinen (1 try of 13 got a bot-check page; as a new business it must pass every try), Ridge (HTTP 403), Bombas (HTTP 429), Field Notes (HTTP 403, "Just a
-  moment..." on 5 of 5 tries), Peak Design (105 words, too close to the line), Baggu (HTTP 429, "Vercel Security
+  moment..." on 5 of 5 tries), Peak Design (105 words of main text, under the 150-word line), Baggu (HTTP 429, "Vercel Security
   Checkpoint", 3 of 3 tries).
 - **Checked again just before the start:** the six and the reserves are checked once more with the published script, 3 tries each, and the result is written in the results.
   - Every try must pass, for new and kept businesses alike.
@@ -268,18 +270,27 @@ In this folder:
 - **the e-mails as they arrived**, exported and scrubbed (section 7), with the time each arrived;
 - what was not reached.
 
-**Removed from the published data and results files (the scrub list), as in round 4:**
-- AI Brand Track's own costs: money amounts the product logged as cost, token counts and credits (Source Hunter's `cost` keeps only its count of calls and page reads). Prices that a business, an AI answer or a Fixer quote states are not costs and stay word for word;
-- keys, tokens, login and session details, and account ids;
-- link signatures and tokens in links, approve and fix links, and unsubscribe links (a link is kept as its site address only, or removed);
-- the test server's address;
-- the test-inbox addresses in data and e-mails (written as `hello+or5-<business>-<n>`);
-- third parties' e-mail addresses outside the answers' own text (written as "(role address at domain)"). The answers are published word for word.
+**Removed from the published data and results files (the scrub list), as in round 4.** `scripts/scrub.py` removes
+exactly these, and `scripts/scrub.py --check` looks for exactly these; the two lists are the same:
+1. **AI Brand Track's own costs:** money amounts the product logged as cost, token counts and credits (Source Hunter's
+   `cost` keeps only its count of calls and page reads). Prices that a business, an AI answer or a Fixer quote states
+   are not costs and stay word for word.
+2. **Keys and tokens:** API keys, secrets and token values, wherever they stand.
+3. **Login and session details**, and account ids.
+4. **Approve and fix links**, link signatures and tokens inside links, and unsubscribe links (a link is kept as its site
+   address only, or removed).
+5. **The test server's address.**
+6. **Test-inbox addresses** in data and e-mails (written as `hello+or5-<business>-<n>`).
+7. **Third parties' e-mail addresses** outside the answers' own text (written as "(role address at domain)").
 
-This protocol (`PROTOCOL.md`) is not scrubbed: it names the account prefix and the trial price on purpose.
-Before anything is pushed, `scripts/scrub.py --check` runs on every file in this folder except `PROTOCOL.md` and must
-find none of the above: cost, token and credit fields by name, link signatures and tokens, unsubscribe links, the test
-server's host, full test-inbox addresses, and e-mail addresses outside the answer texts. The results reviewer checks it again.
+**Kept, as round 4 kept them, and not flagged by the check:** AI Brand Track's public support address
+hello@aibrandtrack.com where the product shows it to a customer; the word "token" (or "key") where it is ordinary text in
+an AI answer or a quote (for example "an access token" in an answer about calendar tools), as long as no token value
+stands with it; and the answers themselves, word for word.
+
+This protocol (`PROTOCOL.md`) is not scrubbed and not checked: it names the account prefix and the trial price on
+purpose. Before anything is pushed, `scripts/scrub.py --check` runs on every other file in this folder and must find
+nothing from items 1 to 7. The results reviewer checks it again.
 
 **On AI Brand Track's site, after the run:**
 - The outcome is also published on the site's page "How we test ourselves" (aibrandtrack.com/test-rounds) and on its methodology page (aibrandtrack.com/methodology), as an open benchmark, the same way as earlier open rounds.
@@ -389,8 +400,11 @@ that is not taken from an export; and any e-mail that went to an address outside
   - **Fixer (F4):** among others, a price from a pricing table is used only if the same price stands in the page's plain HTML; one extra late round of at most 3 questions when there are fewer texts than places; a saved reason for every text held back.
   - **Weekly e-mail (F7):** the heading gives a number only when no confirmed change has been left out.
   - Any later change to the product's main branch before the start is listed in section 9 with the commit.
+- **Changed in how two targets are checked (the thresholds are the same):**
+  - **Target 1:** the reference reading's instruction has one added rule, that words only in image alt text do not count (appendix A).
+  - **Target 2 is stricter:** lines not marked (no e-mail export, no saved Tracy view) and lines not settled by either marker now count as not met; in round 4 they were left out or marked "partly".
 - **Unchanged:**
-  - the six targets and their pass marks, with 4a and 4b;
+  - the six targets, with 4a and 4b, and their pass marks: every threshold is the same as in round 4;
   - payment in the payment system's test mode;
   - one business first;
   - first checks 5 minutes apart;
