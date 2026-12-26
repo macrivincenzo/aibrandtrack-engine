@@ -400,9 +400,11 @@ that is not taken from an export; and any e-mail that went to an address outside
   - **Fixer (F4):** among others, a price from a pricing table is used only if the same price stands in the page's plain HTML; one extra late round of at most 3 questions when there are fewer texts than places; a saved reason for every text held back.
   - **Weekly e-mail (F7):** the heading gives a number only when no confirmed change has been left out.
   - Any later change to the product's main branch before the start is listed in section 9 with the commit.
-- **Changed in how two targets are checked (the thresholds are the same):**
+- **Changed in how three targets are checked (the thresholds are the same):**
   - **Target 1:** the reference reading's instruction has one added rule, that words only in image alt text do not count (appendix A).
   - **Target 2 is stricter:** lines not marked (no e-mail export, no saved Tracy view) and lines not settled by either marker now count as not met; in round 4, lines that were not marked were left out of the count (deviation 5), and e-mail lines were marked from a preview (deviation 1).
+  - **Target 2 covers more of each e-mail:** the subject and the closing lines are marked too, not only the sentences and points (round 4 marked sentences only, deviation 1).
+  - **Target 3:** where a site answers the live quote check with a bot check, the quote is checked against the page text the product saved, and this is reported per quote. Round 4 did this in practice, but its protocol did not say so.
 - **Unchanged:**
   - the six targets, with 4a and 4b, and their pass marks: every threshold is the same as in round 4;
   - payment in the payment system's test mode;
