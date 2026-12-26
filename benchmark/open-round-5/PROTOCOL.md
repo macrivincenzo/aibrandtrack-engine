@@ -61,7 +61,8 @@ These are well-known, real businesses that show up in AI answers:
 **Overlap with earlier work, said plainly:**
 - **Fellow and Ghost** were in open round 4 and in the live test after it. Round 4's two biggest counting faults were
   found on them (round 4, F1 "Fellow Products" and F2, the ghost.io blog), and the product's code and tests now name
-  them because of those fixes. They are kept on purpose, to see whether the fixes hold in a full round. Their results
+  them because of those fixes. Ghost is also in Fixer's code (`lib/fixaren/write.ts`, `lib/fixaren/run.ts`) and in
+  Fixer test files (`tests/fixtures/round5/ghost-pricing-*`), from the Fixer fixes after round 4 (F4). They are kept on purpose, to see whether the fixes hold in a full round. Their results
   can be compared with round 4. They are not a test of new businesses.
 - **Ghost was read as the United Kingdom in round 4** (its site says `en-gb`). If that happens again, the run is kept and the results say so.
 - **Away, Basecamp and Tally are also ordinary words** ("away", "base camp", "a tally"). That is on purpose: it tests that the count tells the business from the word.
@@ -205,9 +206,11 @@ One run = one new customer account, from an empty start, the way a customer does
 
    **A Yes to the short-name question counts every saved check of the account again** with the short name (product code
    at `6c603a0a`, `lib/short-name.ts`). So each snapshot records whether the question was answered by then, the answer
-   and its time. Lines are marked against their own snapshot, counted as it was then. Target 1 uses snapshot C, which is
-   taken after the question was answered (it is answered as soon as it is shown, section 3, step 4); the results say
-   for each business whether C was counted with the short name.
+   and its time. Lines are marked against their own snapshot, counted as it was then. Target 1 uses each check as it was
+   captured (snapshot C for a first check). The product works out whether to ask from the current check each time
+   Tracy's page loads, so the question can come late (after late answers, or after a weekly check), after C. If a
+   Yes comes after a check was captured, that check is still counted as captured; the Yes, its time and which saved
+   checks the product counted again are reported separately.
 
    A run is not finished until all of this is saved. Anything that could not be saved is written down at once, with the reason.
    If Tracy's view or a chip reply is missing anyway, its lines are reported as **not marked** in target 2 and count as
@@ -241,12 +244,12 @@ Fellow is run first, alone. The other 5 runs start only if it went well. "Well" 
 Every account gets **two weekly checks**, in order, after all six first checks are done:
 1. **The staging tool** moves the account's clock back 7 days. It works on staging only and on test accounts only. It moves the saved times of every check of the account (not only the last), and of its Fixer and Source Hunter runs, so the product sees a week as gone by. So the saved times change at every move: the times published with the results come from the snapshots and saves made before each move, not from the product's rows afterwards.
    - **Snapshot first:** snapshot C of the account's first check (section 3, step 6) is saved just before this.
-   - **Known limit:** the job that adds late answers looks only at checks saved in the last 24 hours, by their saved
-     time. Moving the clock makes the first check look 7 days old, so late answers that had not come by then are never
+   - **Known limit:** the job that adds late answers looks only at checks saved in the last 25 hours, by their saved
+     time, and gives up a first check's late answers after 24 hours. Moving the clock makes the first check look 7 days old, so late answers that had not come by then are never
      added. In a real week they could still come for up to 24 hours. This concerns only the first check: a weekly
      check started with "Check now" is closed when it is saved, and nothing is added to it later. What was still
      waiting at the move is listed per account from the snapshot.
-2. **"Check now"** (the button on Tracy's page; it calls the product's `POST /api/monitors/<id>/run`, as round 4's "Check now" did) starts the weekly check. The product then runs Fixer and Source Hunter the way it does in a real week, by its own rules.
+2. **"Check now"** (the button's label on Tracy's page; round 4's protocol called it "Run now"; it calls the product's `POST /api/monitors/<id>/run`) starts the weekly check. The product then runs Fixer and Source Hunter the way it does in a real week, by its own rules.
 3. **Wait for the saved result (new, round 4 deviation 4).** The test does not rely on one long call. After "Check now" it
    reads the account's saved data again every minute, for up to 30 minutes, until the weekly check (its row in
    `brand_analyses`), Fixer's weekly run (`fix_runs`) and, when due, Source Hunter's run (`source_hunts`) are saved.
@@ -264,7 +267,7 @@ Every account gets **two weekly checks**, in order, after all six first checks a
    - **A check the product starts by itself** (the 06:00 UTC run) is avoided by the 06:00 rule (section 2). If one
      happens anyway, it is a deviation and reported. Such a check can hold its e-mail for up to 60 minutes, sent by a job
      that runs every 10 minutes, with an hourly back-up send 30 minutes after the hold ends; for it the test waits up to
-     160 minutes (the hold of up to 60 minutes, the back-up's 30 minutes after it, and up to an hour until the hourly
+     150 minutes (the hold of up to 60 minutes, the back-up's 30 minutes after it, and up to an hour until the hourly
      back-up runs), does not move that account's clock before the
      saved check's `analysis_data.lateReads.weekly.mailDone` is true (moving the clock makes the check look older than
      24 hours, and the product then gives the e-mail up), and counts the e-mail as sent only if `mailDone` is true,
