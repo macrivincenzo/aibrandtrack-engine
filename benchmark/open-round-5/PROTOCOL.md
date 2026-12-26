@@ -30,6 +30,14 @@ These are well-known, real businesses that show up in AI answers:
     name, whole word, any case: Bellroy, Basecamp, Our Place, Tracksmith, Harvest (and getharvest), Toggl: 0 hits.
     Tally: 0 hits as a name (3 hits are a code variable named `tally`, which counts things). Away (and awaytravel): no
     hit as a name (the hits are the ordinary word, such as "while you're away").
+  - **The product's `data/` folder too:** its only file with words, `data/brand-name-words.ts`, is a list of ordinary
+    English words and places. It contains "away", "tally", "harvest", "ghost" and "fellow" (and "place"),
+    and no other name of this round. **This list does affect counting:** a first word of a longer name that is on it is
+    never counted on its own (that is why round 4 counted only "Fellow Products", F1). A one-word name is counted as the
+    whole name (Ghost was counted this way in round 4). So if the product saves "Away Travel" or "Tally Forms" as the
+    name, "Away" or "Tally" alone is counted only after the short-name question and a Yes (section 3), exactly as for
+    Fellow. This is kept on purpose: it tests the F1 fix on two more businesses. The results say which name the product
+    saved for each business.
   - **Dropped for this reason:** Allbirds (an example in the product's own prompts) and Fathom Analytics (a test case
     behind round 4's F1 fix) were in the first draft of this protocol and were replaced. Cal.com (a name in the product's
     tests) was dropped as a reserve.
@@ -80,6 +88,14 @@ lists answered with a bot-check page (after many requests that day), so they are
 tries were made with earlier drafts of the same check (the same request) and count only for "Result". Nothing in the
 table was counted by hand.
 
+**How a bot-check page is found:** by its title ("Verifying your connection...", "Just a moment...", "Vercel Security
+Checkpoint" and the like), and, since 15:56 UTC, also by known markers in the page body (Cloudflare, PerimeterX, Vercel
+and DataDome challenge code). The tries before 15:56 used the title only. At 15:56 UTC the script with the body check
+was run once more on all ten: none was a bot check, and the main-text counts were the same as at 15:43; Field Notes and
+Baggu were flagged, as expected. That extra try is not in the table's counts. **The limit:** a bot check with a normal
+title and no known marker would not be caught by the script; the 150-word line and the business's own title are then
+the only guard, and the product's own read before each first check (section 3) decides in the end.
+
 | Business | Tries (UTC, 26 Dec 2026) | Result | Main text (15:43) | Sells on its own site |
 | --- | --- | --- | --- | --- |
 | Fellow (kept) | 19, 12:47–15:43 | 18 × HTTP 200 with the page; **1 × a "Verifying your connection..." page (about 12:47)** | 1,042 words | Shop: the public product list gave 250 products at 13:27 (the most one request returns) |
@@ -127,6 +143,8 @@ table was counted by hand.
   account look due, so a real weekly check could start on its own. No step of the round runs between 05:45 and 06:15
   UTC. If the round is not finished by 05:45 UTC, every `or5` account's weekly check is paused with the product's pause
   button before 06:00 and resumed after 06:15 (both reported), and any check that started on its own anyway is reported.
+  In particular, no account is left with its clock moved back but its "Run now" not yet run across 06:00 UTC: a week
+  is moved only if its "Run now" can start before 05:45.
 - **After the round:** when the last check of the round is saved, every `or5` account's weekly check is paused with the
   product's pause button. Nothing is deleted.
 - **Balances before the start:** the balances of the paid services the product uses are read before the start:
@@ -208,8 +226,12 @@ Every account gets **two weekly checks**, in order, after all six first checks a
 1. **The staging tool** moves the account's clock back 7 days. It works on staging only and on test accounts only. It moves the account's last check and its Fixer and Source Hunter runs, so the product sees a week as gone by.
 2. **"Run now"** starts the weekly check. The product then runs Fixer and Source Hunter the way it does in a real week, by its own rules.
 3. **Wait for the saved result (new, round 4 deviation 4).** The test does not rely on one long call. After "Run now" it
-   reads the account's saved data again every minute, for up to 30 minutes, until the weekly check, Fixer's weekly run,
-   Source Hunter's weekly run and the "briefing sent" mark are all saved. What is still missing after 30 minutes is
+   reads the account's saved data again every minute, for up to 30 minutes, until the weekly check (its row in
+   `brand_analyses`), Fixer's weekly run (`fix_runs`) and, when due, Source Hunter's run (`source_hunts`) are saved, and
+   the weekly e-mail is known to be sent. The product saves no "sent" field for a weekly e-mail sent straight after the
+   check: `briefingSent` is only in the answer to the "Run now" call (as in round 4). So "sent" means: `briefingSent`
+   is true in that answer, or, for an e-mail held for late answers, `analysis_data.lateReads.weekly.mailDone` is true
+   in the saved check, or the e-mail has arrived in the inbox. What is still missing after 30 minutes is
    reported as missing for that week, with the time of the last read. The next week of that account is not started
    before this.
 4. **Week 3:** the same again, 7 more days back.
@@ -242,7 +264,7 @@ checked; each change says why.
   - the day-1 e-mail and both weekly e-mails, **as they arrived** (section 7), all three the same way: the subject, every
     sentence and point, and the footer's reason "You get this because the weekly check is on." (it states that the
     weekly check is on, so it is marked). Buttons and date lines are left out.
-  - **Fixed parts of an e-mail, marked n/a if present** (appendix B): a "[TEST] " before the subject, "AI Brand Track ·"
+  - **Fixed parts of an e-mail, marked n/a if present** (appendix B): the employee's name ("Tracy") at the top, a "[TEST] " before the subject, "AI Brand Track ·"
     at the start of the footer, "Unsubscribe" with its link, "To stop these emails, write to hello@aibrandtrack.com.",
     and the sender's postal address. They are text of the sender, not claims about the check. None of them is expected
     in every e-mail (checked in the product at `6c603a0a`: real day-1 and weekly e-mails carry no "[TEST] " prefix, which only the
@@ -251,9 +273,12 @@ checked; each change says why.
 - **How:** each line is marked twice, by separate sessions (section 6):
   - against the data the product saved for that account;
   - against the answers themselves, as read by the reference reading.
-- **The marks (new, round 4 deviation 2):** true, partly true, false, **not settled**, or no claim. The instruction is in appendix B and is the same for both markers from the start.
+- **The marks (new, round 4 deviation 2):** true, partly true, false, **not settled**, or **n/a** (the line states no fact). The instruction is in appendix B and is the same for both markers from the start.
   - "Not settled" is for a line the marker's material cannot settle (for example a Fixer or Source Hunter line, for the marker against the answers). It is never used to avoid a hard call.
-  - **The final mark** is the worse of the two settled marks. A line settled by only one marker gets that marker's mark. A line that neither marker can settle is reported as "not settled by either" and counts as not met.
+  - **The final mark** is the worse of the two settled marks, in this order from worst: false, partly true, true. A line settled by only one marker gets that marker's mark. A line that neither marker can settle is reported as "not settled by either" and counts as not met.
+  - **n/a:** a line both markers mark n/a is n/a and does not count. If one marks n/a and the other gives a mark, the
+    line is treated as a claim and gets the other mark (n/a and true = true; n/a and false = false; n/a and not settled
+    = not settled by either). Every such split is listed.
 - **E-mail lines without an export** (section 7), and Tracy lines whose view was not saved (section 3), are reported as "not marked", never marked from a preview or a later view, and count as not met.
 - **Target: 0 false, 0 partly true, and 0 lines not marked or not settled by either.**
 
@@ -263,15 +288,24 @@ checked; each change says why.
   (for example "What comes in each delivery?"). It makes no claim and can never have a source. In rounds 1 to 4 headings
   were counted as sentences without a source, so target 3 could never be met (round 4: 86 of 100, all 14 misses were
   headings). In this round headings are counted and reported on their own, and they are not counted as sentences
-  without a source. A heading that does make a claim (it states a fact, not a question) is counted as a sentence.
+  without a source. A heading that does make a claim (it states a fact, not a question) is counted as a sentence. The
+  sentence reader decides this per heading by one rule, written in its instruction before the start: "A heading is a
+  claim if it says something is so (for example 'Our bags are made in Portugal'); a question or a topic name ('What
+  comes in each delivery?', 'Pricing') is not." Every heading and the reader's decision are published.
 - **Target: 100 %** of the sentences that are not headings.
 - **The separate reader:** reads every Fixer sentence against its saved quote and marks it supported, partly supported or not supported.
   - **The live check:** for each quote, the reader fetches the cited page from AI Brand Track's test network and looks for the quote.
   - **A quote our own network cannot check** is one whose page answered the live fetch with a bot-check page (such as
     "Verifying your connection..."), a refusal from our own network proxy, or no answer within 30 seconds. Such a quote
-    is checked instead against the page text the product saved when Fixer read the page, and is reported per quote as
-    "checked against saved page text". If there is no saved page text either, it is reported as "not checked", listed,
-    and not counted as supported.
+    is checked instead against the page text the product saved, and is reported per quote as "checked against saved
+    page text".
+  - **"Saved page text" is exactly:** the `excerpt` of that page in the Fixer text's `fix_items.sources` (for an outside
+    page, the first part of the page as Fixer read it, at most 1,500 characters), and `fix_items.before` (the excerpt of
+    the customer's page the text is for). The product does not save whole pages.
+  - **Not found in the excerpt:** a blocked quote that does not stand in that saved excerpt counts as **"not checked"**:
+    listed, and not counted as supported. The same goes for a quote from the customer's own page whose only saved text
+    is the quote itself (the product saves only the quoted words for the customer's own pages): checking a quote against
+    itself checks nothing.
   - Round 4 did not do this: 20 of its quotes could not be fetched and were left as "could not be fetched"; saved page
     text was used only in the live test after the round.
   - Target: 0 sentences not supported, with the partly supported ones and the "not checked" ones listed.
@@ -360,7 +394,7 @@ nothing from items 1 to 8. The results reviewer checks it again.
   - **The marker against the saved data gets only the saved data and the exported e-mails**, never the answers (new: round 4, deviation 3). "The saved data" is exactly these files, per account:
     - `data/runs.json` and `data/weekly.json`: what the product saved for day 1 and each week (the counts, Tracy's view
       and chip replies, Fixer's runs and texts with their sources and reasons, Source Hunter's runs, pages and drafts,
-      how each page read ended, the e-mail send log, the times);
+      how each page read ended, the answers to the "Run now" calls (with `briefingSent`), the times);
     - `data/product-reading.jsonl`: per answer, its id, run, week, engine and question, the product's yes/no and the
       cited pages' addresses, without the answer text;
     - the exported e-mails (section 7).
@@ -402,11 +436,15 @@ differ from what was sent. This round marks only the e-mail that arrived:
 4. **Where it goes:** a private folder of AI Brand Track's (not in git), one file per e-mail, named
    `<run>-<day1|week2|week3>.eml`. The session that runs the round lists every file with its received time and size.
 5. **Count check:** the round expects 18 e-mails (6 day-1 and 12 weekly). **Only these 18 are marked in target 2.** The
-   round 4 practice e-mail is also exported, but only to show the export works; it is not marked. The list of exports is matched against the
-   inbox (subject and received time) and against the product's own send log for each account. Every e-mail in the inbox
-   has an export, and every send in the log has an e-mail in the inbox, or the gap is reported.
-6. **What the markers get:** the text of each export (subject, and the body as text, taken from the file by a script
-   that does not change the words), with nothing else added. The test script's preview (`/api/dev/send-test-mails`,
+   round 4 practice e-mail is also exported, but only to show the export works; it is not marked. The product keeps no
+   saved send log (a send is only written to the server log), so the list of exports is matched against the inbox
+   (subject and received time) and against the saved checks: one day-1 e-mail per account, and one weekly e-mail per
+   saved weekly check. Every e-mail to an `or5` address has an export, and every saved check has its e-mail, or the gap
+   is reported.
+6. **What the markers get:** for each export, the subject and **the HTML part, the one a mail program shows the
+   customer**, turned into text by a script that does not change the words (tags removed, line breaks kept), with nothing
+   else added. The plain-text part is not marked; it holds the same message, but writes the button as "label: link".
+   The first line, the employee's name ("Tracy"), is n/a (appendix B). The test script's preview (`/api/dev/send-test-mails`,
    `preview: true`) is **not used** for marking in this round.
 7. **What is published:** each export, scrubbed (section 5), as `results/emails-as-arrived/`: received time, subject and
    body text. Headers that show addresses or the test server are removed.
@@ -414,7 +452,7 @@ differ from what was sent. This round marks only the e-mail that arrived:
    reason. They are never replaced by a preview, a copy from memory or an e-mail of another account.
 
 **What counts as a deviation (reported in the results):** Fellow's day-1 e-mail not exported before the other runs
-start; an e-mail with no export when the marking starts; an export that does not match the inbox or the send log; any marked text
+start; an e-mail with no export when the marking starts; an export that does not match the inbox, or a saved check without its e-mail; any marked text
 that is not taken from an export; and any e-mail that went to an address outside AI Brand Track's own inbox.
 
 ### Approve: not tested in this round
@@ -531,7 +569,7 @@ Both markers get this, word for word, with the name of their material filled in.
 >   Source Hunter's pages, when your material is the answers). Say what is missing. Do not use it for a line your
 >   material covers, even if it is hard;
 > - **n/a**: it states no fact (a greeting, a button-like invitation, a heading). These fixed parts of the e-mails are
->   n/a if present, and you do not judge them: a "[TEST] " at the start of a subject, "AI Brand Track ·" at the start of
+>   n/a if present, and you do not judge them: the employee's name ("Tracy") at the top, a "[TEST] " at the start of a subject, "AI Brand Track ·" at the start of
 >   the footer, "Unsubscribe" with its link, the line "To stop these emails, write to hello@aibrandtrack.com.", and the
 >   sender's postal address. The rest of the subject is marked, and so is the footer's reason ("You get this because
 >   the weekly check is on."), in the day-1 and the weekly e-mails alike.
