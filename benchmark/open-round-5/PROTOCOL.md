@@ -53,33 +53,43 @@ These are well-known, real businesses that show up in AI answers:
 Done by Claude Code for AI Brand Track, free: a plain `curl` request with a normal browser user agent, from AI Brand
 Track's test network, no product and no paid service. The script is [`scripts/readability-check.py`](scripts/readability-check.py).
 "Main text" = words left after scripts, styles, the page head, menus, header and footer are removed.
+The tries before 13:24 UTC were made with earlier drafts of the same check (the same request); the try at 13:24 UTC was
+made with the published script, which gives every number in the table below (with `--shop` for the shops' product
+counts, and on the pricing page for the software). Nothing in the table was counted by hand.
 
-**A site passes when:** every try answers HTTP 200 with the business's own page (not a bot-check page such as "Verifying
-your connection..." or "Just a moment..."), with at least about 100 words of main text, and the site sells on its own
-pages (a shop with products, or a pricing page with paid plans).
+**A site passes when** the home page answers HTTP 200 with the business's own page (not a bot-check page such as
+"Verifying your connection..." or "Just a moment..."), with at least about 100 words of main text, and the site sells on
+its own pages (a shop with products, or a pricing page with paid plans). How many tries must pass:
+- **A new business:** every try, at least 5 tries.
+- **A business kept from round 4 to test a fix made after round 4:** at most 1 bot-check page in at least 12 tries, and
+  every try of the re-check before the start (below). This only lets a business stay whose result is needed to test a
+  fix; it is never used to pick a new business.
 
 | Business | Tries (UTC, 26 Dec 2026) | Result | Main text | Sells on its own site |
 | --- | --- | --- | --- | --- |
-| Fellow | 16, 12:47–13:18 | 15 × HTTP 200 with the page; **1 × a "Verifying your connection..." page (about 12:47)** | 1,042 words | Shop: the store's public product list gives 250 products (the most one request returns) |
-| Allbirds | 5, 13:16–13:18 | 5 × HTTP 200 with the page | 863 words | Shop: 250 products in the public product list |
-| Away | 5, 13:16–13:18 | 5 × HTTP 200 with the page | 1,089 words | Shop: 250 products in the public product list |
-| Ghost | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 663 words | Pricing page (ghost.org/pricing/) with paid plans |
+| Fellow (kept) | 17, 12:47–13:24 | 16 × HTTP 200 with the page; **1 × a "Verifying your connection..." page (about 12:47)** | 1,042 words | Shop: the store's public product list gives 250 products (the most one request returns) |
+| Allbirds | 6, 13:16–13:24 | 6 × HTTP 200 with the page | 863 words | Shop: 250 products in the public product list |
+| Away | 6, 13:16–13:24 | 6 × HTTP 200 with the page | 1,089 words | Shop: 250 products in the public product list |
+| Ghost (kept) | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 663 words | Pricing page (ghost.org/pricing/) with paid plans |
 | Fathom Analytics | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 1,906 words | Pricing page, title "Pricing: plans from $15/month" |
 | Basecamp | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 855 words | Pricing page with monthly plans |
-| Our Place (reserve) | 5, 13:16–13:18 | 5 × HTTP 200 with the page | 260 words | Shop: 124 products in the public product list |
-| Bellroy (reserve) | 16, 12:47–13:18 | 16 × HTTP 200 with the page | 345 words | Shop: 45 product links on the home page |
+| Our Place (reserve) | 6, 13:16–13:24 | 6 × HTTP 200 with the page | 260 words | Shop: 124 products in the public product list |
+| Bellroy (reserve) | 17, 12:47–13:24 | 17 × HTTP 200 with the page | 345 words | Shop: 45 product links on the home page |
 | Cal.com (reserve) | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 2,960 words | Pricing page with paid plans |
 | Tally (reserve) | 8, 12:47–12:50 | 8 × HTTP 200 with the page | 1,636 words | Pricing page with paid plans |
 
-- **Fellow, said plainly:** one try of 16 got a bot-check page, and in round 4's live test Fellow's site also answered a
+- **Fellow, said plainly:** one try of 17 got a bot-check page, so Fellow passes only under the rule for a kept business. In round 4's live test Fellow's site also answered a
   later quote check with a bot check. Fellow is kept because the product read it in round 4 and in the live test, and
   because it is the test of the F1 fix. Since round 4 the product treats such a page as a refusal and tries once more
   (round 4, after the round, fix 4). If the product still cannot read Fellow, Our Place replaces it.
 - **Checked and not picked:** Tattly (22 words of main text, the cause of round 4's F3; the check would have caught it),
-  Brooklinen (1 try of 12 got a bot-check page), Ridge (HTTP 403), Bombas (HTTP 429), Field Notes (HTTP 403, "Just a
+  Brooklinen (1 try of 13 got a bot-check page; as a new business it must pass every try), Ridge (HTTP 403), Bombas (HTTP 429), Field Notes (HTTP 403, "Just a
   moment..." on 5 of 5 tries), Peak Design (105 words, too close to the line), Baggu (HTTP 429, "Vercel Security
   Checkpoint", 3 of 3 tries).
-- **Checked again just before the start:** the six and the reserves are checked once more with the same script, and the result is written in the results. A business that fails then is replaced by its reserve before the start, and a correction is written in section 9.
+- **Checked again just before the start:** the six and the reserves are checked once more with the published script, 3 tries each, and the result is written in the results.
+  - Every try must pass, for new and kept businesses alike.
+  - If a try fails, the business gets one more re-check of 3 tries 10 minutes later.
+  - If that fails too, its reserve replaces it before the start (the reserve must pass the same re-check), and a correction is written in section 9.
 
 ## 2. Market, questions, dates, code
 
@@ -125,6 +135,10 @@ One run = one new customer account, from an empty start, the way a customer does
    The question is answered as soon as it is shown. Whether it was asked, and the answer, are recorded. If the product
    does not ask, that is recorded too, and nothing is added by hand. For Fellow, round 4's F1 fix says it should ask.
 5. **Tracy's questions to the owner.** If Tracy asks the owner a question in the app, we press **Skip**. We never make up an answer for a business we do not run. Each question and the Skip are recorded.
+   - **New (round 4, deviation 6, the driver script hung once after a Skip):** after each Skip, the script reads the
+     account's state again from the product instead of waiting on the page, with a time limit of 10 minutes per step.
+     If it hits the limit, it is stopped, the data is read from the product, and that is reported with the run. The
+     product is never changed to get past it.
 6. **Save everything** the product shows and stores for the account:
    - every answer word for word, with engine and time;
    - the count;
@@ -136,6 +150,8 @@ One run = one new customer account, from an empty start, the way a customer does
    - the times.
 
    A run is not finished until all of this is saved. Anything that could not be saved is written down at once, with the reason.
+   If Tracy's view or a chip reply is missing anyway, its lines are reported as **not marked** in target 2 and count as
+   not met; they are never rebuilt from a later view.
 
 **One run per business**, 6 runs in all. **The first checks start at least 5 minutes apart**, one at a time, in this order:
 Fellow, Allbirds, Away, Ghost, Fathom Analytics, Basecamp.
@@ -145,7 +161,7 @@ Fellow, Allbirds, Away, Ghost, Fathom Analytics, Basecamp.
 Fellow is run first, alone. The other 5 runs start only if it went well. "Well" means only that the product worked as a whole, **not** that any target was reached:
 - the first check finished and the product showed a result;
 - Fixer and Source Hunter each ran their day-1 run and saved it (a saved run with 0 texts counts);
-- the day-1 e-mail arrived in hello@aibrandtrack.com within 30 minutes after the first check finished, **and it was exported as it arrived (section 7)**;
+- the day-1 e-mail arrived in hello@aibrandtrack.com within 30 minutes after the first check finished, **and it was exported from the inbox as the original `.eml` (section 7)**, which also shows the export works;
 - Tracy's view after day 1 was saved;
 - no e-mail went to anyone else;
 - no paid service ran out, and no call finally failed (after the product's own retries) on AI Brand Track's own key or quota;
@@ -203,7 +219,7 @@ The six targets of round 4, with the same pass marks. What is new is how some of
 - **The marks (new, round 4 deviation 2):** true, partly true, false, **not settled**, or no claim. The instruction is in appendix B and is the same for both markers from the start.
   - "Not settled" is for a line the marker's material cannot settle (for example a Fixer or Source Hunter line, for the marker against the answers). It is never used to avoid a hard call.
   - **The final mark** is the worse of the two settled marks. A line settled by only one marker gets that marker's mark. A line that neither marker can settle is reported as "not settled by either" and counts as not met.
-- **E-mail lines without an export** (section 7) are reported as "not marked", never marked from a preview, and count as not met.
+- **E-mail lines without an export** (section 7), and Tracy lines whose view was not saved (section 3), are reported as "not marked", never marked from a preview or a later view, and count as not met.
 - **Target: 0 false, 0 partly true, and 0 lines not marked or not settled by either.**
 
 ### Target 3: Fixer's sentences have a source
@@ -243,23 +259,27 @@ In this folder:
   - `scripts/target-2.py` (final marks and counts), `scripts/target-3.py`, `scripts/target-4.py`, `scripts/target-5.py` and `scripts/target-6.py`;
   - `scripts/scrub.py`, which removes what is listed below.
 
-  Every number in the results comes out of one of these scripts, run on the published files. The scripts for targets 2
-  to 6 are written before the marking starts.
+  The scripts produce the targets' numbers (the "Met?" table and the per-run tables) from the published files. The
+  scripts for targets 2 to 6 are written before the marking starts. Anything else in the results that is counted by
+  hand (for example a count read from the product's screen) is marked as counted by hand, with the date.
 - who or which model judged what;
 - the hand-check file;
 - Fixer's texts with their quotes and the reader's marks;
 - **the e-mails as they arrived**, exported and scrubbed (section 7), with the time each arrived;
 - what was not reached.
 
-**Removed from every published file (the scrub list):**
-- money amounts, costs, token counts and credits (Source Hunter's `cost` keeps only its count of calls and page reads);
+**Removed from the published data and results files (the scrub list), as in round 4:**
+- AI Brand Track's own costs: money amounts the product logged as cost, token counts and credits (Source Hunter's `cost` keeps only its count of calls and page reads). Prices that a business, an AI answer or a Fixer quote states are not costs and stay word for word;
 - keys, tokens, login and session details, and account ids;
 - link signatures and tokens in links, approve and fix links, and unsubscribe links (a link is kept as its site address only, or removed);
 - the test server's address;
-- the test-inbox addresses (written as `hello+or5-<business>-<n>`);
-- third parties' e-mail addresses (written as "(role address at domain)").
+- the test-inbox addresses in data and e-mails (written as `hello+or5-<business>-<n>`);
+- third parties' e-mail addresses outside the answers' own text (written as "(role address at domain)"). The answers are published word for word.
 
-Before anything is pushed, `scripts/scrub.py --check` must find none of these in the folder, and the results reviewer checks it again.
+This protocol (`PROTOCOL.md`) is not scrubbed: it names the account prefix and the trial price on purpose.
+Before anything is pushed, `scripts/scrub.py --check` runs on every file in this folder except `PROTOCOL.md` and must
+find none of the above: cost, token and credit fields by name, link signatures and tokens, unsubscribe links, the test
+server's host, full test-inbox addresses, and e-mail addresses outside the answer texts. The results reviewer checks it again.
 
 **On AI Brand Track's site, after the run:**
 - The outcome is also published on the site's page "How we test ourselves" (aibrandtrack.com/test-rounds) and on its methodology page (aibrandtrack.com/methodology), as an open benchmark, the same way as earlier open rounds.
@@ -268,8 +288,9 @@ Before anything is pushed, `scripts/scrub.py --check` must find none of these in
 
 ## 6. Who does what
 
-- **The run, the collection and the counting:** Claude Code (Claude Opus 5.5), working for AI Brand Track.
+- **The run, the collection and the counting:** Claude Code, working for AI Brand Track (model named in the results).
 - **The e-mail export (section 7):** the owner of AI Brand Track, or a session the owner gives read access to the inbox.
+- **The judge models, said explicitly:** the reference reading and the two line markers are Claude Opus 5.5, as in rounds 1 to 4, so that their reading can be compared with earlier rounds. The other readers and the results reviewer are separate Claude sessions whose model is named in the results.
 - **The reference reading (target 1):** Claude Opus 5.5 in separate Claude Code sessions.
   - They see the business, its site and the answers, never the product's reading.
   - Each session gets the instruction in appendix A, word for word.
@@ -280,7 +301,7 @@ Before anything is pushed, `scripts/scrub.py --check` must find none of these in
   - The session that did the run gives the markers nothing after their first mark: no new material and no clarification.
     If a marker asks, the question and the fact that it was not answered are published. If a line is marked twice
     anyway, both marks and the reason are published.
-- **The sentence reading (target 3):** Claude Opus 5.5 in a separate session.
+- **The sentence reading (target 3):** a separate Claude session (model named in the results).
 - **The results review:** a separate reviewer (another Claude session that did not do the run) checks the results, the scripts and the scrub against this protocol before they are published.
 - **The spot check of 20 answers:** a separate AI reader, not a human.
 
@@ -291,7 +312,7 @@ published: anyone can count the published answers again with this engine.
 
 - **The day-1 e-mail and both weekly e-mails are sent for real**, only to AI Brand Track's own inbox (hello@aibrandtrack.com).
   - Each account's own address is a plus address of that inbox (section 3), and the product sends to it as it does for any customer.
-  - Before the start, a test e-mail to a `hello+or5-…` address is checked to arrive, **and is exported the way described below**, to show the export works.
+  - Before the start, a test e-mail to a `hello+or5-…` address is checked to arrive.
 - **No e-mail goes to anyone else:** no business, editor or site owner.
 
 ### The e-mails as they arrived (new, round 4 deviation 1)
@@ -305,11 +326,14 @@ differ from what was sent. This round marks only the e-mail that arrived:
 2. **What is exported:** each e-mail of the round as a whole file, as it arrived: the original message (`.eml`, "show
    original" or "download message"), with every header, the received time, the full HTML and the plain-text body. A
    screenshot or a copied text alone is not an export.
-3. **When:** within 30 minutes after each e-mail arrives, and in every case before the next account's first check or
-   the next moved week starts. The day-1 e-mail of the first run is exported before the other runs start (section 3).
+3. **When:** an e-mail that has arrived does not change, so there is one deadline: every e-mail is exported before any
+   marking starts. The one exception is the first run's (Fellow's) day-1 e-mail: it is exported before the other runs
+   start, as a gate that shows the export works (section 3).
 4. **Where it goes:** a private folder of AI Brand Track's (not in git), one file per e-mail, named
    `<run>-<day1|week2|week3>.eml`. The session that runs the round lists every file with its received time and size.
-5. **Count check:** the round expects 18 e-mails (6 day-1 and 12 weekly). The list of exports is matched against the
+5. **Count check:** the round expects 18 e-mails (6 day-1 and 12 weekly). **Only these 18 are marked in target 2.** The
+   pre-start test e-mail and the one Approve e-mail (below) are also exported, but only to show that they arrived and
+   where; they are not marked. The list of exports is matched against the
    inbox (subject and received time) and against the product's own send log for each account. Every e-mail in the inbox
    has an export, and every send in the log has an e-mail in the inbox, or the gap is reported.
 6. **What the markers get:** the text of each export (subject, and the body as text, taken from the file by a script
@@ -320,8 +344,8 @@ differ from what was sent. This round marks only the e-mail that arrived:
 8. **When an export is missing or broken:** that e-mail's lines are reported as **not marked** (target 2), with the
    reason. They are never replaced by a preview, a copy from memory or an e-mail of another account.
 
-**What counts as a deviation (reported in the results):** an e-mail exported later than step 3 says (the export is still
-used, with its time); an e-mail with no export; an export that does not match the inbox or the send log; any marked text
+**What counts as a deviation (reported in the results):** Fellow's day-1 e-mail not exported before the other runs
+start; an e-mail with no export when the marking starts; an export that does not match the inbox or the send log; any marked text
 that is not taken from an export; and any e-mail that went to an address outside AI Brand Track's own inbox.
 
 ### Approve
@@ -342,11 +366,12 @@ that is not taken from an export; and any e-mail that went to an address outside
 
 | Round 4 | This round |
 | --- | --- |
-| Deviation 1: the e-mail text marked was a preview fetched later; 2 of 18 bodies read | Every e-mail exported as it arrived; only exports are marked; a missing export is "not marked" (section 7) |
+| Deviation 1: the e-mail text marked was a preview fetched later; 2 of 18 bodies read | Every e-mail exported from the inbox as the original `.eml` before marking; only exports are marked; a missing export is "not marked" (section 7) |
 | Deviation 2: the instruction said "partly" for lines the answers cannot settle; 111 lines marked twice after a clarification | "Not settled" is in the instruction from the start (appendix B); no clarification after the first mark (section 6) |
 | Deviation 3: the marker against the saved data read the answers too | That marker gets only the saved data and the e-mails (section 6) |
 | Deviation 4: three weekly checks had no saved response after a 300 s call | The test reads the saved data every minute for up to 30 minutes (section 3) |
-| Deviation 5: Tracy's day-1 view missing for three runs | Saved before the next run starts; part of "went well" (section 3) |
+| Deviation 5: Tracy's day-1 view missing for three runs | Saved before the next run starts; part of "went well"; if missing anyway, its lines are "not marked" and count as not met (section 3) |
+| Deviation 6: the driver script hung once after a Skip | After each Skip the script reads the account from the product, with a 10-minute limit per step (section 3) |
 | Deviation 7: "Approve and send" not pressed | The recipient tool is tried before the start (section 7) |
 | F3: Tattly's site had almost no text and the run stopped | Every site is checked for real text before the start (section 1) |
 | F5: the reference instruction read image alt text, the product does not | Appendix A leaves alt text out, as the product does |

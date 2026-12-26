@@ -5,7 +5,10 @@ Usage: python3 readability-check.py https://example.com/ [more URLs]
 Prints per URL: UTC time, HTTP status, final URL, page title, words of main text (scripts, styles,
 head, nav, header and footer removed), whether the title is a bot-check page, how many /products/
 links the page has, whether it has a cart, and up to six prices seen in the text.
+With --shop, it also reads the shop's public product list (/products.json?limit=250, the most one
+request returns; only shops built on Shopify have it) and prints how many products it lists.
 """
+import json
 import datetime
 import html
 import os
@@ -18,6 +21,16 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 CHALLENGE = re.compile(r"(?i)verifying your connection|just a moment|security checkpoint|"
                        r"attention required|access denied|are you a robot")
+
+
+def shop_products(url):
+    base = url.rstrip("/")
+    r = subprocess.run(["curl", "-sL", "-A", UA, "-m", "25", base + "/products.json?limit=250"],
+                       capture_output=True, text=True)
+    try:
+        return len(json.loads(r.stdout)["products"])
+    except Exception:
+        return "none"
 
 
 def check(url):
@@ -43,5 +56,9 @@ def check(url):
 
 
 if __name__ == "__main__":
-    for u in sys.argv[1:]:
-        print(datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%SZ"), u, check(u))
+    shop = "--shop" in sys.argv
+    for u in [a for a in sys.argv[1:] if a != "--shop"]:
+        line = check(u)
+        if shop:
+            line += f" shopproducts={shop_products(u)}"
+        print(datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%SZ"), u, line)
