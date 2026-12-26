@@ -1,6 +1,6 @@
 # Open round 5: protocol (written before the run)
 
-**Draft, 26 December 2026. Not approved yet.** The owner of AI Brand Track approves it by merging it into this repository's main branch. Nothing of open round 5 is run before that.
+**Approved by the owner of AI Brand Track on 26 December 2026, before the run.**
 
 This file is committed and pushed **before any part of open round 5 is run**. The commit time on GitHub is the proof.
 After the run, results go in this folder next to this file. This protocol is not changed after the run has started (except
