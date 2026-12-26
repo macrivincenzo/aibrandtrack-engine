@@ -15,14 +15,14 @@ Seven businesses were planned, one run each, with two moved weeks per run. Six r
 - **Tattly** stopped before its first check, so it was never checked. The product said: "I couldn't open that site. I found nothing on that page that tells me about your business."
 - **Baggu**, the reserve for shops, replaced Tattly, as protocol section 1 says.
 
-All 18 checks were saved: 6 first checks and 12 weeks. No e-mail went to anyone outside AI Brand Track, and no draft was sent.
+All 18 checks were saved: 6 first checks and 12 weeks. No e-mail went to anyone outside AI Brand Track, and no draft was sent. "Approve and send" was not used, because no draft had AI Brand Track's own address (deviation 7).
 
 | # | Target | Round 4 | Met? |
 | --- | --- | --- | --- |
 | 1 | We count right: product = reference reading on every answer | **1,153 of 1,256 (91.8 %).** 98 of the 103 differences are Fellow (F1); without Fellow it is 1,054 of 1,059. Hand check (seed 20261225): 20 of 20 with the reference reading, 18 of 20 with the product | **No** |
 | 1 | Engine = product on every answer and every check | 1,256 of 1,256; 18 of 18 checks give the same "X of Y" | **Yes** |
 | 2 | Only the truth: 0 false and 0 partly true lines | **258 lines: 176 true, 18 partly true, 29 false, 35 without a claim** | **No** |
-| 3 | Every sentence Fixer wrote has a source | 86 of 100. The 14 without a source are question headings; all 86 claims have a page and a quote. A separate reader found 85 supported, 1 partly supported and 0 unsupported | **No** (headings, the same rule as round 3) |
+| 3 | Every sentence Fixer wrote has a source | 86 of 100. The 14 without a source are question headings; all 86 claims have a page and a quote. A separate reader found 85 supported, 1 partly supported and 0 unsupported. Live check of the quotes: 63 found, 3 not found (Fellow), 20 could not be fetched | **No** (headings, the same rule as round 3) |
 | 4a | At least 2 Fixer texts in every run | 4 of 6 (Ghost 0, Baggu 1) | **No** |
 | 4b | Source Hunter: every good page gets a draft, at most 10 | 6 of 6, no miss. Old target (at least 2 drafts): 3 of 6 | **Yes** |
 | 5 | The same questions every week | 12 of 12 weeks, word for word | **Yes** |
@@ -41,6 +41,23 @@ All 18 checks were saved: 6 first checks and 12 weeks. No e-mail went to anyone 
 | tattly-1 | – | – | stopped before the check | – | – | – |
 
 The short-name question was not asked in any run.
+
+**Fixer in the weeks** (target 4a counts day 1; from the run log):
+
+| Run | Week 2 | Week 3 |
+| --- | --- | --- |
+| wooland-1 | full, 3 waiting | full, 3 waiting |
+| fellow-1 | full, 3 waiting | full, 3 waiting |
+| savvycal-1 | full, 3 waiting | full, 3 waiting |
+| ghost-1 | no saved response (deviation 4) | no saved response |
+| tuple-1 | nothing written, stopped after 1 gap | no saved response |
+| baggu-1 | wrote 2 texts | full, 3 waiting |
+
+"Full" means every place for a text already had one waiting for the owner.
+
+**Wool& and SavvyCal compared with round 3 (day 1, named / counted answers):** Wool& 24/68, 21/68 and 23/70 in round 3, 24/66 now. SavvyCal 29/73, 29/75 and 36/75 in round 3, 22/68 now. Round 3 had three accounts each; this round had one. The questions are found anew for each account, so the numbers are not a measure of change.
+
+**The one partly supported Fixer sentence (Baggu):** "Our Large Nylon Market Bag is a versatile everyday Market Bag in a signature plaid." The quote does not name that product, and it says the plaid is a designer's, not Baggu's own.
 
 ## Findings
 
@@ -85,6 +102,8 @@ The short-name question was not asked in any run.
 4. **Three weekly checks had no saved response.** For Ghost weeks 2 and 3 and Tuple week 3, the test call stopped waiting after 300 s ("upstream request failed"), so their Fixer result and the "briefing sent" flag are not saved. Their weekly e-mails were seen in the inbox.
 5. **Tracy's view on day 1 is missing for Wool&, Fellow and SavvyCal.** Their chip replies on day 1 are missing too, so those lines are not marked. Every week's view is there.
 6. **The driver script hung once after a Skip (Wool&).** It was stopped, and the data was read from the product. The product was not affected.
+7. **"Approve and send" was not used.** The protocol (section 7) asks for one "Approve and send" on a draft addressed to AI Brand Track's own inbox. No draft in this round had that address, so it was not pressed.
+8. **The cost stop ran before every account and every week,** as section 2 says. It never stopped the round. The amount is not published.
 
 ## After the round: fixes and a live test on 25 December 2026
 
@@ -92,7 +111,7 @@ The short-name question was not asked in any run.
 
 ### What was fixed
 
-The product was changed after the round. One Claude session built the changes and a separate Claude Fable 5.2 session reviewed them several times until it found nothing important left. The changes were merged in the product's private repository on 25 December 2026 (merge `bc69d8ca`). This engine got the same counting rule (merge `243a012`).
+The product was changed after the round. One Claude session built the changes and a separate Claude Fable 5.2 session reviewed them several times until it found nothing important left. The changes were merged in the product's private repository on 26 December 2026 (merge `bc69d8ca`). This engine got the same counting rule (merge `243a012`).
 
 1. **Short names (F1).**
    - The product can now ask "Do AI answers call you "Fellow"?" when the check's own answers write a short name as a name.
@@ -127,7 +146,7 @@ The live test ran on the test server with the changed product, using new test ac
 - **Ghost was run a second time** after one more fix.
 - **Scope:** day 1 only, with no moved weeks.
 - **Not done:** e-mails were not marked.
-- **The short-name question:** answered yes for Fellow, Tattly and Ghost and no for Simple Analytics. Tracy's questions were skipped.
+- **The short-name question:** the plan was to answer yes for Fellow, Tattly and Ghost and no for Simple Analytics. It came only for Fellow, which answered yes. Tracy's questions were skipped.
 
 | Run | Market | Seconds to first result | Named (product) | Fixer texts |
 | --- | --- | --- | --- | --- |
@@ -135,7 +154,7 @@ The live test ran on the test server with the changed product, using new test ac
 | Tattly | – | – | stopped before the check | – |
 | Ghost | United Kingdom | 97 | 53 of 73 | 0 |
 | Ghost, second run | United Kingdom | 85 | 37 of 73 | 1 |
-| Simple Analytics | United States | 200 | 34 of 72 | 3 |
+| Simple Analytics | United States | 199 | 34 of 72 | 3 |
 
 **Fellow.**
 - The short-name question came before the first result.
@@ -161,7 +180,7 @@ The live test ran on the test server with the changed product, using new test ac
 
 - **Day 1:** `data/answers.jsonl`, every answer word for word, with the product's yes/no.
 - **Weeks:** `data/weekly-answers.jsonl`, both weeks.
-- **Runs:** `data/runs.json` and `data/weekly.json`, the saved data per run. Test-inbox addresses and unsubscribe tokens are removed.
+- **Runs:** `data/runs.json` and `data/weekly.json`, the saved data per run. Test-inbox addresses, unsubscribe links, the test server's address and the cost fields are removed. Third-party addresses in Tracy's view are written as "(role address at domain)".
 - **Reference reading:** `facit.jsonl`, with `facit-input/` and `facit-instruction.md`. One fresh session read each input file.
 - **Target 2:**
   - `results/target-2-marks.jsonl` has every line with both marks and their reasons;
