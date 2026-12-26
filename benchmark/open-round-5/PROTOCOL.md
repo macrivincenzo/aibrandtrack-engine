@@ -144,8 +144,8 @@ the only guard, and the product's own read before each first check (section 3) d
   account look due, so a real weekly check could start on its own. No step of the round runs between 05:45 and 06:15
   UTC. If the round is not finished by 05:45 UTC, every `or5` account's weekly check is paused with the product's pause
   button before 06:00 and resumed after 06:15 (both reported), and any check that started on its own anyway is reported.
-  In particular, no account is left with its clock moved back but its "Run now" not yet run across 06:00 UTC: a week
-  is moved only if its "Run now" can start before 05:45.
+  In particular, no account is left with its clock moved back but its "Check now" not yet run across 06:00 UTC: a week
+  is moved only if its "Check now" can start before 05:45.
 - **After the round:** when the last check of the round is saved, every `or5` account's weekly check is paused with the
   product's pause button. Nothing is deleted.
 - **Balances before the start:** the balances of the paid services the product uses are read before the start:
@@ -187,12 +187,20 @@ One run = one new customer account, from an empty start, the way a customer does
 6. **Save everything** the product shows and stores for the account:
    - every answer word for word, with engine and time;
    - the count;
-   - **Tracy's view and her two chip replies ("What changed?", "Show me the numbers") right after day 1, before the next run's first check starts** (new: round 4, deviation 5, lost them for three runs);
+   - **Tracy's view and her two chip replies ("What changed?", "Show me the numbers") right after day 1, before the next run's first check starts** (new: round 4, deviation 5, lost them for three runs), each with the saved first check as it was at that moment (a snapshot);
    - Fixer's texts with their sources, and why each question got no text;
    - Source Hunter's pages, drafts and listing sites, and why each cited page got no e-mail;
    - the day-1 e-mail and the weekly e-mails as they arrived (section 7);
    - how each page read by Fixer and Source Hunter ended;
    - the times.
+
+   **Late answers to a first check (product code at `6c603a0a`):** a job that runs every 10 minutes adds late ChatGPT
+   and Gemini answers to a saved first check for up to 24 hours. So "X of Y" can truly change between Tracy's view, the
+   day-1 e-mail and later. To mark each line against what was true when it was shown, the saved first check is kept
+   as snapshots, each with its `lateReads` state and every answer's saved time:
+   - **snapshot A**, when Tracy's view after day 1 is saved;
+   - **snapshot B**, when the day-1 e-mail arrives (read within 10 minutes of its received time);
+   - **snapshot C**, just before the account's clock is moved for week 2.
 
    A run is not finished until all of this is saved. Anything that could not be saved is written down at once, with the reason.
    If Tracy's view or a chip reply is missing anyway, its lines are reported as **not marked** in target 2 and count as
@@ -225,24 +233,30 @@ Fellow is run first, alone. The other 5 runs start only if it went well. "Well" 
 
 Every account gets **two weekly checks**, in order, after all six first checks are done:
 1. **The staging tool** moves the account's clock back 7 days. It works on staging only and on test accounts only. It moves the account's last check and its Fixer and Source Hunter runs, so the product sees a week as gone by.
-2. **"Run now"** starts the weekly check. The product then runs Fixer and Source Hunter the way it does in a real week, by its own rules.
-3. **Wait for the saved result (new, round 4 deviation 4).** The test does not rely on one long call. After "Run now" it
+   - **Snapshot first:** snapshot C of the account's first check (section 3, step 6) is saved just before this.
+   - **Known limit:** the job that adds late answers looks only at checks saved in the last 24 hours, by their saved
+     time. Moving the clock makes the first check look 7 days old, so late answers that had not come by then are never
+     added. In a real week they could still come for up to 24 hours. The same holds for the week-2 check when week 3 is
+     moved. What was still waiting at the move is listed per account from the snapshot.
+2. **"Check now"** (the button on Tracy's page; it calls the product's `POST /api/monitors/<id>/run`, as round 4's "Check now" did) starts the weekly check. The product then runs Fixer and Source Hunter the way it does in a real week, by its own rules.
+3. **Wait for the saved result (new, round 4 deviation 4).** The test does not rely on one long call. After "Check now" it
    reads the account's saved data again every minute, for up to 30 minutes, until the weekly check (its row in
    `brand_analyses`), Fixer's weekly run (`fix_runs`) and, when due, Source Hunter's run (`source_hunts`) are saved.
    What is still missing after 30 minutes is reported as missing for that week, with the time of the last read. The
    next week of that account is not started before this.
-   - **The weekly e-mail of a "Run now" check goes at once and is never held** (product code at `6c603a0a`: "Run now"
+   - **The weekly e-mail of a "Check now" check goes at once and is never held** (product code at `6c603a0a`: "Check now"
      runs the check as one a customer is waiting for, and only a check that nobody waits for holds its e-mail for late
-     answers). "Sent" means `briefingSent` is true in the answer to the "Run now" call; the product saves no "sent" field
+     answers). "Sent" means `briefingSent` is true in the answer to the "Check now" call; the product saves no "sent" field
      for it, so the answer is kept. If the answer is lost (as in round 4, deviation 4), the inbox decides: the e-mail is
      sent if it arrived.
-   - **Known limit, said plainly:** a "Run now" week is not the same as a week the product starts by itself at 06:00
+   - **Known limit, said plainly:** a "Check now" week is not the same as a week the product starts by itself at 06:00
      UTC. It does not hold the e-mail for late answers, and it does not wait for the slow reads made for real addresses.
-     So the moved weeks test the weekly check as a customer gets it after pressing "Run now", not exactly the scheduled
+     So the moved weeks test the weekly check as a customer gets it after pressing "Check now", not exactly the scheduled
      one.
    - **A check the product starts by itself** (the 06:00 UTC run) is avoided by the 06:00 rule (section 2). If one
      happens anyway, it is a deviation and reported. Such a check can hold its e-mail for up to 60 minutes, sent by a job
-     that runs every 10 minutes; for it the test waits up to 80 minutes, does not move that account's clock before the
+     that runs every 10 minutes, with an hourly back-up send 30 minutes after the hold ends; for it the test waits up to
+     100 minutes, does not move that account's clock before the
      saved check's `analysis_data.lateReads.weekly.mailDone` is true (moving the clock makes the check look older than
      24 hours, and the product then gives the e-mail up), and counts the e-mail as sent only if `mailDone` is true,
      `mailGaveUp` is not true, and it is in the inbox. A given-up e-mail counts as not sent, and its lines are "not
@@ -266,6 +280,10 @@ checked; each change says why.
     do not count. The product and this engine have not read alt text since round 3 (round 3, F2). In round 4 that one
     difference caused all four Wool& differences and 15 false or partly true lines (round 4, F5). The rule makes the
     reference read the answer the way a person sees it.
+- **Which answers are counted:** for each first check, the answers in snapshot C (the last snapshot before the clock is
+  moved); for each weekly check, the answers saved when its week ended (just before the next move, or at the end of the
+  round). Answers that came after a line was shown count here, but a line is marked against the snapshot of its moment
+  (target 2).
 - **Target: 100 %.** Every difference is published word for word.
 - **Hand check:** 20 answers, picked as before, with the **seed 20261226**.
 - **Engine and product give the same number:** this engine, at the commit written in section 2, counts every saved answer
@@ -283,6 +301,11 @@ checked; each change says why.
     in every e-mail (checked in the product at `6c603a0a`: real day-1 and weekly e-mails carry no "[TEST] " prefix, which only the
     test tools add; an account with a user id gets "Unsubscribe" with its own link in place of "To stop these emails…";
     the postal address is printed only in e-mails that ask for it, not in day-1 or weekly e-mails).
+- **Which saved data a line is marked against:** the snapshot of the moment it was shown. Tracy's view and chip replies
+  after day 1 are marked against snapshot A, the day-1 e-mail against snapshot B (section 3, step 6). A weekly line is
+  marked against the weekly check as saved when the line was saved or the e-mail arrived. The marker against the saved
+  data gets every snapshot, each labelled with its time. A number that differs between snapshots is true if it matches
+  the snapshot of its own moment.
 - **How:** each line is marked twice, by separate sessions (section 6):
   - against the data the product saved for that account;
   - against the answers themselves, as read by the reference reading.
@@ -408,7 +431,9 @@ nothing from items 1 to 8. The results reviewer checks it again.
   - **The marker against the saved data gets only the saved data and the exported e-mails**, never the answers (new: round 4, deviation 3). "The saved data" is exactly these files, per account:
     - `data/runs.json` and `data/weekly.json`: what the product saved for day 1 and each week (the counts, Tracy's view
       and chip replies, Fixer's runs and texts with their sources and reasons, Source Hunter's runs, pages and drafts,
-      how each page read ended, the answers to the "Run now" calls (with `briefingSent`), the times);
+      how each page read ended, the answers to the "Check now" calls (with `briefingSent`), the times);
+    - `data/snapshots.json`: the first check's snapshots A, B and C (section 3, step 6), each with its time, its counts,
+      its `lateReads` state and every answer's saved time and the product's yes/no, without answer text;
     - `data/product-reading.jsonl`: per answer, its id, run, week, engine and question, the product's yes/no and the
       cited pages' addresses, without the answer text;
     - the exported e-mails (section 7).
@@ -451,15 +476,18 @@ differ from what was sent. This round marks only the e-mail that arrived:
    `<run>-<day1|week2|week3>.eml`. The session that runs the round lists every file with its received time and size.
 5. **Count check:** the round expects 18 e-mails (6 day-1 and 12 weekly). **Only these 18 are marked in target 2.** The
    round 4 practice e-mail is also exported, but only to show the export works; it is not marked. Any other e-mail the
-   product sends to an `or5` address (for example an address check or a trial reminder) is exported and listed with its
-   subject and time, but not marked. The product keeps no
+   product sends to an `or5` address (for example an address check, a trial reminder, or a Source Hunter e-mail on
+   day 1 or in a moved week) is exported and listed with its subject and time, but not marked. The product keeps no
    saved send log (a send is only written to the server log), so the list of exports is matched against the inbox
    (subject and received time) and against the saved checks: one day-1 e-mail per account, and one weekly e-mail per
    saved weekly check. Every e-mail to an `or5` address has an export, and every saved check has its e-mail, or the gap
    is reported.
 6. **What the markers get:** for each export, the subject and **the HTML part, the one a mail program shows the
    customer**, turned into text by a script that does not change the words (tags removed, line breaks kept), with nothing
-   else added. The plain-text part is not marked; it holds the same message, but writes the button as "label: link".
+   else added. The script leaves out, by one rule: the button (the link drawn as a button, with its label) and the date
+   line (the smaller line under the message that gives the check's date). Everything else stays. The script and its
+   output for every e-mail are published. The plain-text part is not marked; it holds the same message, but writes the
+   button as "label: link".
    The first line, the employee's name ("Tracy"), is n/a (appendix B). The test script's preview (`/api/dev/send-test-mails`,
    `preview: true`) is **not used** for marking in this round.
 7. **What is published:** each export, scrubbed (section 5), as `results/emails-as-arrived/`: received time, subject and
@@ -491,7 +519,7 @@ that is not taken from an export; and any e-mail that went to an address outside
 | Deviation 1: the e-mail text marked was a preview fetched later; 2 of 18 bodies read | Every e-mail exported from the inbox as the original `.eml` before marking; only exports are marked; a missing export is "not marked" (section 7) |
 | Deviation 2: the instruction said "partly" for lines the answers cannot settle; 111 lines marked twice after a clarification | "Not settled" is in the instruction from the start (appendix B); no clarification after the first mark (section 6) |
 | Deviation 3: the marker against the saved data read the answers too | That marker gets only the saved data and the e-mails (section 6) |
-| Deviation 4: three weekly checks had no saved response after a 300 s call | The test reads the saved data every minute for up to 30 minutes; if the "Run now" answer is lost, the inbox decides whether the e-mail was sent (section 3) |
+| Deviation 4: three weekly checks had no saved response after a 300 s call | The test reads the saved data every minute for up to 30 minutes; if the "Check now" answer is lost, the inbox decides whether the e-mail was sent (section 3) |
 | Deviation 5: Tracy's day-1 view missing for three runs | Saved before the next run starts; part of "went well"; if missing anyway, its lines are "not marked" and count as not met (section 3) |
 | Deviation 6: the driver script hung once after a Skip | After each Skip the script reads the account from the product, with a 10-minute limit per step (section 3) |
 | Deviation 7: "Approve and send" not pressed | Decided before the start: not tested in this round, because the staging recipient tool accepts only one fixed private address, not the shared inbox (section 7) |
@@ -578,7 +606,8 @@ Both markers get this, word for word, with the name of their material filled in.
 > lines come from the e-mails as they arrived in the inbox (exported files), not from a preview.
 >
 > Your material is: `<the saved data of the account | the answers and their reference reading>`. You have all of it now,
-> and you will get nothing more. Use nothing else.
+> and you will get nothing more. Use nothing else. The saved data comes as snapshots with their times; mark each line
+> against the snapshot named for it (late answers can change a number between snapshots).
 >
 > Mark each line:
 > - **true**: everything it states is supported by your material;
