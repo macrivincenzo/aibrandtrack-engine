@@ -5,7 +5,7 @@ Usage: python3 readability-check.py https://example.com/ [more URLs]
 Prints per URL: UTC time, HTTP status, final URL, page title, words of main text (scripts, styles,
 head, nav, header and footer removed), whether the title is a bot-check page, how many /products/
 links the page has, whether it has a cart (challenge = a bot-check title, or a known bot-check marker in the page body), up to six prices seen in the text, and textpass (HTTP 200,
-no bot-check title, and at least MIN_WORDS words of main text).
+not a bot-check page by its title or by a known marker in its body, and at least MIN_WORDS words of main text).
 With --shop, it also reads the shop's public product list (/products.json?limit=250, the most one
 request returns; only shops built on Shopify have it) and prints how many products it lists.
 """

@@ -77,7 +77,8 @@ Track's test network, no product and no paid service. The script is [`scripts/re
 script, shown as `textpass`), and the site sells on its own pages (a shop with products, or a pricing page with paid
 plans). How many tries must pass:
 - **A new business:** every try, at least 5 tries.
-- **A business kept from round 4 to test a fix made after round 4:** at most 1 bot-check page in at least 12 tries, and
+- **A business kept from round 4 to test a fix made after round 4:** either the rule for a new business (every try, at
+  least 5; Ghost passes this way, 10 of 10), or at most 1 bot-check page in at least 12 tries (Fellow, 18 of 19), and in both cases
   every try of the re-check before the start (below). This only lets a business stay whose result is needed to test a
   fix; it is never used to pick a new business.
 
@@ -226,14 +227,25 @@ Every account gets **two weekly checks**, in order, after all six first checks a
 1. **The staging tool** moves the account's clock back 7 days. It works on staging only and on test accounts only. It moves the account's last check and its Fixer and Source Hunter runs, so the product sees a week as gone by.
 2. **"Run now"** starts the weekly check. The product then runs Fixer and Source Hunter the way it does in a real week, by its own rules.
 3. **Wait for the saved result (new, round 4 deviation 4).** The test does not rely on one long call. After "Run now" it
-   reads the account's saved data again every minute, for up to 30 minutes, until the weekly check (its row in
-   `brand_analyses`), Fixer's weekly run (`fix_runs`) and, when due, Source Hunter's run (`source_hunts`) are saved, and
-   the weekly e-mail is known to be sent. The product saves no "sent" field for a weekly e-mail sent straight after the
-   check: `briefingSent` is only in the answer to the "Run now" call (as in round 4). So "sent" means: `briefingSent`
-   is true in that answer, or, for an e-mail held for late answers, `analysis_data.lateReads.weekly.mailDone` is true
-   in the saved check, or the e-mail has arrived in the inbox. What is still missing after 30 minutes is
-   reported as missing for that week, with the time of the last read. The next week of that account is not started
-   before this.
+   reads the account's saved data again every minute until the weekly check (its row in `brand_analyses`), Fixer's
+   weekly run (`fix_runs`) and, when due, Source Hunter's run (`source_hunts`) are saved, and the weekly e-mail is known
+   to be sent or given up (checked in the product at `6c603a0a`):
+   - **Sent straight away:** `briefingSent` is true in the answer to the "Run now" call. The product saves no "sent"
+     field for this case; the answer is kept (as in round 4). The wait is then up to 30 minutes for the saved rows.
+   - **Held for late answers:** when the answer has `briefingHeld`, or the saved check has `analysis_data.lateReads.weekly`,
+     the product holds the weekly e-mail for up to 60 minutes and a job that runs every 10 minutes sends it. The wait is
+     then **up to 80 minutes**. It counts as sent only when `lateReads.weekly.mailDone` is true **and** `mailGaveUp` is
+     not true, and the e-mail is in the inbox.
+   - **Given up:** `mailDone` true with `mailGaveUp` true means the product gave the e-mail up and never sent it. It
+     counts as **not sent**, is reported, and that week's e-mail lines are "not marked" (target 2).
+   - **The clock is not moved while a weekly e-mail is held.** The staging tool moves the saved checks' times back 7
+     days, and the product gives up a held e-mail whose check looks older than 24 hours. So the account's next week is
+     never moved before `mailDone` is saved for the week before; the test would otherwise kill its own e-mail.
+   - What is still missing at the end of the wait is reported as missing for that week, with the time of the last read.
+     The next week of that account is not started before the wait ends.
+   - **The 06:00 UTC rule with the longer wait:** an account whose e-mail is held has its clock not moved, so the
+     product's 06:00 run does not see it as due; its wait may go on past 05:45. Its next week is then moved only after
+     06:15 (section 2).
 4. **Week 3:** the same again, 7 more days back.
 
 This gives each business two weekly checks and two weekly e-mails to check (targets 2 and 5). The cost stop (section 2) runs before every week. A week the stop prevents is reported as not run.
@@ -363,7 +375,8 @@ exactly these, and `scripts/scrub.py --check` looks for exactly these; the two l
 4. **Approve and fix links**, link signatures and tokens inside links, and unsubscribe links (a link is kept as its site
    address only, or removed).
 5. **The test server's address.**
-6. **Test-inbox addresses** in data and e-mails (written as `hello+or5-<business>-<n>`).
+6. **Test-inbox addresses** in data and e-mails: each full address is replaced by the run's label, written as
+   `[test inbox: <business>-<n>]` (for example `[test inbox: fellow-1]`).
 7. **Third parties' e-mail addresses** outside the answers' own text (written as "(role address at domain)").
 8. **The sender's postal address**, if an e-mail carries it (written as "(postal address)").
 
