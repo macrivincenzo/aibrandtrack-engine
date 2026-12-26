@@ -5,7 +5,9 @@ This is our own quality test of the whole AI Brand Track product, and the fourth
 - **Correction before the start:** `ee81be7`, pushed at 14:48:35 UTC.
 - **Product:** the test server, branch `staging`, at exactly the product's main-branch commit `de30876`, with default settings. Tracy's questions were skipped.
 - **Timing:** the first check started at 14:53:14 UTC and the last first check at 16:09:28 UTC. The two moved weeks ran from 16:34 to 18:13 UTC.
+- **This engine:** commit `c6c3102` (version 1.2.0), the same counting code as this branch.
 - **No code was changed** while the round ran.
+- **First run:** Wool& ran first, alone, and went well by the conditions of protocol section 3, so the other runs started.
 
 **Not yet verified by anyone outside AI Brand Track.**
 
@@ -132,7 +134,7 @@ The product was changed after the round. One Claude session built the changes an
 
 **No truth rule was made weaker.** Two changes that would have let more of Ghost's sentences through were taken back, because the reviewer showed they also let unsupported sentences through.
 
-**Re-run on saved answers, no new calls.** All 7,068 saved answers from the internal round and open rounds 1 to 4 were counted again with the new rules:
+**Re-run on saved answers, no new calls** (done in the product's private repository; the round 4 part can be reproduced with this engine at `243a012` on the files here). All 7,068 saved answers from the internal round and open rounds 1 to 4 were counted again with the new rules:
 - 96 answers changed: 95 Fellow answers and 1 Ghost answer, all toward the reference reading;
 - no new miscounts;
 - the engine and the product agree on all 7,068.
@@ -180,15 +182,16 @@ The live test ran on the test server with the changed product, using new test ac
 
 - **Day 1:** `data/answers.jsonl`, every answer word for word, with the product's yes/no.
 - **Weeks:** `data/weekly-answers.jsonl`, both weeks.
-- **Runs:** `data/runs.json` and `data/weekly.json`, the saved data per run. Test-inbox addresses, unsubscribe links, the test server's address and the cost fields are removed. Third-party addresses in Tracy's view are written as "(role address at domain)".
+- **Runs:** `data/runs.json` and `data/weekly.json`, the saved data per run. Test-inbox addresses, unsubscribe links and the test server's address are removed, and so are all money amounts, token counts and credits (Source Hunter's `cost` keeps only its count of calls and page reads). Third-party addresses in Tracy's view are written as "(role address at domain)".
 - **Reference reading:** `facit.jsonl`, with `facit-input/` and `facit-instruction.md`. One fresh session read each input file.
 - **Target 2:**
   - `results/target-2-marks.jsonl` has every line with both marks and their reasons;
   - `results/target-2-instruction.md` is the instruction the markers got.
 - **Target 3:** `results/fixer-sentences.jsonl` holds each sentence with its page and quote, and `results/fixer-sentences-reading.jsonl` holds the separate reader's marks.
 - **Hand check:** `results/hand-check-input.jsonl` and `results/hand-check-reading.jsonl`.
+- **Scripts:** `scripts/target-1.py` (target 1, product against the reference reading), `scripts/engine-vs-product.ts` (engine = product; writes `results/engine-vs-product.json`) and `scripts/pick-hand-check.cjs` (the 20 hand-check answers, seed 20261225). Targets 2 to 6 were counted from the files above, by the counts given in this README. With the engine's counter version 4 (after the round), one Ghost answer differs from the product's saved yes/no; see "After the round".
 - **After the round (not part of the round):** `after-the-round/runs.json` (the five live-test runs), `after-the-round/fellow-answers.jsonl` and `after-the-round/fellow-reference.jsonl` (Fellow's 67 answers and their reference reading), `after-the-round/fixer-texts.jsonl` and `after-the-round/fixer-reading.jsonl` (every Fixer sentence with its quote, and the reviewer's marks). In `runs.json`, `dayOneEmailSubject` is the subject of a preview fetched after the e-mail, the same way as in deviation 1.
 
 ## Who judged what
 
-The reference reading, the hand check, the sentence reader, the three target-2 markers and the results review were separate Claude sessions that did not run the round. They were Claude Opus 5.5, except the results reviewer, who was Claude Fable 5.2. After the round, the Fellow reference reading was a separate Claude Opus 5.5 session, and the Fixer sentence reviewer a separate Claude Fable 5.2 session. The same company built the product and runs this test, which is why everything needed to check it is published here.
+The reference reading, the hand check, the sentence reader, the target-2 markers (one against the saved data, and the markers against the answers) and the results review were separate Claude sessions that did not run the round. They were Claude Opus 5.5, except the results reviewer, who was Claude Fable 5.2. After the round, the Fellow reference reading was a separate Claude Opus 5.5 session, and the Fixer sentence reviewer a separate Claude Fable 5.2 session. The same company built the product and runs this test, which is why everything needed to check it is published here.

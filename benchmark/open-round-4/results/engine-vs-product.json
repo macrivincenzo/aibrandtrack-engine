@@ -1,0 +1,240 @@
+{
+ "answers": 1256,
+ "differentYesNo": 0,
+ "checks": [
+  {
+   "run": "wooland-1",
+   "check": "day1",
+   "engine": [
+    24,
+    66
+   ],
+   "product": [
+    24,
+    66
+   ],
+   "same": true
+  },
+  {
+   "run": "wooland-1",
+   "check": "week2",
+   "engine": [
+    19,
+    68
+   ],
+   "product": [
+    19,
+    68
+   ],
+   "same": true
+  },
+  {
+   "run": "wooland-1",
+   "check": "week3",
+   "engine": [
+    23,
+    68
+   ],
+   "product": [
+    23,
+    68
+   ],
+   "same": true
+  },
+  {
+   "run": "fellow-1",
+   "check": "day1",
+   "engine": [
+    1,
+    66
+   ],
+   "product": [
+    1,
+    66
+   ],
+   "same": true
+  },
+  {
+   "run": "fellow-1",
+   "check": "week2",
+   "engine": [
+    1,
+    67
+   ],
+   "product": [
+    1,
+    67
+   ],
+   "same": true
+  },
+  {
+   "run": "fellow-1",
+   "check": "week3",
+   "engine": [
+    0,
+    64
+   ],
+   "product": [
+    0,
+    64
+   ],
+   "same": true
+  },
+  {
+   "run": "savvycal-1",
+   "check": "day1",
+   "engine": [
+    22,
+    68
+   ],
+   "product": [
+    22,
+    68
+   ],
+   "same": true
+  },
+  {
+   "run": "savvycal-1",
+   "check": "week2",
+   "engine": [
+    17,
+    71
+   ],
+   "product": [
+    17,
+    71
+   ],
+   "same": true
+  },
+  {
+   "run": "savvycal-1",
+   "check": "week3",
+   "engine": [
+    22,
+    71
+   ],
+   "product": [
+    22,
+    71
+   ],
+   "same": true
+  },
+  {
+   "run": "ghost-1",
+   "check": "day1",
+   "engine": [
+    45,
+    75
+   ],
+   "product": [
+    45,
+    75
+   ],
+   "same": true
+  },
+  {
+   "run": "ghost-1",
+   "check": "week2",
+   "engine": [
+    44,
+    73
+   ],
+   "product": [
+    44,
+    73
+   ],
+   "same": true
+  },
+  {
+   "run": "ghost-1",
+   "check": "week3",
+   "engine": [
+    44,
+    73
+   ],
+   "product": [
+    44,
+    73
+   ],
+   "same": true
+  },
+  {
+   "run": "tuple-1",
+   "check": "day1",
+   "engine": [
+    46,
+    72
+   ],
+   "product": [
+    46,
+    72
+   ],
+   "same": true
+  },
+  {
+   "run": "tuple-1",
+   "check": "week2",
+   "engine": [
+    48,
+    75
+   ],
+   "product": [
+    48,
+    75
+   ],
+   "same": true
+  },
+  {
+   "run": "tuple-1",
+   "check": "week3",
+   "engine": [
+    42,
+    70
+   ],
+   "product": [
+    42,
+    70
+   ],
+   "same": true
+  },
+  {
+   "run": "baggu-1",
+   "check": "day1",
+   "engine": [
+    40,
+    69
+   ],
+   "product": [
+    40,
+    69
+   ],
+   "same": true
+  },
+  {
+   "run": "baggu-1",
+   "check": "week2",
+   "engine": [
+    39,
+    70
+   ],
+   "product": [
+    39,
+    70
+   ],
+   "same": true
+  },
+  {
+   "run": "baggu-1",
+   "check": "week3",
+   "engine": [
+    43,
+    70
+   ],
+   "product": [
+    43,
+    70
+   ],
+   "same": true
+  }
+ ]
+}
