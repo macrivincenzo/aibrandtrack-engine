@@ -225,7 +225,7 @@ Every number is from our dated test logs, and each is already published on the m
   same moment, 3 of 14 after 4 to 8 minutes, and 0 of 8 hours later. So we use one whole read and never fill in pages
   from another.
 
-The latest internal test round is in [`benchmark/ROUND-10.md`](../benchmark/ROUND-10.md).
+The last internal test round with the old score out of 10 (23 November 2026) is in [`benchmark/ROUND-10.md`](../benchmark/ROUND-10.md). The internal round of 22 December 2026 is in [`benchmark/internal-round-2026-12-22`](../benchmark/internal-round-2026-12-22/README.md).
 
 ## Changes since the page was taken (this package)
 

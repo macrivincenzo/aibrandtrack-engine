@@ -411,7 +411,7 @@ No code was changed during the round. These are what the round found; fixes came
 | [`facit.jsonl`](facit.jsonl), [`facit-instruction.md`](facit-instruction.md), [`facit-input/`](facit-input/) | The reference reading, its instruction as used in the run, and what each reading session was given |
 | [`hand-check.md`](hand-check.md) | 20 answers, the AI reader's yes/no for each, and the result |
 | [`results/`](results/) | Per target: the numbers, every mark, the hand-check readings (both seeds), and the e-mails as they arrived |
-| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-3/scripts/engine-vs-product.ts`, `… weekly.ts`, `… pick-hand-check.ts`, `… targets.ts`. No key needed. Run with the engine at `49438b4`. The scripts rewrite their files in `results/` (and `pick-hand-check.ts` rewrites `hand-check.md` without the readings); `git checkout` restores the published versions |
+| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-3/scripts/engine-vs-product.ts`, `… weekly.ts`, `… pick-hand-check.ts`, `… targets.ts`. No key needed. Run with the engine at `49438b4`. The engine's main branch on 26 December 2026 (`c8709ce`) counts 3 Wooland answers of the first checks (1,290 of 1,293 the same) and 3 of the weekly answers (383 of 386) differently. The scripts rewrite their files in `results/` (and `pick-hand-check.ts` rewrites `hand-check.md` without the readings); `git checkout` restores the published versions |
 
 ## Who judged what
 

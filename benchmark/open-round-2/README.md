@@ -378,7 +378,7 @@ was pressed. All on product `83f3aea`, between 15:18 and 15:46 UTC.
 | [`facit.jsonl`](facit.jsonl), [`facit-instruction.md`](facit-instruction.md), [`facit-input/`](facit-input/) | The reference reading, its instruction, and what each reading session was given |
 | [`hand-check.md`](hand-check.md) | 20 answers, the AI reader's yes/no for each, and the result |
 | [`results/`](results/) | Per target: the numbers, every mark, every sentence, and the screenshots of the stopped runs |
-| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-2/scripts/engine-vs-product.ts`, `… weekly.ts`, `… pick-hand-check.ts`, `… targets.ts`. No key needed |
+| [`scripts/`](scripts/) | The code: `npx tsx benchmark/open-round-2/scripts/engine-vs-product.ts`, `… weekly.ts`, `… pick-hand-check.ts`, `… targets.ts`. No key needed. Run with the engine at `a2d23d0`. The engine's main branch on 26 December 2026 (`c8709ce`) counts 1 of the 1,377 first-check answers differently (`atx-2-20`), so it gives 1,376 of 1,377 for engine = product. The scripts rewrite their files in `results/`; `git checkout` restores the published versions |
 
 ## Who judged what
 
