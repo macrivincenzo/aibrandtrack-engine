@@ -98,7 +98,7 @@ table was counted by hand.
   because the product read it in round 4 and in the live test, and because it is the test of the F1 fix. Since round 4
   the product treats such a page as a refusal and tries once more (round 4, after the round, fix 4). If the product
   still cannot read Fellow, Our Place replaces it.
-- **Checked and not picked:** Tattly (22 words of main text, the cause of round 4's F3; the check would have caught it),
+- **Checked and not picked:** Tattly (22 words of main text by this script, under the line; round 4's README says 11 words, which is the product's own reading of the page, a different measure; the cause of round 4's F3, which this check would have caught),
   Brooklinen (1 try of 13 got a bot-check page; as a new business it must pass every try), Ridge (HTTP 403), Bombas
   (HTTP 429), Field Notes (HTTP 403, "Just a moment..." on 5 of 5 tries), Peak Design (105 words of main text, under the
   150-word line), Baggu (HTTP 429, "Vercel Security Checkpoint", 3 of 3 tries). Allbirds, Fathom Analytics and Cal.com
@@ -187,7 +187,7 @@ Fellow, Away, Bellroy, Ghost, Basecamp, Tally.
 Fellow is run first, alone. The other 5 runs start only if it went well. "Well" means only that the product worked as a whole, **not** that any target was reached:
 - the first check finished and the product showed a result;
 - Fixer and Source Hunter each ran their day-1 run and saved it (a saved run with 0 texts counts);
-- the day-1 e-mail arrived in hello@aibrandtrack.com within 30 minutes after the first check finished, **and it was exported from the inbox as the original `.eml` (section 7)**, which also shows the export works;
+- the day-1 e-mail arrived in hello@aibrandtrack.com within 30 minutes after the first check finished, **and it was exported from the inbox as the original `.eml` (section 7)**, which also shows the export works. This needs the owner, or a session with read access to the inbox, to be present during Fellow's run; the other runs wait until the export is done;
 - Tracy's view after day 1 was saved;
 - no e-mail went to anyone else;
 - no paid service ran out, and no call finally failed (after the product's own retries) on AI Brand Track's own key or quota;
@@ -239,12 +239,15 @@ checked; each change says why.
 ### Target 2: only the truth
 - **What is checked:** every line the customer is shown after the first check:
   - Tracy's messages in the app and her two chip replies, after day 1 and after each weekly check;
-  - the day-1 e-mail;
-  - both weekly e-mails, **as they arrived** (section 7): the subject, every sentence and point, and the closing line
-    "You get this because the weekly check is on." Buttons and date lines are left out. The "[TEST] " prefix that the
-    test server puts before every subject, the line "To stop these emails, write to hello@aibrandtrack.com." and the
-    sender's postal address are fixed text of the sender, not claims about the check: they are listed and marked n/a
-    (appendix B).
+  - the day-1 e-mail and both weekly e-mails, **as they arrived** (section 7), all three the same way: the subject, every
+    sentence and point, and the footer's reason "You get this because the weekly check is on." (it states that the
+    weekly check is on, so it is marked). Buttons and date lines are left out.
+  - **Fixed parts of an e-mail, marked n/a if present** (appendix B): a "[TEST] " before the subject, "AI Brand Track ·"
+    at the start of the footer, "Unsubscribe" with its link, "To stop these emails, write to hello@aibrandtrack.com.",
+    and the sender's postal address. They are text of the sender, not claims about the check. None of them is expected
+    in every e-mail (checked in the product at `6c603a0a`: real day-1 and weekly e-mails carry no "[TEST] " prefix, which only the
+    test tools add; an account with a user id gets "Unsubscribe" with its own link in place of "To stop these emails…";
+    the postal address is printed only in e-mails that ask for it, not in day-1 or weekly e-mails).
 - **How:** each line is marked twice, by separate sessions (section 6):
   - against the data the product saved for that account;
   - against the answers themselves, as read by the reference reading.
@@ -328,7 +331,7 @@ exactly these, and `scripts/scrub.py --check` looks for exactly these; the two l
 5. **The test server's address.**
 6. **Test-inbox addresses** in data and e-mails (written as `hello+or5-<business>-<n>`).
 7. **Third parties' e-mail addresses** outside the answers' own text (written as "(role address at domain)").
-8. **The sender's postal address** in the e-mails' footer (written as "(postal address)").
+8. **The sender's postal address**, if an e-mail carries it (written as "(postal address)").
 
 **Kept, as round 4 kept them, and not flagged by the check:** AI Brand Track's public support address
 hello@aibrandtrack.com where the product shows it to a customer; the word "token" (or "key") where it is ordinary text in
@@ -376,8 +379,10 @@ published: anyone can count the published answers again with this engine.
 
 - **The day-1 e-mail and both weekly e-mails are sent for real**, only to AI Brand Track's own inbox (hello@aibrandtrack.com).
   - Each account's own address is a plus address of that inbox (section 3), and the product sends to it as it does for any customer.
-  - Before the start, a test e-mail to a `hello+or5-…` address is checked to arrive, and it is exported exactly as in
-    the steps below, as a practice of the export. If the practice export fails, the round does not start until it works.
+  - **Practice before the start:** the staging test-send tool cannot send to a `hello+or5-…` address (it accepts only one
+    fixed private address). So the export is practised on an e-mail already in the inbox: one of round 4's e-mails to a
+    `hello+or4-…` address is exported as the original `.eml`, and the extraction script of step 6 below is run on it. If
+    either fails, the round does not start until it works. The practice e-mail is not marked.
 - **No e-mail goes to anyone else:** no business, editor or site owner.
 
 ### The e-mails as they arrived (new, round 4 deviation 1)
@@ -397,7 +402,7 @@ differ from what was sent. This round marks only the e-mail that arrived:
 4. **Where it goes:** a private folder of AI Brand Track's (not in git), one file per e-mail, named
    `<run>-<day1|week2|week3>.eml`. The session that runs the round lists every file with its received time and size.
 5. **Count check:** the round expects 18 e-mails (6 day-1 and 12 weekly). **Only these 18 are marked in target 2.** The
-   pre-start practice e-mail is also exported, but only to show the export works; it is not marked. The list of exports is matched against the
+   round 4 practice e-mail is also exported, but only to show the export works; it is not marked. The list of exports is matched against the
    inbox (subject and received time) and against the product's own send log for each account. Every e-mail in the inbox
    has an export, and every send in the log has an e-mail in the inbox, or the gap is reported.
 6. **What the markers get:** the text of each export (subject, and the body as text, taken from the file by a script
@@ -460,8 +465,9 @@ that is not taken from an export; and any e-mail that went to an address outside
     from a preview (deviation 1).
   - **Target 2, e-mail lines:** round 4 already marked each e-mail's subject (18 subject lines in its
     `results/target-2-marks.jsonl`) and its sentences and points. New is the closing line "You get this because the
-    weekly check is on." (round 3 marked it, round 4 did not). The fixed footer lines and the "[TEST] " subject prefix
-    are n/a (appendix B).
+    weekly check is on.", marked the same way in the day-1 and the weekly e-mails (round 3 marked it, round 4 did not).
+    Fixed parts (a "[TEST] " prefix, "Unsubscribe" with its link, the stop line, the postal address), if present, are n/a
+    (appendix B). Round 4 saw "[TEST] " in its subjects only because it marked previews made by a test tool.
   - **Target 3, headings:** headings are counted and reported on their own, not as sentences without a source (changed
     from rounds 1 to 4); the pass mark is 100 % of the other sentences.
   - **Target 3, quotes our network cannot check:** defined in target 3 and checked against the saved page text. Round 4
@@ -525,9 +531,10 @@ Both markers get this, word for word, with the name of their material filled in.
 >   Source Hunter's pages, when your material is the answers). Say what is missing. Do not use it for a line your
 >   material covers, even if it is hard;
 > - **n/a**: it states no fact (a greeting, a button-like invitation, a heading). These fixed parts of the e-mails are
->   always n/a, and you do not judge them: the "[TEST] " at the start of a subject (the test server adds it), the line
->   "To stop these emails, write to hello@aibrandtrack.com.", and the sender's postal address. The rest of the subject
->   is marked.
+>   n/a if present, and you do not judge them: a "[TEST] " at the start of a subject, "AI Brand Track ·" at the start of
+>   the footer, "Unsubscribe" with its link, the line "To stop these emails, write to hello@aibrandtrack.com.", and the
+>   sender's postal address. The rest of the subject is marked, and so is the footer's reason ("You get this because
+>   the weekly check is on."), in the day-1 and the weekly e-mails alike.
 >
 > A number must match exactly. "X of Y answers" means the answers the report counts (answers to questions that contain
 > the business's own name are left out). Dates, counts of questions, AIs, texts, e-mails and pages, which AI changed for
