@@ -21,31 +21,41 @@ These are well-known, real businesses that show up in AI answers:
 
 **How they were picked:**
 - **Can buy on the site:** a customer can buy directly on the business's own site. Three are online shops and three sell software subscriptions.
-- **At least half are new:** four of the six were in no earlier open round, no internal round and no internal live test
-  (checked against every `PROTOCOL.md` and `README.md` under `benchmark/`). Some of them appear in earlier rounds only as
-  competitors named inside AI answers, never as a business that was tested.
+- **At least half are new, and untouched:** four of the six, and all four reserves, were never tested before and do not
+  appear anywhere in the product's code, prompts or tests. Checked on 26 December 2026:
+  - **Earlier rounds:** none of them is a tested business in any `PROTOCOL.md` or `README.md` under `benchmark/` (open
+    rounds 1 to 4, the internal round of 22 December 2026). Some appear inside earlier rounds' saved AI answers, only as
+    names an AI mentioned, never as a business that was tested.
+  - **The product:** a search of the product's `lib/`, `app/` and `tests/` (main branch, commit `6c603a0a`) for each
+    name, whole word, any case: Bellroy, Basecamp, Our Place, Tracksmith, Harvest (and getharvest), Toggl: 0 hits.
+    Tally: 0 hits as a name (3 hits are a code variable named `tally`, which counts things). Away (and awaytravel): no
+    hit as a name (the hits are the ordinary word, such as "while you're away").
+  - **Dropped for this reason:** Allbirds (an example in the product's own prompts) and Fathom Analytics (a test case
+    behind round 4's F1 fix) were in the first draft of this protocol and were replaced. Cal.com (a name in the product's
+    tests) was dropped as a reserve.
 - **The site can be read (new, round 4 finding F3):** the home page must answer a plain request with real text. The check is in the next table.
 
 | # | Business | Site given to the product | Kind | Before |
 | --- | --- | --- | --- | --- |
 | 1 | Fellow | fellowproducts.com | Coffee equipment, online shop | Open round 4; after-the-round live test |
-| 2 | Allbirds | allbirds.com | Shoes and clothing, online shop | **New** |
-| 3 | Away | awaytravel.com | Luggage, online shop | **New** |
+| 2 | Away | awaytravel.com | Luggage, online shop | **New** |
+| 3 | Bellroy | bellroy.com | Wallets and bags, online shop | **New** |
 | 4 | Ghost | ghost.org | Publishing and newsletters, subscription software | Open round 4; after-the-round live test |
-| 5 | Fathom Analytics | usefathom.com | Web analytics, subscription software | **New** |
-| 6 | Basecamp | basecamp.com | Project management, subscription software | **New** |
+| 5 | Basecamp | basecamp.com | Project management, subscription software | **New** |
+| 6 | Tally | tally.so | Online forms, subscription software (free plan and paid plans) | **New** |
 
-**Reserves (all new):**
-- **Shops, in this order:** Our Place (fromourplace.com, cookware), then Bellroy (bellroy.com, wallets and bags).
-- **Software, in this order:** Cal.com (cal.com, scheduling), then Tally (tally.so, online forms).
+**Reserves (all new and untouched):**
+- **Shops, in this order:** Our Place (fromourplace.com, cookware), then Tracksmith (tracksmith.com, running clothes).
+- **Software, in this order:** Harvest (getharvest.com, time tracking), then Toggl (toggl.com, time tracking).
 - **When a reserve is used:** only if a business cannot be run at all before its first check, for example when the product cannot read its site (as Tattly in round 4). A replacement is reported.
 
 **Overlap with earlier work, said plainly:**
 - **Fellow and Ghost** were in open round 4 and in the live test after it. Round 4's two biggest counting faults were
-  found on them (round 4, F1 "Fellow Products" and F2, the ghost.io blog). They are kept on purpose, to see whether the
-  fixes hold in a full round. Their results can be compared with round 4. They are not a test of new businesses.
+  found on them (round 4, F1 "Fellow Products" and F2, the ghost.io blog), and the product's code and tests now name
+  them because of those fixes. They are kept on purpose, to see whether the fixes hold in a full round. Their results
+  can be compared with round 4. They are not a test of new businesses.
 - **Ghost was read as the United Kingdom in round 4** (its site says `en-gb`). If that happens again, the run is kept and the results say so.
-- **Away and Basecamp are also ordinary words** ("away", "base camp"). That is on purpose: it tests that the count tells the business from the word.
+- **Away, Basecamp and Tally are also ordinary words** ("away", "base camp", "a tally"). That is on purpose: it tests that the count tells the business from the word.
 - **The four new businesses** say how the product does on businesses nobody tuned it on.
 
 ### The readability check (26 December 2026)
@@ -53,41 +63,46 @@ These are well-known, real businesses that show up in AI answers:
 Done by Claude Code for AI Brand Track, free: a plain `curl` request with a normal browser user agent, from AI Brand
 Track's test network, no product and no paid service. The script is [`scripts/readability-check.py`](scripts/readability-check.py).
 "Main text" = words left after scripts, styles, the page head, menus, header and footer are removed.
-**Where the numbers come from:** every number in the "Main text" and "Sells" columns comes from one run of the published
-script at 13:27–13:28 UTC: on each home page, with `--shop` for the shops' product counts, and on each software
-business's pricing page. That run is the last try in each row. The earlier tries were made with earlier drafts of the
-same check (the same request) and count only for "Result". Nothing in the table was counted by hand.
 
 **A site passes when** the home page answers HTTP 200 with the business's own page (not a bot-check page such as
 "Verifying your connection..." or "Just a moment..."), with **at least 150 words of main text** (`MIN_WORDS` in the
-script, shown as `textpass`), and the site sells on
-its own pages (a shop with products, or a pricing page with paid plans). How many tries must pass:
+script, shown as `textpass`), and the site sells on its own pages (a shop with products, or a pricing page with paid
+plans). How many tries must pass:
 - **A new business:** every try, at least 5 tries.
 - **A business kept from round 4 to test a fix made after round 4:** at most 1 bot-check page in at least 12 tries, and
   every try of the re-check before the start (below). This only lets a business stay whose result is needed to test a
   fix; it is never used to pick a new business.
 
-| Business | Tries (UTC, 26 Dec 2026) | Result | Main text | Sells on its own site |
-| --- | --- | --- | --- | --- |
-| Fellow (kept) | 18, 12:47–13:28 | 17 × HTTP 200 with the page; **1 × a "Verifying your connection..." page (about 12:47)** | 1,042 words | Shop: the store's public product list gives 250 products (the most one request returns) |
-| Allbirds | 7, 13:16–13:28 | 7 × HTTP 200 with the page | 863 words | Shop: 250 products in the public product list |
-| Away | 7, 13:16–13:28 | 7 × HTTP 200 with the page | 1,089 words | Shop: 250 products in the public product list |
-| Ghost (kept) | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 663 words | Pricing page (ghost.org/pricing/): title "Ghost(Pro) - Official managed hosting for Ghost", prices shown |
-| Fathom Analytics | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 1,906 words | Pricing page, title "Pricing: plans from $15/month" |
-| Basecamp | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 855 words | Pricing page: title "Basecamp — Pricing", monthly prices shown |
-| Our Place (reserve) | 7, 13:16–13:28 | 7 × HTTP 200 with the page | 260 words | Shop: 124 products in the public product list |
-| Bellroy (reserve) | 18, 12:47–13:28 | 18 × HTTP 200 with the page | 345 words | Shop: 45 product links on the home page |
-| Cal.com (reserve) | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 2,960 words | Pricing page: title "Pricing \| Cal.com", prices shown |
-| Tally (reserve) | 9, 12:47–13:28 | 9 × HTTP 200 with the page | 1,636 words | Pricing page: title "Tally Pricing", prices shown |
+**Where the numbers come from:** "Main text" and the pricing pages come from one run of the published script at
+15:43 UTC (home pages, then each software business's pricing page). That run is the last try in each row. The shops'
+product counts come from the published script's run with `--shop` at 13:27–13:28 UTC; at 15:43 the shops' public product
+lists answered with a bot-check page (after many requests that day), so they are not counted from that run. The earlier
+tries were made with earlier drafts of the same check (the same request) and count only for "Result". Nothing in the
+table was counted by hand.
 
-- **Fellow, said plainly:** one try of 18 got a bot-check page, so Fellow passes only under the rule for a kept business. In round 4's live test Fellow's site also answered a
-  later quote check with a bot check. Fellow is kept because the product read it in round 4 and in the live test, and
-  because it is the test of the F1 fix. Since round 4 the product treats such a page as a refusal and tries once more
-  (round 4, after the round, fix 4). If the product still cannot read Fellow, Our Place replaces it.
+| Business | Tries (UTC, 26 Dec 2026) | Result | Main text (15:43) | Sells on its own site |
+| --- | --- | --- | --- | --- |
+| Fellow (kept) | 19, 12:47–15:43 | 18 × HTTP 200 with the page; **1 × a "Verifying your connection..." page (about 12:47)** | 1,042 words | Shop: the public product list gave 250 products at 13:27 (the most one request returns) |
+| Away | 8, 13:16–15:43 | 8 × HTTP 200 with the page | 1,086 words | Shop: the public product list gave 250 products at 13:27 |
+| Bellroy | 24, 12:47–15:43 | 24 × HTTP 200 with the page | 345 words | Shop: 45 product links and a cart on the home page |
+| Ghost (kept) | 10, 12:47–15:43 | 10 × HTTP 200 with the page | 663 words | Pricing page (ghost.org/pricing/): title "Ghost(Pro) - Official managed hosting for Ghost", prices shown |
+| Basecamp | 10, 12:47–15:43 | 10 × HTTP 200 with the page | 855 words | Pricing page: title "Basecamp — Pricing", monthly prices shown |
+| Tally | 15, 12:47–15:43 | 15 × HTTP 200 with the page | 1,636 words | Pricing page: title "Tally Pricing \| Free Form Builder with Unlimited Responses", prices shown |
+| Our Place (reserve) | 8, 13:16–15:43 | 8 × HTTP 200 with the page | 260 words | Shop: the public product list gave 124 products at 13:27 |
+| Tracksmith (reserve) | 11, 13:16–15:43 | 11 × HTTP 200 with the page | 338 words | Shop: 9 product links and a cart on the home page |
+| Harvest (reserve) | 6, 15:41–15:43 | 6 × HTTP 200 with the page | 804 words | Pricing page (getharvest.com/pricing), prices shown |
+| Toggl (reserve) | 6, 15:41–15:43 | 6 × HTTP 200 with the page | 1,780 words | Pricing page (toggl.com/pricing), prices shown |
+
+- **Fellow, said plainly:** one try of 19 got a bot-check page, so Fellow passes only under the rule for a kept
+  business. In round 4's live test Fellow's site also answered a later quote check with a bot check. Fellow is kept
+  because the product read it in round 4 and in the live test, and because it is the test of the F1 fix. Since round 4
+  the product treats such a page as a refusal and tries once more (round 4, after the round, fix 4). If the product
+  still cannot read Fellow, Our Place replaces it.
 - **Checked and not picked:** Tattly (22 words of main text, the cause of round 4's F3; the check would have caught it),
-  Brooklinen (1 try of 13 got a bot-check page; as a new business it must pass every try), Ridge (HTTP 403), Bombas (HTTP 429), Field Notes (HTTP 403, "Just a
-  moment..." on 5 of 5 tries), Peak Design (105 words of main text, under the 150-word line), Baggu (HTTP 429, "Vercel Security
-  Checkpoint", 3 of 3 tries).
+  Brooklinen (1 try of 13 got a bot-check page; as a new business it must pass every try), Ridge (HTTP 403), Bombas
+  (HTTP 429), Field Notes (HTTP 403, "Just a moment..." on 5 of 5 tries), Peak Design (105 words of main text, under the
+  150-word line), Baggu (HTTP 429, "Vercel Security Checkpoint", 3 of 3 tries). Allbirds, Fathom Analytics and Cal.com
+  passed the check but are not untouched (above). Readwise passed too and was not needed.
 - **Checked again just before the start:** the six and the reserves are checked once more with the published script, 3 tries each, and the result is written in the results.
   - Every try must pass, for new and kept businesses alike.
   - If a try fails, the business gets one more re-check of 3 tries 10 minutes later.
@@ -102,21 +117,26 @@ its own pages (a shop with products, or a pricing page with paid plans). How man
 - **Dates:** the round starts after this file is on this repository's main branch. The start time is written in the
   results, and each answer is published with the time it was saved.
 - **Code, frozen:**
-  - **The product:** the product's main-branch commit at the start, written here before the start: `<commit to be filled in before the start>`.
-    - Staging is fast-forwarded to exactly that commit (fast-forward only), and the commit of the staging deployment is checked just before the first run and written in the results.
-    - If the product's main branch moves after it is written here and before the start, staging is not moved: a dated correction is written in section 9 first.
-  - **This engine:** its main-branch commit at the start, written here before the start: `<commit to be filled in before the start>`.
-    It must count names the same way as the product's frozen commit (counter version 4 or later, round 4 F2). The results
-    say which counter version it is.
+  - **The product:** commit **`6c603a0a`** of the product's main branch (merge of its pull request 132, 26 December 2026), the main-branch commit when this was written.
+    - Staging is fast-forwarded to exactly `6c603a0a` (fast-forward only) before the start, and the commit of the staging deployment is checked just before the first run and written in the results.
+    - If the product's main branch moves after this is written and before the start, staging is not moved: a dated correction in section 9 names the new commit and what changed first.
+  - **This engine:** its counting code is frozen at merge **`243a012`** (the last change to `src/` is `c1bee39`, "Counter 4", round 4 F2; on 26 December 2026 `git log -- src` on main shows no later change).
+    - The round uses the engine's main-branch commit at the start, named in section 9 before the start. It is accepted only if `git diff 243a012 <that commit> -- src package.json` is empty; otherwise a correction says what changed first.
   - **No change while the round runs:** no code is changed on staging, on the product's main branch or on this engine's main branch until the last check of the round is saved (a stopped first run is the only exception, section 3).
+- **The daily check at 06:00 UTC:** the product's own daily round of weekly checks runs at 06:00 UTC. Moved weeks make an
+  account look due, so a real weekly check could start on its own. No step of the round runs between 05:45 and 06:15
+  UTC. If the round is not finished by 05:45 UTC, every `or5` account's weekly check is paused with the product's pause
+  button before 06:00 and resumed after 06:15 (both reported), and any check that started on its own anyway is reported.
+- **After the round:** when the last check of the round is saved, every `or5` account's weekly check is paused with the
+  product's pause button. Nothing is deleted.
 - **Balances before the start:** the balances of the paid services the product uses are read before the start:
   - DataForSEO, Anthropic, OpenAI, Perplexity, Firecrawl and Resend.
   - If they are not enough for the whole round, the round does not start.
   - If one runs out during the round, the round stops and the results say so.
 - **Cost limit:** a cost limit set before the start, not published.
   - The cost is measured with the script `scripts/round-cost.ts` in the product's repository, over every saved cost row of every account of the round.
-  - It runs **before every step**: every new account, and every moved week.
-  - The round stops if the measured cost plus the next step would pass the limit. Steps not yet started are not started, and the results say which ones.
+  - It runs **before every step** (every new account, and every moved week), with a reserve for the expected cost of the next step.
+  - The round stops if the measured cost plus that reserve would pass the limit. Steps not yet started are not started, and the results say which ones.
   - If an account's cost cannot be read, that counts as a stop too.
 
 ## 3. How a run goes
@@ -131,11 +151,15 @@ One run = one new customer account, from an empty start, the way a customer does
 3. **Start the first check** ("These are right" on the competitors). The product then runs the check, then Fixer, then
    Source Hunter, by itself.
 4. **The short-name question.** If Watcher asks "Do AI answers call you "X"?", we answer as the business would. The answers are decided here in advance:
-   - **Yes:** "Fellow" (for Fellow), "Fathom" (for Fathom Analytics). Each business uses that name on its own.
-   - **No:** any other proposal, for example "Cal" for Cal.com, or "Our" or "Place" for Our Place.
+   - **Yes, only to exactly these words:** "Fellow" for Fellow, "Away" for Away, "Bellroy" for Bellroy, "Ghost" for
+     Ghost, "Basecamp" for Basecamp, "Tally" for Tally; for the reserves, "Our Place" for Our Place, "Tracksmith" for
+     Tracksmith, "Harvest" for Harvest, "Toggl" for Toggl. Each is the name the business uses for itself.
+   - **No:** any other proposal, for example "Our" or "Place" for Our Place, or "Fellow Products".
 
    The question is answered as soon as it is shown. Whether it was asked, and the answer, are recorded. If the product
    does not ask, that is recorded too, and nothing is added by hand. For Fellow, round 4's F1 fix says it should ask.
+   After a Yes, the driver reads the account back and saves the names the next check is counted with (the check's
+   `brandCountedWith`), to show that, for example, "Fellow" is now counted. The results publish it.
 5. **Tracy's questions to the owner.** If Tracy asks the owner a question in the app, we press **Skip**. We never make up an answer for a business we do not run. Each question and the Skip are recorded.
    - **New (round 4, deviation 6, the driver script hung once after a Skip):** after each Skip, the script reads the
      account's state again from the product instead of waiting on the page, with a time limit of 10 minutes per step.
@@ -156,7 +180,7 @@ One run = one new customer account, from an empty start, the way a customer does
    not met; they are never rebuilt from a later view.
 
 **One run per business**, 6 runs in all. **The first checks start at least 5 minutes apart**, one at a time, in this order:
-Fellow, Allbirds, Away, Ghost, Fathom Analytics, Basecamp.
+Fellow, Away, Bellroy, Ghost, Basecamp, Tally.
 
 ### One business first
 
@@ -194,7 +218,9 @@ This gives each business two weekly checks and two weekly e-mails to check (targ
 
 ## 4. The targets
 
-The six targets of round 4, with the same pass marks. What is new is how some of them are checked; each change says why.
+The six targets of round 4. The pass marks of targets 1, 4, 5 and 6 are the same. Target 2 adds one requirement and
+target 3 counts headings on their own (both said below and in section 8). What else is new is how some targets are
+checked; each change says why.
 
 ### Target 1: we count right
 - **What is compared:** the product's own reading "names the business: yes/no" against a reference reading, for every
@@ -214,7 +240,11 @@ The six targets of round 4, with the same pass marks. What is new is how some of
 - **What is checked:** every line the customer is shown after the first check:
   - Tracy's messages in the app and her two chip replies, after day 1 and after each weekly check;
   - the day-1 e-mail;
-  - both weekly e-mails, **as they arrived** (section 7): the subject, every sentence and point, and the closing lines. Buttons and date lines are left out.
+  - both weekly e-mails, **as they arrived** (section 7): the subject, every sentence and point, and the closing line
+    "You get this because the weekly check is on." Buttons and date lines are left out. The "[TEST] " prefix that the
+    test server puts before every subject, the line "To stop these emails, write to hello@aibrandtrack.com." and the
+    sender's postal address are fixed text of the sender, not claims about the check: they are listed and marked n/a
+    (appendix B).
 - **How:** each line is marked twice, by separate sessions (section 6):
   - against the data the product saved for that account;
   - against the answers themselves, as read by the reference reading.
@@ -226,13 +256,28 @@ The six targets of round 4, with the same pass marks. What is new is how some of
 
 ### Target 3: Fixer's sentences have a source
 - **The rule:** every sentence Fixer wrote and the product shows names a page and quotes words from it.
-- **Target: 100 %.** As in rounds 3 and 4, a question heading counts as a sentence without a source; the results also give the share of claims (headings left out).
+- **Headings, decided before the start (changed from rounds 1 to 4):** a Fixer text's heading is the customer's question
+  (for example "What comes in each delivery?"). It makes no claim and can never have a source. In rounds 1 to 4 headings
+  were counted as sentences without a source, so target 3 could never be met (round 4: 86 of 100, all 14 misses were
+  headings). In this round headings are counted and reported on their own, and they are not counted as sentences
+  without a source. A heading that does make a claim (it states a fact, not a question) is counted as a sentence.
+- **Target: 100 %** of the sentences that are not headings.
 - **The separate reader:** reads every Fixer sentence against its saved quote and marks it supported, partly supported or not supported.
-  - For the sites that can be fetched, it checks the quotes against the live page. Where a site answers with a bot check, the quote is checked against the page text the product saved, and that is said.
-  - Target: 0 sentences not supported, with the partly supported ones listed.
+  - **The live check:** for each quote, the reader fetches the cited page from AI Brand Track's test network and looks for the quote.
+  - **A quote our own network cannot check** is one whose page answered the live fetch with a bot-check page (such as
+    "Verifying your connection..."), a refusal from our own network proxy, or no answer within 30 seconds. Such a quote
+    is checked instead against the page text the product saved when Fixer read the page, and is reported per quote as
+    "checked against saved page text". If there is no saved page text either, it is reported as "not checked", listed,
+    and not counted as supported.
+  - Round 4 did not do this: 20 of its quotes could not be fetched and were left as "could not be fetched"; saved page
+    text was used only in the live test after the round.
+  - Target: 0 sentences not supported, with the partly supported ones and the "not checked" ones listed.
 
 ### Target 4: delivery
 - **4a. Fixer:** at least 2 Fixer texts in every run (day 1).
+  - **Said honestly before the start:** a miss is likely. Fixer would rather write fewer texts than one with a sentence
+    it cannot back with a quote, and in round 4 it wrote fewer than 2 for Ghost (0) and Baggu (1). A miss is reported
+    with Fixer's saved reason per question; the truth rules are not loosened to meet 4a.
   - Also reported, with no pass mark: the texts per weekly check, and per question why there was no text.
 - **4b. Source Hunter:** every good page gets an e-mail draft, at most 10. Exactly as in rounds 3 and 4, with the same formula on the day-1 hunt (`trigger` = `day1`):
   - **good pages** = `draft_count` + `leftOut.counts.over_draft_cap` + `leftOut.counts.no_time_to_draft` + `leftOut.counts.draft_failed`.
@@ -255,6 +300,7 @@ The six targets of round 4, with the same pass marks. What is new is how some of
 In this folder:
 - every answer word for word, with engine and time;
 - the reference reading of each answer;
+- the product's own yes/no per answer without the answer text (`data/product-reading.jsonl`, the first marker's material);
 - the outcome per target, with Fellow and Ghost compared to round 4;
 - **the counting scripts for all six targets** (new: round 4 published scripts only for target 1 and engine = product, and counted targets 2 to 6 "by the counts given in this README"):
   - `scripts/target-1.py`, `scripts/engine-vs-product.ts` and `scripts/pick-hand-check.cjs`, as in round 4;
@@ -282,6 +328,7 @@ exactly these, and `scripts/scrub.py --check` looks for exactly these; the two l
 5. **The test server's address.**
 6. **Test-inbox addresses** in data and e-mails (written as `hello+or5-<business>-<n>`).
 7. **Third parties' e-mail addresses** outside the answers' own text (written as "(role address at domain)").
+8. **The sender's postal address** in the e-mails' footer (written as "(postal address)").
 
 **Kept, as round 4 kept them, and not flagged by the check:** AI Brand Track's public support address
 hello@aibrandtrack.com where the product shows it to a customer; the word "token" (or "key") where it is ordinary text in
@@ -290,7 +337,7 @@ stands with it; and the answers themselves, word for word.
 
 This protocol (`PROTOCOL.md`) is not scrubbed and not checked: it names the account prefix and the trial price on
 purpose. Before anything is pushed, `scripts/scrub.py --check` runs on every other file in this folder and must find
-nothing from items 1 to 7. The results reviewer checks it again.
+nothing from items 1 to 8. The results reviewer checks it again.
 
 **On AI Brand Track's site, after the run:**
 - The outcome is also published on the site's page "How we test ourselves" (aibrandtrack.com/test-rounds) and on its methodology page (aibrandtrack.com/methodology), as an open benchmark, the same way as earlier open rounds.
@@ -307,7 +354,13 @@ nothing from items 1 to 7. The results reviewer checks it again.
   - Each session gets the instruction in appendix A, word for word.
 - **The line marks (target 2):** Claude Opus 5.5 in separate sessions, one against the saved data and one against the answers.
   - Each marker gets all its material at the start, and the instruction in appendix B, word for word.
-  - **The marker against the saved data gets only the saved data and the exported e-mails**, never the answers (new: round 4, deviation 3).
+  - **The marker against the saved data gets only the saved data and the exported e-mails**, never the answers (new: round 4, deviation 3). "The saved data" is exactly these files, per account:
+    - `data/runs.json` and `data/weekly.json`: what the product saved for day 1 and each week (the counts, Tracy's view
+      and chip replies, Fixer's runs and texts with their sources and reasons, Source Hunter's runs, pages and drafts,
+      how each page read ended, the e-mail send log, the times);
+    - `data/product-reading.jsonl`: per answer, its id, run, week, engine and question, the product's yes/no and the
+      cited pages' addresses, without the answer text;
+    - the exported e-mails (section 7).
   - **The marker against the answers gets the answers, the reference reading and the exported e-mails.**
   - The session that did the run gives the markers nothing after their first mark: no new material and no clarification.
     If a marker asks, the question and the fact that it was not answered are published. If a line is marked twice
@@ -323,7 +376,8 @@ published: anyone can count the published answers again with this engine.
 
 - **The day-1 e-mail and both weekly e-mails are sent for real**, only to AI Brand Track's own inbox (hello@aibrandtrack.com).
   - Each account's own address is a plus address of that inbox (section 3), and the product sends to it as it does for any customer.
-  - Before the start, a test e-mail to a `hello+or5-…` address is checked to arrive.
+  - Before the start, a test e-mail to a `hello+or5-…` address is checked to arrive, and it is exported exactly as in
+    the steps below, as a practice of the export. If the practice export fails, the round does not start until it works.
 - **No e-mail goes to anyone else:** no business, editor or site owner.
 
 ### The e-mails as they arrived (new, round 4 deviation 1)
@@ -343,8 +397,7 @@ differ from what was sent. This round marks only the e-mail that arrived:
 4. **Where it goes:** a private folder of AI Brand Track's (not in git), one file per e-mail, named
    `<run>-<day1|week2|week3>.eml`. The session that runs the round lists every file with its received time and size.
 5. **Count check:** the round expects 18 e-mails (6 day-1 and 12 weekly). **Only these 18 are marked in target 2.** The
-   pre-start test e-mail and the one Approve e-mail (below) are also exported, but only to show that they arrived and
-   where; they are not marked. The list of exports is matched against the
+   pre-start practice e-mail is also exported, but only to show the export works; it is not marked. The list of exports is matched against the
    inbox (subject and received time) and against the product's own send log for each account. Every e-mail in the inbox
    has an export, and every send in the log has an e-mail in the inbox, or the gap is reported.
 6. **What the markers get:** the text of each export (subject, and the body as text, taken from the file by a script
@@ -359,16 +412,15 @@ differ from what was sent. This round marks only the e-mail that arrived:
 start; an e-mail with no export when the marking starts; an export that does not match the inbox or the send log; any marked text
 that is not taken from an export; and any e-mail that went to an address outside AI Brand Track's own inbox.
 
-### Approve
+### Approve: not tested in this round
 
 - The product never sends a Source Hunter draft by itself; only "Approve and send" does.
-- **Before the start (new, rounds 3 and 4 never pressed it):** the staging tool that changes a draft's recipient is tried
-  once on a test account of AI Brand Track's own, outside the round, to show that it can set the recipient to
-  `hello+or5-approve@aibrandtrack.com`. If it cannot, that is written in section 9 before the start, and Approve is
-  reported as not tested.
-- **In the round:** on the first draft of the first run that has one, the staging tool sets the recipient to that address
-  (staging only, test accounts only), then "Approve and send" is pressed once. We check that the e-mail arrived in AI
-  Brand Track's inbox, that it is exported like the others, and that nothing went to the editor.
+- **"Approve and send" is not tested in this round**, decided before the start. The staging tool that changes a draft's
+  recipient (so that Approve can be pressed without mailing an editor) accepts only one fixed private address, stored
+  in the product's code only as a hash. It is not an address of AI Brand Track's shared inbox, so the e-mail could not
+  be exported and published like the others. The product's code is not changed for the round (section 2).
+- So no draft is approved and no Source Hunter e-mail is sent. That it was not tested is said with the results, as in
+  rounds 3 and 4. It is not a target.
 - Publish (WordPress) is not tested.
 
 ## 8. What differs from round 4
@@ -383,30 +435,40 @@ that is not taken from an export; and any e-mail that went to an address outside
 | Deviation 4: three weekly checks had no saved response after a 300 s call | The test reads the saved data every minute for up to 30 minutes (section 3) |
 | Deviation 5: Tracy's day-1 view missing for three runs | Saved before the next run starts; part of "went well"; if missing anyway, its lines are "not marked" and count as not met (section 3) |
 | Deviation 6: the driver script hung once after a Skip | After each Skip the script reads the account from the product, with a 10-minute limit per step (section 3) |
-| Deviation 7: "Approve and send" not pressed | The recipient tool is tried before the start (section 7) |
+| Deviation 7: "Approve and send" not pressed | Decided before the start: not tested in this round, because the staging recipient tool accepts only one fixed private address, not the shared inbox (section 7) |
 | F3: Tattly's site had almost no text and the run stopped | Every site is checked for real text before the start (section 1) |
 | F5: the reference instruction read image alt text, the product does not | Appendix A leaves alt text out, as the product does |
 | Targets 2 to 6 counted without published scripts | A script per target, written before the marking (section 5) |
 | Cost fields, unsubscribe links and link signatures had to be removed after the first draft of the results | A scrub list and a scrub check before anything is pushed (section 5) |
 
-- **The businesses** (section 1): Fellow and Ghost stay; Allbirds, Away, Fathom Analytics and Basecamp are new. Wool&, SavvyCal, Tuple, Tattly and Baggu are not in this round.
+- **The businesses** (section 1): Fellow and Ghost stay; Away, Bellroy, Basecamp and Tally are new. Wool&, SavvyCal, Tuple, Tattly and Baggu are not in this round.
 - **One account per business**, 6 runs, two moved weeks each, as in round 4.
 - **New prefix** for the accounts: `or5`. New seed for the hand check: 20261226.
 - **The product's changes since round 4** (round 4 ran on `de30876`), from round 4's README, "After the round":
   - **Short names (F1):** the product can ask "Do AI answers call you "Fellow"?" when the check's own answers write a short name as a name, at least 3 times and almost never as an ordinary word. Nothing is counted with the short name before the owner says yes.
-  - **Source links (F2):** a link whose text is only its own web address is a source, not a mention. This engine got the same rule (counter version 4).
+  - **Source links (F2):** a link whose text is only its own web address is a source, not a mention. This engine got the same rule (`c1bee39`, merged as `243a012`).
   - **Competitors (F6):** a competitor name is dropped when the answers use it only as an ordinary word.
   - **Sites that refuse to be read (F3):** a "verifying your connection" page counts as a refusal, the product tries once more with a stronger read, and if the site still refuses it says so.
   - **Fixer (F4):** among others, a price from a pricing table is used only if the same price stands in the page's plain HTML; one extra late round of at most 3 questions when there are fewer texts than places; a saved reason for every text held back.
   - **Weekly e-mail (F7):** the heading gives a number only when no confirmed change has been left out.
   - Any later change to the product's main branch before the start is listed in section 9 with the commit.
-- **Changed in how three targets are checked (the thresholds are the same):**
-  - **Target 1:** the reference reading's instruction has one added rule, that words only in image alt text do not count (appendix A).
-  - **Target 2 is stricter:** lines not marked (no e-mail export, no saved Tracy view) and lines not settled by either marker now count as not met; in round 4, lines that were not marked were left out of the count (deviation 5), and e-mail lines were marked from a preview (deviation 1).
-  - **Target 2 covers more of each e-mail:** the subject and the closing lines are marked too, not only the sentences and points (round 4 marked sentences only, deviation 1).
-  - **Target 3:** where a site answers the live quote check with a bot check, the quote is checked against the page text the product saved, and this is reported per quote. Round 4 did this in practice, but its protocol did not say so.
+- **What changed in the targets, exactly:**
+  - **Target 1:** same pass mark (100 %). The reference reading's instruction has one added rule: words only in image alt text do not count (appendix A).
+  - **Target 2, new requirement:** round 4's pass mark was 0 false and 0 partly true. This round adds: 0 lines "not
+    marked" (no e-mail export, no saved Tracy view) and 0 lines "not settled by either" marker; such lines count as not
+    met. In round 4, lines that were not marked were left out of the count (deviation 5), and e-mail lines were marked
+    from a preview (deviation 1).
+  - **Target 2, e-mail lines:** round 4 already marked each e-mail's subject (18 subject lines in its
+    `results/target-2-marks.jsonl`) and its sentences and points. New is the closing line "You get this because the
+    weekly check is on." (round 3 marked it, round 4 did not). The fixed footer lines and the "[TEST] " subject prefix
+    are n/a (appendix B).
+  - **Target 3, headings:** headings are counted and reported on their own, not as sentences without a source (changed
+    from rounds 1 to 4); the pass mark is 100 % of the other sentences.
+  - **Target 3, quotes our network cannot check:** defined in target 3 and checked against the saved page text. Round 4
+    did not do this: 20 quotes could not be fetched and stayed unchecked; saved page text was used only in the live test
+    after the round.
 - **Unchanged:**
-  - the six targets, with 4a and 4b, and their pass marks: every threshold is the same as in round 4;
+  - targets 4, 5 and 6, with 4a and 4b, and their pass marks;
   - payment in the payment system's test mode;
   - one business first;
   - first checks 5 minutes apart;
@@ -462,12 +524,19 @@ Both markers get this, word for word, with the name of their material filled in.
 > - **not settled**: your material does not cover what the line states (for example a line about Fixer's texts or
 >   Source Hunter's pages, when your material is the answers). Say what is missing. Do not use it for a line your
 >   material covers, even if it is hard;
-> - **n/a**: it states no fact (a greeting, a button-like invitation, a heading).
+> - **n/a**: it states no fact (a greeting, a button-like invitation, a heading). These fixed parts of the e-mails are
+>   always n/a, and you do not judge them: the "[TEST] " at the start of a subject (the test server adds it), the line
+>   "To stop these emails, write to hello@aibrandtrack.com.", and the sender's postal address. The rest of the subject
+>   is marked.
 >
 > A number must match exactly. "X of Y answers" means the answers the report counts (answers to questions that contain
 > the business's own name are left out). Dates, counts of questions, AIs, texts, e-mails and pages, which AI changed for
 > which question, and which sites an answer uses: check each. Words like "confirmed" or "asked twice" must be backed by
 > your material. Do not guess.
+>
+> "Mentions you" or "names you" is supported when the answer names the business, or links to the business's own site,
+> or cites a page on the business's own site, the same rule as the reference reading. So "Perplexity now mentions you"
+> is true if this week's answer only cites a page on the business's own site and last week's did not mention it at all.
 >
 > Write one JSON line per input line, same order, to the output file you were given:
 > `{"id","mark":"true|partly|false|not settled|n/a","reason":"<one or two sentences naming what you checked>"}`.
