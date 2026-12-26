@@ -20,6 +20,27 @@ export function ownDomainOf(url: string | null | undefined): string | null {
   }
 }
 
+/**
+ * A source chip: a link whose label is the host of its own target ("[narrareach-blog.ghost.io](https://narrareach-blog.ghost.io/x)").
+ * It is a citation, not words (open round 4 finding F2: Gemini's chips to a blog on ghost.io counted as "Ghost"). Counter 4,
+ * same rule as the AI Brand Track product (`withoutSourceChips`).
+ */
+const SOURCE_CHIP = /\[\s*((?:[\p{L}\p{N}-]+\.)+\p{L}{2,})\s*\]\(\s*https?:\/\/([^/\s)?#]+)[^)]*\)/giu;
+const bareHost = (h: string) => h.toLowerCase().replace(/^www\./, '').replace(/:\d+$/, '');
+export function withoutSourceChips(markdown: string): string {
+  return markdown.replace(SOURCE_CHIP, (m, label: string, host: string) => (bareHost(label) === bareHost(host) ? ' ' : m));
+}
+
+/**
+ * The words the own name is looked for in (counter 4): readableText without source chips. Only for the brand's own name: the
+ * link rule (linksToOwnSite) still reads the answer as saved, so a chip to the own site counts. Competitors keep
+ * readableText, where a chip to their own site ("[beanbox.com](https://beanbox.com/blog/x)") still names them: on all saved
+ * answers of rounds 1–4, dropping chips there would change 51 competitor mentions, most of them true.
+ */
+export function ownNameText(markdown: string): string {
+  return readableText(withoutSourceChips(markdown));
+}
+
 /** The words a person reads: citation markers and link targets removed, so a cited URL is not counted as a mention. */
 export function readableText(markdown: string): string {
   return stripMarkdown(markdown.replace(/\[\[\d+\]\]\([^)]*\)/g, ''))
@@ -87,7 +108,7 @@ type SourceLike = { url?: string | null; domain?: string | null };
  */
 export function ownBrandNamedIn(markdown: string | null | undefined, brand: OwnBrand, sources?: readonly SourceLike[] | null): boolean {
   if (!markdown) return false;
-  const text = readableText(markdown);
+  const text = ownNameText(markdown);
   if (brandNamesFor(brand).some((n) => detectBrandMention(text, n, getBrandDetectionOptions(n)).mentioned)) return true;
   return linksToOwnSite(markdown, brand.url, sources);
 }

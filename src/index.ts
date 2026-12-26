@@ -49,7 +49,7 @@ export {
 export type { ApiEngine, ApiEngineOptions, ApiEngineClient, ApiRun } from './api/api.js';
 
 // The one counting rule for the own brand, also for answers saved earlier (no key needed)
-export { linksToOwnSite, ownSiteHost, ownBrandNamedIn, recountOwnBrand, brandNamesFor } from './detection/own-site.js';
+export { linksToOwnSite, ownSiteHost, ownBrandNamedIn, recountOwnBrand, brandNamesFor, withoutSourceChips, ownNameText } from './detection/own-site.js';
 export type { OwnBrand } from './detection/own-site.js';
 export { DataUnavailableError, isDataUnavailable, DFS_FUNDS_CODES, DFS_OUTAGE_CODES } from './screen/data-unavailable.js';
 export type { DataUnavailableReason } from './screen/data-unavailable.js';

@@ -4,6 +4,13 @@
 
 ### Fixed
 
+- Round 4 finding F2 (counter 4, 2026-12-25): a source chip, a link whose label is the host of its own target
+  ("[narrareach-blog.ghost.io](https://narrareach-blog.ghost.io/x)"), is a citation, not words, and is removed before
+  names are looked for. Before, Gemini's chips to a blog on ghost.io counted as the brand "Ghost" (one answer of
+  7,068 saved answers of all rounds changes; the reference reading agrees). The link rule still reads the answer as
+  saved, so a chip to the brand's own site still counts. Only the own name is read this way (`ownNameText`);
+  competitors keep `readableText`, where a chip to their own site still names them. Same rule as the AI Brand Track
+  product (`withoutSourceChips`, `ownNameText`, product `BRAND_COUNTER = 4`). Published results are not rewritten.
 - Round 3 findings F2 and F4 (2026-12-22): HTML codes in an answer ("Wool&amp;amp; Harlowe") are decoded before names are
   looked for, and a name that stands only in a picture's alt text is no longer counted (a reader does not see it).
   Before, alt texts were kept, and two glued pictures could run their alt texts together, so such a name was counted
