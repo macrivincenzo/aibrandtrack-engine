@@ -29,7 +29,7 @@ Notes:
 - `eml2text.py` is the script used for the e-mails, unchanged. Run on the scrubbed exports in
   `results/emails-as-arrived/` it gives the same text as on the original exports, except that the test-inbox address
   reads `[test inbox: <run>]` (checked for all 18 by the build).
-- `scrub.py` keeps the product's counter label (for example `4:fellow|fellow products@fellowproducts.com`: counter
+- `scrub.py` keeps the product's counter label, only the six labels of this round (for example `4:fellow|fellow products@fellowproducts.com`: counter
   version, counted names, "@", the business's site) as it is; it is not an e-mail address. This was added on
   27 December 2026, after the first scrub had turned the label inside one note in `data/runs.json` into a role address
   (README, deviation 15).

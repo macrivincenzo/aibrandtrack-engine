@@ -50,7 +50,10 @@ EMAIL = re.compile(r'(?<![A-Za-z0-9._%+-])[A-Za-z0-9._%+-]+@((?:[A-Za-z0-9-]+\.)
 # The product's counter label, e.g. "4:fellow|fellow products@fellowproducts.com" (counter version, the counted names,
 # "@", the business's own site). It is not an e-mail address and is kept as it is (added 27 December 2026, after the
 # first scrub turned the label inside a note into "(role address at ...)").
-COUNTER_LABEL = re.compile(r"(?<![A-Za-z0-9])\d+:[a-z0-9][a-z0-9 |.&'-]*@(?:[a-z0-9-]+\.)+[a-z]{2,}(?![A-Za-z0-9-])")
+# Only the six exact labels of this round are exempt (narrowed after the second review, 27 December 2026).
+COUNTER_LABELS = ['4:fellow|fellow products@fellowproducts.com', '4:away@awaytravel.com', '4:bellroy@bellroy.com',
+                  '4:ghost@ghost.org', '4:basecamp@basecamp.com', '4:tally@tally.so']
+COUNTER_LABEL = re.compile(r"(?<![A-Za-z0-9:.])(?:" + '|'.join(re.escape(l) for l in COUNTER_LABELS) + r")(?![A-Za-z0-9.-])")
 POSTAL = re.compile(r'\b\d{1,5} [A-Z][A-Za-z0-9.]*(?: [A-Z][A-Za-z0-9.]*)* (?:Street|St\.?|Avenue|Ave\.?|Road|Rd\.?|Boulevard|Blvd\.?|Lane|Ln\.?|Drive|Dr\.?|Suite|Way)\b[^\n"]*?\b[A-Z]{2} \d{5}(?:-\d{4})?\b|\bP\.?O\.? Box \d+\b')
 
 TEXT_EXT = {'.json', '.jsonl', '.md', '.txt', '.eml', '.html', '.py', '.ts', '.cjs', '.mts', '.js', '.csv', '.tsv'}

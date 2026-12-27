@@ -90,5 +90,7 @@ the scripts in `../scripts/` count it. Protocol sections named are those of [`..
   product saved. The builder took Fixer's texts from the product's page data (`GET /api/fixaren/<id>`), which returns a
   source's address, title and date but not its `excerpt`; `fix_items.sources` was never read. So `sourceExcerpt` is
   `null` for every outside source here, although the product's code at `6c603a0a` saves an excerpt for cited outside
-  sources. The instruction's words "`null` when the product saved none" therefore describe the builder's empty field,
-  not the product. The instruction and `sentences.jsonl` are left as the reader got them (README, deviation 8).
+  sources unless the page is for another market (`lib/fixaren/write.ts:1151`); for the customer's own pages it saves
+  only the quoted words of sentences that contain a number (`write.ts:1165-1172`). The instruction's words "`null` when
+  the product saved none" therefore describe the builder's empty field, not the product, and `sourceExcerptSaved: false`
+  likewise describes the builder's field. The instruction and `sentences.jsonl` are left as the reader got them (README, deviation 8).

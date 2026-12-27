@@ -9,7 +9,7 @@ was decided in [`PROTOCOL.md`](PROTOCOL.md) before anything was run:
   `git diff 243a012 ca7a330 -- src package.json`, so the counting code is the one frozen in section 2.
 - **Product:** the test server, branch `staging`, at exactly the product's main-branch commit `6c603a0a`, with default
   settings. Staging was fast-forwarded from `d0514ce2` to `6c603a0a` at 18:26 UTC. The deployment reported "Deployment
-  has completed" at 18:27:24 UTC, and at 18:28 UTC the deployed commit was checked: the site served text that exists
+  has completed" at 18:27:24 UTC (seconds from the run's log, not published), and at 18:28 UTC the deployed commit was checked: the site served text that exists
   only from `6c603a0a` on (section 9). There was no second check immediately before the first run (deviation 14).
 - **The readability re-check (section 1):** 30 of 30 tries passed (3 tries each for the six businesses and the four
   reserves, at 18:29, 18:30 and 18:31 UTC). No business was replaced. The whole output is in
@@ -20,7 +20,7 @@ was decided in [`PROTOCOL.md`](PROTOCOL.md) before anything was run:
   published), long before the 05:45 UTC limit,
   so the 06:00 UTC rule never had to be used and no check started on its own.
 - **The practice export before the start (section 7):** a round-4 e-mail (fellow-1, day 1 of round 4) was exported as
-  the original `.eml`, and `scripts/eml2text.py` ran on it successfully before Fellow started. It is not marked and not
+  the original `.eml`, and `scripts/eml2text.py` ran on it successfully before Fellow started (from the run's log, not published). It is not marked and not
   published.
 - **First run:** Fellow ran first, alone, and went well by the conditions of protocol section 3. Its day-1 e-mail
   (arrived 19:01:49 UTC) was exported as the original `.eml` before the other runs started; the gate was written at
@@ -31,14 +31,15 @@ was decided in [`PROTOCOL.md`](PROTOCOL.md) before anything was run:
 
 **Not yet verified by anyone outside AI Brand Track.** The results review was done by a fresh Claude Fable 5.2 session
 on 27 December 2026. Its verdict was "fix first", with one must and eight shoulds; all nine are fixed in this version.
-A second fresh Claude Fable 5.2 session checks the changed lines.
+A second fresh Claude Fable 5.2 session checked the changed lines on 27 December 2026: two must-fixes (the scrub
+exemption was too wide; the export time) and small wording fixes, all fixed in this version.
 
 ## In short
 
 Six businesses, one run each, with two moved weeks per run. All six runs reached their first check, and no reserve was
 used. All 18 checks were saved: 6 first checks and 12 weeks. All 18 e-mails arrived and were exported before the
 marking started. Other e-mails to `or5` addresses (section 7, step 5): none reported by the exporter, a session with
-read access to the inbox, which reported only these 18 up to and after the last export (Tally week 3, 02:32:00 UTC).
+read access to the inbox, which reported only these 18 up to and after the last export (Tally week 3, arrived 02:32:00 UTC, exported 02:34 UTC).
 No e-mail went to anyone outside AI Brand Track, and no draft was sent ("Approve" is not tested in this
 round, protocol section 7).
 
@@ -72,7 +73,7 @@ Named share in per cent (product = reference): Fellow 40.9, 36.9, 37.3; Away 57.
 
 **The short-name question (protocol section 3, step 4)** came only for Fellow: "Do AI answers call you "Fellow"?",
 shown as the first result at 18:58:41.995 UTC (`firstResultShownAt`, as in target 6) and answered Yes at
-18:58:42.142 UTC. Fellow's checks are counted with
+18:58:42.142 UTC (the question's own `shownAt` stamp is 18:58:42.086). Fellow's checks are counted with
 "Fellow Products" and the alias "Fellow" (the checks' `brandCountedWith`). The product did not ask in any other run;
 Away, Bellroy, Ghost, Basecamp and Tally were saved as one-word names, which the product counts as the whole name
 (section 1).
@@ -185,8 +186,11 @@ right in both markings.
 - **42 lines not settled by either.** All are sentences of Source Hunter's drafts shown in Tracy's view, each shown in
   all three views (day 1, week 2, week 3): 14 different sentences, three times each. They state facts about the outside
   page the draft is for (one names a competitor, Jotform), describe the business, or ask the page's owner. The answers
-  do not cover them, and the product saves no source for a draft's facts (no facts or sources in the saved hunt item),
-  so the saved data does not cover them either:
+  do not cover them. The saved data does not cover them either, because the product saves no source for a draft's
+  facts (checked in the product's code at `6c603a0a`): the page excerpt and the business facts a draft is written from
+  are given to the writer (`lib/source-hunt/run.ts:364` and `:396`) but not saved, and the saved page row holds only
+  the page, its title, kind, engines, competitors named, role address and the draft's subject and body
+  (`lib/db/schema.ts:168-186`, saved at `run.ts:465-477`). This is not a collection gap: there is nothing more to read.
 
 | Run | Ids (day 1, week 2, week 3) | Sentence |
 | --- | --- | --- |
@@ -329,8 +333,9 @@ Ghost has 2 of 15 (counted separately, 27 December 2026). So the named shares ar
    returns a source's address, title and date but not its `excerpt`. `fix_items.sources` was not read, so
    `sourceExcerpt` was empty in the reader's material, and the 4 quotes whose hosts our proxy refused had nothing to fall
    back on. They are "not checked". This is a fault of the collection, not a finding about the product. (The product's
-   code at `6c603a0a` saves an `excerpt` for cited outside sources, unless the page is for another market, and for the
-   customer's own pages.) The reader's reasons and `marking/target-3/instruction.md` ("`null` when the product saved
+   code at `6c603a0a` saves an `excerpt` for cited outside sources, unless the page is for another market
+   (`lib/fixaren/write.ts:1151`). For the customer's own pages it saves only the quoted words of sentences that contain
+   a number, under `own: true` (`write.ts:1165-1172`).) The reader's reasons and `marking/target-3/instruction.md` ("`null` when the product saved
    none") repeat the builder's empty field; those files are left unchanged, and `marking/README.md` has a dated note.
 9. **Ghost was read as the United Kingdom,** as in round 4. As section 1 says, the run is kept and the results say so.
 10. **Only Fellow was asked the short-name question.** The protocol expected it for Fellow and said a question that does
@@ -347,12 +352,12 @@ Ghost has 2 of 15 (counted separately, 27 December 2026). So the named shares ar
     which all show `4:fellow|fellow products@fellowproducts.com` (counter 4; "fellow" and "fellow products" counted;
     the business's site after the "@").
 14. **The deployed commit was not checked again just before the first run.** Section 2 asks for it. It was checked at
-    18:28 UTC (`6c603a0a`, deployment finished 18:27:24 UTC), and Fellow's account was made at 18:53:36 UTC, 25 minutes
+    18:28 UTC (`6c603a0a`, deployment finished 18:27:24 UTC, seconds from the run's log, not published), and Fellow's account was made at 18:53:36 UTC, 25 minutes
     later. No deployment was made in between, as far as the run knows.
 15. **A scrub slip, fixed after the review.** The first scrub turned the counter label in the note of
     `fellow-1.shortName.afterYesRead` into "(role address at fellowproducts.com)", as if it were an e-mail address. It is
     restored in `data/runs.json` in the same form as the `brandCountedWith` fields, and `scripts/scrub.py` now keeps
-    this label pattern. The copy in the saved-data marker's packet (`marking/target-2/saved-data-marker/fellow-1/runs.json`)
+    exactly the six counter labels of this round. The copy in the saved-data marker's packet (`marking/target-2/saved-data-marker/fellow-1/runs.json`)
     is left as the marker got it.
 
 ## What we learned
@@ -403,6 +408,6 @@ Ghost has 2 of 15 (counted separately, 27 December 2026). So the named shares ar
   nothing in any file of this folder except `PROTOCOL.md`, which is not checked (section 5).
 - **Readability re-check:** `results/readability-recheck.txt`.
 - **Database row ids** (`analysisId`, `fixRunId`, `huntId`, `itemId`) are kept, as round 4 kept `analysisId`: they name
-  rows in the product's database and can be used only with a signed-in session.
+  rows in the product's database and can be used only with that account's signed-in session or a signed link, and neither is published.
 
 What the round cost is not published, here or anywhere.
