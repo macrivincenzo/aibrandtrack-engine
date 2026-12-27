@@ -92,6 +92,6 @@ the scripts in `../scripts/` count it. Protocol sections named are those of [`..
   `null` for every outside source here, although the product's code at `6c603a0a` saves an excerpt for cited outside
   sources unless the page is for another market (`lib/fixaren/write.ts:1151`); for the customer's own pages it saves,
   in the item's sources, only the quoted words of sentences that contain a number (`write.ts:1165-1172`), and the full
-  quote of every sentence with the run (`fix_runs.cost.sentenceChecks`, `write.ts:1162-1164`). The instruction's words "`null` when
+  quote of every sentence that has one, with the run (`fix_runs.cost.sentenceChecks`, `write.ts:1162-1164`). The instruction's words "`null` when
   the product saved none" therefore describe the builder's empty field, not the product, and `sourceExcerptSaved: false`
   likewise describes the builder's field. The instruction and `sentences.jsonl` are left as the reader got them (README, deviation 8).

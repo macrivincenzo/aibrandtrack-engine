@@ -35,7 +35,8 @@ A second fresh Claude Fable 5.2 session checked the changed lines on 27 December
 exemption was too wide; the export time) and small wording fixes, all fixed in this version. A third fresh Claude
 Fable 5.2 session checked those changes on 27 December 2026: one must-fix (the business facts behind Source Hunter's
 drafts are saved in the business profile, which this round did not collect) and three small wording fixes, all fixed
-in this version.
+in this version. A fourth fresh Claude Fable 5.2 session checked those changes on 27 December 2026: verdict "publish",
+with two optional wording tightenings, both applied.
 
 ## In short
 
@@ -194,7 +195,8 @@ right in both markings.
   page row holds no excerpt, facts or sources (`lib/db/schema.ts:168-186`, saved at `run.ts:465-477`: ids, domain, page,
   title, kind, times cited, engines, competitors named, role address, the draft's subject and body, status, sent time
   and timestamps). The business facts come from the saved business profile (`brand_monitors.company`,
-  `schema.ts:115`, read at `run.ts:272` and `:396`); they are not saved with the draft, and this round did not collect
+  `schema.ts:115`, read at `run.ts:272` and `:396`; the owner's own words in `brand_monitors.voice`, `schema.ts:129`, are also given
+  at `run.ts:395` when the owner has typed them, and the round's data cannot show whether any were); they are not saved with the draft, and this round did not collect
   that profile. So for the sentences about the outside page there is nothing more to read; for the sentences that
   describe the business, the saved profile was not collected (a gap in the collection).
 
@@ -341,7 +343,7 @@ Ghost has 2 of 15 (counted separately, 27 December 2026). So the named shares ar
    back on. They are "not checked". This is a fault of the collection, not a finding about the product. (The product's
    code at `6c603a0a` saves an `excerpt` for cited outside sources, unless the page is for another market
    (`lib/fixaren/write.ts:1151`). For the customer's own pages it saves, in the item's sources, only the quoted words of sentences that
-   contain a number, under `own: true` (`write.ts:1165-1172`); the full quote of every sentence is also saved with the
+   contain a number, under `own: true` (`write.ts:1165-1172`); the full quote of every sentence that has one is also saved with the
    run, in `fix_runs.cost.sentenceChecks` (`write.ts:1162-1164`, `lib/fixaren/run.ts:892-893`), which this round did not collect.) The reader's reasons and `marking/target-3/instruction.md` ("`null` when the product saved
    none") repeat the builder's empty field; those files are left unchanged, and `marking/README.md` has a dated note.
 9. **Ghost was read as the United Kingdom,** as in round 4. As section 1 says, the run is kept and the results say so.
