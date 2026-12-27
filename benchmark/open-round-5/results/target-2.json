@@ -1,0 +1,302 @@
+{
+ "lines": 995,
+ "counts": {
+  "true": 626,
+  "partly": 8,
+  "false": 7,
+  "n/a": 312,
+  "not settled by either": 42,
+  "not marked": 0
+ },
+ "met": false,
+ "perRun": {
+  "fellow-1": {
+   "true": 103,
+   "partly": 1,
+   "false": 1,
+   "n/a": 50,
+   "not settled by either": 3,
+   "not marked": 0
+  },
+  "away-1": {
+   "true": 123,
+   "partly": 1,
+   "false": 1,
+   "n/a": 72,
+   "not settled by either": 12,
+   "not marked": 0
+  },
+  "bellroy-1": {
+   "true": 98,
+   "partly": 2,
+   "false": 1,
+   "n/a": 48,
+   "not settled by either": 6,
+   "not marked": 0
+  },
+  "ghost-1": {
+   "true": 103,
+   "partly": 0,
+   "false": 0,
+   "n/a": 47,
+   "not settled by either": 9,
+   "not marked": 0
+  },
+  "basecamp-1": {
+   "true": 102,
+   "partly": 2,
+   "false": 2,
+   "n/a": 47,
+   "not settled by either": 6,
+   "not marked": 0
+  },
+  "tally-1": {
+   "true": 97,
+   "partly": 2,
+   "false": 2,
+   "n/a": 48,
+   "not settled by either": 6,
+   "not marked": 0
+  }
+ },
+ "perWeek": {
+  "day1": {
+   "true": 197,
+   "partly": 0,
+   "false": 0,
+   "n/a": 104,
+   "not settled by either": 14,
+   "not marked": 0
+  },
+  "week2": {
+   "true": 209,
+   "partly": 3,
+   "false": 2,
+   "n/a": 102,
+   "not settled by either": 14,
+   "not marked": 0
+  },
+  "week3": {
+   "true": 220,
+   "partly": 5,
+   "false": 5,
+   "n/a": 106,
+   "not settled by either": 14,
+   "not marked": 0
+  }
+ },
+ "perSource": {
+  "short-name-question": {
+   "true": 0,
+   "partly": 0,
+   "false": 0,
+   "n/a": 1,
+   "not settled by either": 0,
+   "not marked": 0
+  },
+  "tracy-view": {
+   "true": 221,
+   "partly": 0,
+   "false": 0,
+   "n/a": 238,
+   "not settled by either": 42,
+   "not marked": 0
+  },
+  "tracy-whatChanged": {
+   "true": 39,
+   "partly": 1,
+   "false": 0,
+   "n/a": 0,
+   "not settled by either": 0,
+   "not marked": 0
+  },
+  "tracy-showMeTheNumbers": {
+   "true": 292,
+   "partly": 7,
+   "false": 7,
+   "n/a": 18,
+   "not settled by either": 0,
+   "not marked": 0
+  },
+  "email": {
+   "true": 72,
+   "partly": 0,
+   "false": 0,
+   "n/a": 54,
+   "not settled by either": 0,
+   "not marked": 0
+  },
+  "tracy-ask": {
+   "true": 2,
+   "partly": 0,
+   "false": 0,
+   "n/a": 1,
+   "not settled by either": 0,
+   "not marked": 0
+  }
+ },
+ "naSplits": [
+  {
+   "id": "fellow-1-013",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A Fellow espresso machine for your guide?"
+  },
+  {
+   "id": "fellow-1-062",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A Fellow espresso machine for your guide?"
+  },
+  {
+   "id": "fellow-1-116",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A Fellow espresso machine for your guide?"
+  },
+  {
+   "id": "away-1-012",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "An Away bag for your checked picks?"
+  },
+  {
+   "id": "away-1-029",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A carry-on example for your size guide?"
+  },
+  {
+   "id": "away-1-078",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "An Away bag for your checked picks?"
+  },
+  {
+   "id": "away-1-095",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A carry-on example for your size guide?"
+  },
+  {
+   "id": "away-1-149",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "An Away bag for your checked picks?"
+  },
+  {
+   "id": "away-1-166",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A carry-on example for your size guide?"
+  },
+  {
+   "id": "bellroy-1-012",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Would you test a Bellroy backpack?"
+  },
+  {
+   "id": "bellroy-1-061",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Would you test a Bellroy backpack?"
+  },
+  {
+   "id": "bellroy-1-112",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Would you test a Bellroy backpack?"
+  },
+  {
+   "id": "ghost-1-001",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "“Are newsletters still relevant these days?”"
+  },
+  {
+   "id": "ghost-1-015",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Would Ghost fit your newsletter list?"
+  },
+  {
+   "id": "ghost-1-064",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Would Ghost fit your newsletter list?"
+  },
+  {
+   "id": "ghost-1-116",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Would Ghost fit your newsletter list?"
+  },
+  {
+   "id": "basecamp-1-012",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Basecamp for your remote collaboration guide?"
+  },
+  {
+   "id": "basecamp-1-061",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Basecamp for your remote collaboration guide?"
+  },
+  {
+   "id": "basecamp-1-112",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "Basecamp for your remote collaboration guide?"
+  },
+  {
+   "id": "basecamp-1-128",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "“How does project program management software differ from regular project management tools?”"
+  },
+  {
+   "id": "tally-1-012",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A free form builder for your guide?"
+  },
+  {
+   "id": "tally-1-061",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A free form builder for your guide?"
+  },
+  {
+   "id": "tally-1-112",
+   "savedData": "true",
+   "answers": "n/a",
+   "final": "true",
+   "line": "A free form builder for your guide?"
+  }
+ ],
+ "missingMarks": []
+}

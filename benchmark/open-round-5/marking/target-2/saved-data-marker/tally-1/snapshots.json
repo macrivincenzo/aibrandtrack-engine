@@ -1,0 +1,1656 @@
+{
+ "A": {
+  "label": "A",
+  "takenAt": "2026-12-26T22:59:21Z",
+  "checks": [
+   {
+    "analysisId": "24578265-93da-4403-bd5b-485fd724d996",
+    "savedAt": "2026-12-26T22:21:51.457Z",
+    "answers": 74,
+    "named": 59,
+    "countedWith": "4:tally@tally.so",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "tally-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:35.807Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-01",
+      "engine": "Claude",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:07.943Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:06.198Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-03",
+      "engine": "Gemini",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:20.454Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:02.777Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-05",
+      "engine": "ChatGPT",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:19.783Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-06",
+      "engine": "Claude",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:08.984Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-07",
+      "engine": "Perplexity",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:05.332Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-08",
+      "engine": "Gemini",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:20.023Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:21:27.647Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-10",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:20.521Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-11",
+      "engine": "Claude",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:07.045Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-12",
+      "engine": "Perplexity",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:09.710Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-13",
+      "engine": "Gemini",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:20.462Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-x14-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "tally-1-14",
+      "engine": "ChatGPT",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:15.164Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-15",
+      "engine": "Claude",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:18.263Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-16",
+      "engine": "Perplexity",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:13.702Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-17",
+      "engine": "Gemini",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:20.068Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-18",
+      "engine": "Google AI Overviews",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:15.601Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-19",
+      "engine": "ChatGPT",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:20.535Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-20",
+      "engine": "Claude",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:18.340Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-21",
+      "engine": "Perplexity",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:15.531Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-22",
+      "engine": "Gemini",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:30.317Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-23",
+      "engine": "Google AI Overviews",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:07.847Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-24",
+      "engine": "ChatGPT",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:23.379Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-25",
+      "engine": "Claude",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:17.467Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-26",
+      "engine": "Perplexity",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:20.116Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-27",
+      "engine": "Gemini",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:21:05.018Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-28",
+      "engine": "Google AI Overviews",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:22.979Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-29",
+      "engine": "ChatGPT",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:36.358Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-30",
+      "engine": "Claude",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:31.716Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-31",
+      "engine": "Perplexity",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:23.429Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-32",
+      "engine": "Gemini",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:45.449Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-33",
+      "engine": "Google AI Overviews",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:21:51.271Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-34",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:35.503Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-35",
+      "engine": "Claude",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:27.102Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-36",
+      "engine": "Perplexity",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:27.368Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-37",
+      "engine": "Gemini",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:41.012Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-38",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:30.357Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-39",
+      "engine": "ChatGPT",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:36.080Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-40",
+      "engine": "Claude",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:30.984Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-41",
+      "engine": "Perplexity",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:31.366Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-42",
+      "engine": "Gemini",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:36.425Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-43",
+      "engine": "Google AI Overviews",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:30.834Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-44",
+      "engine": "ChatGPT",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:43.921Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-45",
+      "engine": "Claude",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:42.121Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-46",
+      "engine": "Perplexity",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:37.335Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-47",
+      "engine": "Gemini",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:45.873Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-48",
+      "engine": "Google AI Overviews",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:21:11.578Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-49",
+      "engine": "ChatGPT",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:51.496Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-50",
+      "engine": "Claude",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:44.147Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-51",
+      "engine": "Perplexity",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:42.504Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-52",
+      "engine": "Gemini",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:21:01.505Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-53",
+      "engine": "Google AI Overviews",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:21:05.482Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-54",
+      "engine": "ChatGPT",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:56.662Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-55",
+      "engine": "Claude",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:42.198Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-56",
+      "engine": "Perplexity",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:42.085Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-57",
+      "engine": "Gemini",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:51.760Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-58",
+      "engine": "Google AI Overviews",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:21:09.256Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-59",
+      "engine": "ChatGPT",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:56.400Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-60",
+      "engine": "Claude",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:52.472Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-61",
+      "engine": "Perplexity",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:48.224Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-62",
+      "engine": "Gemini",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:59.495Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-63",
+      "engine": "Google AI Overviews",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:49.556Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-64",
+      "engine": "ChatGPT",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:11.703Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-65",
+      "engine": "Claude",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:20:59.673Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-66",
+      "engine": "Perplexity",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:20:51.521Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-67",
+      "engine": "Gemini",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:05.253Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-68",
+      "engine": "Google AI Overviews",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:30.611Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-69",
+      "engine": "ChatGPT",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:02.088Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-70",
+      "engine": "Claude",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:20:55.706Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-71",
+      "engine": "Perplexity",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:20:54.775Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-72",
+      "engine": "Gemini",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:17.089Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-73",
+      "engine": "Google AI Overviews",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:08.313Z",
+      "productNamed": true
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "B": {
+  "label": "B",
+  "takenAt": "2026-12-26T22:24:35Z",
+  "checks": [
+   {
+    "analysisId": "24578265-93da-4403-bd5b-485fd724d996",
+    "savedAt": "2026-12-26T22:21:51.457Z",
+    "answers": 74,
+    "named": 59,
+    "countedWith": "4:tally@tally.so",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "tally-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:35.807Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-01",
+      "engine": "Claude",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:07.943Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:06.198Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-03",
+      "engine": "Gemini",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:20.454Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:02.777Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-05",
+      "engine": "ChatGPT",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:19.783Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-06",
+      "engine": "Claude",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:08.984Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-07",
+      "engine": "Perplexity",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:05.332Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-08",
+      "engine": "Gemini",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:20.023Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:21:27.647Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-10",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:20.521Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-11",
+      "engine": "Claude",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:07.045Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-12",
+      "engine": "Perplexity",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:09.710Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-13",
+      "engine": "Gemini",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:20.462Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-x14-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "tally-1-14",
+      "engine": "ChatGPT",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:15.164Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-15",
+      "engine": "Claude",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:18.263Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-16",
+      "engine": "Perplexity",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:13.702Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-17",
+      "engine": "Gemini",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:20.068Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-18",
+      "engine": "Google AI Overviews",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:15.601Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-19",
+      "engine": "ChatGPT",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:20.535Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-20",
+      "engine": "Claude",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:18.340Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-21",
+      "engine": "Perplexity",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:15.531Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-22",
+      "engine": "Gemini",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:30.317Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-23",
+      "engine": "Google AI Overviews",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:07.847Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-24",
+      "engine": "ChatGPT",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:23.379Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-25",
+      "engine": "Claude",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:17.467Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-26",
+      "engine": "Perplexity",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:20.116Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-27",
+      "engine": "Gemini",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:21:05.018Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-28",
+      "engine": "Google AI Overviews",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:22.979Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-29",
+      "engine": "ChatGPT",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:36.358Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-30",
+      "engine": "Claude",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:31.716Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-31",
+      "engine": "Perplexity",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:23.429Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-32",
+      "engine": "Gemini",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:45.449Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-33",
+      "engine": "Google AI Overviews",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:21:51.271Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-34",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:35.503Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-35",
+      "engine": "Claude",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:27.102Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-36",
+      "engine": "Perplexity",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:27.368Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-37",
+      "engine": "Gemini",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:41.012Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-38",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:30.357Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-39",
+      "engine": "ChatGPT",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:36.080Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-40",
+      "engine": "Claude",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:30.984Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-41",
+      "engine": "Perplexity",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:31.366Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-42",
+      "engine": "Gemini",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:36.425Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-43",
+      "engine": "Google AI Overviews",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:30.834Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-44",
+      "engine": "ChatGPT",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:43.921Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-45",
+      "engine": "Claude",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:42.121Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-46",
+      "engine": "Perplexity",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:37.335Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-47",
+      "engine": "Gemini",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:45.873Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-48",
+      "engine": "Google AI Overviews",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:21:11.578Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-49",
+      "engine": "ChatGPT",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:51.496Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-50",
+      "engine": "Claude",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:44.147Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-51",
+      "engine": "Perplexity",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:42.504Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-52",
+      "engine": "Gemini",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:21:01.505Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-53",
+      "engine": "Google AI Overviews",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:21:05.482Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-54",
+      "engine": "ChatGPT",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:56.662Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-55",
+      "engine": "Claude",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:42.198Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-56",
+      "engine": "Perplexity",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:42.085Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-57",
+      "engine": "Gemini",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:51.760Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-58",
+      "engine": "Google AI Overviews",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:21:09.256Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-59",
+      "engine": "ChatGPT",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:56.400Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-60",
+      "engine": "Claude",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:52.472Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-61",
+      "engine": "Perplexity",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:48.224Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-62",
+      "engine": "Gemini",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:59.495Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-63",
+      "engine": "Google AI Overviews",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:49.556Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-64",
+      "engine": "ChatGPT",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:11.703Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-65",
+      "engine": "Claude",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:20:59.673Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-66",
+      "engine": "Perplexity",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:20:51.521Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-67",
+      "engine": "Gemini",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:05.253Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-68",
+      "engine": "Google AI Overviews",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:30.611Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-69",
+      "engine": "ChatGPT",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:02.088Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-70",
+      "engine": "Claude",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:20:55.706Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-71",
+      "engine": "Perplexity",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:20:54.775Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-72",
+      "engine": "Gemini",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:17.089Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-73",
+      "engine": "Google AI Overviews",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:08.313Z",
+      "productNamed": true
+     }
+    ]
+   }
+  ],
+  "shortName": [],
+  "dayOneEmailArrivedAt": "2026-12-26T22:23:47Z",
+  "secondsAfterArrival": 48.0,
+  "within10Minutes": true,
+  "note": "B is the 2-minute automatic snapshot (auto) nearest after the e-mail arrived."
+ },
+ "C": {
+  "label": "C",
+  "takenAt": "2026-12-27T00:31:28Z",
+  "checks": [
+   {
+    "analysisId": "24578265-93da-4403-bd5b-485fd724d996",
+    "savedAt": "2026-12-26T22:21:51.457Z",
+    "answers": 74,
+    "named": 59,
+    "countedWith": "4:tally@tally.so",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "tally-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:35.807Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-01",
+      "engine": "Claude",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:07.943Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:06.198Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-03",
+      "engine": "Gemini",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:20.454Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best online form builder?",
+      "savedAt": "2026-12-26T22:20:02.777Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-05",
+      "engine": "ChatGPT",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:19.783Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-06",
+      "engine": "Claude",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:08.984Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-07",
+      "engine": "Perplexity",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:05.332Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-08",
+      "engine": "Gemini",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:20:20.023Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which online form builder for website forms should I use?",
+      "savedAt": "2026-12-26T22:21:27.647Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-10",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:20.521Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-11",
+      "engine": "Claude",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:07.045Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-12",
+      "engine": "Perplexity",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:09.710Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-13",
+      "engine": "Gemini",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": "2026-12-26T22:20:20.462Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-x14-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a survey maker for free?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "tally-1-14",
+      "engine": "ChatGPT",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:15.164Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-15",
+      "engine": "Claude",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:18.263Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-16",
+      "engine": "Perplexity",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:13.702Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-17",
+      "engine": "Gemini",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:20.068Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-18",
+      "engine": "Google AI Overviews",
+      "question": "What is a good free online survey maker?",
+      "savedAt": "2026-12-26T22:20:15.601Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-19",
+      "engine": "ChatGPT",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:20.535Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-20",
+      "engine": "Claude",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:18.340Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-21",
+      "engine": "Perplexity",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:15.531Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-22",
+      "engine": "Gemini",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:30.317Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-23",
+      "engine": "Google AI Overviews",
+      "question": "Which survey maker is easiest to use?",
+      "savedAt": "2026-12-26T22:20:07.847Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-24",
+      "engine": "ChatGPT",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:23.379Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-25",
+      "engine": "Claude",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:17.467Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-26",
+      "engine": "Perplexity",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:20.116Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-27",
+      "engine": "Gemini",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:21:05.018Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-28",
+      "engine": "Google AI Overviews",
+      "question": "Is there an online HTML form builder free to use without coding?",
+      "savedAt": "2026-12-26T22:20:22.979Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-29",
+      "engine": "ChatGPT",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:36.358Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-30",
+      "engine": "Claude",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:31.716Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-31",
+      "engine": "Perplexity",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:23.429Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-32",
+      "engine": "Gemini",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:20:45.449Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-33",
+      "engine": "Google AI Overviews",
+      "question": "What free form builder has unlimited forms and submissions?",
+      "savedAt": "2026-12-26T22:21:51.271Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-34",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:35.503Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-35",
+      "engine": "Claude",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:27.102Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-36",
+      "engine": "Perplexity",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:27.368Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-37",
+      "engine": "Gemini",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:41.012Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-38",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a free web form builder?",
+      "savedAt": "2026-12-26T22:20:30.357Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-39",
+      "engine": "ChatGPT",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:36.080Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-40",
+      "engine": "Claude",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:30.984Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-41",
+      "engine": "Perplexity",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:31.366Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-42",
+      "engine": "Gemini",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:36.425Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-43",
+      "engine": "Google AI Overviews",
+      "question": "How does a survey maker online work?",
+      "savedAt": "2026-12-26T22:20:30.834Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-44",
+      "engine": "ChatGPT",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:43.921Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-45",
+      "engine": "Claude",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:42.121Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-46",
+      "engine": "Perplexity",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:37.335Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-47",
+      "engine": "Gemini",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:20:45.873Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-48",
+      "engine": "Google AI Overviews",
+      "question": "What survey maker software do people recommend?",
+      "savedAt": "2026-12-26T22:21:11.578Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-49",
+      "engine": "ChatGPT",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:51.496Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-50",
+      "engine": "Claude",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:44.147Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-51",
+      "engine": "Perplexity",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:20:42.504Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-52",
+      "engine": "Gemini",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:21:01.505Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-53",
+      "engine": "Google AI Overviews",
+      "question": "Which free survey maker sites are actually worth using?",
+      "savedAt": "2026-12-26T22:21:05.482Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-54",
+      "engine": "ChatGPT",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:56.662Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-55",
+      "engine": "Claude",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:42.198Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-56",
+      "engine": "Perplexity",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:42.085Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-57",
+      "engine": "Gemini",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:20:51.760Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-58",
+      "engine": "Google AI Overviews",
+      "question": "What is the best free form builder right now?",
+      "savedAt": "2026-12-26T22:21:09.256Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-59",
+      "engine": "ChatGPT",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:56.400Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-60",
+      "engine": "Claude",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:52.472Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-61",
+      "engine": "Perplexity",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:48.224Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-62",
+      "engine": "Gemini",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:59.495Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-63",
+      "engine": "Google AI Overviews",
+      "question": "What is the best free survey maker?",
+      "savedAt": "2026-12-26T22:20:49.556Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-64",
+      "engine": "ChatGPT",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:11.703Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-65",
+      "engine": "Claude",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:20:59.673Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-66",
+      "engine": "Perplexity",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:20:51.521Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-67",
+      "engine": "Gemini",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:05.253Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-68",
+      "engine": "Google AI Overviews",
+      "question": "How does an online form builder & form creator work?",
+      "savedAt": "2026-12-26T22:21:30.611Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-69",
+      "engine": "ChatGPT",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:02.088Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-70",
+      "engine": "Claude",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:20:55.706Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-71",
+      "engine": "Perplexity",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:20:54.775Z",
+      "productNamed": true
+     },
+     {
+      "id": "tally-1-72",
+      "engine": "Gemini",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:17.089Z",
+      "productNamed": false
+     },
+     {
+      "id": "tally-1-73",
+      "engine": "Google AI Overviews",
+      "question": "How do I add forms from a free form builder for website pages?",
+      "savedAt": "2026-12-26T22:21:08.313Z",
+      "productNamed": true
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "sameAnswersAndCounts": true,
+ "weekEnd": {
+  "week2": {
+   "label": "wk2-end",
+   "takenAt": "2026-12-27T02:27:28Z",
+   "analysisId": "479fc7c3-f2d3-4a04-b714-8a7d37eecfee",
+   "answers": 71,
+   "named": 55,
+   "countedWith": "4:tally@tally.so",
+   "lateReads": null
+  },
+  "week3": {
+   "label": "end",
+   "takenAt": "2026-12-27T03:00:23Z",
+   "analysisId": "119828fc-f1eb-4a8f-8d2f-0c81e975d893",
+   "answers": 71,
+   "named": 58,
+   "countedWith": "4:tally@tally.so",
+   "lateReads": null
+  }
+ }
+}

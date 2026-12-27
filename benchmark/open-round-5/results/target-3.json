@@ -1,0 +1,201 @@
+{
+ "texts": 14,
+ "headings": [
+  {
+   "id": "fellow-1-t0-s00",
+   "heading": "Which home espresso machine should I buy?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "fellow-1-t1-s00",
+   "heading": "How does a special kettle help when making pour over coffee?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "away-1-t0-s00",
+   "heading": "Carry on luggage, what size is too big for the overhead bin?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "away-1-t1-s00",
+   "heading": "What is the best carry-on luggage size suitcase for most airlines?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "away-1-t2-s00",
+   "heading": "What is the best bag size for carry on luggage, and which bags fit it?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "bellroy-1-t0-s00",
+   "heading": "How is a front pocket minimalist wallet different from a regular wallet?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "bellroy-1-t1-s00",
+   "heading": "What is the best everyday carry backpack?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "bellroy-1-t2-s00",
+   "heading": "What should I look for in a backpack for everyday carry?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "ghost-1-t0-s00",
+   "heading": "What newsletter software should I use?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "basecamp-1-t0-s00",
+   "heading": "What project tracking management software works well for following tasks and deadlines?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "basecamp-1-t1-s00",
+   "heading": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "tally-1-t0-s00",
+   "heading": "How does a survey maker online work?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "tally-1-t1-s00",
+   "heading": "How does an online form builder & form creator work?",
+   "headingIsClaim": false
+  },
+  {
+   "id": "tally-1-t2-s00",
+   "heading": "Which survey maker is easiest to use?",
+   "headingIsClaim": false
+  }
+ ],
+ "sentences": 74,
+ "withPageAndQuote": 74,
+ "withoutPageOrQuote": [],
+ "perRun": {
+  "fellow-1": {
+   "texts": 2,
+   "headings": 2,
+   "sentences": 11,
+   "withPageAndQuote": 11
+  },
+  "away-1": {
+   "texts": 3,
+   "headings": 3,
+   "sentences": 16,
+   "withPageAndQuote": 16
+  },
+  "bellroy-1": {
+   "texts": 3,
+   "headings": 3,
+   "sentences": 12,
+   "withPageAndQuote": 12
+  },
+  "ghost-1": {
+   "texts": 1,
+   "headings": 1,
+   "sentences": 4,
+   "withPageAndQuote": 4
+  },
+  "basecamp-1": {
+   "texts": 2,
+   "headings": 2,
+   "sentences": 8,
+   "withPageAndQuote": 8
+  },
+  "tally-1": {
+   "texts": 3,
+   "headings": 3,
+   "sentences": 23,
+   "withPageAndQuote": 23
+  }
+ },
+ "reader": {
+  "supported": 65,
+  "not checked": 4,
+  "not supported": 4,
+  "partly supported": 1
+ },
+ "checkedAgainst": {
+  "live page": 70,
+  "not checked": 4
+ },
+ "listed": [
+  {
+   "id": "away-1-t0-s01",
+   "sentence": "The size of carry-on bag allowed in the cabin varies by airline.",
+   "mark": "supported",
+   "checkedAgainst": "not checked",
+   "live": "proxy refusal",
+   "reason": "NOT CHECKED, not counted as supported: our network proxy refused the host (HTTP 403 on CONNECT, no rule allows host; curl exit 56, no page) and the product saved no excerpt of this outside page, so the quote could not be looked for anywhere. The mark is only the sentence read against the quote: the sentence says what the quote says."
+  },
+  {
+   "id": "away-1-t0-s02",
+   "sentence": "Contact your airline to check what can fit in the overhead bin or under the seat in front of you.",
+   "mark": "supported",
+   "checkedAgainst": "not checked",
+   "live": "proxy refusal",
+   "reason": "NOT CHECKED, not counted as supported: our network proxy refused the host (HTTP 403 on CONNECT, no rule allows host; curl exit 56, no page) and the product saved no excerpt of this outside page, so the quote could not be looked for anywhere. The mark is only the sentence read against the quote: the sentence says what the quote says."
+  },
+  {
+   "id": "away-1-t0-s03",
+   "sentence": "Check the airline that's operating the flight, which may be different from the airline you booked with.",
+   "mark": "not supported",
+   "checkedAgainst": "live page",
+   "live": "not found",
+   "reason": "The quoted words ('check the airline that's operating the flight...') are not anywhere in the HTML the cited Away product page returned (HTTP 200, real product page, 1.1 MB); the page loads an airline-compatibility box by script, which a plain fetch does not include. Sentence matches the quote, but the quote was not found on the page. Fetched 27 Dec 2026 about 03:25 UTC,"
+  },
+  {
+   "id": "away-1-t1-s04",
+   "sentence": "We tested our carry-ons at JFK, EWR, LGA, STN, LGW, and LHR to see how each size fits.",
+   "mark": "not supported",
+   "checkedAgainst": "live page",
+   "live": "not found",
+   "reason": "The quoted words (tested at JFK, EWR, LGA, STN, LGW, LHR) are not anywhere in the HTML the cited Away product page returned (HTTP 200, real product page); none of the airport codes occur. Sentence matches the quote, but the quote was not found on the page. Fetched 27 Dec 2026 about 03:25 UTC,"
+  },
+  {
+   "id": "away-1-t1-s05",
+   "sentence": "Any airline can still make you gate check your bag if overhead space is full.",
+   "mark": "not supported",
+   "checkedAgainst": "live page",
+   "live": "not found",
+   "reason": "The quoted words ('gate check your bag if overhead space is full') are not anywhere in the HTML the cited Away product page returned (HTTP 200, real product page). Sentence matches the quote, but the quote was not found on the page. Fetched 27 Dec 2026 about 03:25 UTC,"
+  },
+  {
+   "id": "bellroy-1-t0-s01",
+   "sentence": "A front pocket wallet is designed to be carried in the front trouser pocket rather than the back.",
+   "mark": "supported",
+   "checkedAgainst": "not checked",
+   "live": "proxy refusal",
+   "reason": "NOT CHECKED, not counted as supported: our network proxy refused the host (HTTP 403 on CONNECT, no rule allows host; curl exit 56, no page) and the product saved no excerpt of this outside page, so the quote could not be looked for anywhere. The mark is only the sentence read against the quote: the sentence says what the quote says."
+  },
+  {
+   "id": "bellroy-1-t0-s02",
+   "sentence": "A rectangular wallet dropped into a front pocket bridges the curve at its corners, which means it sits high and shifts when you walk.",
+   "mark": "supported",
+   "checkedAgainst": "not checked",
+   "live": "proxy refusal",
+   "reason": "NOT CHECKED, not counted as supported: our network proxy refused the host (HTTP 403 on CONNECT, no rule allows host; curl exit 56, no page) and the product saved no excerpt of this outside page, so the quote could not be looked for anywhere. The mark is only the sentence read against the quote: the sentence says what the quote says."
+  },
+  {
+   "id": "bellroy-1-t2-s01",
+   "sentence": "Look for a simple construction with fewer seams, as fewer seams mean more weather resistance.",
+   "mark": "partly supported",
+   "checkedAgainst": "live page",
+   "live": "found",
+   "reason": "Quote found on the cited page (HTTP 200): a reviewer says the Slim Backpack's simple construction is genius 'as fewer seams mean more weather resistance'. The fact about seams is in the quote; the general advice 'Look for a simple construction' is added, the quote only describes one bag."
+  },
+  {
+   "id": "tally-1-t2-s06",
+   "sentence": "Dribbble chose Tally for its community surveys because of its intuitive design, ease of use, and flexibility in customizing questions and responses.",
+   "mark": "not supported",
+   "checkedAgainst": "live page",
+   "live": "not found",
+   "reason": "The Dribbble quote is not anywhere in the HTML tally.so/free-online-survey-maker returned (HTTP 200, three fetches); 'Dribbble' does not occur. The page embeds a third-party testimonials widget (senja.io) that a plain fetch does not include. Sentence matches the quote, but the quote was not found on the page. Fetched 27 Dec 2026 about 03:25 UTC,"
+  }
+ ],
+ "met": false
+}

@@ -1,0 +1,1366 @@
+{
+ "run": "fellow-1",
+ "business": "Fellow",
+ "site": "fellowproducts.com",
+ "kind": "shop",
+ "runNo": "1",
+ "reserveFor": null,
+ "status": "completed",
+ "stoppedText": null,
+ "accountStartedAt": "2026-12-26T18:53:36.914Z",
+ "clicks": [
+  {
+   "label": "Yes, that’s it",
+   "question": null,
+   "at": "2026-12-26T18:53:48.010Z"
+  },
+  {
+   "label": "That’s right",
+   "question": null,
+   "at": "2026-12-26T18:53:58.072Z"
+  },
+  {
+   "label": "Looks right",
+   "question": null,
+   "at": "2026-12-26T18:55:38.407Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Is this what people ask AI about you?",
+   "at": "2026-12-26T18:55:42.465Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Are these the ones you compete with?",
+   "at": "2026-12-26T18:55:46.499Z"
+  },
+  {
+   "label": "Email is enough",
+   "at": "2026-12-26T18:55:50.594Z"
+  },
+  {
+   "label": "Open my results",
+   "at": "2026-12-26T18:58:38.991Z"
+  }
+ ],
+ "checkStartedAt": "2026-12-26T18:55:46.499Z",
+ "firstResultShownAt": "2026-12-26T18:58:41.995Z",
+ "firstResultShown": "Do AI answers call you \"Fellow\"?",
+ "secondsToFirstResultShown": 175.5,
+ "checkSavedAt": "2026-12-26T18:58:35.724Z",
+ "secondsToCheckSaved": 169.2,
+ "shortNameAsked": "Fellow",
+ "shortNameAnswer": "Yes",
+ "shortName": {
+  "asked": "Fellow",
+  "answer": "Yes",
+  "shownAt": "2026-12-26T18:58:42.086Z",
+  "answeredAt": "2026-12-26T18:58:42.142Z",
+  "where": "day1",
+  "afterYesRead": {
+   "at": "2026-12-26T18:58:50.148Z",
+   "countedWith": [],
+   "note": "The read-back right after the Yes returned nothing (the driver saved no team, analyses or monitors at that moment), so countedWith is empty there. The saved first check, read back at snapshots A, B and C, is counted with '4:fellow|fellow (role address at fellowproducts.com)'."
+  }
+ },
+ "market": {
+  "source": "html lang en, home country",
+  "country": "United States",
+  "language": "English",
+  "countryIso": "US",
+  "languageCode": "en",
+  "locationCode": 2840
+ },
+ "brandNameUsed": "Fellow Products",
+ "brandCountedWith": "4:fellow|fellow products@fellowproducts.com",
+ "aliasesCountedWith": [
+  "Fellow"
+ ],
+ "questions": [
+  "What is the best espresso machine for home?",
+  "Which home espresso machine should I buy?",
+  "Can you recommend a good machine for making espresso at home?",
+  "What are the best rated home espresso machines?",
+  "What's the best automatic espresso machine for home?",
+  "Which espresso machine is best for home use?",
+  "Which home espresso coffee machine makes the best coffee?",
+  "What's the best pour over kettle?",
+  "Can you recommend a good electric gooseneck kettle?",
+  "Which gooseneck kettle is best for pour over coffee?",
+  "What's a good pour over tea kettle to buy?",
+  "Which electric gooseneck tea kettle should I get?",
+  "What should I look for in an espresso machine for the home?",
+  "How does a special kettle help when making pour over coffee?",
+  "Is it worth buying an espresso machine for home use?"
+ ],
+ "competitors": [
+  "Breville",
+  "Gaggia",
+  "De'Longhi",
+  "Profitec"
+ ],
+ "productNamed": 27,
+ "productAnswers": 66,
+ "notCounted": {
+  "Google showed no AI Overview": 8,
+  "the read failed": 1
+ },
+ "notCountedRows": [
+  {
+   "engine": "Google AI Overviews",
+   "question": "What is the best espresso machine for home?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Can you recommend a good machine for making espresso at home?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What are the best rated home espresso machines?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What's the best automatic espresso machine for home?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Which espresso machine is best for home use?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Which home espresso coffee machine makes the best coffee?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What's a good pour over tea kettle to buy?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Which electric gooseneck tea kettle should I get?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What should I look for in an espresso machine for the home?",
+   "why": "the read failed"
+  }
+ ],
+ "unplacedRows": [],
+ "lateReads": null,
+ "fixer": {
+  "fixRunId": "3df1f7b3-a282-489c-9b46-5740f38f8972",
+  "ranAt": "2026-12-26T19:01:18.576Z",
+  "complete": false,
+  "gapCount": 6,
+  "textsShown": 2,
+  "changes": 1,
+  "stopped": 1,
+  "removed": 0,
+  "naming": "some",
+  "noText": [
+   "I write only a few texts per run, so I didn’t get to 3 questions this time."
+  ],
+  "asks": [],
+  "doorOk": false,
+  "doorProblems": [
+   "ChatGPT, Claude and Perplexity only see 49% of the text on /"
+  ],
+  "openCount": 3,
+  "draftCount": 2,
+  "readOutcomes": {
+   "ok": 11,
+   "other": 2,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 0,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "seconds": 161,
+  "counts": {
+   "noText": {
+    "not_tried": 3,
+    "stopped_number": 1
+   },
+   "places": {
+    "free": 3,
+    "tried": 0,
+    "judged": 10,
+    "resting": 0,
+    "waiting": 0,
+    "extraJudged": 0,
+    "questionsLeftOut": 10
+   },
+   "stages": {
+    "door": "checked",
+    "gaps": "checked",
+    "abandoned": []
+   },
+   "fetches": 41,
+   "scrapes": 13,
+   "stopped": 1,
+   "llmCalls": 21,
+   "mapCalls": 0,
+   "mapLinks": 0,
+   "ownerAsks": [],
+   "pagesFrom": "sitemap",
+   "soldCheck": "no_model_call",
+   "duplicates": [
+    {
+     "prompt": "What is the best espresso machine for home?"
+    },
+    {
+     "prompt": "Which home espresso coffee machine makes the best coffee?"
+    },
+    {
+     "prompt": "What's the best automatic espresso machine for home?"
+    }
+   ],
+   "numberStops": [
+    {
+     "stops": [
+      {
+       "block": 4,
+       "quote": "We take espresso seriously in the Good Housekeeping Institute Kitchen & Cooking Lab and have tested more than 60 espresso machines.",
+       "numbers": [
+        "60",
+        "2026"
+       ],
+       "sentence": "The Good Housekeeping Institute Kitchen & Cooking Lab has tested more than 60 espresso machines (Good Housekeeping, December 2026).",
+       "quoteFound": true
+      }
+     ],
+     "prompt": "Is it worth buying an espresso machine for home use?"
+    }
+   ],
+   "questionLog": [
+    {
+     "page": "https://fellowproducts.com/products/espresso-series-1",
+     "step": "written",
+     "round": 1,
+     "prompt": "Which home espresso machine should I buy?",
+     "missing": [
+      "no_plain_answer",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_number",
+     "page": "https://fellowproducts.com/products/espresso-series-1",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Is it worth buying an espresso machine for home use?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "page": "https://fellowproducts.com/products/stagg",
+     "step": "written",
+     "round": 1,
+     "prompt": "How does a special kettle help when making pour over coffee?",
+     "missing": [
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "duplicate",
+     "page": "https://fellowproducts.com/products/espresso-series-1",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What is the best espresso machine for home?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "duplicate",
+     "page": "https://fellowproducts.com/products/espresso-series-1",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Which home espresso coffee machine makes the best coffee?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "duplicate",
+     "page": "https://fellowproducts.com/products/espresso-series-1",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What's the best automatic espresso machine for home?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "step": "not_judged",
+     "prompt": "What should I look for in an espresso machine for the home?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Can you recommend a good machine for making espresso at home?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Which espresso machine is best for home use?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "What are the best rated home espresso machines?"
+    }
+   ],
+   "triedNoText": [
+    {
+     "why": "stopped_number",
+     "prompt": "Is it worth buying an espresso machine for home use?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What is the best espresso machine for home?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Which home espresso coffee machine makes the best coffee?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What's the best automatic espresso machine for home?"
+    }
+   ],
+   "siteNoAnswer": [],
+   "stoppedSentences": 0,
+   "sentenceRejections": [],
+   "shopProse": {
+    "read": [
+     "https://fellowproducts.com"
+    ],
+    "used": [
+     {
+      "prompt": "How does a special kettle help when making pour over coffee?",
+      "passages": [
+       "https://fellowproducts.com"
+      ]
+     },
+     {
+      "prompt": "Is it worth buying an espresso machine for home use?",
+      "passages": [
+       "https://fellowproducts.com"
+      ]
+     },
+     {
+      "prompt": "Which home espresso machine should I buy?",
+      "passages": [
+       "https://fellowproducts.com"
+      ]
+     },
+     {
+      "prompt": "What is the best espresso machine for home?",
+      "passages": [
+       "https://fellowproducts.com"
+      ]
+     },
+     {
+      "prompt": "Which home espresso coffee machine makes the best coffee?",
+      "passages": [
+       "https://fellowproducts.com"
+      ]
+     },
+     {
+      "prompt": "What's the best automatic espresso machine for home?",
+      "passages": [
+       "https://fellowproducts.com"
+      ]
+     }
+    ],
+    "tried": 13,
+    "passages": 1
+   }
+  },
+  "texts": [
+   {
+    "itemId": "605946a3-74b6-4454-aebd-3258c07ec270",
+    "question": "Which home espresso machine should I buy?",
+    "page": "https://fellowproducts.com/products/espresso-series-1",
+    "pageTitle": "Espresso Series 1 Semi Automatic Home Espresso Machine – Fellow",
+    "placement": "Before the section 'Precision with a presence'",
+    "heading": "Which home espresso machine should I buy?",
+    "text": "Our Espresso Series 1 is a semi automatic home espresso machine. It is a precision-driven espresso machine built to deliver professional-level performance at home. It stabilizes temperature, pressure, and flow to produce consistent, repeatable shots without constant adjustment. Series 1 delivers the control experts expect and the confidence beginners need.\n\nSeries 1 is ready to brew in two minutes or less and stays stable even when switching between shots and milk. Built-in shot analysis detects when a shot pulls too fast or too slow and suggests grind adjustments for the next brew. A temperature-sensing, rotatable steam wand automatically stops at your target milk temperature and purges after use. On-screen guided recipes walk you through classic espresso drinks step by step, while manual mode gives you direct access to key variables when you want full control.",
+    "before": "A precision-driven espresso machine built to deliver professional-level performance at home. It stabilizes temperature, pressure, and flow to produce consistent, repeatable shots without constant adjustment. Whether you’re dialing in a new recipe or pulling the same shot every day, Series 1 delivers the control experts expect and the confidence beginners need.",
+    "why": "None of the 5 AIs mentioned you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [],
+    "sentences": [
+     {
+      "sentence": "Which home espresso machine should I buy?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "Our Espresso Series 1 is a semi automatic home espresso machine.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/espresso-series-1",
+      "quote": "Espresso Series 1 Semi Automatic Home Espresso Machine – Fellow",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "It is a precision-driven espresso machine built to deliver professional-level performance at home.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/espresso-series-1",
+      "quote": "A precision-driven espresso machine built to deliver professional-level performance at home.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "It stabilizes temperature, pressure, and flow to produce consistent, repeatable shots without constant adjustment.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/espresso-series-1",
+      "quote": "It stabilizes temperature, pressure, and flow to produce consistent, repeatable shots without constant adjustment.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Series 1 delivers the control experts expect and the confidence beginners need.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/espresso-series-1",
+      "quote": "Series 1 delivers the control experts expect and the confidence beginners need.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Series 1 is ready to brew in two minutes or less and stays stable even when switching between shots and milk.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/espresso-series-1",
+      "quote": "Series 1 is ready to brew in two minutes or less and stays stable even when switching between shots and milk.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Built-in shot analysis detects when a shot pulls too fast or too slow and suggests grind adjustments for the next brew.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/espresso-series-1",
+      "quote": "Built-in shot analysis detects when a shot pulls too fast or too slow and suggests grind adjustments for the next brew.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "A temperature-sensing, rotatable steam wand automatically stops at your target milk temperature and purges after use.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/espresso-series-1",
+      "quote": "A temperature-sensing, rotatable steam wand that automatically stops at your target milk temperature, purges after use",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "On-screen guided recipes walk you through classic espresso drinks step by step, while manual mode gives you direct access to key variables when you want full control.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/espresso-series-1",
+      "quote": "On-screen guided recipes walk you through classic espresso drinks step by step, while manual mode gives you direct access to key variables when you want full control.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   },
+   {
+    "itemId": "9a2fbc4f-c3a9-4599-b64d-bd70a4093819",
+    "question": "How does a special kettle help when making pour over coffee?",
+    "page": "https://fellowproducts.com/products/stagg",
+    "pageTitle": "Stagg ‎Pour-Over Stovetop Kettle | Fellow® Official Store",
+    "placement": "Before the section 'Don't just take our word for it...'",
+    "heading": "How does a special kettle help when making pour over coffee?",
+    "text": "Our Stagg Pour-Over Kettle gives you an intuitive, steady pour with its precision pour spout. You can pour at an even, slow pace with Stagg's counterbalanced handle, which moves the center of mass back towards your hand. You can keep track of temperature with a built-in brew range thermometer.",
+    "before": "A beautifully functional design kicks your brewing up a notch. Enjoy an intuitive, steady pour with Stagg's precision pour spout. Keep track of temperature with a built in brew range thermometer. Pour at an even, slow pace with Stagg's counter balanced handle that moves the center of mass back towards your hand.",
+    "why": "None of the 5 AIs mentioned you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "the temperature range the brew range thermometer shows",
+     "how much water the kettle holds",
+     "why a slow, even pour matters for pour-over brewing, in your own words"
+    ],
+    "sentences": [
+     {
+      "sentence": "How does a special kettle help when making pour over coffee?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "Our Stagg Pour-Over Kettle gives you an intuitive, steady pour with its precision pour spout.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/stagg",
+      "quote": "Enjoy an intuitive, steady pour with Stagg's precision pour spout.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You can pour at an even, slow pace with Stagg's counterbalanced handle, which moves the center of mass back towards your hand.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/stagg",
+      "quote": "Pour at an even, slow pace with Stagg's counter balanced handle that moves the center of mass back towards your hand.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You can keep track of temperature with a built-in brew range thermometer.",
+      "claim": true,
+      "from": "page",
+      "url": "https://fellowproducts.com/products/stagg",
+      "quote": "Keep track of temperature with a built in brew range thermometer.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   }
+  ],
+  "otherItems": [
+   {
+    "itemId": "724717a0-9b65-4f98-9314-d994a95e2105",
+    "kind": "door",
+    "title": "ChatGPT, Claude and Perplexity only see 49% of the text on /",
+    "page": "https://fellowproducts.com/",
+    "text": "Note for the developer. On 2026-12-26 I fetched these pages twice: once as plain HTML (no JavaScript, the way OpenAI's, Anthropic's and Perplexity's robots read) and once rendered in a browser. I compared the content words (unique words of four letters or more):\n\n    https://fellowproducts.com/\n      294 of 605 content words are in the plain HTML (49%)\n      words a browser shows that the HTML lacks, for example: main, enable, accessibility, vision, open, menu, right, place, free, orders, them, choose\n\nThe text that is missing from the plain HTML is added by JavaScript in the browser. Make the server send it in the HTML itself: server-side rendering, static generation or prerendering of these pages. Google renders JavaScript, so this is about the other robots.\n\nCheck afterwards with:  curl -sL https://fellowproducts.com/ | grep -ci \"vision\"\nA count above 0 means the word is now in the HTML.",
+    "why": "Some of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.",
+    "sources": [
+     {
+      "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+      "title": null,
+      "date": "2026-11-07",
+      "written": "2024-12-17"
+     }
+    ]
+   }
+  ]
+ },
+ "sourceHunter": {
+  "huntId": "b666344e-1e6e-45c6-8c86-20444de7468e",
+  "ranAt": "2026-12-26T19:01:48.619Z",
+  "trigger": "day1",
+  "pages": 24,
+  "drafts": 1,
+  "draftsCountedFromItems": 1,
+  "listingSites": 0,
+  "couldNotLook": null,
+  "readOutcomes": {
+   "ok": 12,
+   "other": 2,
+   "direct": 1,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 3,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "leftOut": {
+   "pages": [
+    {
+     "url": "https://www.reddit.com/r/JamesHoffmann/comments/1w58kht/best_espresso_machine_to_buy_right_now_in_2026",
+     "why": "community_site"
+    },
+    {
+     "url": "https://shopcafebueno.com/blogs/cb-news/best-espresso-machine-for-home-2026",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.seattlecoffeegear.com/blogs/scg-blog/the-top-three-super-automatic-espresso-machines-of-2026-plus-an-honorable-mention",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.today.com/shop/best-espresso-machines-rcna604379",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.wholelattelove.com/blogs/reviews/the-best-espresso-machine",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.abt.com/Breville-the-Bambino-Espresso-Machine-in-Stainless-Steel-BES450BSS1BUS1/p/217213.html",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.bestbuy.com/product/delonghi-rivelia-fully-automatic-espresso-machine-integrated-grinder-2-removable-bean-hoppers-automatic-milk-frother-onyx-black/J7G8Z84X5X/sku/6640869?fs=tqnjf7",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://clivecoffee.com/blogs/learn/what-to-look-for-when-buying-a-home-espresso-machine-clive-coffee",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.homecoffeesolutions.com/products/philips-5500-lattego-super-automatic-espresso-machine-with-silentbrew-ep5544-90-grey-chrome-with-coffee-tasting-bundle?variant=67911481393322",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.perigold.com/DeLonghi--DeLonghi-Magnifica-Duo-Fully-Automatic-Espresso-Machine-with-Grinder-and-Milk-Frother-in-Stainless-Steel-ECAM33080SXB-L914-K~P110720661.html?refid=AISOAI457-P110720661",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine?variant=47157187608883",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.tasteofhome.com/collection/best-automatic-espresso-machines",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.wholelattelove.com/products/gaggia-classic-e24?variant=43085100843062",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.bonappetit.com/bon-appetit/story/best-espresso-machines",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://shopping.yahoo.com/home-garden/kitchen/article/best-espresso-machines-185436615.html",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.standard.co.uk/shopping/esbest/home-garden/kitchen-appliances/best-coffee-machine-b1291821.html",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.techradar.com/home/coffee-machines/best-espresso-machines",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.techradar.com/best/best-bean-to-cup-coffee-machine-2022-the-top-coffee-makers-for-barista-worthy-drinks",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.tomsguide.com/home/coffee-makers/the-best-coffee-makers",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.yahoo.com/lifestyle/best-espresso-machines-150440788.html",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.splendidtable.org/story/2017/06/07/americas-test-kitchen-equipment-review-espresso-machines",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-espresso-machine",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.businessinsider.com/guides/kitchen/best-espresso-machines-reviewed",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a73963429/best-espresso-machines-review",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.wired.com/gallery/best-espresso-machines",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-espresso-machine",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.usatoday.com/story/shopping/kitchen/2026/09/29/barista-approved-coffee-machines-and-accessories-2026/91999520007",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.nytimes.com/wirecutter/reviews/best-espresso-machine-grinder-and-accessories-for-beginners",
+     "why": "not_read"
+    },
+    {
+     "url": "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a74568799/best-automatic-espresso-machine",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.tomsguide.com/home/coffee-makers/the-best-espresso-machines",
+     "why": "no_address"
+    },
+    {
+     "url": "https://homecoffeeexpert.com/best-super-automatic-espresso-machine",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.techgearlab.com/topics/kitchen/best-espresso-machine",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.cnet.com/home/kitchen-and-household/best-espresso-machine",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://coffeechronicler.com/gear/espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.bbcgoodfood.com/review/best-espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.bonappetit.com/story/best-automatic-espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.bonappetit.com/story/best-espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.cnn.com/cnn-underscored/reviews/best-espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://edition.cnn.com/cnn-underscored/reviews/best-espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.espressomachinelab.com/best/espresso-machine-under-500",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.esquire.com/lifestyle/a74666668/the-best-coffee-machines-2026",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.foodandwine.com/how-much-to-spend-on-espresso-machine-barista-advice-12070425",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.hgtv.com/shopping/product-reviews/best-espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.homegrounds.co/best-espresso-machines",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.krgv.com/news/consumer-reports-espresso-machines-for-your-caffeine-fix",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.mensjournal.com/gear/la-marzocco-linea-micra-review",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.popularmechanics.com/home/a70858965/meraki-espresso-machine-long-term-review",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://roastworthy.coffee/espresso-machines-under-500",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.seriouseats.com/la-marzocco-linea-micra-espresso-machine-review-7377775",
+     "why": "over_read_cap"
+    }
+   ],
+   "counts": {
+    "not_read": 1,
+    "no_address": 4,
+    "over_list_cap": 8,
+    "over_read_cap": 18,
+    "sorted_vendor": 12,
+    "community_site": 1,
+    "names_customer": 6
+   }
+  },
+  "namesNotOnPage": [
+   {
+    "url": "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a74568799/best-automatic-espresso-machine",
+    "names": [
+     "Breville",
+     "Profitec"
+    ]
+   },
+   {
+    "url": "https://www.tomsguide.com/home/coffee-makers/the-best-espresso-machines",
+    "names": [
+     "Profitec"
+    ]
+   },
+   {
+    "url": "https://homecoffeeexpert.com/best-super-automatic-espresso-machine",
+    "names": [
+     "Profitec"
+    ]
+   },
+   {
+    "url": "https://www.techgearlab.com/topics/kitchen/best-espresso-machine",
+    "names": [
+     "Profitec"
+    ]
+   }
+  ],
+  "cost": {
+   "llmCalls": 3,
+   "scrapes": 18,
+   "reads": {
+    "ok": 12,
+    "other": 2,
+    "direct": 1,
+    "noTime": 0,
+    "rate429": 0,
+    "refused": 3,
+    "timeout": 0,
+    "noBudget": 0,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   }
+  },
+  "items": [
+   {
+    "domain": "nytimes.com",
+    "page": "https://www.nytimes.com/wirecutter/reviews/best-espresso-machine-grinder-and-accessories-for-beginners",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 6,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "goodhousekeeping.com",
+    "page": "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a74568799/best-automatic-espresso-machine",
+    "title": "3 Best Fully Automatic Espresso Machines, Tested by Kitchen Experts",
+    "kind": "editorial",
+    "timesCited": 4,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "De'Longhi"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "tomsguide.com",
+    "page": "https://www.tomsguide.com/home/coffee-makers/the-best-espresso-machines",
+    "title": "The 7 best espresso machines we've tested you can buy right now | Tom's Guide",
+    "kind": "editorial",
+    "timesCited": 4,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "homecoffeeexpert.com",
+    "page": "https://homecoffeeexpert.com/best-super-automatic-espresso-machine",
+    "title": "Best Super Automatic Espresso Machine: A Complete Guide [2026]",
+    "kind": "editorial",
+    "timesCited": 3,
+    "engines": [
+     "Gemini",
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi",
+     "Gaggia"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "seriouseats.com",
+    "page": "https://www.seriouseats.com/best-espresso-machines-5185482",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 3,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [],
+    "status": "new",
+    "draftTo": "(role address at seriouseats.com)",
+    "draftSubject": "A Fellow espresso machine for your guide?",
+    "draftBody": "Hi,\n\nI was reading your Serious Eats guide to the best espresso machines.\n\nFellow Products designs precision-driven espresso machines in San Francisco. We also make grinders, kettles and coffee makers used around the world.\n\nWould you consider testing a Fellow espresso machine for the next update of the guide?\n\nBest,\nFellow Products"
+   },
+   {
+    "domain": "techgearlab.com",
+    "page": "https://www.techgearlab.com/topics/kitchen/best-espresso-machine",
+    "title": "The Best Espresso Machine | Lab Tested & Ranked",
+    "kind": "editorial",
+    "timesCited": 3,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "cnet.com",
+    "page": "https://www.cnet.com/home/kitchen-and-household/best-espresso-machine",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "coffeechronicler.com",
+    "page": "https://coffeechronicler.com/gear/espresso-machines",
+    "title": "The Top Espresso Machines for the Burgeoning Home-Barista",
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "bbcgoodfood.com",
+    "page": "https://www.bbcgoodfood.com/review/best-espresso-machines",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "bonappetit.com",
+    "page": "https://www.bonappetit.com/story/best-automatic-espresso-machines",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "De'Longhi"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "bonappetit.com",
+    "page": "https://www.bonappetit.com/story/best-espresso-machines",
+    "title": "Bon Appétit's recommendations",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "Gaggia",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "cnn.com",
+    "page": "https://www.cnn.com/cnn-underscored/reviews/best-espresso-machines",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "De'Longhi"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "edition.cnn.com",
+    "page": "https://edition.cnn.com/cnn-underscored/reviews/best-espresso-machines",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "espressomachinelab.com",
+    "page": "https://www.espressomachinelab.com/best/espresso-machine-under-500",
+    "title": "Best Espresso Machine Under $500 in 2026 — Tested Picks",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "Gaggia",
+     "De'Longhi"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "esquire.com",
+    "page": "https://www.esquire.com/lifestyle/a74666668/the-best-coffee-machines-2026",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "De'Longhi"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "foodandwine.com",
+    "page": "https://www.foodandwine.com/how-much-to-spend-on-espresso-machine-barista-advice-12070425",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "foodnetwork.com",
+    "page": "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-espresso-machines",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "hgtv.com",
+    "page": "https://www.hgtv.com/shopping/product-reviews/best-espresso-machines",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "homegrounds.co",
+    "page": "https://www.homegrounds.co/best-espresso-machines",
+    "title": "Best Espresso Machines for Home Baristas: 9 Picks",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "Gaggia",
+     "De'Longhi",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "krgv.com",
+    "page": "https://www.krgv.com/news/consumer-reports-espresso-machines-for-your-caffeine-fix",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "De'Longhi",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "mensjournal.com",
+    "page": "https://www.mensjournal.com/gear/la-marzocco-linea-micra-review",
+    "title": "La Marzocco Linea Micra Review: Two Years With the Ultimate Compact Espresso Machine",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "popularmechanics.com",
+    "page": "https://www.popularmechanics.com/home/a70858965/meraki-espresso-machine-long-term-review",
+    "title": "Meraki Espresso Machine Long-Term Review: Tailor-Made for Enthusiasts Inside and Out",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "roastworthy.coffee",
+    "page": "https://roastworthy.coffee/espresso-machines-under-500",
+    "title": "7 Best Espresso Machines Under $500: Barista-Tested Picks",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "Gaggia",
+     "De'Longhi"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "seriouseats.com",
+    "page": "https://www.seriouseats.com/la-marzocco-linea-micra-espresso-machine-review-7377775",
+    "title": "The La Marzocco Linea Micra Espresso Machine Is the First of Its Kind-But It Also Costs Thousands",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Breville",
+     "Profitec"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   }
+  ]
+ },
+ "tracyAsksSkipped": [],
+ "dayOne": {
+  "checkSavedMarkerAt": "2026-12-26T18:58:37.246Z",
+  "dayOneEmailSentAt": "2026-12-26T19:01:48.661Z",
+  "dayOneEmailSent": true,
+  "handoffsStarted": 0,
+  "fixRuns": [
+   {
+    "createdAt": "2026-12-26T18:58:37.251Z",
+    "ranAt": "2026-12-26T19:01:18.576Z",
+    "state": "saved",
+    "error": null,
+    "seconds": 161,
+    "drafts": 2,
+    "gaps": 6
+   }
+  ],
+  "hunts": [
+   {
+    "ranAt": "2026-12-26T19:01:48.619Z",
+    "pages": 24,
+    "drafts": 1
+   }
+  ]
+ },
+ "tracy": {
+  "savedAt": "2026-12-26T19:34:34.472Z",
+  "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 27 of 66 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change and 2 texts ready that could get AI to mention you more often.\n\n26 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 24 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n26 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to seriouseats.com\nTo\n(role address at seriouseats.com)\nSubject\nA Fellow espresso machine for your guide?\nHi,\n\nI was reading your Serious Eats guide to the best espresso machines.\n\nFellow Products designs precision-driven espresso machines in San Francisco. We also make grinders, kettles and coffee makers used around the world.\n\nWould you consider testing a Fellow espresso machine for the next update of the guide?\n\nBest,\nFellow Products\n\n--\nSent by Fellow Products (https://fellowproducts.com) through AI Brand Track. Replies go straight to [test inbox: fellow-1].\n\nBefore I send anything in your company’s name, I need to know fellowproducts.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 3 times)\n·\n26 Dec 2026\n\nConfirm your website\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+  "whatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: mentioned in 27 of 66 answers.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+  "whatChangedAt": "2026-12-26T19:34:43.604Z",
+  "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 27 of 66 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Fellow Products, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best espresso machine for home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhich home espresso machine should I buy?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nCan you recommend a good machine for making espresso at home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tMentions you\tGoogle showed no AI answer\nWhat are the best rated home espresso machines?\tMentions you\tDoesn't mention you\tMentions you\tDoesn't mention you\tGoogle showed no AI answer\nWhat's the best automatic espresso machine for home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhich espresso machine is best for home use?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhich home espresso coffee machine makes the best coffee?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhat's the best pour over kettle?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a good electric gooseneck kettle?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich gooseneck kettle is best for pour over coffee?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat's a good pour over tea kettle to buy?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhich electric gooseneck tea kettle should I get?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat should I look for in an espresso machine for the home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nHow does a special kettle help when making pour over coffee?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nIs it worth buying an espresso machine for home use?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+  "showMeTheNumbersAt": "2026-12-26T19:34:52.701Z",
+  "hunterList": "●Source Hunter · Fellow Products\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor seriouseats.com\n\nTo: (role address at seriouseats.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: fellow-1]. The page I read: seriouseats.com\n\nFirst, show me the website is yours\n\nThese emails go out in Fellow Products’s name, so before I send one I need to know fellowproducts.com is yours. You do this once.\n\nAn email address on fellowproducts.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 24 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+  "fixerPage": "●Fixer · Fellow Products\n\nFixer has 1 change and 2 texts ready that could get AI to mention you more often.\n\nWritten 26 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI held back 1 text because I could not find where a number in it comes from.\n\nI write only a few texts per run, so I didn’t get to 3 questions this time.\n\nChatGPT, Claude and Perplexity only see 49% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nFor your page /products/espresso-series-1\nAnswers “Which home espresso machine should I buy?”\n\nTHE FINISHED TEXT\n\nWhich home espresso machine should I buy?\n\nOur Espresso Series 1 is a semi automatic home espresso machine. It is a precision-driven espresso machine built to deliver professional-level performance at home. It stabilizes temperature, pressure, and flow to produce consistent, repeatable shots without constant adjustment. Series 1 delivers the control experts expect and the confidence beginners need.\n\nSeries 1 is ready to brew in two minutes or less and stays stable even when switching between shots and milk. Built-in shot analysis detects when a shot pulls too fast or too slow and suggests grind adjustments for the next brew. A temperature-sensing, rotatable steam wand automatically stops at your target milk temperature and purges after use. On-screen guided recipes walk you through classic espresso drinks step by step, while manual mode gives you direct access to key variables when you want full control.\n\nEspresso Series 1 Semi Automatic Home Espresso Machine – Fellow\n\nPage: /products/espresso-series-1\n\nWhere: Before the section 'Precision with a presence'\n\nNone of the 5 AIs mentioned you for this question.\n\nCopy the text\nFor your page /products/stagg\nAnswers “How does a special kettle help when making pour over coffee?”\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: fellowproducts.com."
+ },
+ "dayOneEmail": {
+  "file": "results/emails-as-arrived/fellow-1-day1.eml",
+  "arrivedAt": "2026-12-26T19:01:49Z",
+  "subject": "Fellow Products: AI mentions you in 27 of 66 answers"
+ }
+}

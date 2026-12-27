@@ -1,0 +1,1653 @@
+{
+ "A": {
+  "label": "A",
+  "takenAt": "2026-12-26T21:36:56Z",
+  "checks": [
+   {
+    "analysisId": "a8ff05c0-c84a-40a3-aa5f-76436ca269b5",
+    "savedAt": "2026-12-26T21:02:58.807Z",
+    "answers": 75,
+    "named": 41,
+    "countedWith": "4:ghost@ghost.org",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "ghost-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:36.088Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-01",
+      "engine": "Claude",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:26.817Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:20.684Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-03",
+      "engine": "Gemini",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:01:16.610Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:55.271Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-05",
+      "engine": "ChatGPT",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:36.110Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-06",
+      "engine": "Claude",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:22.938Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-07",
+      "engine": "Perplexity",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:20.444Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-08",
+      "engine": "Gemini",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:01:19.690Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:02:44.844Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-10",
+      "engine": "ChatGPT",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:37.221Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-11",
+      "engine": "Claude",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:24.944Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-12",
+      "engine": "Perplexity",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:25.371Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-13",
+      "engine": "Gemini",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:01:12.935Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-14",
+      "engine": "Google AI Overviews",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:24.149Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-15",
+      "engine": "ChatGPT",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:30.930Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-16",
+      "engine": "Claude",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:40.842Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-17",
+      "engine": "Perplexity",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:32.353Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-18",
+      "engine": "Gemini",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:40.914Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-19",
+      "engine": "Google AI Overviews",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:02:16.097Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-20",
+      "engine": "ChatGPT",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:41.597Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-21",
+      "engine": "Claude",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:39.208Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-22",
+      "engine": "Perplexity",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:35.003Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-23",
+      "engine": "Gemini",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:51.728Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-24",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:51.031Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-25",
+      "engine": "ChatGPT",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:42.582Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-26",
+      "engine": "Claude",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:34.986Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-27",
+      "engine": "Perplexity",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:36.590Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-28",
+      "engine": "Gemini",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:43.455Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-29",
+      "engine": "Google AI Overviews",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:36.701Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-30",
+      "engine": "ChatGPT",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:56.514Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-31",
+      "engine": "Claude",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:51.177Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-32",
+      "engine": "Perplexity",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:45.954Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-33",
+      "engine": "Gemini",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:02:45.275Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-34",
+      "engine": "Google AI Overviews",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:42.854Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-35",
+      "engine": "ChatGPT",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:01:07.465Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-36",
+      "engine": "Claude",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:00:50.967Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-37",
+      "engine": "Perplexity",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:00:49.561Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-38",
+      "engine": "Gemini",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:02:04.751Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-39",
+      "engine": "Google AI Overviews",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:01:24.766Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-40",
+      "engine": "ChatGPT",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:01:02.068Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-41",
+      "engine": "Claude",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:50.795Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-42",
+      "engine": "Perplexity",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:52.115Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-43",
+      "engine": "Gemini",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:01:08.334Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-44",
+      "engine": "Google AI Overviews",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:49.123Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-45",
+      "engine": "ChatGPT",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:58.843Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-46",
+      "engine": "Claude",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:59.640Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-47",
+      "engine": "Perplexity",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:56.327Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-48",
+      "engine": "Gemini",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:01:14.727Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-49",
+      "engine": "Google AI Overviews",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:01:09.312Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-50",
+      "engine": "ChatGPT",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:12.327Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-51",
+      "engine": "Claude",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:01.348Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-52",
+      "engine": "Perplexity",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:00:59.156Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-53",
+      "engine": "Gemini",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:57.344Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-54",
+      "engine": "Google AI Overviews",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:02.661Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-55",
+      "engine": "ChatGPT",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:29.584Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-56",
+      "engine": "Claude",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:08.313Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-57",
+      "engine": "Perplexity",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:02.773Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-58",
+      "engine": "Gemini",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:27.654Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-59",
+      "engine": "Google AI Overviews",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:35.541Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-60",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:38.593Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-61",
+      "engine": "Claude",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:18.026Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-62",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:13.690Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-63",
+      "engine": "Gemini",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:28.806Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-64",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:16.820Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-65",
+      "engine": "ChatGPT",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:33.046Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-66",
+      "engine": "Claude",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:27.596Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-67",
+      "engine": "Perplexity",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:17.388Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-68",
+      "engine": "Gemini",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:33.458Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-69",
+      "engine": "Google AI Overviews",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:20.035Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-70",
+      "engine": "ChatGPT",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:42.251Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-71",
+      "engine": "Claude",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:19.435Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-72",
+      "engine": "Perplexity",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:18.526Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-73",
+      "engine": "Gemini",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:47.597Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-74",
+      "engine": "Google AI Overviews",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:02:58.457Z",
+      "productNamed": false
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "B": {
+  "label": "B",
+  "takenAt": "2026-12-26T21:06:56Z",
+  "checks": [
+   {
+    "analysisId": "a8ff05c0-c84a-40a3-aa5f-76436ca269b5",
+    "savedAt": "2026-12-26T21:02:58.807Z",
+    "answers": 75,
+    "named": 41,
+    "countedWith": "4:ghost@ghost.org",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "ghost-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:36.088Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-01",
+      "engine": "Claude",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:26.817Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:20.684Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-03",
+      "engine": "Gemini",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:01:16.610Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:55.271Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-05",
+      "engine": "ChatGPT",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:36.110Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-06",
+      "engine": "Claude",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:22.938Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-07",
+      "engine": "Perplexity",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:20.444Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-08",
+      "engine": "Gemini",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:01:19.690Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:02:44.844Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-10",
+      "engine": "ChatGPT",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:37.221Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-11",
+      "engine": "Claude",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:24.944Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-12",
+      "engine": "Perplexity",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:25.371Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-13",
+      "engine": "Gemini",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:01:12.935Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-14",
+      "engine": "Google AI Overviews",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:24.149Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-15",
+      "engine": "ChatGPT",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:30.930Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-16",
+      "engine": "Claude",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:40.842Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-17",
+      "engine": "Perplexity",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:32.353Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-18",
+      "engine": "Gemini",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:40.914Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-19",
+      "engine": "Google AI Overviews",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:02:16.097Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-20",
+      "engine": "ChatGPT",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:41.597Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-21",
+      "engine": "Claude",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:39.208Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-22",
+      "engine": "Perplexity",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:35.003Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-23",
+      "engine": "Gemini",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:51.728Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-24",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:51.031Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-25",
+      "engine": "ChatGPT",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:42.582Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-26",
+      "engine": "Claude",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:34.986Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-27",
+      "engine": "Perplexity",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:36.590Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-28",
+      "engine": "Gemini",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:43.455Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-29",
+      "engine": "Google AI Overviews",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:36.701Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-30",
+      "engine": "ChatGPT",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:56.514Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-31",
+      "engine": "Claude",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:51.177Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-32",
+      "engine": "Perplexity",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:45.954Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-33",
+      "engine": "Gemini",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:02:45.275Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-34",
+      "engine": "Google AI Overviews",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:42.854Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-35",
+      "engine": "ChatGPT",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:01:07.465Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-36",
+      "engine": "Claude",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:00:50.967Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-37",
+      "engine": "Perplexity",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:00:49.561Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-38",
+      "engine": "Gemini",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:02:04.751Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-39",
+      "engine": "Google AI Overviews",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:01:24.766Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-40",
+      "engine": "ChatGPT",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:01:02.068Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-41",
+      "engine": "Claude",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:50.795Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-42",
+      "engine": "Perplexity",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:52.115Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-43",
+      "engine": "Gemini",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:01:08.334Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-44",
+      "engine": "Google AI Overviews",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:49.123Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-45",
+      "engine": "ChatGPT",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:58.843Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-46",
+      "engine": "Claude",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:59.640Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-47",
+      "engine": "Perplexity",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:56.327Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-48",
+      "engine": "Gemini",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:01:14.727Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-49",
+      "engine": "Google AI Overviews",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:01:09.312Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-50",
+      "engine": "ChatGPT",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:12.327Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-51",
+      "engine": "Claude",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:01.348Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-52",
+      "engine": "Perplexity",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:00:59.156Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-53",
+      "engine": "Gemini",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:57.344Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-54",
+      "engine": "Google AI Overviews",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:02.661Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-55",
+      "engine": "ChatGPT",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:29.584Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-56",
+      "engine": "Claude",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:08.313Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-57",
+      "engine": "Perplexity",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:02.773Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-58",
+      "engine": "Gemini",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:27.654Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-59",
+      "engine": "Google AI Overviews",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:35.541Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-60",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:38.593Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-61",
+      "engine": "Claude",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:18.026Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-62",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:13.690Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-63",
+      "engine": "Gemini",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:28.806Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-64",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:16.820Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-65",
+      "engine": "ChatGPT",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:33.046Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-66",
+      "engine": "Claude",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:27.596Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-67",
+      "engine": "Perplexity",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:17.388Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-68",
+      "engine": "Gemini",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:33.458Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-69",
+      "engine": "Google AI Overviews",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:20.035Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-70",
+      "engine": "ChatGPT",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:42.251Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-71",
+      "engine": "Claude",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:19.435Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-72",
+      "engine": "Perplexity",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:18.526Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-73",
+      "engine": "Gemini",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:47.597Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-74",
+      "engine": "Google AI Overviews",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:02:58.457Z",
+      "productNamed": false
+     }
+    ]
+   }
+  ],
+  "shortName": [],
+  "dayOneEmailArrivedAt": "2026-12-26T21:06:22Z",
+  "secondsAfterArrival": 34.0,
+  "within10Minutes": true,
+  "note": "B is the 2-minute automatic snapshot (auto) nearest after the e-mail arrived."
+ },
+ "C": {
+  "label": "C",
+  "takenAt": "2026-12-27T00:20:05Z",
+  "checks": [
+   {
+    "analysisId": "a8ff05c0-c84a-40a3-aa5f-76436ca269b5",
+    "savedAt": "2026-12-26T21:02:58.807Z",
+    "answers": 75,
+    "named": 41,
+    "countedWith": "4:ghost@ghost.org",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "ghost-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:36.088Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-01",
+      "engine": "Claude",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:26.817Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:20.684Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-03",
+      "engine": "Gemini",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:01:16.610Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best content management system for running a website?",
+      "savedAt": "2026-12-26T21:00:55.271Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-05",
+      "engine": "ChatGPT",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:36.110Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-06",
+      "engine": "Claude",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:22.938Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-07",
+      "engine": "Perplexity",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:00:20.444Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-08",
+      "engine": "Gemini",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:01:19.690Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which blogging platform would you recommend?",
+      "savedAt": "2026-12-26T21:02:44.844Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-10",
+      "engine": "ChatGPT",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:37.221Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-11",
+      "engine": "Claude",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:24.944Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-12",
+      "engine": "Perplexity",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:25.371Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-13",
+      "engine": "Gemini",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:01:12.935Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-14",
+      "engine": "Google AI Overviews",
+      "question": "What is the best platform for a newsletter?",
+      "savedAt": "2026-12-26T21:00:24.149Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-15",
+      "engine": "ChatGPT",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:30.930Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-16",
+      "engine": "Claude",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:40.842Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-17",
+      "engine": "Perplexity",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:32.353Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-18",
+      "engine": "Gemini",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:40.914Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-19",
+      "engine": "Google AI Overviews",
+      "question": "What are the best free newsletter platforms?",
+      "savedAt": "2026-12-26T21:02:16.097Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-20",
+      "engine": "ChatGPT",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:41.597Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-21",
+      "engine": "Claude",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:39.208Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-22",
+      "engine": "Perplexity",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:35.003Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-23",
+      "engine": "Gemini",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:51.728Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-24",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend some free email newsletter platforms?",
+      "savedAt": "2026-12-26T21:00:51.031Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-25",
+      "engine": "ChatGPT",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:42.582Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-26",
+      "engine": "Claude",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:34.986Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-27",
+      "engine": "Perplexity",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:36.590Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-28",
+      "engine": "Gemini",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:43.455Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-29",
+      "engine": "Google AI Overviews",
+      "question": "Are newsletters still relevant these days?",
+      "savedAt": "2026-12-26T21:00:36.701Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-30",
+      "engine": "ChatGPT",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:56.514Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-31",
+      "engine": "Claude",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:51.177Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-32",
+      "engine": "Perplexity",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:45.954Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-33",
+      "engine": "Gemini",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:02:45.275Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-34",
+      "engine": "Google AI Overviews",
+      "question": "Are there any good free newsletter apps?",
+      "savedAt": "2026-12-26T21:00:42.854Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-35",
+      "engine": "ChatGPT",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:01:07.465Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-36",
+      "engine": "Claude",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:00:50.967Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-37",
+      "engine": "Perplexity",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:00:49.561Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-38",
+      "engine": "Gemini",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:02:04.751Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-39",
+      "engine": "Google AI Overviews",
+      "question": "What newsletter software should I use?",
+      "savedAt": "2026-12-26T21:01:24.766Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-40",
+      "engine": "ChatGPT",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:01:02.068Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-41",
+      "engine": "Claude",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:50.795Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-42",
+      "engine": "Perplexity",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:52.115Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-43",
+      "engine": "Gemini",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:01:08.334Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-44",
+      "engine": "Google AI Overviews",
+      "question": "What is the best online publishing platform?",
+      "savedAt": "2026-12-26T21:00:49.123Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-45",
+      "engine": "ChatGPT",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:58.843Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-46",
+      "engine": "Claude",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:59.640Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-47",
+      "engine": "Perplexity",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:00:56.327Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-48",
+      "engine": "Gemini",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:01:14.727Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-49",
+      "engine": "Google AI Overviews",
+      "question": "Which paid newsletter platform lets me charge subscribers?",
+      "savedAt": "2026-12-26T21:01:09.312Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-50",
+      "engine": "ChatGPT",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:12.327Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-51",
+      "engine": "Claude",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:01.348Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-52",
+      "engine": "Perplexity",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:00:59.156Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-53",
+      "engine": "Gemini",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:57.344Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-54",
+      "engine": "Google AI Overviews",
+      "question": "What is the best paid newsletter platform?",
+      "savedAt": "2026-12-26T21:01:02.661Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-55",
+      "engine": "ChatGPT",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:29.584Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-56",
+      "engine": "Claude",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:08.313Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-57",
+      "engine": "Perplexity",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:02.773Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-58",
+      "engine": "Gemini",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:27.654Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-59",
+      "engine": "Google AI Overviews",
+      "question": "Which online platform is best for a journalist starting a paid newsletter?",
+      "savedAt": "2026-12-26T21:01:35.541Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-60",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:38.593Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-61",
+      "engine": "Claude",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:18.026Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-62",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:13.690Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-63",
+      "engine": "Gemini",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:28.806Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-64",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good newsletter publishing platform?",
+      "savedAt": "2026-12-26T21:01:16.820Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-65",
+      "engine": "ChatGPT",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:33.046Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-66",
+      "engine": "Claude",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:27.596Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-67",
+      "engine": "Perplexity",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:17.388Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-68",
+      "engine": "Gemini",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:33.458Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-69",
+      "engine": "Google AI Overviews",
+      "question": "What are the best newsletter platforms for nonprofits?",
+      "savedAt": "2026-12-26T21:01:20.035Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-70",
+      "engine": "ChatGPT",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:42.251Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-71",
+      "engine": "Claude",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:19.435Z",
+      "productNamed": true
+     },
+     {
+      "id": "ghost-1-72",
+      "engine": "Perplexity",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:18.526Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-73",
+      "engine": "Gemini",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:01:47.597Z",
+      "productNamed": false
+     },
+     {
+      "id": "ghost-1-74",
+      "engine": "Google AI Overviews",
+      "question": "Which sites let you get paid for your content?",
+      "savedAt": "2026-12-26T21:02:58.457Z",
+      "productNamed": false
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "sameAnswersAndCounts": true,
+ "weekEnd": {
+  "week2": {
+   "label": "wk2-end",
+   "takenAt": "2026-12-27T02:13:36Z",
+   "analysisId": "b8b30902-52f9-4b0f-a334-fb306f8bb450",
+   "answers": 75,
+   "named": 42,
+   "countedWith": "4:ghost@ghost.org",
+   "lateReads": null
+  },
+  "week3": {
+   "label": "end",
+   "takenAt": "2026-12-27T03:00:18Z",
+   "analysisId": "212ab297-7807-46cf-a24b-eb38ba88f944",
+   "answers": 74,
+   "named": 45,
+   "countedWith": "4:ghost@ghost.org",
+   "lateReads": null
+  }
+ }
+}

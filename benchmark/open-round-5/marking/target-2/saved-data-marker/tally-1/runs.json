@@ -1,0 +1,1190 @@
+{
+ "run": "tally-1",
+ "business": "Tally",
+ "site": "tally.so",
+ "kind": "software",
+ "runNo": "1",
+ "reserveFor": null,
+ "status": "completed",
+ "stoppedText": null,
+ "accountStartedAt": "2026-12-26T22:18:33.138Z",
+ "clicks": [
+  {
+   "label": "Yes, that’s it",
+   "question": null,
+   "at": "2026-12-26T22:18:41.052Z"
+  },
+  {
+   "label": "That’s right",
+   "question": null,
+   "at": "2026-12-26T22:18:51.137Z"
+  },
+  {
+   "label": "Looks right",
+   "question": null,
+   "at": "2026-12-26T22:19:49.414Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Is this what people ask AI about you?",
+   "at": "2026-12-26T22:19:53.465Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Are these the ones you compete with?",
+   "at": "2026-12-26T22:19:57.515Z"
+  },
+  {
+   "label": "Email is enough",
+   "at": "2026-12-26T22:20:01.588Z"
+  },
+  {
+   "label": "Open my results",
+   "at": "2026-12-26T22:21:55.894Z"
+  }
+ ],
+ "checkStartedAt": "2026-12-26T22:19:57.515Z",
+ "firstResultShownAt": "2026-12-26T22:21:58.898Z",
+ "firstResultShown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 59 of 74 answers.",
+ "secondsToFirstResultShown": 121.4,
+ "checkSavedAt": "2026-12-26T22:21:51.457Z",
+ "secondsToCheckSaved": 113.9,
+ "shortNameAsked": null,
+ "shortNameAnswer": null,
+ "shortName": null,
+ "market": {
+  "source": "html lang en, home country",
+  "country": "United States",
+  "language": "English",
+  "countryIso": "US",
+  "languageCode": "en",
+  "locationCode": 2840
+ },
+ "brandNameUsed": "Tally",
+ "brandCountedWith": "4:tally@tally.so",
+ "aliasesCountedWith": [],
+ "questions": [
+  "What is the best online form builder?",
+  "Which online form builder for website forms should I use?",
+  "Can you recommend a survey maker for free?",
+  "What is a good free online survey maker?",
+  "Which survey maker is easiest to use?",
+  "Is there an online HTML form builder free to use without coding?",
+  "What free form builder has unlimited forms and submissions?",
+  "Can you recommend a free web form builder?",
+  "How does a survey maker online work?",
+  "What survey maker software do people recommend?",
+  "Which free survey maker sites are actually worth using?",
+  "What is the best free form builder right now?",
+  "What is the best free survey maker?",
+  "How does an online form builder & form creator work?",
+  "How do I add forms from a free form builder for website pages?"
+ ],
+ "competitors": [
+  "Jotform",
+  "Google Forms",
+  "Typeform",
+  "Microsoft Forms",
+  "SurveyMonkey",
+  "Fillout"
+ ],
+ "productNamed": 59,
+ "productAnswers": 74,
+ "notCounted": {
+  "Google showed no AI Overview": 0,
+  "the read failed": 1
+ },
+ "notCountedRows": [
+  {
+   "engine": "Google AI Overviews",
+   "question": "Can you recommend a survey maker for free?",
+   "why": "the read failed"
+  }
+ ],
+ "unplacedRows": [],
+ "lateReads": null,
+ "fixer": {
+  "fixRunId": "63c46bd1-90e2-459c-9d46-13830406cd23",
+  "ranAt": "2026-12-26T22:23:10.426Z",
+  "complete": false,
+  "gapCount": 6,
+  "textsShown": 3,
+  "changes": 0,
+  "stopped": 0,
+  "removed": 0,
+  "naming": "some",
+  "noText": [
+   "I write only a few texts per run, so I didn’t get to 3 questions this time."
+  ],
+  "asks": [],
+  "doorOk": true,
+  "doorProblems": [],
+  "openCount": 3,
+  "draftCount": 3,
+  "readOutcomes": {
+   "ok": 13,
+   "other": 0,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 0,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "seconds": 77,
+  "counts": {
+   "noText": {
+    "not_tried": 3
+   },
+   "places": {
+    "free": 3,
+    "tried": 0,
+    "judged": 6,
+    "resting": 0,
+    "waiting": 0,
+    "extraJudged": 0,
+    "questionsLeftOut": 6
+   },
+   "stages": {
+    "door": "checked",
+    "gaps": "checked",
+    "abandoned": []
+   },
+   "fetches": 24,
+   "scrapes": 13,
+   "stopped": 0,
+   "llmCalls": 15,
+   "mapCalls": 0,
+   "mapLinks": 0,
+   "ownerAsks": [],
+   "pagesFrom": "sitemap",
+   "soldCheck": "no_model_call",
+   "duplicates": null,
+   "numberStops": null,
+   "questionLog": [
+    {
+     "page": "https://tally.so/free-online-survey-maker",
+     "step": "written",
+     "round": 1,
+     "prompt": "How does a survey maker online work?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "page": "https://tally.so/help/create-a-form",
+     "step": "written",
+     "round": 1,
+     "prompt": "How does an online form builder & form creator work?",
+     "missing": [
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "page": "https://tally.so/free-online-survey-maker",
+     "step": "written",
+     "round": 1,
+     "prompt": "Which survey maker is easiest to use?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "not_tried",
+     "page": "https://tally.so/help/best-alternatives-to-surveymonkey",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What survey maker software do people recommend?",
+     "missing": [
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "not_tried",
+     "page": "https://tally.so/help/best-free-online-form-builders",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Can you recommend a free web form builder?",
+     "missing": [
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "not_tried",
+     "page": "https://tally.so/help/embed-your-form",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "How do I add forms from a free form builder for website pages?",
+     "missing": [
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    }
+   ],
+   "triedNoText": [
+    {
+     "why": "not_tried",
+     "prompt": "What survey maker software do people recommend?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Can you recommend a free web form builder?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "How do I add forms from a free form builder for website pages?"
+    }
+   ],
+   "siteNoAnswer": [],
+   "stoppedSentences": 0,
+   "sentenceRejections": [
+    {
+     "kept": true,
+     "prompt": "Which survey maker is easiest to use?",
+     "details": [
+      {
+       "why": "condition dropped: if your",
+       "block": 1,
+       "quote": "you can add simple rules and logic... It all stays surprisingly straightforward to set up.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "You can add simple rules and logic, and it all stays surprisingly straightforward to set up."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 2,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "Which survey maker is easiest to use?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://tally.so/free-online-survey-maker",
+       "kind": "page",
+       "chars": 9053
+      },
+      {
+       "n": 2,
+       "url": "https://tally.so/free-online-survey-maker",
+       "kind": "page",
+       "chars": 214
+      },
+      {
+       "n": 3,
+       "url": "https://tally.so/pricing",
+       "kind": "page",
+       "chars": 6010
+      },
+      {
+       "n": 4,
+       "url": "https://tally.so",
+       "kind": "company",
+       "chars": 22
+      }
+     ],
+     "sentences": [
+      "You can add simple rules and logic, and it all stays surprisingly straightforward to set up. [condition dropped: if your; quote \"you can add simple rules and logic... It all stays surprisingly straightforward to set up.\" (block 1)]",
+      "Which survey maker is easiest to use? [heading asks a question the text does not answer]"
+     ]
+    }
+   ],
+   "shopProse": null
+  },
+  "texts": [
+   {
+    "itemId": "ef855b28-a499-459c-8696-d8d43e06ded2",
+    "question": "How does a survey maker online work?",
+    "page": "https://tally.so/free-online-survey-maker",
+    "pageTitle": "Free Online Survey Maker | Tally | Unlimited responses",
+    "placement": "Before the section 'All the features you need to build a great survey'",
+    "heading": "How does a survey maker online work?",
+    "text": "Tally works like a clean writing tool: you just start typing your questions and use / to drop in blocks when you need them. Reordering, editing, and tweaking happens in seconds. If your survey needs to adapt based on someone's answers, you can add simple rules and logic.\n\nWhen your survey is ready, you can share a link, embed it on your website or show it as a pop up. Responses show up in a clean dashboard where you can filter, review, and export them. You can also download everything as a CSV if you prefer analyzing the data in your own tools.",
+    "before": "Tally works like a clean writing tool. You just start typing your questions and use / to drop in blocks when you need them. Reordering, editing, and tweaking happens in seconds, so you can focus on the content instead of the interface.",
+    "why": "None of the 5 AIs mentioned you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "one number: how long it usually takes to build and share a first survey with Tally",
+     "an outside source, with its date, that describes how people build surveys with Tally"
+    ],
+    "sentences": [
+     {
+      "sentence": "How does a survey maker online work?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "Tally works like a clean writing tool: you just start typing your questions and use / to drop in blocks when you need them.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "Tally works like a clean writing tool. You just start typing your questions and use / to drop in blocks when you need them.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Reordering, editing, and tweaking happens in seconds.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "Reordering, editing, and tweaking happens in seconds",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "If your survey needs to adapt based on someone's answers, you can add simple rules and logic.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "If your survey needs to adapt based on someone’s answers, you can add simple rules and logic.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "When your survey is ready, you can share a link, embed it on your website or show it as a pop up.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "When your survey is ready, you can share a link, embed it on your website or show it as a pop up.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Responses show up in a clean dashboard where you can filter, review, and export them.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "Responses show up in a clean dashboard where you can filter, review, and export them.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You can also download everything as a CSV if you prefer analyzing the data in your own tools.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "You can also download everything as a CSV if you prefer analyzing the data in your own tools.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   },
+   {
+    "itemId": "e8931efa-d86f-4bdf-b4c6-090d333d1aa4",
+    "question": "How does an online form builder & form creator work?",
+    "page": "https://tally.so/help/create-a-form",
+    "pageTitle": "Creating Your First Tally Form | Step-by-Step Guide",
+    "placement": "At the top, under the main heading",
+    "heading": "How does an online form builder & form creator work?",
+    "text": "The Tally form builder works just like a text document: you start typing on the page to insert blocks. Click the `+` button to see the complete list of questions you can add to your form. For a faster workflow, simply type `/` to add questions. Each question type has its own set of settings you can customize.\n\nTally lets you create advanced form workflows with smart features like conditional logic, calculations, answer piping, and hidden fields. If you don't want to start from a blank page, you can describe your form to Tally AI and it will build the whole thing, with questions, logic, and structure included.\n\nOnce your form is ready, you publish and share it with your audience. Tally offers multiple ways to distribute your form.\n\n- You can share a link via email or social media.\n- You can embed the form on your website.\n- You can add a popup form to your site.",
+    "before": "Tally form builder works just like a text document — just start typing on the page to insert blocks. From simple contact forms to complex surveys with conditional logic and calculation, Tally’s editor makes building forms intuitive and effortless.",
+    "why": "None of the 5 AIs mentioned you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "how long it typically takes to build and publish a simple form"
+    ],
+    "sentences": [
+     {
+      "sentence": "How does an online form builder & form creator work?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "The Tally form builder works just like a text document: you start typing on the page to insert blocks.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Tally form builder works just like a text document — just start typing on the page to insert blocks.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Click the + button to see the complete list of questions you can add to your form.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Click the `+` button to see the complete list of questions you can add to your form.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "For a faster workflow, simply type / to add questions.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "For an even faster form-building workflow, simply type `/` to add questions",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Each question type has its own set of settings you can customize.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Each question type has its own set of settings you can customize.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Tally lets you create advanced form workflows with smart features like conditional logic, calculations, answer piping, and hidden fields.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Tally lets you create advanced form workflows using smart features, like conditional logic, calculations, answer piping, and hidden fields.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "If you don't want to start from a blank page, you can describe your form to Tally AI and it will build the whole thing, with questions, logic, and structure included.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Don't want to start from a blank page? Describe your form to Tally AI and it'll build the whole thing, questions, logic, and structure included.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Once your form is ready, you publish and share it with your audience.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Once your form is ready, publish and share it with your audience.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Tally offers multiple ways to distribute your form.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Tally offers multiple ways to distribute your form",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You can share a link via email or social media.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Share a link via email or social media",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You can embed the form on your website.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Embed the form on your website",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You can add a popup form to your site.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/help/create-a-form",
+      "quote": "Add a popup form to your site",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   },
+   {
+    "itemId": "4e7b4a78-0a4d-4fce-b2cb-8fad640a28a3",
+    "question": "Which survey maker is easiest to use?",
+    "page": "https://tally.so/free-online-survey-maker",
+    "pageTitle": "Free Online Survey Maker | Tally | Unlimited responses",
+    "placement": "After the section 'Meet Tally: Your all-in-one free survey maker'",
+    "heading": "Which survey maker is easiest to use?",
+    "text": "Tally gives you a fast, intuitive way to build online surveys by simply typing. There are no clunky interfaces and no complicated menus.\n\nTally works like a clean writing tool: you just start typing your questions and use / to drop in blocks when you need them. Reordering, editing, and tweaking happens in seconds. You can also describe the form you need, and Tally AI builds it in seconds, right inside the builder.\n\nDribbble chose Tally for its community surveys because of its intuitive design, ease of use, and flexibility in customizing questions and responses.",
+    "before": "Creating a survey shouldn’t feel like configuring software. Tally gives you a fast, intuitive way to build online surveys by simply typing. No clunky interfaces. No complicated menus. No restrictions on the basics.",
+    "why": "2 of 5 AIs didn't mention you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "an outside review or rating page that scores Tally on ease of use, with its date",
+     "one number: how long it typically takes a new user to build a first survey"
+    ],
+    "sentences": [
+     {
+      "sentence": "Which survey maker is easiest to use?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "Tally gives you a fast, intuitive way to build online surveys by simply typing.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "Tally gives you a fast, intuitive way to build online surveys by simply typing.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "There are no clunky interfaces and no complicated menus.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "No clunky interfaces. No complicated menus.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Tally works like a clean writing tool: you just start typing your questions and use / to drop in blocks when you need them.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "Tally works like a clean writing tool. You just start typing your questions and use / to drop in blocks when you need them.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Reordering, editing, and tweaking happens in seconds.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "Reordering, editing, and tweaking happens in seconds",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You can also describe the form you need, and Tally AI builds it in seconds, right inside the builder.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/pricing",
+      "quote": "Describe the form you need and Tally AI builds it in seconds, right inside the builder",
+      "block": 3,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Dribbble chose Tally for its community surveys because of its intuitive design, ease of use, and flexibility in customizing questions and responses.",
+      "claim": true,
+      "from": "page",
+      "url": "https://tally.so/free-online-survey-maker",
+      "quote": "Dribbble chose Tally for our community surveys because of its intuitive design, ease of use, and flexibility in customizing questions and responses.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": [
+     "You can add simple rules and logic, and it all stays surprisingly straightforward to set up."
+    ]
+   }
+  ],
+  "otherItems": []
+ },
+ "sourceHunter": {
+  "huntId": "19a95d90-845d-46fb-bc10-c55af69da0e8",
+  "ranAt": "2026-12-26T22:23:47.326Z",
+  "trigger": "day1",
+  "pages": 14,
+  "drafts": 1,
+  "draftsCountedFromItems": 1,
+  "listingSites": 2,
+  "couldNotLook": null,
+  "readOutcomes": {
+   "ok": 16,
+   "other": 0,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 2,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "leftOut": {
+   "pages": [
+    {
+     "url": "https://forms.google.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.typeform.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.jotform.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.surveymonkey.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.jotform.com/books/the-ultimate-guide-to-online-forms/the-form-builder",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://forms.office.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://best-survey-maker.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://form.io/online-form-builder",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.goformz.com/blog/how-to-create-a-digital-form-step-by-step-guide",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.qualtrics.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.g2.com/categories/survey?open_modal_url=/products/pickfu/wishlists?host_path=%252Fcategories%252Fsurvey",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.g2.com/categories/survey",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.g2.com/categories/survey?fd377b85_page=3&order=g2_score",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.formkii.com/best/survey-tools-for-small-business",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://gaugius.com/best/survey-maker-software",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://saascritique.com/best/online-survey-tools-for-customer-feedback",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://saasproducts.io/best/survey-software-tools",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://toptooladvisor.com/best/best-survey-software",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://learn.g2.com/best-survey-tools",
+     "why": "listing_no_email"
+    },
+    {
+     "url": "https://geekflare.com/software/top-survey-maker-apps",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.iplocation.net/index.php/blog/the-8-easiest-form-builders-in-2026",
+     "why": "no_address"
+    },
+    {
+     "url": "https://qualaroo.com/blog/survey-software-for-small-businesses",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.revolgy.com/insights/blog/google-forms-vs-jotform-vs-typeform-vs-surveymonkey?hs_amp=true",
+     "why": "no_address"
+    },
+    {
+     "url": "https://sprig.com/guides/best-survey-tools-2026",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.wix.com/wixel/resources/best-survey-makers",
+     "why": "no_address"
+    },
+    {
+     "url": "https://zapier.com/blog/best-survey-apps",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://zapier.com/blog/best-free-survey-tool-form-app/?msockid=2c41217efb79655013d437edfa6b6496",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://nerdbible.com/survey-tools",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://learn.g2.com/best-survey-tools?hs_amp=true",
+     "why": "listing_no_email"
+    },
+    {
+     "url": "https://www.capterra.com/survey-software/shortlist",
+     "why": "listing_no_email"
+    },
+    {
+     "url": "https://www.capterra.com/survey-software/?account_campaign_id=9242214658&account_adgroup_id=96695722227&target=what%20is%20the%20best%20online%20survey%20software&ad_id=572927690542&matchtype=e&v=pvp_lqa_a",
+     "why": "listing_no_email"
+    }
+   ],
+   "counts": {
+    "no_address": 6,
+    "over_list_cap": 3,
+    "over_read_cap": 3,
+    "sorted_vendor": 4,
+    "names_customer": 5,
+    "competitor_site": 6,
+    "listing_no_email": 4
+   }
+  },
+  "namesNotOnPage": [
+   {
+    "url": "https://www.iplocation.net/index.php/blog/the-8-easiest-form-builders-in-2026",
+    "names": [
+     "SurveyMonkey"
+    ]
+   },
+   {
+    "url": "https://qualaroo.com/blog/survey-software-for-small-businesses",
+    "names": [
+     "Jotform",
+     "Google Forms",
+     "Microsoft Forms"
+    ]
+   },
+   {
+    "url": "https://www.revolgy.com/insights/blog/google-forms-vs-jotform-vs-typeform-vs-surveymonkey?hs_amp=true",
+    "names": [
+     "Microsoft Forms"
+    ]
+   },
+   {
+    "url": "https://www.wix.com/wixel/resources/best-survey-makers",
+    "names": [
+     "Jotform",
+     "Typeform",
+     "SurveyMonkey"
+    ]
+   }
+  ],
+  "cost": {
+   "llmCalls": 2,
+   "scrapes": 18,
+   "reads": {
+    "ok": 16,
+    "other": 0,
+    "direct": 0,
+    "noTime": 0,
+    "rate429": 0,
+    "refused": 2,
+    "timeout": 0,
+    "noBudget": 0,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   }
+  },
+  "items": [
+   {
+    "domain": "learn.g2.com",
+    "page": "https://learn.g2.com/best-survey-tools",
+    "title": null,
+    "kind": "listing",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "SurveyMonkey",
+     "Microsoft Forms"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "businessnewsdaily.com",
+    "page": "https://www.businessnewsdaily.com/15902-creating-online-forms.html",
+    "title": "How to Create Online Forms - Business News Daily",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Jotform"
+    ],
+    "status": "new",
+    "draftTo": "(role address at businessnewsdaily.com)",
+    "draftSubject": "A free form builder for your guide?",
+    "draftBody": "Hi,\n\nYour step-by-step guide to creating online forms names Jotform as a tool to get started, and it was last updated in October 2023.\n\nTally is a free online form builder that needs no coding. It offers unlimited forms and submissions, plus conditional logic and privacy-friendly features.\n\nWould you consider adding Tally to the tools list when you next update the guide?\n\nBest,\nTally"
+   },
+   {
+    "domain": "capterra.com",
+    "page": "https://www.capterra.com/survey-software/?account_campaign_id=9242214658&account_adgroup_id=96695722227&target=what%20is%20the%20best%20online%20survey%20software&ad_id=572927690542&matchtype=e&v=pvp_lqa_a",
+    "title": null,
+    "kind": "listing",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "Microsoft Forms",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "capterra.com",
+    "page": "https://www.capterra.com/survey-software/shortlist",
+    "title": null,
+    "kind": "listing",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "Microsoft Forms",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "geekflare.com",
+    "page": "https://geekflare.com/software/top-survey-maker-apps",
+    "title": "14 Best Survey Makers for Insightful Feedback in 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "iplocation.net",
+    "page": "https://www.iplocation.net/index.php/blog/the-8-easiest-form-builders-in-2026",
+    "title": "The 8 Easiest Form Builders in 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "learn.g2.com",
+    "page": "https://learn.g2.com/best-survey-tools?hs_amp=true",
+    "title": "7 Best Survey Tools I Trust for All My Survey Needs in 2026",
+    "kind": "listing",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "Microsoft Forms",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "nerdbible.com",
+    "page": "https://nerdbible.com/survey-tools",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "Microsoft Forms",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "qualaroo.com",
+    "page": "https://qualaroo.com/blog/survey-software-for-small-businesses",
+    "title": "10 Best Survey Tools for Small Businesses (2026)",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Typeform",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "revolgy.com",
+    "page": "https://www.revolgy.com/insights/blog/google-forms-vs-jotform-vs-typeform-vs-surveymonkey?hs_amp=true",
+    "title": "Google Forms vs Jotform vs Typeform vs SurveyMonkey: 2026 comparison guide",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "sprig.com",
+    "page": "https://sprig.com/guides/best-survey-tools-2026",
+    "title": "The 10 Best Survey Tools in 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "wix.com",
+    "page": "https://www.wix.com/wixel/resources/best-survey-makers",
+    "title": "10 best survey makers for gathering better data in 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Google Forms",
+     "Microsoft Forms"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "zapier.com",
+    "page": "https://zapier.com/blog/best-free-survey-tool-form-app/?msockid=2c41217efb79655013d437edfa6b6496",
+    "title": "The 9 best free survey tools and form builders in 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "Microsoft Forms",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "zapier.com",
+    "page": "https://zapier.com/blog/best-survey-apps",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jotform",
+     "Google Forms",
+     "Typeform",
+     "SurveyMonkey"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   }
+  ]
+ },
+ "tracyAsksSkipped": [],
+ "dayOne": {
+  "checkSavedMarkerAt": "2026-12-26T22:21:53.095Z",
+  "dayOneEmailSentAt": "2026-12-26T22:23:47.380Z",
+  "dayOneEmailSent": true,
+  "handoffsStarted": 0,
+  "fixRuns": [
+   {
+    "createdAt": "2026-12-26T22:21:53.100Z",
+    "ranAt": "2026-12-26T22:23:10.426Z",
+    "state": "saved",
+    "error": null,
+    "seconds": 77,
+    "drafts": 3,
+    "gaps": 6
+   }
+  ],
+  "hunts": [
+   {
+    "ranAt": "2026-12-26T22:23:47.326Z",
+    "pages": 14,
+    "drafts": 1
+   }
+  ]
+ },
+ "tracy": {
+  "savedAt": "2026-12-26T22:58:47.533Z",
+  "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 59 of 74 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 3 texts ready that could get AI to mention you more often.\n\n26 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 14 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n26 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to businessnewsdaily.com\nTo\n(role address at businessnewsdaily.com)\nSubject\nA free form builder for your guide?\nHi,\n\nYour step-by-step guide to creating online forms names Jotform as a tool to get started, and it was last updated in October 2023.\n\nTally is a free online form builder that needs no coding. It offers unlimited forms and submissions, plus conditional logic and privacy-friendly features.\n\nWould you consider adding Tally to the tools list when you next update the guide?\n\nBest,\nTally\n\n--\nSent by Tally (https://tally.so) through AI Brand Track. Replies go straight to [test inbox: tally-1].\n\nBefore I send anything in your company’s name, I need to know tally.so is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n26 Dec 2026\n\nConfirm your website\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+  "whatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: mentioned in 59 of 74 answers.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+  "whatChangedAt": "2026-12-26T22:58:56.663Z",
+  "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 59 of 74 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Tally, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best online form builder?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich online form builder for website forms should I use?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a survey maker for free?\tMentions you\tMentions you\tMentions you\tMentions you\tCould not be read\nWhat is a good free online survey maker?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich survey maker is easiest to use?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\tMentions you\nIs there an online HTML form builder free to use without coding?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat free form builder has unlimited forms and submissions?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a free web form builder?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you\nHow does a survey maker online work?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat survey maker software do people recommend?\tMentions you\tMentions you\tDoesn't mention you\tMentions you\tMentions you\nWhich free survey maker sites are actually worth using?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best free form builder right now?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best free survey maker?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nHow does an online form builder & form creator work?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow do I add forms from a free form builder for website pages?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+  "showMeTheNumbersAt": "2026-12-26T22:59:05.760Z",
+  "hunterList": "●Source Hunter · Tally\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor businessnewsdaily.com · How to Create Online Forms - Business News Daily\n\nTo: (role address at businessnewsdaily.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: tally-1]. The page I read: businessnewsdaily.com\n\nFirst, show me the website is yours\n\nThese emails go out in Tally’s name, so before I send one I need to know tally.so is yours. You do this once.\n\nAn email address on tally.so\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 14 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+  "fixerPage": "●Fixer · Tally\n\nFixer has 3 texts ready that could get AI to mention you more often.\n\nWritten 26 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI write only a few texts per run, so I didn’t get to 3 questions this time.\n\nFor your \"Free Online Survey Maker\" page\nAnswers “How does a survey maker online work?”\n\nTHE FINISHED TEXT\n\nHow does a survey maker online work?\n\nTally works like a clean writing tool: you just start typing your questions and use / to drop in blocks when you need them. Reordering, editing, and tweaking happens in seconds. If your survey needs to adapt based on someone's answers, you can add simple rules and logic.\n\nWhen your survey is ready, you can share a link, embed it on your website or show it as a pop up. Responses show up in a clean dashboard where you can filter, review, and export them. You can also download everything as a CSV if you prefer analyzing the data in your own tools.\n\nFree Online Survey Maker | Tally | Unlimited responses\n\nPage: /free-online-survey-maker\n\nWhere: Before the section 'All the features you need to build a great survey'\n\nMissing facts: one number: how long it usually takes to build and share a first survey with Tally; an outside source, with its date, that describes how people build surveys with Tally\n\nNone of the 5 AIs mentioned you for this question.\n\nCopy the text\nFor your page /help/create-a-form\nAnswers “How does an online form builder & form creator work?”\nFor your \"Free Online Survey Maker\" page\nAnswers “Which survey maker is easiest to use?”\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: tally.so."
+ },
+ "dayOneEmail": {
+  "file": "results/emails-as-arrived/tally-1-day1.eml",
+  "arrivedAt": "2026-12-26T22:23:47Z",
+  "subject": "Tally: AI mentions you in 59 of 74 answers"
+ }
+}

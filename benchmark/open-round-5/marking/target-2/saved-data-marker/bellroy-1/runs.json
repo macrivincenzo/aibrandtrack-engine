@@ -1,0 +1,1274 @@
+{
+ "run": "bellroy-1",
+ "business": "Bellroy",
+ "site": "bellroy.com",
+ "kind": "shop",
+ "runNo": "1",
+ "reserveFor": null,
+ "status": "completed",
+ "stoppedText": null,
+ "accountStartedAt": "2026-12-26T20:17:44.578Z",
+ "clicks": [
+  {
+   "label": "Yes, that’s it",
+   "question": null,
+   "at": "2026-12-26T20:17:52.459Z"
+  },
+  {
+   "label": "That’s right",
+   "question": null,
+   "at": "2026-12-26T20:18:05.539Z"
+  },
+  {
+   "label": "Looks right",
+   "question": null,
+   "at": "2026-12-26T20:19:03.790Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Is this what people ask AI about you?",
+   "at": "2026-12-26T20:19:07.847Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Are these the ones you compete with?",
+   "at": "2026-12-26T20:19:11.902Z"
+  },
+  {
+   "label": "Email is enough",
+   "at": "2026-12-26T20:19:15.978Z"
+  },
+  {
+   "label": "Open my results",
+   "at": "2026-12-26T20:21:34.348Z"
+  }
+ ],
+ "checkStartedAt": "2026-12-26T20:19:11.902Z",
+ "firstResultShownAt": "2026-12-26T20:21:37.354Z",
+ "firstResultShown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 43 of 64 answers.",
+ "secondsToFirstResultShown": 145.5,
+ "checkSavedAt": "2026-12-26T20:21:32.272Z",
+ "secondsToCheckSaved": 140.4,
+ "shortNameAsked": null,
+ "shortNameAnswer": null,
+ "shortName": null,
+ "market": {
+  "source": "html lang en, home country",
+  "country": "United States",
+  "language": "English",
+  "countryIso": "US",
+  "languageCode": "en",
+  "locationCode": 2840
+ },
+ "brandNameUsed": "Bellroy",
+ "brandCountedWith": "4:bellroy@bellroy.com",
+ "aliasesCountedWith": [],
+ "questions": [
+  "What is the best minimalist wallet to buy right now?",
+  "Can you recommend a good wallet for a minimalist?",
+  "Which minimalist front pocket wallet is most comfortable to carry?",
+  "How is a front pocket minimalist wallet different from a regular wallet?",
+  "Where can I buy a good minimalist wallet for men?",
+  "Can you recommend a men's minimalist wallet brand that lasts?",
+  "What is the best everyday carry backpack?",
+  "What should I look for in a backpack for everyday carry?",
+  "Which brands make a good leather minimalist wallet?",
+  "What are the pros and cons of a minimalist leather wallet?",
+  "What is the best slim leather wallet for men?",
+  "Which men's slim leather wallet brands are worth the money?",
+  "What is the best mens minimalist wallet?",
+  "Can you recommend a slim minimalist wallet?",
+  "What's the thinnest minimalist wallet I can buy?"
+ ],
+ "competitors": [
+  "Ridge",
+  "Ekster",
+  "Peak Design",
+  "Popov Leather",
+  "Secrid",
+  "SlimFold"
+ ],
+ "productNamed": 43,
+ "productAnswers": 64,
+ "notCounted": {
+  "Google showed no AI Overview": 7,
+  "the read failed": 4
+ },
+ "notCountedRows": [
+  {
+   "engine": "Google AI Overviews",
+   "question": "What is the best minimalist wallet to buy right now?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Can you recommend a good wallet for a minimalist?",
+   "why": "the read failed"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What should I look for in a backpack for everyday carry?",
+   "why": "the read failed"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Which brands make a good leather minimalist wallet?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What are the pros and cons of a minimalist leather wallet?",
+   "why": "the read failed"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What is the best slim leather wallet for men?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Which men's slim leather wallet brands are worth the money?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Can you recommend a slim minimalist wallet?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What's the thinnest minimalist wallet I can buy?",
+   "why": "the read failed"
+  }
+ ],
+ "unplacedRows": [],
+ "lateReads": null,
+ "fixer": {
+  "fixRunId": "a111caa1-aa7b-482c-9d0d-f644f8d78331",
+  "ranAt": "2026-12-26T20:22:59.111Z",
+  "complete": false,
+  "gapCount": 6,
+  "textsShown": 3,
+  "changes": 1,
+  "stopped": 0,
+  "removed": 0,
+  "naming": "some",
+  "noText": [
+   "I write only a few texts per run, so I didn’t get to 3 questions this time."
+  ],
+  "asks": [
+   "What would you tell a customer who asks: \"What are the pros and cons of a minimalist leather wallet?\"",
+   "Which figures can you show for \"What's the thinnest minimalist wallet I can buy?\" (prices, sizes, times), and where on your site?"
+  ],
+  "doorOk": false,
+  "doorProblems": [
+   "ChatGPT, Claude and Perplexity only see 61% of the text on /"
+  ],
+  "openCount": 4,
+  "draftCount": 3,
+  "readOutcomes": {
+   "ok": 13,
+   "other": 0,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 0,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "seconds": 86,
+  "counts": {
+   "noText": {
+    "not_tried": 3
+   },
+   "places": {
+    "free": 3,
+    "tried": 0,
+    "judged": 7,
+    "resting": 0,
+    "waiting": 0,
+    "extraJudged": 0,
+    "questionsLeftOut": 7
+   },
+   "stages": {
+    "door": "checked",
+    "gaps": "checked",
+    "abandoned": []
+   },
+   "fetches": 36,
+   "scrapes": 13,
+   "stopped": 0,
+   "llmCalls": 16,
+   "mapCalls": 0,
+   "mapLinks": 0,
+   "ownerAsks": [
+    {
+     "why": "not_tried",
+     "term": "minimalist leather wallet",
+     "prompt": "What are the pros and cons of a minimalist leather wallet?",
+     "questions": [
+      "What would you tell a customer who asks: \"What are the pros and cons of a minimalist leather wallet?\""
+     ],
+     "measuredAt": "2026-12-26",
+     "googleVolume": 4400
+    },
+    {
+     "why": "not_tried",
+     "term": "thin minimalist wallet",
+     "prompt": "What's the thinnest minimalist wallet I can buy?",
+     "questions": [
+      "Which figures can you show for \"What's the thinnest minimalist wallet I can buy?\" (prices, sizes, times), and where on your site?"
+     ],
+     "measuredAt": "2026-12-26",
+     "googleVolume": 2400
+    }
+   ],
+   "pagesFrom": "sitemap",
+   "soldCheck": "no_model_call",
+   "duplicates": null,
+   "numberStops": null,
+   "questionLog": [
+    {
+     "page": "https://bellroy.com/collection/slim-your-wallet",
+     "step": "written",
+     "round": 1,
+     "prompt": "How is a front pocket minimalist wallet different from a regular wallet?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "page": "https://bellroy.com/products/classic-backpack",
+     "step": "written",
+     "round": 1,
+     "prompt": "What is the best everyday carry backpack?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "page": "https://bellroy.com/journal/product-review-slim-backpack",
+     "step": "written",
+     "round": 1,
+     "prompt": "What should I look for in a backpack for everyday carry?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "not_tried",
+     "page": "https://bellroy.com/collection/slim-your-wallet",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What are the pros and cons of a minimalist leather wallet?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "not_tried",
+     "page": "https://bellroy.com/products/card-sleeve-wallet",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What's the thinnest minimalist wallet I can buy?",
+     "missing": [
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "not_tried",
+     "page": "https://bellroy.com/customer-care/warranty",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Can you recommend a men's minimalist wallet brand that lasts?",
+     "missing": [
+      "no_plain_answer",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Which minimalist front pocket wallet is most comfortable to carry?"
+    }
+   ],
+   "triedNoText": [
+    {
+     "why": "not_tried",
+     "prompt": "What are the pros and cons of a minimalist leather wallet?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What's the thinnest minimalist wallet I can buy?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Can you recommend a men's minimalist wallet brand that lasts?"
+    }
+   ],
+   "siteNoAnswer": [],
+   "stoppedSentences": 0,
+   "sentenceRejections": [
+    {
+     "kept": true,
+     "prompt": "How is a front pocket minimalist wallet different from a regular wallet?",
+     "details": [
+      {
+       "why": "condition dropped: under about half an inch closed",
+       "block": 15,
+       "quote": "It is thin ... and the good ones are cut on a curve , so the body follows the arc of a front pocket instead of bridging across it.",
+       "attempt": 2,
+       "foundIn": 15,
+       "heading": false,
+       "sentence": "It is thin, and the good ones are cut on a curve, so the body follows the arc of a front pocket instead of bridging across it."
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://bellroy.com/collection/slim-your-wallet",
+       "kind": "page",
+       "chars": 987
+      },
+      {
+       "n": 2,
+       "url": "https://bellroy.com/collection/slim-your-wallet",
+       "kind": "page",
+       "chars": 138
+      },
+      {
+       "n": 3,
+       "url": "https://bellroy.com/collection/slim-your-wallet",
+       "kind": "page",
+       "chars": 93
+      },
+      {
+       "n": 4,
+       "url": "https://bellroy.com/products/coin-wallet",
+       "kind": "page",
+       "chars": 116
+      },
+      {
+       "n": 5,
+       "url": "https://bellroy.com/products/folio-wallet",
+       "kind": "page",
+       "chars": 160
+      },
+      {
+       "n": 6,
+       "url": "https://bellroy.com/products/folio-wallet",
+       "kind": "page",
+       "chars": 134
+      },
+      {
+       "n": 7,
+       "url": "https://bellroy.com/customer-care/shipping-delivery",
+       "kind": "page",
+       "chars": 193
+      },
+      {
+       "n": 8,
+       "url": "https://bellroy.com/collection/slim-your-wallet",
+       "kind": "page",
+       "chars": 105
+      },
+      {
+       "n": 9,
+       "url": "https://bellroy.com/collection/slim-your-wallet",
+       "kind": "page",
+       "chars": 64
+      },
+      {
+       "n": 10,
+       "url": "https://bellroy.com/collection/slim-your-wallet",
+       "kind": "page",
+       "chars": 60
+      },
+      {
+       "n": 11,
+       "url": "https://bellroy.com/collection/slim-your-wallet",
+       "kind": "page",
+       "chars": 117
+      },
+      {
+       "n": 12,
+       "url": "https://bellroy.com/products/coin-wallet",
+       "kind": "page",
+       "chars": 53
+      },
+      {
+       "n": 13,
+       "url": "https://bellroy.com/products/coin-wallet",
+       "kind": "page",
+       "chars": 110
+      },
+      {
+       "n": 14,
+       "url": "https://bellroy.com/products/coin-wallet",
+       "kind": "page",
+       "chars": 183
+      },
+      {
+       "n": 15,
+       "url": "https://hideandthread.com/guides/what-is-a-front-pocket-wallet",
+       "kind": "source",
+       "chars": 1593
+      },
+      {
+       "n": 16,
+       "url": "https://bellroy.com",
+       "kind": "company",
+       "chars": 27
+      }
+     ],
+     "sentences": [
+      "It is thin, and the good ones are cut on a curve, so the body follows the arc of a front pocket instead of bridging across it. [condition dropped: under about half an inch closed; quote \"It is thin ... and the good ones are cut on a curve , so the body follows the arc of a front pocket instead of bridging \" (block 15)]"
+     ]
+    },
+    {
+     "kept": true,
+     "prompt": "What should I look for in a backpack for everyday carry?",
+     "details": [
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 1,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "What should I look for in a backpack for everyday carry?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://bellroy.com/journal/product-review-slim-backpack",
+       "kind": "page",
+       "chars": 1593
+      },
+      {
+       "n": 2,
+       "url": "https://bellroy.com/journal/product-review-slim-backpack",
+       "kind": "page",
+       "chars": 147
+      },
+      {
+       "n": 3,
+       "url": "https://bellroy.com/collection/slim-your-wallet",
+       "kind": "page",
+       "chars": 117
+      },
+      {
+       "n": 4,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 73
+      },
+      {
+       "n": 5,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 75
+      },
+      {
+       "n": 6,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 76
+      },
+      {
+       "n": 7,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 59
+      },
+      {
+       "n": 8,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 73
+      },
+      {
+       "n": 9,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 75
+      },
+      {
+       "n": 10,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 74
+      },
+      {
+       "n": 11,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 39
+      },
+      {
+       "n": 12,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 74
+      },
+      {
+       "n": 13,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 73
+      },
+      {
+       "n": 14,
+       "url": "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "kind": "page",
+       "chars": 57
+      },
+      {
+       "n": 15,
+       "url": "https://bellroy.com",
+       "kind": "company",
+       "chars": 27
+      }
+     ],
+     "sentences": [
+      "What should I look for in a backpack for everyday carry? [heading asks a question the text does not answer]"
+     ]
+    }
+   ],
+   "shopProse": {
+    "read": [
+     "https://bellroy.com",
+     "https://bellroy.com/about-us",
+     "https://bellroy.com/customer-care/shipping-delivery",
+     "https://bellroy.com/collection/slim-your-wallet",
+     "https://bellroy.com/journal/carry-portraits-anna-marrone",
+     "https://bellroy.com/products/coin-wallet",
+     "https://bellroy.com/journal/carry-portraits-joel-hanna",
+     "https://bellroy.com/journal/the-language-of-leather",
+     "https://bellroy.com/products/folio-wallet",
+     "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+     "https://bellroy.com/collection/for-minimalists",
+     "https://bellroy.com/journal/carry-portraits-grace-lim",
+     "https://bellroy.com/products/l-pocket"
+    ],
+    "used": [
+     {
+      "prompt": "What should I look for in a backpack for everyday carry?",
+      "passages": [
+       "https://bellroy.com/collection/slim-your-wallet",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch"
+      ]
+     },
+     {
+      "prompt": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "passages": [
+       "https://bellroy.com/collection/slim-your-wallet",
+       "https://bellroy.com/products/coin-wallet",
+       "https://bellroy.com/products/folio-wallet",
+       "https://bellroy.com/products/folio-wallet",
+       "https://bellroy.com/customer-care/shipping-delivery",
+       "https://bellroy.com/collection/slim-your-wallet",
+       "https://bellroy.com/collection/slim-your-wallet",
+       "https://bellroy.com/collection/slim-your-wallet",
+       "https://bellroy.com/collection/slim-your-wallet",
+       "https://bellroy.com/products/coin-wallet",
+       "https://bellroy.com/products/coin-wallet",
+       "https://bellroy.com/products/coin-wallet"
+      ]
+     },
+     {
+      "prompt": "What is the best everyday carry backpack?",
+      "passages": [
+       "https://bellroy.com/collection/slim-your-wallet",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch",
+       "https://bellroy.com/journal/inspiration-in-the-everyday-elsa-boch"
+      ]
+     }
+    ],
+    "tried": 13,
+    "passages": 149
+   }
+  },
+  "texts": [
+   {
+    "itemId": "2ba0fe2d-0e99-4305-a792-9603ff3e2db9",
+    "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+    "page": "https://bellroy.com/collection/slim-your-wallet",
+    "pageTitle": "Slim Your Wallet: Minimalist Wallets & Card Holders | Bellroy",
+    "placement": "After the section 'The same capacity, without the extra bulk'",
+    "heading": "How is a front pocket minimalist wallet different from a regular wallet?",
+    "text": "A front pocket wallet is designed to be carried in the front trouser pocket rather than the back. A rectangular wallet dropped into a front pocket bridges the curve at its corners, which means it sits high and shifts when you walk.\n\nOur wallets are designed to hold what you need, while keeping your pockets trim and tailored. They use fewer layers of leather, to eliminate bulk from the start.",
+    "before": "## The same capacity, without the extra bulk Our wallets are designed to hold what you need, while keeping your pockets trim and tailored.",
+    "why": "None of the 5 AIs mentioned you for this question.",
+    "sources": [
+     {
+      "url": "https://hideandthread.com/guides/what-is-a-front-pocket-wallet",
+      "title": "What Is a Front Pocket Wallet? The Shape, Not the Marketing | Hide & Thread",
+      "date": "2026-10-05"
+     }
+    ],
+    "factsUsed": [],
+    "missingFacts": [
+     "how thin your slimmest wallets are when closed, measured by you",
+     "whether any of your wallets are cut on a curve for front pocket carry",
+     "how many cards each slim wallet holds compared with a regular wallet"
+    ],
+    "sentences": [
+     {
+      "sentence": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "A front pocket wallet is designed to be carried in the front trouser pocket rather than the back.",
+      "claim": true,
+      "from": "source",
+      "url": "https://hideandthread.com/guides/what-is-a-front-pocket-wallet",
+      "quote": "A front pocket wallet is a wallet designed to be carried in the front trouser pocket rather than the back",
+      "block": 15,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "A rectangular wallet dropped into a front pocket bridges the curve at its corners, which means it sits high and shifts when you walk.",
+      "claim": true,
+      "from": "source",
+      "url": "https://hideandthread.com/guides/what-is-a-front-pocket-wallet",
+      "quote": "A rectangular wallet dropped into it bridges the curve at its corners, which means it sits high, shifts when you walk",
+      "block": 15,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Our wallets are designed to hold what you need, while keeping your pockets trim and tailored.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/collection/slim-your-wallet",
+      "quote": "Our wallets are designed to hold what you need, while keeping your pockets trim and tailored.",
+      "block": 3,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "They use fewer layers of leather, to eliminate bulk from the start.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/collection/slim-your-wallet",
+      "quote": "and fewer layers of leather, to eliminate bulk from the start",
+      "block": 9,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": [
+     "It is thin, and the good ones are cut on a curve, so the body follows the arc of a front pocket instead of bridging across it."
+    ]
+   },
+   {
+    "itemId": "2eee36d5-d86f-432c-9238-d8902a378485",
+    "question": "What is the best everyday carry backpack?",
+    "page": "https://bellroy.com/products/classic-backpack",
+    "pageTitle": "Classic Backpack | 20L Commuter Backpack | Bellroy",
+    "placement": "At the top, under the main heading",
+    "heading": "What is the best everyday carry backpack?",
+    "text": "Our Classic Backpack is a 20L commuter backpack. It comes with a padded 16” laptop sleeve and document slip, an internal stretch mesh zip pocket, and a front pocket with key clip.\n\nIt's got your back at work, school, lunch with friends, that weekend away. That is thanks to its comfortable contoured back panel, padded adjustable straps, and luggage pass-through.\n\nThe Classic Backpack is covered for faults in materials and workmanship for six years from original date of purchase, when used under normal conditions and for the purpose intended. We use fabrics from recycled sources such as plastic PET bottles, industrial nylon offcuts and fishing nets.",
+    "before": "It’s got your back at work, school, lunch with friends, that weekend away. All thanks to its comfortable contoured back panel, padded adjustable straps, and luggage pass-through.",
+    "why": "4 of 5 AIs didn't mention you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "an outside review or publication that names the Classic Backpack as an everyday carry backpack, with its name and date",
+     "a sentence on the page that describes the Classic Backpack as an everyday carry backpack in your own words",
+     "the weight of the Classic Backpack",
+     "the price of the Classic Backpack"
+    ],
+    "sentences": [
+     {
+      "sentence": "What is the best everyday carry backpack?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "Our Classic Backpack is a 20L commuter backpack.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/products/classic-backpack",
+      "quote": "Classic Backpack | 20L Commuter Backpack | Bellroy",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "It comes with a padded 16” laptop sleeve and document slip, an internal stretch mesh zip pocket, and a front pocket with key clip.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/products/classic-backpack",
+      "quote": "with a padded 16” laptop sleeve and document slip, an internal stretch mesh zip pocket, and a front pocket with key clip.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "It's got your back at work, school, lunch with friends, that weekend away.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/products/classic-backpack",
+      "quote": "It’s got your back at work, school, lunch with friends, that weekend away.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "That is thanks to its comfortable contoured back panel, padded adjustable straps, and luggage pass-through.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/products/classic-backpack",
+      "quote": "All thanks to its comfortable contoured back panel, padded adjustable straps, and luggage pass-through.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "The Classic Backpack is covered for faults in materials and workmanship for six years from original date of purchase, when used under normal conditions and for the purpose intended.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/products/classic-backpack",
+      "quote": "This Bellroy product is covered for faults in materials and workmanship for six years from original date of purchase when used under normal conditions and for the purpose intended.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "We use fabrics from recycled sources such as plastic PET bottles, industrial nylon offcuts and fishing nets.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/products/classic-backpack",
+      "quote": "We use fabrics from recycled sources such as plastic PET bottles, industrial nylon offcuts and fishing nets.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   },
+   {
+    "itemId": "593b4e1b-efc3-484f-93eb-607ccbd8e7c4",
+    "question": "What should I look for in a backpack for everyday carry?",
+    "page": "https://bellroy.com/journal/product-review-slim-backpack",
+    "pageTitle": "Everything you need to know about the Slim Backpack | Bellroy Journal",
+    "placement": "Before the section 'More from the Journal'",
+    "heading": "What should I look for in a backpack for everyday carry?",
+    "text": "Look for a simple construction with fewer seams, as fewer seams mean more weather resistance. Bellroy is on a mission to slim down the way you carry your everyday essentials, by making it functional yet elegant.",
+    "before": "It has an incredibly simple construction, made from literally two large fabric panels. This is genius, as fewer seams mean more weather resistance.",
+    "why": "None of the 4 AIs mentioned you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "the capacity of your everyday backpacks, in litres",
+     "the largest laptop size each backpack fits",
+     "the weight of each backpack",
+     "the fabrics and materials used and how they hold up in rain",
+     "the warranty period on your backpacks",
+     "an outside source on what buyers want in an everyday backpack, with its date"
+    ],
+    "sentences": [
+     {
+      "sentence": "What should I look for in a backpack for everyday carry?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "Look for a simple construction with fewer seams, as fewer seams mean more weather resistance.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/journal/product-review-slim-backpack",
+      "quote": "It has an incredibly simple construction, made from literally two large fabric panels. This is genius, as fewer seams mean more weather resistance.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Bellroy is on a mission to slim down the way you carry your everyday essentials, by making it functional yet elegant.",
+      "claim": true,
+      "from": "page",
+      "url": "https://bellroy.com/collection/slim-your-wallet",
+      "quote": "Bellroy is on a mission to slim down the way you carry your everyday essentials, by making it functional yet elegant.",
+      "block": 3,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   }
+  ],
+  "otherItems": [
+   {
+    "itemId": "1d546640-a0a6-4a7c-993b-0a7c19227375",
+    "kind": "door",
+    "title": "ChatGPT, Claude and Perplexity only see 61% of the text on /",
+    "page": "https://bellroy.com/",
+    "text": "Note for the developer. On 2026-12-26 I fetched these pages twice: once as plain HTML (no JavaScript, the way OpenAI's, Anthropic's and Perplexity's robots read) and once rendered in a browser. I compared the content words (unique words of four letters or more):\n\n    https://bellroy.com/\n      128 of 210 content words are in the plain HTML (61%)\n      words a browser shows that the HTML lacks, for example: title, blurb, have, landed, cookies, improve, experience, browsing, site, agree, home, order\n\nThe text that is missing from the plain HTML is added by JavaScript in the browser. Make the server send it in the HTML itself: server-side rendering, static generation or prerendering of these pages. Google renders JavaScript, so this is about the other robots.\n\nCheck afterwards with:  curl -sL https://bellroy.com/ | grep -ci \"metro\"\nA count above 0 means the word is now in the HTML.",
+    "why": "Some of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.",
+    "sources": [
+     {
+      "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+      "title": null,
+      "date": "2026-11-07",
+      "written": "2024-12-17"
+     }
+    ]
+   }
+  ]
+ },
+ "sourceHunter": {
+  "huntId": "fe9484ab-dacf-4dc2-8da4-f24ab13935cc",
+  "ranAt": "2026-12-26T20:23:36.328Z",
+  "trigger": "day1",
+  "pages": 9,
+  "drafts": 1,
+  "draftsCountedFromItems": 1,
+  "listingSites": 0,
+  "couldNotLook": null,
+  "readOutcomes": {
+   "ok": 12,
+   "other": 1,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 3,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "leftOut": {
+   "pages": [
+    {
+     "url": "https://www.ekster.com/blogs/the-journal/best-minimalist-wallets-2026",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://ablecarry.com/blogs/guides/best-edc-backpacks",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.abt.com/Peak-Design-Everyday-Backpack-V2-20L-in-Black-BEDB20BK3/p/246198.html",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://aersf.com/products/city-pack-pro-2-24l?variant=42653034119264",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.clipandcarry.us/blogs/default-blog/best-super-slim-wallets",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.cotopaxi.com/products/allpa-26l-daypack?variant=42097992728637",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.escuyer.com/products/card-sleeve-wallet-black?variant=62185892675914",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://evergoods.us/products/element-bifold-wallet",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.nytimes.com/wirecutter/out/link/37053/159569/4/117336/?merchant=Slimfold",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://paperwallet.com/collections/slim-wallets",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.slimfoldwallet.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.stubbleandco.com/products/the-roll-top-20l?variant=64697265586553",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://vaultskin.com/products/moorgate-minimalist-cardholder?variant=44769633337584",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.walmart.com/ip/Alpine-Swiss-Men-RFID-Safe-Minimalist-Front-Pocket-Wallet-Small-Slim-Card-Holder/933584243",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.allthewallets.com/best-minimalist-wallets",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.curated.supply/blog/best-minimalist-leather-wallets-worth-buying",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://nomadsnation.com/15-ultimate-backpacks-for-everyday-carry",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.outdoorgearlab.com/topics/travel/best-laptop-backpack",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.smarterranking.com/style/best-everyday-backpacks-2026",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.t3.com/luxury/style/i-tested-7-of-the-best-high-end-edc-backpacks-for-techies-heres-how-they-stacked-up-2026",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://the-gadgeteer.com/2026/12/13/best-minimalist-wallets-thickness-cash-carry",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.goodhousekeeping.com/what-to-buy/travel-products/g73726241/best-carry-on-backpack",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.gq.com/story/best-carry-on-backpacks",
+     "why": "no_address"
+    },
+    {
+     "url": "https://hiconsumption.com/gear/best-small-edc-backpacks",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.nytimes.com/wirecutter/reviews/buy-for-life-backpack",
+     "why": "not_read"
+    },
+    {
+     "url": "https://www.thebrokebackpacker.com/best-everyday-backpack",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://thewardrobefinds.com/best-slim-minimalist-wallets",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://popularedc.com/minimalist-edc-wallet-showdown",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://shopping.yahoo.com/style/luggage/articles/editors-tested-dozens-backpacks-11-190700653.html",
+     "why": "over_read_cap"
+    }
+   ],
+   "counts": {
+    "not_read": 1,
+    "no_address": 3,
+    "sorted_other": 1,
+    "over_read_cap": 4,
+    "sorted_vendor": 12,
+    "names_customer": 7,
+    "competitor_site": 1
+   }
+  },
+  "namesNotOnPage": [
+   {
+    "url": "https://hiconsumption.com/gear/best-small-edc-backpacks",
+    "names": [
+     "Peak Design"
+    ]
+   },
+   {
+    "url": "https://www.packhacker.com/blog/general/best-commuter-backpack",
+    "names": [
+     "Peak Design"
+    ]
+   }
+  ],
+  "cost": {
+   "llmCalls": 3,
+   "scrapes": 16,
+   "reads": {
+    "ok": 12,
+    "other": 1,
+    "direct": 0,
+    "noTime": 0,
+    "rate429": 0,
+    "refused": 3,
+    "timeout": 0,
+    "noBudget": 0,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   }
+  },
+  "items": [
+   {
+    "domain": "goodhousekeeping.com",
+    "page": "https://www.goodhousekeeping.com/what-to-buy/travel-products/g73726241/best-carry-on-backpack",
+    "title": "6 Best Carry-On Backpacks, Tested by Travel Experts",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Peak Design"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "gq.com",
+    "page": "https://www.gq.com/story/best-carry-on-backpacks",
+    "title": "9 Best Carry-On Backpacks for Owning the Overhead Bin in 2025 | GQ",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Peak Design"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "hiconsumption.com",
+    "page": "https://hiconsumption.com/gear/best-small-edc-backpacks",
+    "title": "Tested: 7 Best Small EDC Backpacks for Men (2027 Guide) | HICONSUMPTION",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "nytimes.com",
+    "page": "https://www.nytimes.com/wirecutter/reviews/buy-for-life-backpack",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "packhacker.com",
+    "page": "https://www.packhacker.com/blog/general/best-commuter-backpack",
+    "title": "Choosing The Best Commuter Backpack",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [],
+    "status": "new",
+    "draftTo": "(role address at packhacker.com)",
+    "draftSubject": "Would you test a Bellroy backpack?",
+    "draftBody": "Hi,\n\nYour post judges a commuter bag on three things: durability, water resistance and space, whether you cycle, ride transit or drive.\n\nBellroy designs and sells bags, backpacks, wallets and travel accessories. We focus on functional, well-made gear for everyday carry.\n\nWould you be open to testing one of our backpacks for a future update?\n\nBest,\nBellroy"
+   },
+   {
+    "domain": "popularedc.com",
+    "page": "https://popularedc.com/minimalist-edc-wallet-showdown",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Ridge",
+     "SlimFold"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "shopping.yahoo.com",
+    "page": "https://shopping.yahoo.com/style/luggage/articles/editors-tested-dozens-backpacks-11-190700653.html",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Peak Design"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "thebrokebackpacker.com",
+    "page": "https://www.thebrokebackpacker.com/best-everyday-backpack",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Peak Design"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "thewardrobefinds.com",
+    "page": "https://thewardrobefinds.com/best-slim-minimalist-wallets",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Ridge",
+     "SlimFold"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   }
+  ]
+ },
+ "tracyAsksSkipped": [],
+ "dayOne": {
+  "checkSavedMarkerAt": "2026-12-26T20:21:33.522Z",
+  "dayOneEmailSentAt": "2026-12-26T20:23:36.374Z",
+  "dayOneEmailSent": true,
+  "handoffsStarted": 0,
+  "fixRuns": [
+   {
+    "createdAt": "2026-12-26T20:21:33.526Z",
+    "ranAt": "2026-12-26T20:22:59.111Z",
+    "state": "saved",
+    "error": null,
+    "seconds": 86,
+    "drafts": 3,
+    "gaps": 6
+   }
+  ],
+  "hunts": [
+   {
+    "ranAt": "2026-12-26T20:23:36.328Z",
+    "pages": 9,
+    "drafts": 1
+   }
+  ]
+ },
+ "tracy": {
+  "savedAt": "2026-12-26T20:58:06.359Z",
+  "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 43 of 64 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change and 3 texts ready that could get AI to mention you more often.\n\n26 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 9 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n26 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to packhacker.com\nTo\n(role address at packhacker.com)\nSubject\nWould you test a Bellroy backpack?\nHi,\n\nYour post judges a commuter bag on three things: durability, water resistance and space, whether you cycle, ride transit or drive.\n\nBellroy designs and sells bags, backpacks, wallets and travel accessories. We focus on functional, well-made gear for everyday carry.\n\nWould you be open to testing one of our backpacks for a future update?\n\nBest,\nBellroy\n\n--\nSent by Bellroy (https://bellroy.com) through AI Brand Track. Replies go straight to [test inbox: bellroy-1].\n\nBefore I send anything in your company’s name, I need to know bellroy.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n26 Dec 2026\n\nConfirm your website\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+  "whatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: mentioned in 43 of 64 answers.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+  "whatChangedAt": "2026-12-26T20:58:15.488Z",
+  "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 43 of 64 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Bellroy, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best minimalist wallet to buy right now?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nCan you recommend a good wallet for a minimalist?\tMentions you\tMentions you\tMentions you\tMentions you\tCould not be read\nWhich minimalist front pocket wallet is most comfortable to carry?\tMentions you\tMentions you\tDoesn't mention you\tMentions you\tGoogle showed no AI answer\nHow is a front pocket minimalist wallet different from a regular wallet?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhere can I buy a good minimalist wallet for men?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a men's minimalist wallet brand that lasts?\tDoesn't mention you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat is the best everyday carry backpack?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat should I look for in a backpack for everyday carry?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nWhich brands make a good leather minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat are the pros and cons of a minimalist leather wallet?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nWhat is the best slim leather wallet for men?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhich men's slim leather wallet brands are worth the money?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat is the best mens minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a slim minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat's the thinnest minimalist wallet I can buy?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\tCould not be read\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+  "showMeTheNumbersAt": "2026-12-26T20:58:24.605Z",
+  "hunterList": "●Source Hunter · Bellroy\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor packhacker.com · Choosing The Best Commuter Backpack\n\nTo: (role address at packhacker.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: bellroy-1]. The page I read: packhacker.com\n\nFirst, show me the website is yours\n\nThese emails go out in Bellroy’s name, so before I send one I need to know bellroy.com is yours. You do this once.\n\nAn email address on bellroy.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 9 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+  "fixerPage": "●Fixer · Bellroy\n\nFixer has 1 change and 3 texts ready that could get AI to mention you more often.\n\nWritten 26 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI write only a few texts per run, so I didn’t get to 3 questions this time.\n\nChatGPT, Claude and Perplexity only see 61% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nFor your page /collection/slim-your-wallet\nAnswers “How is a front pocket minimalist wallet different from a regular wallet?”\n\nTHE FINISHED TEXT\n\nHow is a front pocket minimalist wallet different from a regular wallet?\n\nA front pocket wallet is designed to be carried in the front trouser pocket rather than the back. A rectangular wallet dropped into a front pocket bridges the curve at its corners, which means it sits high and shifts when you walk.\n\nOur wallets are designed to hold what you need, while keeping your pockets trim and tailored. They use fewer layers of leather, to eliminate bulk from the start.\n\nSlim Your Wallet: Minimalist Wallets & Card Holders | Bellroy\n\nPage: /collection/slim-your-wallet\n\nWhere: After the section 'The same capacity, without the extra bulk'\n\nMissing facts: how thin your slimmest wallets are when closed, measured by you; whether any of your wallets are cut on a curve for front pocket carry; how many cards each slim wallet holds compared with a regular wallet\n\nNone of the 5 AIs mentioned you for this question.\n\nOUTSIDE PAGES I READ FOR THIS TEXT\n\nWhat Is a Front Pocket Wallet? The Shape, Not the Marketing | Hide & Thread (5 Oct 2026)\nCopy the text\nFor your \"Classic Backpack\" page\nAnswers “What is the best everyday carry backpack?”\nFor your page /journal/product-review-slim-backpack\nAnswers “What should I look for in a backpack for everyday carry?”\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: bellroy.com."
+ },
+ "dayOneEmail": {
+  "file": "results/emails-as-arrived/bellroy-1-day1.eml",
+  "arrivedAt": "2026-12-26T20:23:36Z",
+  "subject": "Bellroy: AI mentions you in 43 of 64 answers"
+ }
+}

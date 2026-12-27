@@ -1,0 +1,253 @@
+{
+ "weeks": [
+  {
+   "run": "fellow-1",
+   "week": "week2",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "fellow-1",
+   "week": "week3",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "away-1",
+   "week": "week2",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "away-1",
+   "week": "week3",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "bellroy-1",
+   "week": "week2",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "bellroy-1",
+   "week": "week3",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "ghost-1",
+   "week": "week2",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "ghost-1",
+   "week": "week3",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "basecamp-1",
+   "week": "week2",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "basecamp-1",
+   "week": "week3",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "tally-1",
+   "week": "week2",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  },
+  {
+   "run": "tally-1",
+   "week": "week3",
+   "questionsDay1": 15,
+   "questionsWeek": 15,
+   "sameWordForWord": 15,
+   "met": true,
+   "notInDay1": [],
+   "droppedFromDay1": []
+  }
+ ],
+ "share": [
+  {
+   "run": "fellow-1",
+   "business": "Fellow",
+   "share": [
+    {
+     "check": "day1",
+     "named": 27,
+     "answers": 66
+    },
+    {
+     "check": "week2",
+     "named": 24,
+     "answers": 65
+    },
+    {
+     "check": "week3",
+     "named": 25,
+     "answers": 67
+    }
+   ]
+  },
+  {
+   "run": "away-1",
+   "business": "Away",
+   "share": [
+    {
+     "check": "day1",
+     "named": 41,
+     "answers": 71
+    },
+    {
+     "check": "week2",
+     "named": 39,
+     "answers": 70
+    },
+    {
+     "check": "week3",
+     "named": 42,
+     "answers": 72
+    }
+   ]
+  },
+  {
+   "run": "bellroy-1",
+   "business": "Bellroy",
+   "share": [
+    {
+     "check": "day1",
+     "named": 43,
+     "answers": 64
+    },
+    {
+     "check": "week2",
+     "named": 44,
+     "answers": 64
+    },
+    {
+     "check": "week3",
+     "named": 45,
+     "answers": 70
+    }
+   ]
+  },
+  {
+   "run": "ghost-1",
+   "business": "Ghost",
+   "share": [
+    {
+     "check": "day1",
+     "named": 41,
+     "answers": 75
+    },
+    {
+     "check": "week2",
+     "named": 42,
+     "answers": 75
+    },
+    {
+     "check": "week3",
+     "named": 45,
+     "answers": 74
+    }
+   ]
+  },
+  {
+   "run": "basecamp-1",
+   "business": "Basecamp",
+   "share": [
+    {
+     "check": "day1",
+     "named": 17,
+     "answers": 74
+    },
+    {
+     "check": "week2",
+     "named": 14,
+     "answers": 74
+    },
+    {
+     "check": "week3",
+     "named": 19,
+     "answers": 73
+    }
+   ]
+  },
+  {
+   "run": "tally-1",
+   "business": "Tally",
+   "share": [
+    {
+     "check": "day1",
+     "named": 59,
+     "answers": 74
+    },
+    {
+     "check": "week2",
+     "named": 55,
+     "answers": 71
+    },
+    {
+     "check": "week3",
+     "named": 58,
+     "answers": 71
+    }
+   ]
+  }
+ ],
+ "met": true
+}

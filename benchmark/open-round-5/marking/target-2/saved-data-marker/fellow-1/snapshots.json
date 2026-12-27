@@ -1,0 +1,1727 @@
+{
+ "A": {
+  "label": "A",
+  "takenAt": "2026-12-26T19:35:08Z",
+  "checks": [
+   {
+    "analysisId": "ee0a945a-dbd5-42df-99a7-8ece69b428a4",
+    "savedAt": "2026-12-26T18:58:35.724Z",
+    "answers": 66,
+    "named": 27,
+    "countedWith": "4:fellow|fellow products@fellowproducts.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "fellow-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:09.370Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-01",
+      "engine": "Claude",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:55:57.919Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:55:54.087Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-03",
+      "engine": "Gemini",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:09.355Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-04",
+      "engine": "ChatGPT",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:09.434Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-05",
+      "engine": "Claude",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:55:58.500Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-06",
+      "engine": "Perplexity",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:55:53.141Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-07",
+      "engine": "Gemini",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:14.557Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-08",
+      "engine": "Google AI Overviews",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:00.227Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-09",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:56:55.556Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-10",
+      "engine": "Claude",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:55:57.144Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-11",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:55:59.425Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-12",
+      "engine": "Gemini",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:56:08.985Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x13-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-13",
+      "engine": "ChatGPT",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:40.827Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-14",
+      "engine": "Claude",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:14.676Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-15",
+      "engine": "Perplexity",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:04.864Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-16",
+      "engine": "Gemini",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:57:30.992Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x17-goo",
+      "engine": "Google AI Overviews",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-17",
+      "engine": "ChatGPT",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:57:05.130Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-18",
+      "engine": "Claude",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:10.729Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-19",
+      "engine": "Perplexity",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:05.803Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-20",
+      "engine": "Gemini",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:14.801Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x21-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-21",
+      "engine": "ChatGPT",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:16.885Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-22",
+      "engine": "Claude",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:09.350Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-23",
+      "engine": "Perplexity",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:07.503Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-24",
+      "engine": "Gemini",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:06.940Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x25-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-25",
+      "engine": "ChatGPT",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:25.203Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-26",
+      "engine": "Claude",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:26.639Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-27",
+      "engine": "Perplexity",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:21.022Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-28",
+      "engine": "Gemini",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:17.784Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x29-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-29",
+      "engine": "ChatGPT",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:53.020Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-30",
+      "engine": "Claude",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:23.365Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-31",
+      "engine": "Perplexity",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:19.166Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-32",
+      "engine": "Gemini",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:32.549Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-33",
+      "engine": "Google AI Overviews",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:25.175Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-34",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:57:00.991Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-35",
+      "engine": "Claude",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:27.212Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-36",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:24.824Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-37",
+      "engine": "Gemini",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:30.097Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-38",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:57:16.898Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-39",
+      "engine": "ChatGPT",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:35.276Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-40",
+      "engine": "Claude",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:39.731Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-41",
+      "engine": "Perplexity",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:33.390Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-42",
+      "engine": "Gemini",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:35.369Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-43",
+      "engine": "Google AI Overviews",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:43.804Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-44",
+      "engine": "ChatGPT",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:57:29.745Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-45",
+      "engine": "Claude",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:36.040Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-46",
+      "engine": "Perplexity",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:31.456Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-47",
+      "engine": "Gemini",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:40.759Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x48-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-48",
+      "engine": "ChatGPT",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:57:25.542Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-49",
+      "engine": "Claude",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:56:43.014Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-50",
+      "engine": "Perplexity",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:56:37.626Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-51",
+      "engine": "Gemini",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:58:35.522Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x52-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-52",
+      "engine": "ChatGPT",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:55.993Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-53",
+      "engine": "Claude",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:53.977Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-54",
+      "engine": "Perplexity",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:50.032Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-55",
+      "engine": "Gemini",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:55.919Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x56-goo",
+      "engine": "Google AI Overviews",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "fellow-1-56",
+      "engine": "ChatGPT",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:57:06.563Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-57",
+      "engine": "Claude",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:50.197Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-58",
+      "engine": "Perplexity",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:49.240Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-59",
+      "engine": "Gemini",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:59.302Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-60",
+      "engine": "Google AI Overviews",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:58:30.795Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-61",
+      "engine": "ChatGPT",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:23.916Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-62",
+      "engine": "Claude",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:56:51.374Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-63",
+      "engine": "Perplexity",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:56:50.297Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-64",
+      "engine": "Gemini",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:10.948Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-65",
+      "engine": "Google AI Overviews",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:28.555Z",
+      "productNamed": false
+     }
+    ]
+   }
+  ],
+  "shortName": [
+   {
+    "asked": "Fellow",
+    "answer": "Yes",
+    "answeredAt": "2026-12-26T18:58:42.142Z"
+   }
+  ]
+ },
+ "B": {
+  "label": "B",
+  "takenAt": "2026-12-26T19:03:44Z",
+  "checks": [
+   {
+    "analysisId": "ee0a945a-dbd5-42df-99a7-8ece69b428a4",
+    "savedAt": "2026-12-26T18:58:35.724Z",
+    "answers": 66,
+    "named": 27,
+    "countedWith": "4:fellow|fellow products@fellowproducts.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "fellow-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:09.370Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-01",
+      "engine": "Claude",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:55:57.919Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:55:54.087Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-03",
+      "engine": "Gemini",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:09.355Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-04",
+      "engine": "ChatGPT",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:09.434Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-05",
+      "engine": "Claude",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:55:58.500Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-06",
+      "engine": "Perplexity",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:55:53.141Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-07",
+      "engine": "Gemini",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:14.557Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-08",
+      "engine": "Google AI Overviews",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:00.227Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-09",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:56:55.556Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-10",
+      "engine": "Claude",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:55:57.144Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-11",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:55:59.425Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-12",
+      "engine": "Gemini",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:56:08.985Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x13-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-13",
+      "engine": "ChatGPT",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:40.827Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-14",
+      "engine": "Claude",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:14.676Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-15",
+      "engine": "Perplexity",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:04.864Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-16",
+      "engine": "Gemini",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:57:30.992Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x17-goo",
+      "engine": "Google AI Overviews",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-17",
+      "engine": "ChatGPT",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:57:05.130Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-18",
+      "engine": "Claude",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:10.729Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-19",
+      "engine": "Perplexity",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:05.803Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-20",
+      "engine": "Gemini",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:14.801Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x21-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-21",
+      "engine": "ChatGPT",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:16.885Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-22",
+      "engine": "Claude",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:09.350Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-23",
+      "engine": "Perplexity",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:07.503Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-24",
+      "engine": "Gemini",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:06.940Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x25-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-25",
+      "engine": "ChatGPT",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:25.203Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-26",
+      "engine": "Claude",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:26.639Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-27",
+      "engine": "Perplexity",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:21.022Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-28",
+      "engine": "Gemini",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:17.784Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x29-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-29",
+      "engine": "ChatGPT",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:53.020Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-30",
+      "engine": "Claude",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:23.365Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-31",
+      "engine": "Perplexity",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:19.166Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-32",
+      "engine": "Gemini",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:32.549Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-33",
+      "engine": "Google AI Overviews",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:25.175Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-34",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:57:00.991Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-35",
+      "engine": "Claude",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:27.212Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-36",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:24.824Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-37",
+      "engine": "Gemini",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:30.097Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-38",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:57:16.898Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-39",
+      "engine": "ChatGPT",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:35.276Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-40",
+      "engine": "Claude",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:39.731Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-41",
+      "engine": "Perplexity",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:33.390Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-42",
+      "engine": "Gemini",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:35.369Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-43",
+      "engine": "Google AI Overviews",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:43.804Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-44",
+      "engine": "ChatGPT",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:57:29.745Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-45",
+      "engine": "Claude",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:36.040Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-46",
+      "engine": "Perplexity",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:31.456Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-47",
+      "engine": "Gemini",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:40.759Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x48-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-48",
+      "engine": "ChatGPT",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:57:25.542Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-49",
+      "engine": "Claude",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:56:43.014Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-50",
+      "engine": "Perplexity",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:56:37.626Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-51",
+      "engine": "Gemini",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:58:35.522Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x52-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-52",
+      "engine": "ChatGPT",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:55.993Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-53",
+      "engine": "Claude",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:53.977Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-54",
+      "engine": "Perplexity",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:50.032Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-55",
+      "engine": "Gemini",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:55.919Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x56-goo",
+      "engine": "Google AI Overviews",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "fellow-1-56",
+      "engine": "ChatGPT",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:57:06.563Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-57",
+      "engine": "Claude",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:50.197Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-58",
+      "engine": "Perplexity",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:49.240Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-59",
+      "engine": "Gemini",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:59.302Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-60",
+      "engine": "Google AI Overviews",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:58:30.795Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-61",
+      "engine": "ChatGPT",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:23.916Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-62",
+      "engine": "Claude",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:56:51.374Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-63",
+      "engine": "Perplexity",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:56:50.297Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-64",
+      "engine": "Gemini",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:10.948Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-65",
+      "engine": "Google AI Overviews",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:28.555Z",
+      "productNamed": false
+     }
+    ]
+   }
+  ],
+  "shortName": [
+   {
+    "asked": "Fellow",
+    "answer": "Yes",
+    "answeredAt": "2026-12-26T18:58:42.142Z"
+   }
+  ],
+  "dayOneEmailArrivedAt": "2026-12-26T19:01:49Z",
+  "secondsAfterArrival": 115.0,
+  "within10Minutes": true,
+  "note": "B is the 2-minute automatic snapshot (auto) nearest after the e-mail arrived."
+ },
+ "C": {
+  "label": "C",
+  "takenAt": "2026-12-26T22:59:49Z",
+  "checks": [
+   {
+    "analysisId": "ee0a945a-dbd5-42df-99a7-8ece69b428a4",
+    "savedAt": "2026-12-26T18:58:35.724Z",
+    "answers": 66,
+    "named": 27,
+    "countedWith": "4:fellow|fellow products@fellowproducts.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "fellow-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:09.370Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-01",
+      "engine": "Claude",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:55:57.919Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:55:54.087Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-03",
+      "engine": "Gemini",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:09.355Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best espresso machine for home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-04",
+      "engine": "ChatGPT",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:09.434Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-05",
+      "engine": "Claude",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:55:58.500Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-06",
+      "engine": "Perplexity",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:55:53.141Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-07",
+      "engine": "Gemini",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:14.557Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-08",
+      "engine": "Google AI Overviews",
+      "question": "Which home espresso machine should I buy?",
+      "savedAt": "2026-12-26T18:56:00.227Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-09",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:56:55.556Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-10",
+      "engine": "Claude",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:55:57.144Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-11",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:55:59.425Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-12",
+      "engine": "Gemini",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": "2026-12-26T18:56:08.985Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x13-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good machine for making espresso at home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-13",
+      "engine": "ChatGPT",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:40.827Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-14",
+      "engine": "Claude",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:14.676Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-15",
+      "engine": "Perplexity",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:56:04.864Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-16",
+      "engine": "Gemini",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": "2026-12-26T18:57:30.992Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x17-goo",
+      "engine": "Google AI Overviews",
+      "question": "What are the best rated home espresso machines?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-17",
+      "engine": "ChatGPT",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:57:05.130Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-18",
+      "engine": "Claude",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:10.729Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-19",
+      "engine": "Perplexity",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:05.803Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-20",
+      "engine": "Gemini",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": "2026-12-26T18:56:14.801Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x21-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's the best automatic espresso machine for home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-21",
+      "engine": "ChatGPT",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:16.885Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-22",
+      "engine": "Claude",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:09.350Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-23",
+      "engine": "Perplexity",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:07.503Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-24",
+      "engine": "Gemini",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": "2026-12-26T18:56:06.940Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x25-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which espresso machine is best for home use?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-25",
+      "engine": "ChatGPT",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:25.203Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-26",
+      "engine": "Claude",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:26.639Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-27",
+      "engine": "Perplexity",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:21.022Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-28",
+      "engine": "Gemini",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": "2026-12-26T18:56:17.784Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x29-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which home espresso coffee machine makes the best coffee?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-29",
+      "engine": "ChatGPT",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:53.020Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-30",
+      "engine": "Claude",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:23.365Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-31",
+      "engine": "Perplexity",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:19.166Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-32",
+      "engine": "Gemini",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:32.549Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-33",
+      "engine": "Google AI Overviews",
+      "question": "What's the best pour over kettle?",
+      "savedAt": "2026-12-26T18:56:25.175Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-34",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:57:00.991Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-35",
+      "engine": "Claude",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:27.212Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-36",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:24.824Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-37",
+      "engine": "Gemini",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:56:30.097Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-38",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good electric gooseneck kettle?",
+      "savedAt": "2026-12-26T18:57:16.898Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-39",
+      "engine": "ChatGPT",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:35.276Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-40",
+      "engine": "Claude",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:39.731Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-41",
+      "engine": "Perplexity",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:33.390Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-42",
+      "engine": "Gemini",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:35.369Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-43",
+      "engine": "Google AI Overviews",
+      "question": "Which gooseneck kettle is best for pour over coffee?",
+      "savedAt": "2026-12-26T18:56:43.804Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-44",
+      "engine": "ChatGPT",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:57:29.745Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-45",
+      "engine": "Claude",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:36.040Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-46",
+      "engine": "Perplexity",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:31.456Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-47",
+      "engine": "Gemini",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": "2026-12-26T18:56:40.759Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x48-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's a good pour over tea kettle to buy?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-48",
+      "engine": "ChatGPT",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:57:25.542Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-49",
+      "engine": "Claude",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:56:43.014Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-50",
+      "engine": "Perplexity",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:56:37.626Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-51",
+      "engine": "Gemini",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": "2026-12-26T18:58:35.522Z",
+      "productNamed": true
+     },
+     {
+      "id": "fellow-1-x52-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which electric gooseneck tea kettle should I get?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "fellow-1-52",
+      "engine": "ChatGPT",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:55.993Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-53",
+      "engine": "Claude",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:53.977Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-54",
+      "engine": "Perplexity",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:50.032Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-55",
+      "engine": "Gemini",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": "2026-12-26T18:56:55.919Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-x56-goo",
+      "engine": "Google AI Overviews",
+      "question": "What should I look for in an espresso machine for the home?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "fellow-1-56",
+      "engine": "ChatGPT",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:57:06.563Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-57",
+      "engine": "Claude",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:50.197Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-58",
+      "engine": "Perplexity",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:49.240Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-59",
+      "engine": "Gemini",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:56:59.302Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-60",
+      "engine": "Google AI Overviews",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "savedAt": "2026-12-26T18:58:30.795Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-61",
+      "engine": "ChatGPT",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:23.916Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-62",
+      "engine": "Claude",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:56:51.374Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-63",
+      "engine": "Perplexity",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:56:50.297Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-64",
+      "engine": "Gemini",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:10.948Z",
+      "productNamed": false
+     },
+     {
+      "id": "fellow-1-65",
+      "engine": "Google AI Overviews",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "savedAt": "2026-12-26T18:57:28.555Z",
+      "productNamed": false
+     }
+    ]
+   }
+  ],
+  "shortName": [
+   {
+    "asked": "Fellow",
+    "answer": "Yes",
+    "answeredAt": "2026-12-26T18:58:42.142Z"
+   }
+  ]
+ },
+ "sameAnswersAndCounts": true,
+ "weekEnd": {
+  "week2": {
+   "label": "wk2-end",
+   "takenAt": "2026-12-27T01:03:18Z",
+   "analysisId": "a93192a7-dc54-413f-adeb-991f26ffa3fd",
+   "answers": 65,
+   "named": 24,
+   "countedWith": "4:fellow|fellow products@fellowproducts.com",
+   "lateReads": {
+    "kind": "weekly",
+    "pending": 0,
+    "filled": 0,
+    "lost": 3,
+    "lostRows": [
+     {
+      "engine": "gemini",
+      "question": "What should I look for in an espresso machine for the home?",
+      "why": "closed",
+      "postedAt": "2026-12-26T23:00:56.347Z"
+     },
+     {
+      "engine": "gemini",
+      "question": "How does a special kettle help when making pour over coffee?",
+      "why": "closed",
+      "postedAt": "2026-12-26T23:01:04.975Z"
+     },
+     {
+      "engine": "gemini",
+      "question": "Is it worth buying an espresso machine for home use?",
+      "why": "closed",
+      "postedAt": "2026-12-26T23:01:13.133Z"
+     }
+    ],
+    "filledRows": [],
+    "pendingRows": [],
+    "closedAt": "2026-12-26T23:07:04.982Z",
+    "weekly": null
+   }
+  },
+  "week3": {
+   "label": "end",
+   "takenAt": "2026-12-27T03:00:08Z",
+   "analysisId": "233f4403-e97a-4b17-b06c-f62339f5bc4d",
+   "answers": 67,
+   "named": 25,
+   "countedWith": "4:fellow|fellow products@fellowproducts.com",
+   "lateReads": null
+  }
+ }
+}

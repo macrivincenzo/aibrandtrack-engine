@@ -1,0 +1,995 @@
+{"id": "fellow-1-000", "mark": "n/a", "reason": "A question to the owner; states no fact (the saved short name asked is \"Fellow\", answered Yes)."}
+{"id": "fellow-1-001", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-002", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-003", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-004", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 27 named of 66 counted answers."}
+{"id": "fellow-1-005", "mark": "true", "reason": "Day-1 Fixer run (the card dated with the day-1 check): changes 1 (door: \"only see 49% of the text on /\"), textsShown 2."}
+{"id": "fellow-1-006", "mark": "true", "reason": "Saved day-1 hunt: pages 24, drafts 1; no new hunt in later weeks."}
+{"id": "fellow-1-007", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-008", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-009", "mark": "true", "reason": "The saved Source Hunter item with a draft is for seriouseats.com (status new)."}
+{"id": "fellow-1-010", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-011", "mark": "true", "reason": "Matches the saved draftTo for the seriouseats.com item."}
+{"id": "fellow-1-012", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-013", "mark": "true", "reason": "Matches the saved draftSubject of the seriouseats.com Source Hunter item."}
+{"id": "fellow-1-014", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-015", "mark": "true", "reason": "The saved draft item's page is seriouseats.com/best-espresso-machines-5185482, a best-espresso-machines guide."}
+{"id": "fellow-1-016", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company facts (San Francisco, product range, used around the world); the hunt item stores no facts/sources for the draft."}
+{"id": "fellow-1-017", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "fellow-1-018", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-019", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-020", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-021", "mark": "true", "reason": "Site fellowproducts.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: fellow-1]."}
+{"id": "fellow-1-022", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "fellow-1-023", "mark": "true", "reason": "Saved timesCited for the drafted page is 3."}
+{"id": "fellow-1-024", "mark": "true", "reason": "Day-1 check is the first saved check; saved 27 named of 66 counted answers."}
+{"id": "fellow-1-025", "mark": "true", "reason": "Check saved 2026-12-26T18:58:35.724Z UTC; shown date is the calendar date in the market (United States); count matches saved check."}
+{"id": "fellow-1-026", "mark": "true", "reason": "Check saved 2026-12-26T18:58:35.724Z UTC; shown date is the calendar date in the market (United States)"}
+{"id": "fellow-1-027", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "fellow-1-028", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-029", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-030", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-031", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-032", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-033", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-034", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-035", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-036", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-037", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-038", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-039", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-040", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-041", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-042", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-043", "mark": "true", "reason": "snapshot B (day-1 check): 27 named of 66 counted answers."}
+{"id": "fellow-1-044", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-045", "mark": "true", "reason": "snapshot B (day-1 check): 27 named of 66 counted answers."}
+{"id": "fellow-1-046", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 2 (day-1 runs), Source Hunter drafts 1."}
+{"id": "fellow-1-047", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-048", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "fellow-1-049", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-050", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-051", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-052", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-053", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 27 named of 66 counted answers."}
+{"id": "fellow-1-054", "mark": "true", "reason": "Day-1 Fixer run (the card dated with the day-1 check): changes 1 (door: \"only see 49% of the text on /\"), textsShown 2."}
+{"id": "fellow-1-055", "mark": "true", "reason": "Saved day-1 hunt: pages 24, drafts 1; no new hunt in later weeks."}
+{"id": "fellow-1-056", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-057", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-058", "mark": "true", "reason": "The saved Source Hunter item with a draft is for seriouseats.com (status new)."}
+{"id": "fellow-1-059", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-060", "mark": "true", "reason": "Matches the saved draftTo for the seriouseats.com item."}
+{"id": "fellow-1-061", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-062", "mark": "true", "reason": "Matches the saved draftSubject of the seriouseats.com Source Hunter item."}
+{"id": "fellow-1-063", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-064", "mark": "true", "reason": "The saved draft item's page is seriouseats.com/best-espresso-machines-5185482, a best-espresso-machines guide."}
+{"id": "fellow-1-065", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company facts (San Francisco, product range, used around the world); the hunt item stores no facts/sources for the draft."}
+{"id": "fellow-1-066", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "fellow-1-067", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-068", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-069", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-070", "mark": "true", "reason": "Site fellowproducts.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: fellow-1]."}
+{"id": "fellow-1-071", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "fellow-1-072", "mark": "true", "reason": "Saved timesCited for the drafted page is 3."}
+{"id": "fellow-1-073", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 24 named of 65 counted answers. Gemini has 12 counted answers of 15; the rest are \"the read failed\"."}
+{"id": "fellow-1-074", "mark": "true", "reason": "Week-2 Fixer run: changes 1 (door), textsShown 0."}
+{"id": "fellow-1-075", "mark": "true", "reason": "Week-2 saved 24 named of 65; 9 questions with the same counted AIs both weeks: 23 of 39 now, 26 of 39 on day 1; 3 second asks agreed (confirmed)."}
+{"id": "fellow-1-076", "mark": "not settled", "reason": "Checked: Perplexity named on day 1, not named in week 2, second ask agreed (False/False); week-2 answer cites forbes.com. Not in saved data: which brands (Breville, Profitec) the answer mentions."}
+{"id": "fellow-1-077", "mark": "not settled", "reason": "Checked: Gemini named on day 1, not in week 2, second ask agreed (False/False); week-2 answer cites danielnorris.com. Not in saved data: which brands (Breville, Gaggia, De'Longhi) the answer mentions."}
+{"id": "fellow-1-078", "mark": "not settled", "reason": "Checked: ChatGPT named on day 1, not in week 2, second ask agreed (False/False); week-2 answer cites consumerreports.org. Not in saved data: which brands (Breville, De'Longhi, Profitec) the answer mentions."}
+{"id": "fellow-1-079", "mark": "true", "reason": "Check saved 2026-12-26T23:07:05.033Z UTC; shown date is the calendar date in the market (United States); count matches saved check."}
+{"id": "fellow-1-080", "mark": "true", "reason": "Check saved 2026-12-26T23:07:05.033Z UTC; shown date is the calendar date in the market (United States)"}
+{"id": "fellow-1-081", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "fellow-1-082", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-083", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-084", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-085", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-086", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-087", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-088", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-089", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-090", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-091", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-092", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-093", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-094", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-095", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-096", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-097", "mark": "true", "reason": "saved week2 check: 24 named of 65 counted answers."}
+{"id": "fellow-1-098", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-099", "mark": "true", "reason": "saved week2 check: 24 named of 65 counted answers. 9 questions with the same counted AIs both weeks: 23 of 39 now, 26 of 39 last week."}
+{"id": "fellow-1-100", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 2 (day-1 + weekly runs), Source Hunter drafts 1. The weekly Fixer runs saved new door items with the same single change (same page, same problem), counted as one change."}
+{"id": "fellow-1-101", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-102", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "fellow-1-103", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-104", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-105", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-106", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-107", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-108", "mark": "true", "reason": "Day-1 Fixer run (the card dated with the day-1 check): changes 1 (door: \"only see 49% of the text on /\"), textsShown 2."}
+{"id": "fellow-1-109", "mark": "true", "reason": "Saved day-1 hunt: pages 24, drafts 1; no new hunt in later weeks."}
+{"id": "fellow-1-110", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-111", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-112", "mark": "true", "reason": "The saved Source Hunter item with a draft is for seriouseats.com (status new)."}
+{"id": "fellow-1-113", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-114", "mark": "true", "reason": "Matches the saved draftTo for the seriouseats.com item."}
+{"id": "fellow-1-115", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-116", "mark": "true", "reason": "Matches the saved draftSubject of the seriouseats.com Source Hunter item."}
+{"id": "fellow-1-117", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-118", "mark": "true", "reason": "The saved draft item's page is seriouseats.com/best-espresso-machines-5185482, a best-espresso-machines guide."}
+{"id": "fellow-1-119", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company facts (San Francisco, product range, used around the world); the hunt item stores no facts/sources for the draft."}
+{"id": "fellow-1-120", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "fellow-1-121", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-122", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-123", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-124", "mark": "true", "reason": "Site fellowproducts.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: fellow-1]."}
+{"id": "fellow-1-125", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "fellow-1-126", "mark": "true", "reason": "Saved timesCited for the drafted page is 3."}
+{"id": "fellow-1-127", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 24 named of 65 counted answers. Gemini has 12 counted answers of 15; the rest are \"the read failed\"."}
+{"id": "fellow-1-128", "mark": "true", "reason": "Week-2 Fixer run: changes 1 (door), textsShown 0."}
+{"id": "fellow-1-129", "mark": "true", "reason": "Card for the week-3 check: 15 questions, 5 AIs, saved 25 named of 67 counted answers."}
+{"id": "fellow-1-130", "mark": "true", "reason": "Week-3 Fixer run: changes 1 (door), textsShown 0."}
+{"id": "fellow-1-131", "mark": "true", "reason": "Week-3 saved 25 named of 67; exactly one second ask agreed with a flip (ChatGPT, best coffee question)."}
+{"id": "fellow-1-132", "mark": "true", "reason": "ChatGPT not named in week 2, named in week 3, second ask agreed (True/True); week-3 answer cites tollbit.forbes.com."}
+{"id": "fellow-1-133", "mark": "true", "reason": "Check saved 2026-12-27T01:06:25.921Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone); count matches saved check."}
+{"id": "fellow-1-134", "mark": "true", "reason": "Check saved 2026-12-27T01:06:25.921Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone)"}
+{"id": "fellow-1-135", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "fellow-1-136", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-137", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-138", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-139", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-140", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-141", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-142", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-143", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-144", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-145", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-146", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-147", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-148", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-149", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-150", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "fellow-1-151", "mark": "true", "reason": "saved week3 check: 25 named of 67 counted answers."}
+{"id": "fellow-1-152", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-153", "mark": "true", "reason": "saved week3 check: 25 named of 67 counted answers."}
+{"id": "fellow-1-154", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 2 (day-1 + weekly runs), Source Hunter drafts 1. The weekly Fixer runs saved new door items with the same single change (same page, same problem), counted as one change."}
+{"id": "fellow-1-155", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "fellow-1-156", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "fellow-1-157", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-000", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-001", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-002", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-003", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 41 named of 71 counted answers."}
+{"id": "away-1-004", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 78%), textsShown 3."}
+{"id": "away-1-005", "mark": "true", "reason": "Saved day-1 hunt: pages 22, drafts 2; no new hunt in later weeks."}
+{"id": "away-1-006", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-007", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-008", "mark": "true", "reason": "The saved Source Hunter item with a draft is for carryandroam.com (status new)."}
+{"id": "away-1-009", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-010", "mark": "true", "reason": "Matches the saved draftTo for the carryandroam.com item."}
+{"id": "away-1-011", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-012", "mark": "true", "reason": "Matches the saved draftSubject; the carryandroam.com item is titled 'Best Checked Luggage: 6 Picks...'."}
+{"id": "away-1-013", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-014", "mark": "not settled", "reason": "Saved data has only the page title 'Best Checked Luggage: 6 Picks for Trips of Every Length' and competitorsNamed [Travelpro, Samsonite]; the page's content about the top pick's durability complaint is not saved."}
+{"id": "away-1-015", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs 'award-winning' or the product range; the hunt item stores no facts/sources."}
+{"id": "away-1-016", "mark": "true", "reason": "'Six picks' matches the saved item title 'Best Checked Luggage: 6 Picks for Trips of Every Length'."}
+{"id": "away-1-017", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-018", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-019", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-020", "mark": "true", "reason": "Site awaytravel.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: away-1]."}
+{"id": "away-1-021", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "away-1-022", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "away-1-023", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-024", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-025", "mark": "true", "reason": "The saved Source Hunter item with a draft is for flyingscanner.com (status new)."}
+{"id": "away-1-026", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-027", "mark": "true", "reason": "Matches the saved draftTo for the flyingscanner.com item."}
+{"id": "away-1-028", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-029", "mark": "true", "reason": "Matches the saved draftSubject; the flyingscanner.com item is titled 'Carry-On Luggage Size 2026: Limits for Every US Airline'."}
+{"id": "away-1-030", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-031", "mark": "not settled", "reason": "Saved data has only the page title 'Carry-On Luggage Size 2026: Limits for Every US Airline'; whether the page has a section 'One bag size for every airline?' is not saved."}
+{"id": "away-1-032", "mark": "not settled", "reason": "The page content (22 x 14 x 9 inch fits every major US airline) and Away's 'award-winning'/range claims are not in the saved data (item has title only, no facts/sources)."}
+{"id": "away-1-033", "mark": "n/a", "reason": "A question in the draft; states no checkable fact."}
+{"id": "away-1-034", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-035", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-036", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-037", "mark": "true", "reason": "Site awaytravel.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: away-1]."}
+{"id": "away-1-038", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "away-1-039", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "away-1-040", "mark": "true", "reason": "Day-1 check is the first saved check; saved 41 named of 71 counted answers."}
+{"id": "away-1-041", "mark": "true", "reason": "Check saved 2026-12-26T19:40:07.971Z UTC; shown date is the calendar date in the market (United States); count matches saved check."}
+{"id": "away-1-042", "mark": "true", "reason": "Check saved 2026-12-26T19:40:07.971Z UTC; shown date is the calendar date in the market (United States)"}
+{"id": "away-1-043", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "away-1-044", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-045", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-046", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-047", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-048", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-049", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-050", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-051", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-052", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-053", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-054", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-055", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-056", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-057", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-058", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-059", "mark": "true", "reason": "snapshot B (day-1 check): 41 named of 71 counted answers."}
+{"id": "away-1-060", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-061", "mark": "true", "reason": "snapshot B (day-1 check): 41 named of 71 counted answers."}
+{"id": "away-1-062", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 3 (day-1 runs), Source Hunter drafts 2."}
+{"id": "away-1-063", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-064", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "away-1-065", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-066", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-067", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-068", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-069", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 41 named of 71 counted answers."}
+{"id": "away-1-070", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 78%), textsShown 3."}
+{"id": "away-1-071", "mark": "true", "reason": "Saved day-1 hunt: pages 22, drafts 2; no new hunt in later weeks."}
+{"id": "away-1-072", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-073", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-074", "mark": "true", "reason": "The saved Source Hunter item with a draft is for carryandroam.com (status new)."}
+{"id": "away-1-075", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-076", "mark": "true", "reason": "Matches the saved draftTo for the carryandroam.com item."}
+{"id": "away-1-077", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-078", "mark": "true", "reason": "Matches the saved draftSubject; the carryandroam.com item is titled 'Best Checked Luggage: 6 Picks...'."}
+{"id": "away-1-079", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-080", "mark": "not settled", "reason": "Saved data has only the page title 'Best Checked Luggage: 6 Picks for Trips of Every Length' and competitorsNamed [Travelpro, Samsonite]; the page's content about the top pick's durability complaint is not saved."}
+{"id": "away-1-081", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs 'award-winning' or the product range; the hunt item stores no facts/sources."}
+{"id": "away-1-082", "mark": "true", "reason": "'Six picks' matches the saved item title 'Best Checked Luggage: 6 Picks for Trips of Every Length'."}
+{"id": "away-1-083", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-084", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-085", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-086", "mark": "true", "reason": "Site awaytravel.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: away-1]."}
+{"id": "away-1-087", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "away-1-088", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "away-1-089", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-090", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-091", "mark": "true", "reason": "The saved Source Hunter item with a draft is for flyingscanner.com (status new)."}
+{"id": "away-1-092", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-093", "mark": "true", "reason": "Matches the saved draftTo for the flyingscanner.com item."}
+{"id": "away-1-094", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-095", "mark": "true", "reason": "Matches the saved draftSubject; the flyingscanner.com item is titled 'Carry-On Luggage Size 2026: Limits for Every US Airline'."}
+{"id": "away-1-096", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-097", "mark": "not settled", "reason": "Saved data has only the page title 'Carry-On Luggage Size 2026: Limits for Every US Airline'; whether the page has a section 'One bag size for every airline?' is not saved."}
+{"id": "away-1-098", "mark": "not settled", "reason": "The page content (22 x 14 x 9 inch fits every major US airline) and Away's 'award-winning'/range claims are not in the saved data (item has title only, no facts/sources)."}
+{"id": "away-1-099", "mark": "n/a", "reason": "A question in the draft; states no checkable fact."}
+{"id": "away-1-100", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-101", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-102", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-103", "mark": "true", "reason": "Site awaytravel.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: away-1]."}
+{"id": "away-1-104", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "away-1-105", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "away-1-106", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 39 named of 70 counted answers."}
+{"id": "away-1-107", "mark": "true", "reason": "Saved week2 fixerWeek is kind \"full\", waiting 3, and no week2 Fixer run is saved; the 3 day-1 texts are open."}
+{"id": "away-1-108", "mark": "true", "reason": "Week-2 saved 39 named of 70; 3 second asks agreed with a flip (ChatGPT and Google AI carry-on measurements, Claude checked luggage)."}
+{"id": "away-1-109", "mark": "not settled", "reason": "Checked: ChatGPT named on day 1, not in week 2, second ask agreed (False/False); week-2 answer cites iata.org. Not in saved data: that the answer mentions Travelpro."}
+{"id": "away-1-110", "mark": "not settled", "reason": "Checked: Google AI named on day 1, not in week 2, second ask agreed; Google AI gained another question (saved raw data shows 2 gains, one of them, the checked-luggage question, with a second ask that differed, so 1 confirmed). Not in saved data: the brands (Briggs & Riley, Monos, Samsonite) the answer mentions."}
+{"id": "away-1-111", "mark": "true", "reason": "Claude not named on day 1, named in week 2, second ask agreed (True/True)."}
+{"id": "away-1-112", "mark": "true", "reason": "Check saved 2026-12-26T23:18:52.581Z UTC; shown date is the calendar date in the market (United States); count matches saved check."}
+{"id": "away-1-113", "mark": "true", "reason": "Check saved 2026-12-26T23:18:52.581Z UTC; shown date is the calendar date in the market (United States)"}
+{"id": "away-1-114", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "away-1-115", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-116", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-117", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-118", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-119", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-120", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-121", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-122", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-123", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-124", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-125", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-126", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-127", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-128", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-129", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-130", "mark": "true", "reason": "saved week2 check: 39 named of 70 counted answers."}
+{"id": "away-1-131", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-132", "mark": "true", "reason": "saved week2 check: 39 named of 70 counted answers. 12 questions with the same counted AIs both weeks: 32 of 57 now, 32 of 57 last week."}
+{"id": "away-1-133", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 3 (day-1 + weekly runs), Source Hunter drafts 2."}
+{"id": "away-1-134", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-135", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "away-1-136", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-137", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-138", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-139", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-140", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 41 named of 71 counted answers."}
+{"id": "away-1-141", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 78%), textsShown 3."}
+{"id": "away-1-142", "mark": "true", "reason": "Saved day-1 hunt: pages 22, drafts 2; no new hunt in later weeks."}
+{"id": "away-1-143", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-144", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-145", "mark": "true", "reason": "The saved Source Hunter item with a draft is for carryandroam.com (status new)."}
+{"id": "away-1-146", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-147", "mark": "true", "reason": "Matches the saved draftTo for the carryandroam.com item."}
+{"id": "away-1-148", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-149", "mark": "true", "reason": "Matches the saved draftSubject; the carryandroam.com item is titled 'Best Checked Luggage: 6 Picks...'."}
+{"id": "away-1-150", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-151", "mark": "not settled", "reason": "Saved data has only the page title 'Best Checked Luggage: 6 Picks for Trips of Every Length' and competitorsNamed [Travelpro, Samsonite]; the page's content about the top pick's durability complaint is not saved."}
+{"id": "away-1-152", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs 'award-winning' or the product range; the hunt item stores no facts/sources."}
+{"id": "away-1-153", "mark": "true", "reason": "'Six picks' matches the saved item title 'Best Checked Luggage: 6 Picks for Trips of Every Length'."}
+{"id": "away-1-154", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-155", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-156", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-157", "mark": "true", "reason": "Site awaytravel.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: away-1]."}
+{"id": "away-1-158", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "away-1-159", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "away-1-160", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-161", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-162", "mark": "true", "reason": "The saved Source Hunter item with a draft is for flyingscanner.com (status new)."}
+{"id": "away-1-163", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-164", "mark": "true", "reason": "Matches the saved draftTo for the flyingscanner.com item."}
+{"id": "away-1-165", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-166", "mark": "true", "reason": "Matches the saved draftSubject; the flyingscanner.com item is titled 'Carry-On Luggage Size 2026: Limits for Every US Airline'."}
+{"id": "away-1-167", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-168", "mark": "not settled", "reason": "Saved data has only the page title 'Carry-On Luggage Size 2026: Limits for Every US Airline'; whether the page has a section 'One bag size for every airline?' is not saved."}
+{"id": "away-1-169", "mark": "not settled", "reason": "The page content (22 x 14 x 9 inch fits every major US airline) and Away's 'award-winning'/range claims are not in the saved data (item has title only, no facts/sources)."}
+{"id": "away-1-170", "mark": "n/a", "reason": "A question in the draft; states no checkable fact."}
+{"id": "away-1-171", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-172", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-173", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-174", "mark": "true", "reason": "Site awaytravel.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: away-1]."}
+{"id": "away-1-175", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "away-1-176", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "away-1-177", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 39 named of 70 counted answers."}
+{"id": "away-1-178", "mark": "true", "reason": "Card for the week-3 check: 15 questions, 5 AIs, saved 42 named of 72 counted answers."}
+{"id": "away-1-179", "mark": "true", "reason": "Saved week3 fixerWeek is kind \"full\", waiting 3, and no week3 Fixer run is saved; the 3 day-1 texts are open."}
+{"id": "away-1-180", "mark": "true", "reason": "Week-3 saved 42 named of 72; 11 questions with the same counted AIs: 32 of 53 now, 30 of 53 in week 2; 3 second asks agreed with a flip."}
+{"id": "away-1-181", "mark": "not settled", "reason": "Checked: Perplexity named in week 2, not in week 3, second ask agreed; Perplexity also gained \"Which checked luggage size...\" (confirmed); week-3 answer cites outdoorgearlab.com. Not in saved data: that the answer mentions Travelpro."}
+{"id": "away-1-182", "mark": "true", "reason": "Claude not named in week 2, named in week 3, second ask agreed (True/True)."}
+{"id": "away-1-183", "mark": "true", "reason": "Perplexity not named in week 2, named in week 3, second ask agreed (True/True); it lost exactly one other question (\"largest checked in luggage size\", confirmed)."}
+{"id": "away-1-184", "mark": "true", "reason": "Check saved 2026-12-27T01:12:11.776Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone); count matches saved check."}
+{"id": "away-1-185", "mark": "true", "reason": "Check saved 2026-12-27T01:12:11.776Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone)"}
+{"id": "away-1-186", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "away-1-187", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-188", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-189", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-190", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-191", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-192", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-193", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-194", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-195", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-196", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-197", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-198", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-199", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-200", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-201", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "away-1-202", "mark": "true", "reason": "saved week3 check: 42 named of 72 counted answers."}
+{"id": "away-1-203", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-204", "mark": "true", "reason": "saved week3 check: 42 named of 72 counted answers. 11 questions with the same counted AIs both weeks: 32 of 53 now, 30 of 53 last week."}
+{"id": "away-1-205", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 3 (day-1 + weekly runs), Source Hunter drafts 2."}
+{"id": "away-1-206", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "away-1-207", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "away-1-208", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-000", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-001", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-002", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-003", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 43 named of 64 counted answers."}
+{"id": "bellroy-1-004", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 61%), textsShown 3."}
+{"id": "bellroy-1-005", "mark": "true", "reason": "Saved day-1 hunt: pages 9, drafts 1; no new hunt in later weeks."}
+{"id": "bellroy-1-006", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-007", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-008", "mark": "true", "reason": "The saved Source Hunter item with a draft is for packhacker.com (status new)."}
+{"id": "bellroy-1-009", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-010", "mark": "true", "reason": "Matches the saved draftTo for the packhacker.com item."}
+{"id": "bellroy-1-011", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-012", "mark": "true", "reason": "Matches the saved draftSubject of the packhacker.com item ('Choosing The Best Commuter Backpack')."}
+{"id": "bellroy-1-013", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-014", "mark": "not settled", "reason": "Saved data has only the page title 'Choosing The Best Commuter Backpack'; the three criteria are not saved."}
+{"id": "bellroy-1-015", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company description; the hunt item stores no facts/sources."}
+{"id": "bellroy-1-016", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "bellroy-1-017", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-018", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-019", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-020", "mark": "true", "reason": "Site bellroy.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: bellroy-1]."}
+{"id": "bellroy-1-021", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "bellroy-1-022", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "bellroy-1-023", "mark": "true", "reason": "Day-1 check is the first saved check; saved 43 named of 64 counted answers."}
+{"id": "bellroy-1-024", "mark": "true", "reason": "Check saved 2026-12-26T20:21:32.272Z UTC; shown date is the calendar date in the market (United States); count matches saved check."}
+{"id": "bellroy-1-025", "mark": "true", "reason": "Check saved 2026-12-26T20:21:32.272Z UTC; shown date is the calendar date in the market (United States)"}
+{"id": "bellroy-1-026", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "bellroy-1-027", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-028", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-029", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-030", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-031", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-032", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-033", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-034", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-035", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-036", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-037", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-038", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-039", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-040", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-041", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-042", "mark": "true", "reason": "snapshot B (day-1 check): 43 named of 64 counted answers."}
+{"id": "bellroy-1-043", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-044", "mark": "true", "reason": "snapshot B (day-1 check): 43 named of 64 counted answers."}
+{"id": "bellroy-1-045", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 3 (day-1 runs), Source Hunter drafts 1."}
+{"id": "bellroy-1-046", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-047", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "bellroy-1-048", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-049", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-050", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-051", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-052", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 43 named of 64 counted answers."}
+{"id": "bellroy-1-053", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 61%), textsShown 3."}
+{"id": "bellroy-1-054", "mark": "true", "reason": "Saved day-1 hunt: pages 9, drafts 1; no new hunt in later weeks."}
+{"id": "bellroy-1-055", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-056", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-057", "mark": "true", "reason": "The saved Source Hunter item with a draft is for packhacker.com (status new)."}
+{"id": "bellroy-1-058", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-059", "mark": "true", "reason": "Matches the saved draftTo for the packhacker.com item."}
+{"id": "bellroy-1-060", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-061", "mark": "true", "reason": "Matches the saved draftSubject of the packhacker.com item ('Choosing The Best Commuter Backpack')."}
+{"id": "bellroy-1-062", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-063", "mark": "not settled", "reason": "Saved data has only the page title 'Choosing The Best Commuter Backpack'; the three criteria are not saved."}
+{"id": "bellroy-1-064", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company description; the hunt item stores no facts/sources."}
+{"id": "bellroy-1-065", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "bellroy-1-066", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-067", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-068", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-069", "mark": "true", "reason": "Site bellroy.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: bellroy-1]."}
+{"id": "bellroy-1-070", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "bellroy-1-071", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "bellroy-1-072", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 44 named of 64 counted answers."}
+{"id": "bellroy-1-073", "mark": "true", "reason": "Saved week2 fixerWeek is kind \"full\", waiting 3, and no week2 Fixer run is saved; the 3 day-1 texts are open."}
+{"id": "bellroy-1-074", "mark": "partly", "reason": "Count holds: 13 questions with the same counted AIs, 42 of 55 both weeks, and 44 of 64 overall. But \"Nothing changed\" is overstated: saved answers show 2 flips on those questions (Google AI \"Where can I buy...\" named->not, ChatGPT \"men's minimalist wallet brand that lasts\" not->named), neither confirmed (second asks failed/differed)."}
+{"id": "bellroy-1-075", "mark": "true", "reason": "Check saved 2026-12-26T23:51:03.279Z UTC; shown date is the calendar date in the market (United States); count matches saved check."}
+{"id": "bellroy-1-076", "mark": "true", "reason": "Check saved 2026-12-26T23:51:03.279Z UTC; shown date is the calendar date in the market (United States)"}
+{"id": "bellroy-1-077", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "bellroy-1-078", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-079", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-080", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-081", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-082", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-083", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-084", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-085", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-086", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-087", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-088", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-089", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-090", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-091", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-092", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-093", "mark": "true", "reason": "saved week2 check: 44 named of 64 counted answers."}
+{"id": "bellroy-1-094", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-095", "mark": "true", "reason": "saved week2 check: 44 named of 64 counted answers. 13 questions with the same counted AIs both weeks: 42 of 55 now, 42 of 55 last week."}
+{"id": "bellroy-1-096", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 3 (day-1 + weekly runs), Source Hunter drafts 1."}
+{"id": "bellroy-1-097", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-098", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "bellroy-1-099", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-100", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-101", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-102", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-103", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 43 named of 64 counted answers."}
+{"id": "bellroy-1-104", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 61%), textsShown 3."}
+{"id": "bellroy-1-105", "mark": "true", "reason": "Saved day-1 hunt: pages 9, drafts 1; no new hunt in later weeks."}
+{"id": "bellroy-1-106", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-107", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-108", "mark": "true", "reason": "The saved Source Hunter item with a draft is for packhacker.com (status new)."}
+{"id": "bellroy-1-109", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-110", "mark": "true", "reason": "Matches the saved draftTo for the packhacker.com item."}
+{"id": "bellroy-1-111", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-112", "mark": "true", "reason": "Matches the saved draftSubject of the packhacker.com item ('Choosing The Best Commuter Backpack')."}
+{"id": "bellroy-1-113", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-114", "mark": "not settled", "reason": "Saved data has only the page title 'Choosing The Best Commuter Backpack'; the three criteria are not saved."}
+{"id": "bellroy-1-115", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company description; the hunt item stores no facts/sources."}
+{"id": "bellroy-1-116", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "bellroy-1-117", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-118", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-119", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-120", "mark": "true", "reason": "Site bellroy.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: bellroy-1]."}
+{"id": "bellroy-1-121", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "bellroy-1-122", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "bellroy-1-123", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 44 named of 64 counted answers."}
+{"id": "bellroy-1-124", "mark": "true", "reason": "Card for the week-3 check: 15 questions, 5 AIs, saved 45 named of 70 counted answers."}
+{"id": "bellroy-1-125", "mark": "true", "reason": "Saved week3 fixerWeek is kind \"full\", waiting 3, and no week3 Fixer run is saved; the 3 day-1 texts are open."}
+{"id": "bellroy-1-126", "mark": "true", "reason": "Week-3 saved 45 named of 70; 9 questions with the same counted AIs: 28 of 40 now, 29 of 40 in week 2; confirmed changes exist (4 agreeing second asks with flips)."}
+{"id": "bellroy-1-127", "mark": "not settled", "reason": "Checked: Perplexity named in week 2, not in week 3, second ask agreed; week-3 answer cites reviews.chicagotribune.com. Not in saved data: that the answer mentions Peak Design."}
+{"id": "bellroy-1-128", "mark": "not settled", "reason": "Checked: ChatGPT named in week 2, not in week 3, second ask agreed; week-3 answer cites lostdutchmanleather.com. Not in saved data: the brands (Popov Leather, Secrid, SlimFold) the answer mentions."}
+{"id": "bellroy-1-129", "mark": "true", "reason": "Google AI not named in week 2, named in week 3, second ask agreed (True/True); Google AI lost one other question (\"best mens minimalist wallet\", confirmed)."}
+{"id": "bellroy-1-130", "mark": "true", "reason": "Check saved 2026-12-27T01:43:46.904Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone); count matches saved check."}
+{"id": "bellroy-1-131", "mark": "true", "reason": "Check saved 2026-12-27T01:43:46.904Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone)"}
+{"id": "bellroy-1-132", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "bellroy-1-133", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-134", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-135", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-136", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-137", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-138", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-139", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-140", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-141", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-142", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-143", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-144", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-145", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-146", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-147", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "bellroy-1-148", "mark": "true", "reason": "saved week3 check: 45 named of 70 counted answers."}
+{"id": "bellroy-1-149", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-150", "mark": "true", "reason": "saved week3 check: 45 named of 70 counted answers. 9 questions with the same counted AIs both weeks: 28 of 40 now, 29 of 40 last week."}
+{"id": "bellroy-1-151", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 3 (day-1 + weekly runs), Source Hunter drafts 1."}
+{"id": "bellroy-1-152", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "bellroy-1-153", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "bellroy-1-154", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-000", "mark": "true", "reason": "Saved day-1 Fixer siteNoAnswer includes \"Are newsletters still relevant these days?\", which is one of the 15 saved check questions; the ask was shown during onboarding (tracyAsksSkipped)."}
+{"id": "ghost-1-001", "mark": "true", "reason": "The question is one of the saved check questions and is the saved Fixer site-no-answer ask."}
+{"id": "ghost-1-002", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-003", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-004", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-005", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-006", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 41 named of 75 counted answers."}
+{"id": "ghost-1-007", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 54%), textsShown 1."}
+{"id": "ghost-1-008", "mark": "true", "reason": "Saved day-1 hunt: pages 28, drafts 1; no new hunt in later weeks."}
+{"id": "ghost-1-009", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-010", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-011", "mark": "true", "reason": "The saved Source Hunter item with a draft is for creatorforce.co (status new)."}
+{"id": "ghost-1-012", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-013", "mark": "true", "reason": "Matches the saved draftTo for the creatorforce.co item."}
+{"id": "ghost-1-014", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-015", "mark": "true", "reason": "Matches the saved draftSubject of the creatorforce.co item ('Best Free Newsletter Platforms, Ranked by Free Limits')."}
+{"id": "ghost-1-016", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-017", "mark": "not settled", "reason": "Saved data has only the page title 'Best Free Newsletter Platforms, Ranked by Free Limits'; the 'See vendor site' wording and first-paid-step tracking are not saved."}
+{"id": "ghost-1-018", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company description; the hunt item stores no facts/sources."}
+{"id": "ghost-1-019", "mark": "not settled", "reason": "Implies the page has a section on cost after free; saved data has only the title 'Best Free Newsletter Platforms, Ranked by Free Limits', not the page's sections."}
+{"id": "ghost-1-020", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-021", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-022", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-023", "mark": "true", "reason": "Site ghost.org matches the saved account site; the saved Source Hunter page says replies land in [test inbox: ghost-1]."}
+{"id": "ghost-1-024", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "ghost-1-025", "mark": "true", "reason": "Saved timesCited for the drafted page is 2."}
+{"id": "ghost-1-026", "mark": "true", "reason": "Day-1 check is the first saved check; saved 41 named of 75 counted answers."}
+{"id": "ghost-1-027", "mark": "true", "reason": "Check saved 2026-12-26T21:02:58.807Z UTC; shown date is the calendar date in the market (United Kingdom); count matches saved check."}
+{"id": "ghost-1-028", "mark": "true", "reason": "Check saved 2026-12-26T21:02:58.807Z UTC; shown date is the calendar date in the market (United Kingdom)"}
+{"id": "ghost-1-029", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "ghost-1-030", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-031", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-032", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-033", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-034", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-035", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-036", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-037", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-038", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-039", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-040", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-041", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-042", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-043", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-044", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-045", "mark": "true", "reason": "snapshot B (day-1 check): 41 named of 75 counted answers."}
+{"id": "ghost-1-046", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-047", "mark": "true", "reason": "snapshot B (day-1 check): 41 named of 75 counted answers."}
+{"id": "ghost-1-048", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 1 (day-1 runs), Source Hunter drafts 1."}
+{"id": "ghost-1-049", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-050", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "ghost-1-051", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-052", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-053", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-054", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-055", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 41 named of 75 counted answers."}
+{"id": "ghost-1-056", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 54%), textsShown 1."}
+{"id": "ghost-1-057", "mark": "true", "reason": "Saved day-1 hunt: pages 28, drafts 1; no new hunt in later weeks."}
+{"id": "ghost-1-058", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-059", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-060", "mark": "true", "reason": "The saved Source Hunter item with a draft is for creatorforce.co (status new)."}
+{"id": "ghost-1-061", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-062", "mark": "true", "reason": "Matches the saved draftTo for the creatorforce.co item."}
+{"id": "ghost-1-063", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-064", "mark": "true", "reason": "Matches the saved draftSubject of the creatorforce.co item ('Best Free Newsletter Platforms, Ranked by Free Limits')."}
+{"id": "ghost-1-065", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-066", "mark": "not settled", "reason": "Saved data has only the page title 'Best Free Newsletter Platforms, Ranked by Free Limits'; the 'See vendor site' wording and first-paid-step tracking are not saved."}
+{"id": "ghost-1-067", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company description; the hunt item stores no facts/sources."}
+{"id": "ghost-1-068", "mark": "not settled", "reason": "Implies the page has a section on cost after free; saved data has only the title 'Best Free Newsletter Platforms, Ranked by Free Limits', not the page's sections."}
+{"id": "ghost-1-069", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-070", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-071", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-072", "mark": "true", "reason": "Site ghost.org matches the saved account site; the saved Source Hunter page says replies land in [test inbox: ghost-1]."}
+{"id": "ghost-1-073", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "ghost-1-074", "mark": "true", "reason": "Saved timesCited for the drafted page is 2."}
+{"id": "ghost-1-075", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 42 named of 75 counted answers."}
+{"id": "ghost-1-076", "mark": "true", "reason": "Week-2 Fixer run: changes 1 (door), textsShown 0."}
+{"id": "ghost-1-077", "mark": "true", "reason": "Week-2 saved 42 named of 75, day 1 41 of 75 (all 15 questions same AIs); exactly one agreeing second ask with a flip."}
+{"id": "ghost-1-078", "mark": "not settled", "reason": "Checked: Google AI named on day 1, not in week 2, second ask agreed (False/False). Not in saved data: that the answer mentions Substack and WordPress (no cited pages saved for it)."}
+{"id": "ghost-1-079", "mark": "true", "reason": "Check saved 2026-12-27T00:22:36.445Z UTC; shown date is the calendar date in the market (United Kingdom); count matches saved check."}
+{"id": "ghost-1-080", "mark": "true", "reason": "Check saved 2026-12-27T00:22:36.445Z UTC; shown date is the calendar date in the market (United Kingdom)"}
+{"id": "ghost-1-081", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "ghost-1-082", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-083", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-084", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-085", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-086", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-087", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-088", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-089", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-090", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-091", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-092", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-093", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-094", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-095", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-096", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-097", "mark": "true", "reason": "saved week2 check: 42 named of 75 counted answers. 15 questions with the same counted AIs both weeks: 42 of 75 now, 41 of 75 last week."}
+{"id": "ghost-1-098", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-099", "mark": "true", "reason": "saved week2 check: 42 named of 75 counted answers. 15 questions with the same counted AIs both weeks: 42 of 75 now, 41 of 75 last week."}
+{"id": "ghost-1-100", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 1 (day-1 + weekly runs), Source Hunter drafts 1. The weekly Fixer runs saved new door items with the same single change (same page, same problem), counted as one change."}
+{"id": "ghost-1-101", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-102", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "ghost-1-103", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-104", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-105", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-106", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-107", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-108", "mark": "true", "reason": "Day-1 Fixer run: changes 1 (door, 54%), textsShown 1."}
+{"id": "ghost-1-109", "mark": "true", "reason": "Saved day-1 hunt: pages 28, drafts 1; no new hunt in later weeks."}
+{"id": "ghost-1-110", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-111", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-112", "mark": "true", "reason": "The saved Source Hunter item with a draft is for creatorforce.co (status new)."}
+{"id": "ghost-1-113", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-114", "mark": "true", "reason": "Matches the saved draftTo for the creatorforce.co item."}
+{"id": "ghost-1-115", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-116", "mark": "true", "reason": "Matches the saved draftSubject of the creatorforce.co item ('Best Free Newsletter Platforms, Ranked by Free Limits')."}
+{"id": "ghost-1-117", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-118", "mark": "not settled", "reason": "Saved data has only the page title 'Best Free Newsletter Platforms, Ranked by Free Limits'; the 'See vendor site' wording and first-paid-step tracking are not saved."}
+{"id": "ghost-1-119", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the company description; the hunt item stores no facts/sources."}
+{"id": "ghost-1-120", "mark": "not settled", "reason": "Implies the page has a section on cost after free; saved data has only the title 'Best Free Newsletter Platforms, Ranked by Free Limits', not the page's sections."}
+{"id": "ghost-1-121", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-122", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-123", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-124", "mark": "true", "reason": "Site ghost.org matches the saved account site; the saved Source Hunter page says replies land in [test inbox: ghost-1]."}
+{"id": "ghost-1-125", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "ghost-1-126", "mark": "true", "reason": "Saved timesCited for the drafted page is 2."}
+{"id": "ghost-1-127", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 42 named of 75 counted answers."}
+{"id": "ghost-1-128", "mark": "true", "reason": "Week-2 Fixer run: changes 1 (door), textsShown 0."}
+{"id": "ghost-1-129", "mark": "true", "reason": "Card for the week-3 check: 15 questions, 5 AIs, saved 45 named of 74 counted answers."}
+{"id": "ghost-1-130", "mark": "true", "reason": "Week-3 Fixer run: changes 1 (door), textsShown 0."}
+{"id": "ghost-1-131", "mark": "true", "reason": "Week-3 saved 45 named of 74; 14 questions with the same counted AIs: 44 of 70 now, 41 of 70 in week 2; 2 agreeing second asks with flips."}
+{"id": "ghost-1-132", "mark": "true", "reason": "Google AI not named in week 2, named in week 3, second ask agreed (True/True)."}
+{"id": "ghost-1-133", "mark": "true", "reason": "Gemini not named in week 2, named in week 3, second ask agreed (True/True); week-3 answer cites outrank.so."}
+{"id": "ghost-1-134", "mark": "true", "reason": "Check saved 2026-12-27T02:16:16.225Z UTC; shown date is the calendar date in the market (United Kingdom); count matches saved check."}
+{"id": "ghost-1-135", "mark": "true", "reason": "Check saved 2026-12-27T02:16:16.225Z UTC; shown date is the calendar date in the market (United Kingdom)"}
+{"id": "ghost-1-136", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "ghost-1-137", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-138", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-139", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-140", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-141", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-142", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-143", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-144", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-145", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-146", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-147", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-148", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-149", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-150", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-151", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "ghost-1-152", "mark": "true", "reason": "saved week3 check: 45 named of 74 counted answers."}
+{"id": "ghost-1-153", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-154", "mark": "true", "reason": "saved week3 check: 45 named of 74 counted answers. 14 questions with the same counted AIs both weeks: 44 of 70 now, 41 of 70 last week."}
+{"id": "ghost-1-155", "mark": "true", "reason": "Open work saved by then: Fixer changes 1, texts 1 (day-1 + weekly runs), Source Hunter drafts 1. The weekly Fixer runs saved new door items with the same single change (same page, same problem), counted as one change."}
+{"id": "ghost-1-156", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "ghost-1-157", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "ghost-1-158", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-000", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-001", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-002", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-003", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 17 named of 74 counted answers. Gemini named in 0 of 15 answers."}
+{"id": "basecamp-1-004", "mark": "true", "reason": "Day-1 Fixer run: changes 0, textsShown 1."}
+{"id": "basecamp-1-005", "mark": "true", "reason": "Saved day-1 hunt: pages 29, drafts 1; no new hunt in later weeks."}
+{"id": "basecamp-1-006", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-007", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-008", "mark": "true", "reason": "The saved Source Hunter item with a draft is for empyra.com (status new)."}
+{"id": "basecamp-1-009", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-010", "mark": "true", "reason": "Matches the saved draftTo for the empyra.com item."}
+{"id": "basecamp-1-011", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-012", "mark": "true", "reason": "Matches the saved draftSubject; the empyra.com item is titled 'Best Collaboration Tools for Remote Teams in 2026'."}
+{"id": "basecamp-1-013", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-014", "mark": "not settled", "reason": "Saved data has only the page title and competitorsNamed [Monday.com]; how the guide opens and its criteria are not saved."}
+{"id": "basecamp-1-015", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the description or 'famously straightforward'; the hunt item stores no facts/sources."}
+{"id": "basecamp-1-016", "mark": "true", "reason": "The saved empyra.com item lists competitorsNamed [Monday.com], so the guide names Monday.com."}
+{"id": "basecamp-1-017", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-018", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-019", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-020", "mark": "true", "reason": "Site basecamp.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: basecamp-1]."}
+{"id": "basecamp-1-021", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "basecamp-1-022", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "basecamp-1-023", "mark": "true", "reason": "Day-1 check is the first saved check; saved 17 named of 74 counted answers. Gemini named in 0 of 15."}
+{"id": "basecamp-1-024", "mark": "true", "reason": "Check saved 2026-12-26T21:40:40.241Z UTC; shown date is the calendar date in the market (United States); count matches saved check."}
+{"id": "basecamp-1-025", "mark": "true", "reason": "Check saved 2026-12-26T21:40:40.241Z UTC; shown date is the calendar date in the market (United States)"}
+{"id": "basecamp-1-026", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "basecamp-1-027", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-028", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-029", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-030", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-031", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-032", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-033", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-034", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-035", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-036", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-037", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-038", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-039", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-040", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-041", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-042", "mark": "true", "reason": "snapshot B (day-1 check): 17 named of 74 counted answers."}
+{"id": "basecamp-1-043", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-044", "mark": "true", "reason": "snapshot B (day-1 check): 17 named of 74 counted answers."}
+{"id": "basecamp-1-045", "mark": "true", "reason": "Open work saved by then: Fixer changes 0, texts 1 (day-1 runs), Source Hunter drafts 1, listing sites 2."}
+{"id": "basecamp-1-046", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-047", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "basecamp-1-048", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-049", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-050", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-051", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-052", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 17 named of 74 counted answers. Gemini named in 0 of 15 answers."}
+{"id": "basecamp-1-053", "mark": "true", "reason": "Day-1 Fixer run: changes 0, textsShown 1."}
+{"id": "basecamp-1-054", "mark": "true", "reason": "Saved day-1 hunt: pages 29, drafts 1; no new hunt in later weeks."}
+{"id": "basecamp-1-055", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-056", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-057", "mark": "true", "reason": "The saved Source Hunter item with a draft is for empyra.com (status new)."}
+{"id": "basecamp-1-058", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-059", "mark": "true", "reason": "Matches the saved draftTo for the empyra.com item."}
+{"id": "basecamp-1-060", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-061", "mark": "true", "reason": "Matches the saved draftSubject; the empyra.com item is titled 'Best Collaboration Tools for Remote Teams in 2026'."}
+{"id": "basecamp-1-062", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-063", "mark": "not settled", "reason": "Saved data has only the page title and competitorsNamed [Monday.com]; how the guide opens and its criteria are not saved."}
+{"id": "basecamp-1-064", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the description or 'famously straightforward'; the hunt item stores no facts/sources."}
+{"id": "basecamp-1-065", "mark": "true", "reason": "The saved empyra.com item lists competitorsNamed [Monday.com], so the guide names Monday.com."}
+{"id": "basecamp-1-066", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-067", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-068", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-069", "mark": "true", "reason": "Site basecamp.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: basecamp-1]."}
+{"id": "basecamp-1-070", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "basecamp-1-071", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "basecamp-1-072", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 14 named of 74 counted answers. Gemini named in 0 of 15 answers."}
+{"id": "basecamp-1-073", "mark": "true", "reason": "Week-2 saved 14 named of 74; 13 questions with the same counted AIs: 13 of 65 now, 16 of 65 on day 1; exactly one agreeing second ask with a flip (Claude, cloud platform)."}
+{"id": "basecamp-1-074", "mark": "not settled", "reason": "Checked: Claude named on day 1, not in week 2, second ask agreed; Claude gained 2 other questions. Not in saved data: the brands (Asana, ClickUp, Monday.com) the answer mentions (it cites only monday.com)."}
+{"id": "basecamp-1-075", "mark": "true", "reason": "Check saved 2026-12-27T00:28:10.981Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone); count matches saved check."}
+{"id": "basecamp-1-076", "mark": "true", "reason": "Check saved 2026-12-27T00:28:10.981Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone)"}
+{"id": "basecamp-1-077", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "basecamp-1-078", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-079", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-080", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-081", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-082", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-083", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-084", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-085", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-086", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-087", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-088", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-089", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-090", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-091", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-092", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-093", "mark": "true", "reason": "saved week2 check: 14 named of 74 counted answers."}
+{"id": "basecamp-1-094", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-095", "mark": "true", "reason": "saved week2 check: 14 named of 74 counted answers. 13 questions with the same counted AIs both weeks: 13 of 65 now, 16 of 65 last week."}
+{"id": "basecamp-1-096", "mark": "true", "reason": "Open work saved by then: Fixer changes 0, texts 2 (day-1 + weekly runs), Source Hunter drafts 1, listing sites 2."}
+{"id": "basecamp-1-097", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-098", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "basecamp-1-099", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-100", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-101", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-102", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-103", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-104", "mark": "true", "reason": "Day-1 Fixer run: changes 0, textsShown 1."}
+{"id": "basecamp-1-105", "mark": "true", "reason": "Saved day-1 hunt: pages 29, drafts 1; no new hunt in later weeks."}
+{"id": "basecamp-1-106", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-107", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-108", "mark": "true", "reason": "The saved Source Hunter item with a draft is for empyra.com (status new)."}
+{"id": "basecamp-1-109", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-110", "mark": "true", "reason": "Matches the saved draftTo for the empyra.com item."}
+{"id": "basecamp-1-111", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-112", "mark": "true", "reason": "Matches the saved draftSubject; the empyra.com item is titled 'Best Collaboration Tools for Remote Teams in 2026'."}
+{"id": "basecamp-1-113", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-114", "mark": "not settled", "reason": "Saved data has only the page title and competitorsNamed [Monday.com]; how the guide opens and its criteria are not saved."}
+{"id": "basecamp-1-115", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the description or 'famously straightforward'; the hunt item stores no facts/sources."}
+{"id": "basecamp-1-116", "mark": "true", "reason": "The saved empyra.com item lists competitorsNamed [Monday.com], so the guide names Monday.com."}
+{"id": "basecamp-1-117", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-118", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-119", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-120", "mark": "true", "reason": "Site basecamp.com matches the saved account site; the saved Source Hunter page says replies land in [test inbox: basecamp-1]."}
+{"id": "basecamp-1-121", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "basecamp-1-122", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "basecamp-1-123", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 14 named of 74 counted answers. Gemini named in 0 of 15 answers."}
+{"id": "basecamp-1-124", "mark": "true", "reason": "Week-2 Fixer run: changes 0, textsShown 1."}
+{"id": "basecamp-1-125", "mark": "true", "reason": "Card for the week-3 check: 15 questions, 5 AIs, saved 19 named of 73 counted answers."}
+{"id": "basecamp-1-126", "mark": "true", "reason": "Saved week-3 Fixer run: gapCount 1, one ownerAsk with why \"site_no_answer\"."}
+{"id": "basecamp-1-127", "mark": "true", "reason": "Saved week-3 Fixer ownerAsk (why \"site_no_answer\") for \"How does project program management software differ from regular project management tools?\", one of the 15 saved check questions."}
+{"id": "basecamp-1-128", "mark": "true", "reason": "The question is one of the saved check questions and is the saved Fixer site-no-answer ask."}
+{"id": "basecamp-1-129", "mark": "true", "reason": "Saved ownerAsk googleVolume 201000, measuredAt 2026-12-26."}
+{"id": "basecamp-1-130", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-131", "mark": "true", "reason": "Week-3 saved 19 named of 73; 12 questions with the same counted AIs: 18 of 60 now, 13 of 60 in week 2; 2 agreeing second asks with flips."}
+{"id": "basecamp-1-132", "mark": "not settled", "reason": "Checked: Perplexity named in week 2, not in week 3, second ask agreed; week-3 answer cites sonary.com. Not in saved data: the brands (Asana, ClickUp, Jira) the answer mentions."}
+{"id": "basecamp-1-133", "mark": "true", "reason": "Google AI not named in week 2, named in week 3, second ask agreed (True/True); week-3 answer cites meistertask.com."}
+{"id": "basecamp-1-134", "mark": "true", "reason": "Check saved 2026-12-27T02:20:40.373Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone); count matches saved check."}
+{"id": "basecamp-1-135", "mark": "true", "reason": "Check saved 2026-12-27T02:20:40.373Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone)"}
+{"id": "basecamp-1-136", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "basecamp-1-137", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-138", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-139", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-140", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-141", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-142", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-143", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-144", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-145", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-146", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-147", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-148", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-149", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-150", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-151", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "basecamp-1-152", "mark": "true", "reason": "saved week3 check: 19 named of 73 counted answers."}
+{"id": "basecamp-1-153", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-154", "mark": "true", "reason": "saved week3 check: 19 named of 73 counted answers. 12 questions with the same counted AIs both weeks: 18 of 60 now, 13 of 60 last week."}
+{"id": "basecamp-1-155", "mark": "true", "reason": "Open work saved by then: Fixer changes 0, texts 2 (day-1 + weekly runs), Source Hunter drafts 1, listing sites 2."}
+{"id": "basecamp-1-156", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "basecamp-1-157", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "basecamp-1-158", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-000", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-001", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-002", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-003", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 59 named of 74 counted answers."}
+{"id": "tally-1-004", "mark": "true", "reason": "Day-1 Fixer run: changes 0, textsShown 3."}
+{"id": "tally-1-005", "mark": "true", "reason": "Saved day-1 hunt: pages 14, drafts 1; no new hunt in later weeks."}
+{"id": "tally-1-006", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-007", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-008", "mark": "true", "reason": "The saved Source Hunter item with a draft is for businessnewsdaily.com (status new)."}
+{"id": "tally-1-009", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-010", "mark": "true", "reason": "Matches the saved draftTo for the businessnewsdaily.com item."}
+{"id": "tally-1-011", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-012", "mark": "true", "reason": "Matches the saved draftSubject of the businessnewsdaily.com item ('How to Create Online Forms')."}
+{"id": "tally-1-013", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-014", "mark": "not settled", "reason": "Jotform is in the saved item's competitorsNamed, but the 'last updated in October 2023' date is not in the saved data (title and URL only)."}
+{"id": "tally-1-015", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the product claims (free, no coding, unlimited forms and submissions, conditional logic, privacy); the hunt item stores no facts/sources."}
+{"id": "tally-1-016", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "tally-1-017", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-018", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-019", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-020", "mark": "true", "reason": "Site tally.so matches the saved account site; the saved Source Hunter page says replies land in [test inbox: tally-1]."}
+{"id": "tally-1-021", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "tally-1-022", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "tally-1-023", "mark": "true", "reason": "Day-1 check is the first saved check; saved 59 named of 74 counted answers."}
+{"id": "tally-1-024", "mark": "true", "reason": "Check saved 2026-12-26T22:21:51.457Z UTC; shown date is the calendar date in the market (United States); count matches saved check."}
+{"id": "tally-1-025", "mark": "true", "reason": "Check saved 2026-12-26T22:21:51.457Z UTC; shown date is the calendar date in the market (United States)"}
+{"id": "tally-1-026", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "tally-1-027", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-028", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-029", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-030", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-031", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-032", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-033", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-034", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-035", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-036", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-037", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-038", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-039", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-040", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-041", "mark": "true", "reason": "Each cell matches the saved day1 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-042", "mark": "true", "reason": "snapshot B (day-1 check): 59 named of 74 counted answers."}
+{"id": "tally-1-043", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-044", "mark": "true", "reason": "snapshot B (day-1 check): 59 named of 74 counted answers."}
+{"id": "tally-1-045", "mark": "true", "reason": "Open work saved by then: Fixer changes 0, texts 3 (day-1 runs), Source Hunter drafts 1, listing sites 2."}
+{"id": "tally-1-046", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-047", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "tally-1-048", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-049", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-050", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-051", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-052", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 59 named of 74 counted answers."}
+{"id": "tally-1-053", "mark": "true", "reason": "Day-1 Fixer run: changes 0, textsShown 3."}
+{"id": "tally-1-054", "mark": "true", "reason": "Saved day-1 hunt: pages 14, drafts 1; no new hunt in later weeks."}
+{"id": "tally-1-055", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-056", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-057", "mark": "true", "reason": "The saved Source Hunter item with a draft is for businessnewsdaily.com (status new)."}
+{"id": "tally-1-058", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-059", "mark": "true", "reason": "Matches the saved draftTo for the businessnewsdaily.com item."}
+{"id": "tally-1-060", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-061", "mark": "true", "reason": "Matches the saved draftSubject of the businessnewsdaily.com item ('How to Create Online Forms')."}
+{"id": "tally-1-062", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-063", "mark": "not settled", "reason": "Jotform is in the saved item's competitorsNamed, but the 'last updated in October 2023' date is not in the saved data (title and URL only)."}
+{"id": "tally-1-064", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the product claims (free, no coding, unlimited forms and submissions, conditional logic, privacy); the hunt item stores no facts/sources."}
+{"id": "tally-1-065", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "tally-1-066", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-067", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-068", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-069", "mark": "true", "reason": "Site tally.so matches the saved account site; the saved Source Hunter page says replies land in [test inbox: tally-1]."}
+{"id": "tally-1-070", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "tally-1-071", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "tally-1-072", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 55 named of 71 counted answers."}
+{"id": "tally-1-073", "mark": "true", "reason": "Saved week2 fixerWeek is kind \"full\", waiting 3, and no week2 Fixer run is saved; the 3 day-1 texts are open."}
+{"id": "tally-1-074", "mark": "true", "reason": "12 questions with the same counted AIs: 46 of 59 now, 48 of 59 on day 1; all 4 week-2 second asks differed (none confirmed); overall 55 of 71."}
+{"id": "tally-1-075", "mark": "true", "reason": "Check saved 2026-12-27T00:34:49.388Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone); count matches saved check."}
+{"id": "tally-1-076", "mark": "true", "reason": "Check saved 2026-12-27T00:34:49.388Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone)"}
+{"id": "tally-1-077", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "tally-1-078", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-079", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-080", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-081", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-082", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-083", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-084", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-085", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-086", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-087", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-088", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-089", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-090", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-091", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-092", "mark": "true", "reason": "Each cell matches the saved week2 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-093", "mark": "true", "reason": "saved week2 check: 55 named of 71 counted answers."}
+{"id": "tally-1-094", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-095", "mark": "true", "reason": "saved week2 check: 55 named of 71 counted answers. 12 questions with the same counted AIs both weeks: 46 of 59 now, 48 of 59 last week."}
+{"id": "tally-1-096", "mark": "true", "reason": "Open work saved by then: Fixer changes 0, texts 3 (day-1 + weekly runs), Source Hunter drafts 1, listing sites 2."}
+{"id": "tally-1-097", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-098", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "tally-1-099", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-100", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-101", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-102", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-103", "mark": "true", "reason": "Card for the day-1 check (snapshot A/B): 15 questions, 5 AIs, saved 59 named of 74 counted answers."}
+{"id": "tally-1-104", "mark": "true", "reason": "Day-1 Fixer run: changes 0, textsShown 3."}
+{"id": "tally-1-105", "mark": "true", "reason": "Saved day-1 hunt: pages 14, drafts 1; no new hunt in later weeks."}
+{"id": "tally-1-106", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-107", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-108", "mark": "true", "reason": "The saved Source Hunter item with a draft is for businessnewsdaily.com (status new)."}
+{"id": "tally-1-109", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-110", "mark": "true", "reason": "Matches the saved draftTo for the businessnewsdaily.com item."}
+{"id": "tally-1-111", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-112", "mark": "true", "reason": "Matches the saved draftSubject of the businessnewsdaily.com item ('How to Create Online Forms')."}
+{"id": "tally-1-113", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-114", "mark": "not settled", "reason": "Jotform is in the saved item's competitorsNamed, but the 'last updated in October 2023' date is not in the saved data (title and URL only)."}
+{"id": "tally-1-115", "mark": "not settled", "reason": "Matches the saved draftBody, but no saved source backs the product claims (free, no coding, unlimited forms and submissions, conditional logic, privacy); the hunt item stores no facts/sources."}
+{"id": "tally-1-116", "mark": "n/a", "reason": "A request in the draft; states no checkable fact."}
+{"id": "tally-1-117", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-118", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-119", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-120", "mark": "true", "reason": "Site tally.so matches the saved account site; the saved Source Hunter page says replies land in [test inbox: tally-1]."}
+{"id": "tally-1-121", "mark": "true", "reason": "The saved Source Hunter page says the site must be shown to be yours once before an email goes out; the drafted item is still status \"new\" (nothing sent)."}
+{"id": "tally-1-122", "mark": "true", "reason": "Saved timesCited for the drafted page is 1."}
+{"id": "tally-1-123", "mark": "true", "reason": "Card for the week-2 check: 15 questions, 5 AIs, saved 55 named of 71 counted answers."}
+{"id": "tally-1-124", "mark": "true", "reason": "Card for the week-3 check: 15 questions, 5 AIs, saved 58 named of 71 counted answers."}
+{"id": "tally-1-125", "mark": "true", "reason": "Saved week3 fixerWeek is kind \"full\", waiting 3, and no week3 Fixer run is saved; the 3 day-1 texts are open."}
+{"id": "tally-1-126", "mark": "true", "reason": "Week-3 saved 58 named of 71; 11 questions with the same counted AIs: 40 of 53 now, 37 of 53 in week 2; confirmed changes exist."}
+{"id": "tally-1-127", "mark": "true", "reason": "Gemini named in week 2, not in week 3, second ask agreed (False/False)."}
+{"id": "tally-1-128", "mark": "true", "reason": "Google AI not named in week 2, named in week 3, second ask agreed; Google AI also flipped to named on \"What is a good free online survey maker?\" with an agreeing second ask."}
+{"id": "tally-1-129", "mark": "true", "reason": "ChatGPT not named in week 2, named in week 3, second ask agreed; week-3 answer cites tally.so (own site)."}
+{"id": "tally-1-130", "mark": "true", "reason": "Check saved 2026-12-27T02:31:58.746Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone); count matches saved check."}
+{"id": "tally-1-131", "mark": "true", "reason": "Check saved 2026-12-27T02:31:58.746Z UTC; shown date is the calendar date in the market (United States) (US: still 26 Dec in every US time zone)"}
+{"id": "tally-1-132", "mark": "n/a", "reason": "Table header row; states no fact."}
+{"id": "tally-1-133", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-134", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-135", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-136", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-137", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-138", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-139", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-140", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-141", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-142", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-143", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-144", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-145", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-146", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-147", "mark": "true", "reason": "Each cell matches the saved week3 reading for this question (productNamed per AI, not-counted reason, and second ask where shown)."}
+{"id": "tally-1-148", "mark": "true", "reason": "saved week3 check: 58 named of 71 counted answers."}
+{"id": "tally-1-149", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-150", "mark": "true", "reason": "saved week3 check: 58 named of 71 counted answers. 11 questions with the same counted AIs both weeks: 40 of 53 now, 37 of 53 last week."}
+{"id": "tally-1-151", "mark": "true", "reason": "Open work saved by then: Fixer changes 0, texts 3 (day-1 + weekly runs), Source Hunter drafts 1, listing sites 2."}
+{"id": "tally-1-152", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}
+{"id": "tally-1-153", "mark": "true", "reason": "Weekly checks are saved for week 2 and week 3 (lateReads kind \"weekly\") and weekly e-mails arrived; onboarding chose e-mail delivery (\"Email is enough\")."}
+{"id": "tally-1-154", "mark": "n/a", "reason": "Fixed heading/greeting/sign-off; states no fact."}

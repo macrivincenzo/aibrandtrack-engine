@@ -1,0 +1,1665 @@
+{
+ "A": {
+  "label": "A",
+  "takenAt": "2026-12-26T20:17:34Z",
+  "checks": [
+   {
+    "analysisId": "2a898fb7-f46e-4e20-ac3c-e8a70a3d1962",
+    "savedAt": "2026-12-26T19:40:07.971Z",
+    "answers": 71,
+    "named": 41,
+    "countedWith": "4:away@awaytravel.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "away-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:38:07.202Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-01",
+      "engine": "Claude",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:37:48.209Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:37:45.836Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-03",
+      "engine": "Gemini",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:39:03.630Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-04",
+      "engine": "ChatGPT",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:56.811Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-05",
+      "engine": "Claude",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:46.757Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-06",
+      "engine": "Perplexity",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:44.011Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-07",
+      "engine": "Gemini",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:38:37.466Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-08",
+      "engine": "Google AI Overviews",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:45.512Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-09",
+      "engine": "ChatGPT",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:38:07.475Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-10",
+      "engine": "Claude",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:37:53.152Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-11",
+      "engine": "Perplexity",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:37:51.466Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-12",
+      "engine": "Gemini",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:38:12.354Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x13-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-13",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:02.129Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-14",
+      "engine": "Claude",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:08.844Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-15",
+      "engine": "Perplexity",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:37:58.709Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-16",
+      "engine": "Gemini",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:06.960Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-17",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:39:40.787Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-18",
+      "engine": "ChatGPT",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:07.522Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-19",
+      "engine": "Claude",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:05.367Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-20",
+      "engine": "Perplexity",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:37:58.042Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-21",
+      "engine": "Gemini",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:12.197Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x22-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-22",
+      "engine": "ChatGPT",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:09.669Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-23",
+      "engine": "Claude",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:04.239Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-24",
+      "engine": "Perplexity",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:04.899Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-25",
+      "engine": "Gemini",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:10.040Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-26",
+      "engine": "Google AI Overviews",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:18.392Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-27",
+      "engine": "ChatGPT",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:02.482Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-28",
+      "engine": "Claude",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:14.645Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-29",
+      "engine": "Perplexity",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:11.742Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-30",
+      "engine": "Gemini",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:18.832Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-31",
+      "engine": "Google AI Overviews",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:04.219Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-32",
+      "engine": "ChatGPT",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:59.192Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-33",
+      "engine": "Claude",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:30.930Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-34",
+      "engine": "Perplexity",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:17.882Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-35",
+      "engine": "Gemini",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:39:20.184Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-36",
+      "engine": "Google AI Overviews",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:29.792Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-37",
+      "engine": "ChatGPT",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:39:14.326Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-38",
+      "engine": "Claude",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:26.332Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-39",
+      "engine": "Perplexity",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:21.006Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-40",
+      "engine": "Gemini",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:33.288Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-41",
+      "engine": "Google AI Overviews",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:16.621Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-42",
+      "engine": "ChatGPT",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:23.158Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-43",
+      "engine": "Claude",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:37.974Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-44",
+      "engine": "Perplexity",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:33.841Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-45",
+      "engine": "Gemini",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:35.334Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-46",
+      "engine": "Google AI Overviews",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:17.831Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-47",
+      "engine": "ChatGPT",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:37.802Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-48",
+      "engine": "Claude",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:43.942Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-49",
+      "engine": "Perplexity",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:39.804Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-50",
+      "engine": "Gemini",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:32.835Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-51",
+      "engine": "Google AI Overviews",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:23.406Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-52",
+      "engine": "ChatGPT",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:43.615Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-53",
+      "engine": "Claude",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:44.961Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-54",
+      "engine": "Perplexity",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:42.067Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-55",
+      "engine": "Gemini",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:39.138Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-56",
+      "engine": "Google AI Overviews",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:39:24.463Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-57",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.228Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-58",
+      "engine": "Claude",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:56.492Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-59",
+      "engine": "Perplexity",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.415Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-60",
+      "engine": "Gemini",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.104Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-61",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:38.845Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-62",
+      "engine": "ChatGPT",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:53.310Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-63",
+      "engine": "Claude",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:39:00.004Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-64",
+      "engine": "Perplexity",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:52.039Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-65",
+      "engine": "Gemini",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:53.758Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-66",
+      "engine": "Google AI Overviews",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:40:07.832Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-67",
+      "engine": "ChatGPT",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:58.139Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-68",
+      "engine": "Claude",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:59.471Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-69",
+      "engine": "Perplexity",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:55.158Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-70",
+      "engine": "Gemini",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:39:03.374Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x71-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "B": {
+  "label": "B",
+  "takenAt": "2026-12-26T19:43:48Z",
+  "checks": [
+   {
+    "analysisId": "2a898fb7-f46e-4e20-ac3c-e8a70a3d1962",
+    "savedAt": "2026-12-26T19:40:07.971Z",
+    "answers": 71,
+    "named": 41,
+    "countedWith": "4:away@awaytravel.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "away-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:38:07.202Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-01",
+      "engine": "Claude",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:37:48.209Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:37:45.836Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-03",
+      "engine": "Gemini",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:39:03.630Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-04",
+      "engine": "ChatGPT",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:56.811Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-05",
+      "engine": "Claude",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:46.757Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-06",
+      "engine": "Perplexity",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:44.011Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-07",
+      "engine": "Gemini",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:38:37.466Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-08",
+      "engine": "Google AI Overviews",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:45.512Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-09",
+      "engine": "ChatGPT",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:38:07.475Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-10",
+      "engine": "Claude",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:37:53.152Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-11",
+      "engine": "Perplexity",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:37:51.466Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-12",
+      "engine": "Gemini",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:38:12.354Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x13-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-13",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:02.129Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-14",
+      "engine": "Claude",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:08.844Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-15",
+      "engine": "Perplexity",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:37:58.709Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-16",
+      "engine": "Gemini",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:06.960Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-17",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:39:40.787Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-18",
+      "engine": "ChatGPT",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:07.522Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-19",
+      "engine": "Claude",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:05.367Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-20",
+      "engine": "Perplexity",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:37:58.042Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-21",
+      "engine": "Gemini",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:12.197Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x22-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-22",
+      "engine": "ChatGPT",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:09.669Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-23",
+      "engine": "Claude",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:04.239Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-24",
+      "engine": "Perplexity",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:04.899Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-25",
+      "engine": "Gemini",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:10.040Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-26",
+      "engine": "Google AI Overviews",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:18.392Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-27",
+      "engine": "ChatGPT",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:02.482Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-28",
+      "engine": "Claude",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:14.645Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-29",
+      "engine": "Perplexity",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:11.742Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-30",
+      "engine": "Gemini",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:18.832Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-31",
+      "engine": "Google AI Overviews",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:04.219Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-32",
+      "engine": "ChatGPT",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:59.192Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-33",
+      "engine": "Claude",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:30.930Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-34",
+      "engine": "Perplexity",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:17.882Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-35",
+      "engine": "Gemini",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:39:20.184Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-36",
+      "engine": "Google AI Overviews",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:29.792Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-37",
+      "engine": "ChatGPT",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:39:14.326Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-38",
+      "engine": "Claude",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:26.332Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-39",
+      "engine": "Perplexity",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:21.006Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-40",
+      "engine": "Gemini",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:33.288Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-41",
+      "engine": "Google AI Overviews",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:16.621Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-42",
+      "engine": "ChatGPT",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:23.158Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-43",
+      "engine": "Claude",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:37.974Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-44",
+      "engine": "Perplexity",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:33.841Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-45",
+      "engine": "Gemini",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:35.334Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-46",
+      "engine": "Google AI Overviews",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:17.831Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-47",
+      "engine": "ChatGPT",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:37.802Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-48",
+      "engine": "Claude",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:43.942Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-49",
+      "engine": "Perplexity",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:39.804Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-50",
+      "engine": "Gemini",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:32.835Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-51",
+      "engine": "Google AI Overviews",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:23.406Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-52",
+      "engine": "ChatGPT",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:43.615Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-53",
+      "engine": "Claude",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:44.961Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-54",
+      "engine": "Perplexity",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:42.067Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-55",
+      "engine": "Gemini",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:39.138Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-56",
+      "engine": "Google AI Overviews",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:39:24.463Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-57",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.228Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-58",
+      "engine": "Claude",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:56.492Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-59",
+      "engine": "Perplexity",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.415Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-60",
+      "engine": "Gemini",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.104Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-61",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:38.845Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-62",
+      "engine": "ChatGPT",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:53.310Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-63",
+      "engine": "Claude",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:39:00.004Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-64",
+      "engine": "Perplexity",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:52.039Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-65",
+      "engine": "Gemini",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:53.758Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-66",
+      "engine": "Google AI Overviews",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:40:07.832Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-67",
+      "engine": "ChatGPT",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:58.139Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-68",
+      "engine": "Claude",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:59.471Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-69",
+      "engine": "Perplexity",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:55.158Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-70",
+      "engine": "Gemini",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:39:03.374Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x71-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     }
+    ]
+   }
+  ],
+  "shortName": [],
+  "dayOneEmailArrivedAt": "2026-12-26T19:42:57Z",
+  "secondsAfterArrival": 51.0,
+  "within10Minutes": true,
+  "note": "B is the 2-minute automatic snapshot (auto) nearest after the e-mail arrived."
+ },
+ "C": {
+  "label": "C",
+  "takenAt": "2026-12-26T23:16:29Z",
+  "checks": [
+   {
+    "analysisId": "2a898fb7-f46e-4e20-ac3c-e8a70a3d1962",
+    "savedAt": "2026-12-26T19:40:07.971Z",
+    "answers": 71,
+    "named": 41,
+    "countedWith": "4:away@awaytravel.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "away-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:38:07.202Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-01",
+      "engine": "Claude",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:37:48.209Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:37:45.836Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-03",
+      "engine": "Gemini",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": "2026-12-26T19:39:03.630Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best carry-on luggage size suitcase for most airlines?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-04",
+      "engine": "ChatGPT",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:56.811Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-05",
+      "engine": "Claude",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:46.757Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-06",
+      "engine": "Perplexity",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:44.011Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-07",
+      "engine": "Gemini",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:38:37.466Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-08",
+      "engine": "Google AI Overviews",
+      "question": "What size of carry-on luggage do most US airlines allow?",
+      "savedAt": "2026-12-26T19:37:45.512Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-09",
+      "engine": "ChatGPT",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:38:07.475Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-10",
+      "engine": "Claude",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:37:53.152Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-11",
+      "engine": "Perplexity",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:37:51.466Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-12",
+      "engine": "Gemini",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": "2026-12-26T19:38:12.354Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x13-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-13",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:02.129Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-14",
+      "engine": "Claude",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:08.844Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-15",
+      "engine": "Perplexity",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:37:58.709Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-16",
+      "engine": "Gemini",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:38:06.960Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-17",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+      "savedAt": "2026-12-26T19:39:40.787Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-18",
+      "engine": "ChatGPT",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:07.522Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-19",
+      "engine": "Claude",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:05.367Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-20",
+      "engine": "Perplexity",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:37:58.042Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-21",
+      "engine": "Gemini",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": "2026-12-26T19:38:12.197Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x22-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best checked luggage to buy right now?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "away-1-22",
+      "engine": "ChatGPT",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:09.669Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-23",
+      "engine": "Claude",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:04.239Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-24",
+      "engine": "Perplexity",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:04.899Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-25",
+      "engine": "Gemini",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:10.040Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-26",
+      "engine": "Google AI Overviews",
+      "question": "Which checked luggage size is best for most travelers, and which brands make it?",
+      "savedAt": "2026-12-26T19:38:18.392Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-27",
+      "engine": "ChatGPT",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:02.482Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-28",
+      "engine": "Claude",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:14.645Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-29",
+      "engine": "Perplexity",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:11.742Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-30",
+      "engine": "Gemini",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:18.832Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-31",
+      "engine": "Google AI Overviews",
+      "question": "What are the maximum dimensions for checked luggage on US airlines?",
+      "savedAt": "2026-12-26T19:38:04.219Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-32",
+      "engine": "ChatGPT",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:59.192Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-33",
+      "engine": "Claude",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:30.930Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-34",
+      "engine": "Perplexity",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:17.882Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-35",
+      "engine": "Gemini",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:39:20.184Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-36",
+      "engine": "Google AI Overviews",
+      "question": "Which carry-on luggage specs matter most, and which brands meet them?",
+      "savedAt": "2026-12-26T19:38:29.792Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-37",
+      "engine": "ChatGPT",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:39:14.326Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-38",
+      "engine": "Claude",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:26.332Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-39",
+      "engine": "Perplexity",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:21.006Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-40",
+      "engine": "Gemini",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:33.288Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-41",
+      "engine": "Google AI Overviews",
+      "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "savedAt": "2026-12-26T19:38:16.621Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-42",
+      "engine": "ChatGPT",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:23.158Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-43",
+      "engine": "Claude",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:37.974Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-44",
+      "engine": "Perplexity",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:33.841Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-45",
+      "engine": "Gemini",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:35.334Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-46",
+      "engine": "Google AI Overviews",
+      "question": "Carry on luggage, what size is too big for the overhead bin?",
+      "savedAt": "2026-12-26T19:38:17.831Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-47",
+      "engine": "ChatGPT",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:37.802Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-48",
+      "engine": "Claude",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:43.942Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-49",
+      "engine": "Perplexity",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:39.804Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-50",
+      "engine": "Gemini",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:32.835Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-51",
+      "engine": "Google AI Overviews",
+      "question": "Which brands offer the best luggage sizes for checked bags?",
+      "savedAt": "2026-12-26T19:38:23.406Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-52",
+      "engine": "ChatGPT",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:43.615Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-53",
+      "engine": "Claude",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:44.961Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-54",
+      "engine": "Perplexity",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:42.067Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-55",
+      "engine": "Gemini",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:38:39.138Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-56",
+      "engine": "Google AI Overviews",
+      "question": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+      "savedAt": "2026-12-26T19:39:24.463Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-57",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.228Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-58",
+      "engine": "Claude",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:56.492Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-59",
+      "engine": "Perplexity",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.415Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-60",
+      "engine": "Gemini",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:49.104Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-61",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+      "savedAt": "2026-12-26T19:38:38.845Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-62",
+      "engine": "ChatGPT",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:53.310Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-63",
+      "engine": "Claude",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:39:00.004Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-64",
+      "engine": "Perplexity",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:52.039Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-65",
+      "engine": "Gemini",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:38:53.758Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-66",
+      "engine": "Google AI Overviews",
+      "question": "Which suitcase brands meet airline specifications for carry on luggage?",
+      "savedAt": "2026-12-26T19:40:07.832Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-67",
+      "engine": "ChatGPT",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:58.139Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-68",
+      "engine": "Claude",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:59.471Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-69",
+      "engine": "Perplexity",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:38:55.158Z",
+      "productNamed": false
+     },
+     {
+      "id": "away-1-70",
+      "engine": "Gemini",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": "2026-12-26T19:39:03.374Z",
+      "productNamed": true
+     },
+     {
+      "id": "away-1-x71-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "sameAnswersAndCounts": true,
+ "weekEnd": {
+  "week2": {
+   "label": "wk2-end",
+   "takenAt": "2026-12-27T01:09:27Z",
+   "analysisId": "d4ccbb7e-4c61-47c5-a3fa-e983bef0c96b",
+   "answers": 70,
+   "named": 39,
+   "countedWith": "4:away@awaytravel.com",
+   "lateReads": null
+  },
+  "week3": {
+   "label": "end",
+   "takenAt": "2026-12-27T03:00:14Z",
+   "analysisId": "019b42d3-a665-4bf0-8bed-c9eb22efdcbf",
+   "answers": 72,
+   "named": 42,
+   "countedWith": "4:away@awaytravel.com",
+   "lateReads": null
+  }
+ }
+}

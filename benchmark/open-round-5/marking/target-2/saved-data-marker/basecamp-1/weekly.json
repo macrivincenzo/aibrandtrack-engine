@@ -1,0 +1,1205 @@
+{
+ "week2": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":1,\"source_hunts\":1,\"source_hunt_items\":29}}",
+  "shiftAt": "2026-12-27T00:25:21Z",
+  "checkNowPressedAt": "2026-12-27T00:25:21Z",
+  "runResponse": {
+   "testCallCut": "upstream request failed"
+  },
+  "runResponseAt": "2026-12-27T00:30:21Z",
+  "poll": [
+   "2026-12-27T00:26:22Z read 1: 0 1 1",
+   "2026-12-27T00:27:24Z read 2: 0 1 1",
+   "2026-12-27T00:28:25Z read 3: 1 2 1",
+   "2026-12-27T00:29:27Z read 4: 1 2 1",
+   "2026-12-27T00:30:28Z read 5: 1 2 1"
+  ],
+  "log": [
+   "2026-12-27T00:25:21Z basecamp-1 week2 before: weekly fixer hunts = 0 1 1",
+   "2026-12-27T00:25:21Z basecamp-1 week2 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":1,\"source_hunts\":1,\"source_hunt_items\":29}}",
+   "2026-12-27T00:25:21Z basecamp-1 week2 Check now pressed (POST run)",
+   "2026-12-27T00:30:28Z basecamp-1 week2 after 5 min: weekly fixer hunts = 1 2 1; response: upstream request failed",
+   "2026-12-27T00:31:18Z basecamp-1 week2 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "0f3b1b35-518d-4e36-abc1-2eb4c5179d5a",
+  "savedAt": "2026-12-27T00:28:10.981Z",
+  "questions": [
+   "What is the best project management software right now?",
+   "Which software for project management is the easiest for a team to learn?",
+   "Can you recommend a project management tool software that keeps everything in one place?",
+   "What project tracking management software works well for following tasks and deadlines?",
+   "Which software project management tool do development teams like most?",
+   "What is the best agile software project management option?",
+   "Which project management platform would you recommend for coordinating several teams?",
+   "What is a good cloud based project management platform?",
+   "Can you recommend team collaboration software that combines chat, files, and tasks?",
+   "What is the best team collaboration software for remote teams?",
+   "Which team collaboration and productivity software solutions are worth looking at?",
+   "Is there a free project management platform that is actually good?",
+   "How does project program management software differ from regular project management tools?",
+   "What features do project management software tools usually include?",
+   "How does a platform for project management help teams communicate better?"
+  ],
+  "brandNameUsed": "Basecamp",
+  "brandCountedWith": "4:basecamp@basecamp.com",
+  "aliasesCountedWith": [],
+  "productNamed": 14,
+  "productAnswers": 74,
+  "notCounted": {
+   "Google showed no AI Overview": 0,
+   "the read failed": 1
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which team collaboration and productivity software solutions are worth looking at?",
+    "why": "the read failed"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 74,
+    "mentioned": 14
+   },
+   "confirmedOnly": {
+    "answered": 74,
+    "reverted": 8,
+    "mentioned": 16
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "basecamp-1-week2-ask2-00",
+    "engine": "ChatGPT",
+    "question": "Which team collaboration and productivity software solutions are worth looking at?",
+    "at": "2026-12-27T00:27:28.569Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": [
+     "https://slack.com/",
+     "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+     "https://asana.com/",
+     "https://monday.com/",
+     "https://clickup.com/",
+     "https://www.notion.com/",
+     "https://trello.com/",
+     "https://workspace.google.com/",
+     "https://miro.com/",
+     "https://www.zoom.com/",
+     "https://www.atlassian.com/software/jira",
+     "https://basecamp.com/",
+     "https://asana.com/resources/best-team-collaboration-software?utm_source=chatgpt.com",
+     "https://www.guideflow.com/blog/team-productivity-software?utm_source=chatgpt.com",
+     "https://ones.com/blog/solution-guide/best-team-collaboration-software-2026-2/?utm_source=chatgpt.com"
+    ]
+   },
+   {
+    "id": "basecamp-1-week2-ask2-01",
+    "engine": "Claude",
+    "question": "What is a good cloud based project management platform?",
+    "at": "2026-12-27T00:27:28.570Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": [
+     "https://Monday.com"
+    ]
+   },
+   {
+    "id": "basecamp-1-week2-ask2-02",
+    "engine": "Claude",
+    "question": "How does project program management software differ from regular project management tools?",
+    "at": "2026-12-27T00:27:28.570Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": [
+     "https://Monday.com"
+    ]
+   },
+   {
+    "id": "basecamp-1-week2-ask2-03",
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a project management tool software that keeps everything in one place?",
+    "at": "2026-12-27T00:27:28.571Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": null,
+    "agreed": false,
+    "citedPages": []
+   },
+   {
+    "id": "basecamp-1-week2-ask2-04",
+    "engine": "ChatGPT",
+    "question": "How does project program management software differ from regular project management tools?",
+    "at": "2026-12-27T00:27:28.571Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": []
+   }
+  ],
+  "fixerRuns": [
+   {
+    "fixRunId": "4097eb9b-5d26-4f59-8d96-965e4e3fffb1",
+    "ranAt": "2026-12-27T00:30:41.347Z",
+    "complete": false,
+    "gapCount": 6,
+    "textsShown": 1,
+    "changes": 0,
+    "stopped": 1,
+    "removed": 0,
+    "naming": "some",
+    "noText": [
+     "I couldn’t find the answer to one question on the pages of your site I read, so I didn’t write a text for it.",
+     "I held back one text because I could not find where every sentence in it comes from.",
+     "I held back 2 texts because they would have made something look free that your pricing page says costs money."
+    ],
+    "asks": [
+     "What would you tell a customer who asks: \"How does project program management software differ from regular project management tools?\"",
+     "Which figures can you show for \"How does a platform for project management help teams communicate better?\" (prices, sizes, times), and where on your site?",
+     "What would you tell a customer who asks: \"What features do project management software tools usually include?\"",
+     "What would you tell a customer who asks: \"Is there a free project management platform that is actually good?\""
+    ],
+    "doorOk": true,
+    "doorProblems": [],
+    "openCount": 1,
+    "draftCount": 1,
+    "readOutcomes": {
+     "ok": 12,
+     "other": 0,
+     "direct": 1,
+     "noTime": 0,
+     "rate429": 0,
+     "refused": 0,
+     "timeout": 0,
+     "noBudget": 0,
+     "credits402": 0,
+     "retries429": 0,
+     "directAfter402": 0
+    },
+    "seconds": 149,
+    "counts": {
+     "noText": {
+      "stopped_price": 2,
+      "site_no_answer": 1,
+      "stopped_number": 1,
+      "stopped_sentence": 1
+     },
+     "places": {
+      "free": 2,
+      "tried": 7,
+      "judged": 7,
+      "resting": 1,
+      "waiting": 1,
+      "extraJudged": 0,
+      "questionsLeftOut": 15
+     },
+     "stages": {
+      "door": "checked",
+      "gaps": "checked",
+      "abandoned": []
+     },
+     "fetches": 25,
+     "scrapes": 13,
+     "stopped": 1,
+     "llmCalls": 23,
+     "mapCalls": 0,
+     "mapLinks": 0,
+     "ownerAsks": [
+      {
+       "why": "site_no_answer",
+       "term": "project program management software",
+       "prompt": "How does project program management software differ from regular project management tools?",
+       "questions": [
+        "What would you tell a customer who asks: \"How does project program management software differ from regular project management tools?\""
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 201000
+      },
+      {
+       "why": "stopped_sentence",
+       "term": "platform for project management",
+       "prompt": "How does a platform for project management help teams communicate better?",
+       "questions": [
+        "Which figures can you show for \"How does a platform for project management help teams communicate better?\" (prices, sizes, times), and where on your site?"
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 6600
+      },
+      {
+       "why": "stopped_sentence",
+       "term": "project management software tools",
+       "prompt": "What features do project management software tools usually include?",
+       "questions": [
+        "What would you tell a customer who asks: \"What features do project management software tools usually include?\""
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 12100
+      },
+      {
+       "why": "stopped_sentence",
+       "term": "free project management platform",
+       "prompt": "Is there a free project management platform that is actually good?",
+       "questions": [
+        "What would you tell a customer who asks: \"Is there a free project management platform that is actually good?\""
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 70
+      }
+     ],
+     "pagesFrom": "sitemap",
+     "soldCheck": "no_model_call",
+     "duplicates": null,
+     "numberStops": [
+      {
+       "stops": [
+        {
+         "block": 3,
+         "quote": "## Pro, $79/mo\n\nA great place to start ... **Multiple tools per project**?Add multiple message boards, chat rooms, card tables, or other tools to a single project.",
+         "numbers": [
+          "79"
+         ],
+         "sentence": "Our Pro plan, at $79/mo, lets you add multiple message boards, chat rooms, card tables, or other tools to a single project.",
+         "blockText": "Pricing page\n# Trying is believing. Sign up free, today.\n\n**01234567890123456789,012345678901234567890123456789 people are working in Basecamp right now.** You’re in good company.\n\n** Basecamp Personal** \\\n\\\n**One project, free forever.** Invite up to 3 people. Limited, but plenty for personal use.\\\n\\\nGet one project free\\\n\\\nNeed more projects? Upgrade to a business package anytime. ** Basecamp Business** \\\n\\\n**Unlimited projects, unlimited people, every feature we offer.** Try it all, risk free.\\\n\\\nStart a 30-day free trial. Unlimited use.\\\n\\\nPick a package when your trial ends. Pricing listed below.\n\n**Business packages & pricing:** When your trial is up, you can choose whichever package fits you best, or just move on. Zero obligation, no risk.\n\n| Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users | Everything you need to run a handful of concurrent projects with a few people. Multiple tools per project, templates, and time tracking are not included in Freelancer. |\n| Pro$79/mo | **8 projects** 25 GB storage Includes up to 10 users | Everything in Freelancer, **plus more projects, 2x the people, 2.5x the storage.** Also includes multiple tools per projectAdd multiple message boards, chat rooms, card tables, or other tools to a single project., and templatesCreate reusable project and to-do list templates with the same structure, workflows, and setup across projects.. |\n| Pro Plus$99/mo | **12 projects** 100 GB storage Includes up to 15 users | Everything in Pro, **plus more projects, more people, 4x the storage.** Also includes time trackingTrack hours/time spent working on projects.. |\n| Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users** | Everything in Pro Plus, **plus UNLIMITED projects, UNLIMITED people, 10x MORE storage.** Also includes enhanced admin controlsGives account owners and admins greater control over access, permissions, and more., priority 24/7/365 supportJump to the front of the queue when you contact support., personal onboardingOne of our experts is happy to walk your team through Basecamp to get you up to speed., and an annual billing option by check or wireAnnual billing by check, ACH, wire, or credit card.. |\n\nFree1 projectFreelancer3 projects, 10 GBPro Not sure? Start here8 projects, 25 GBPro Plus The sweet spot12 projects, 100 GBPro UnlimitedUnlimited projects, 1 TB\n\n## Free\n\nOne free project for personal use.\n\nSign up free\n\n- 1 project\n?The free package is limited to one project. You can always upgrade for more.\n- 1 GB storage space\n?You can upgrade if you ever need more file storage.\n- 3 users max\n- Bring your own AI agents\n?CLI access and skills for AI agents you run on your computer.\n- ChatGPT and Claude AI connectors\n?Official Basecamp support for ChatGPT, Claude, and AI agents with full MCP support.\n- Project templates\n- Multiple tools per project\n- Time tracking\n- Enhanced admin features\n\n## Freelancer, $29/mo\n\nGet organized, impress y",
+         "quoteFound": false
+        }
+       ],
+       "prompt": "Can you recommend a project management tool software that keeps everything in one place?"
+      }
+     ],
+     "questionLog": [
+      {
+       "step": "resting",
+       "prompt": "What project tracking management software works well for following tasks and deadlines?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best agile software project management option?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which project management platform would you recommend for coordinating several teams?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best team collaboration software for remote teams?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What features do project management software tools usually include?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which software project management tool do development teams like most?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Is there a free project management platform that is actually good?"
+      },
+      {
+       "why": "stopped_sentence",
+       "page": "https://basecamp.com/features",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "How does a platform for project management help teams communicate better?",
+       "missing": [
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "why": "stopped_price",
+       "page": "https://basecamp.com/",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "What is a good cloud based project management platform?",
+       "missing": [
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "why": "site_no_answer",
+       "page": null,
+       "step": "no_text",
+       "round": 1,
+       "prompt": "How does project program management software differ from regular project management tools?",
+       "missing": [
+        "no_page"
+       ],
+       "siteAnswers": false
+      },
+      {
+       "why": "stopped_price",
+       "page": "https://basecamp.com/",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "What is the best project management software right now?",
+       "missing": [
+        "no_plain_answer",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which team collaboration and productivity software solutions are worth looking at?"
+      },
+      {
+       "why": "stopped_number",
+       "page": "https://basecamp.com/features",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "Can you recommend a project management tool software that keeps everything in one place?",
+       "missing": [
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "page": "https://basecamp.com/features",
+       "step": "written",
+       "round": 1,
+       "prompt": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+       "missing": [
+        "no_plain_answer",
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "step": "not_judged",
+       "prompt": "Which software for project management is the easiest for a team to learn?"
+      }
+     ],
+     "triedNoText": [
+      {
+       "why": "stopped_sentence",
+       "prompt": "How does a platform for project management help teams communicate better?"
+      },
+      {
+       "why": "stopped_price",
+       "prompt": "What is a good cloud based project management platform?"
+      },
+      {
+       "why": "site_no_answer",
+       "prompt": "How does project program management software differ from regular project management tools?"
+      },
+      {
+       "why": "stopped_price",
+       "prompt": "What is the best project management software right now?"
+      },
+      {
+       "why": "stopped_number",
+       "prompt": "Can you recommend a project management tool software that keeps everything in one place?"
+      }
+     ],
+     "siteNoAnswer": [
+      "How does project program management software differ from regular project management tools?"
+     ],
+     "stoppedSentences": 3,
+     "sentenceRejections": [
+      {
+       "kept": false,
+       "prompt": "How does a platform for project management help teams communicate better?",
+       "details": [
+        {
+         "why": "condition dropped: up to",
+         "block": 2,
+         "quote": "Message Boards replace email. Announcements and discussions live as posts, with every reply attached right below.",
+         "attempt": 1,
+         "foundIn": 1,
+         "heading": false,
+         "sentence": "In Basecamp, Message Boards replace email, and announcements and discussions live as posts with every reply attached right below."
+        },
+        {
+         "why": "heading asks a question the text does not answer",
+         "block": null,
+         "quote": null,
+         "attempt": 1,
+         "foundIn": null,
+         "heading": true,
+         "sentence": "How does a platform for project management help teams communicate better?"
+        },
+        {
+         "why": "condition dropped: up to",
+         "block": 2,
+         "quote": "Announcements and discussions live as posts, with every reply attached right below.",
+         "attempt": 2,
+         "foundIn": 1,
+         "heading": false,
+         "sentence": "Announcements and discussions live as posts, with every reply attached right below."
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://basecamp.com/features",
+         "kind": "page",
+         "chars": 9054
+        },
+        {
+         "n": 2,
+         "url": "https://basecamp.com/features",
+         "kind": "page",
+         "chars": 199
+        },
+        {
+         "n": 3,
+         "url": "https://basecamp.com/pricing",
+         "kind": "page",
+         "chars": 6012
+        },
+        {
+         "n": 4,
+         "url": "https://baserow.io/blog/best-collaborative-project-management-software",
+         "kind": "source",
+         "chars": 1551
+        },
+        {
+         "n": 5,
+         "url": "https://www.kantata.com/blog/article/seamless-communication-with-team-collaboration-tools",
+         "kind": "source",
+         "chars": 1570
+        },
+        {
+         "n": 6,
+         "url": "https://basecamp.com",
+         "kind": "company",
+         "chars": 29
+        }
+       ],
+       "sentences": [
+        "In Basecamp, Message Boards replace email, and announcements and discussions live as posts with every reply attached right below. [condition dropped: up to; quote \"Message Boards replace email. Announcements and discussions live as posts, with every reply attached right below.\" (block 2)]",
+        "How does a platform for project management help teams communicate better? [heading asks a question the text does not answer]",
+        "Announcements and discussions live as posts, with every reply attached right below. [condition dropped: up to; quote \"Announcements and discussions live as posts, with every reply attached right below.\" (block 2)]"
+       ]
+      },
+      {
+       "kept": false,
+       "prompt": "What is a good cloud based project management platform?",
+       "details": [
+        {
+         "why": "negation differs where the quote stands",
+         "block": 3,
+         "quote": "Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users",
+         "attempt": 1,
+         "foundIn": 3,
+         "heading": false,
+         "sentence": "The Freelancer package costs $29/mo for 3 projects, 10 GB storage and up to 5 users."
+        },
+        {
+         "why": "condition dropped: when you",
+         "block": 3,
+         "quote": "Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**",
+         "attempt": 1,
+         "foundIn": 3,
+         "heading": false,
+         "sentence": "Pro Unlimited costs $199/mo, billed annually, for unlimited projects, 1 TB of storage and unlimited users."
+        },
+        {
+         "why": "condition dropped: Start a 30-day free trial",
+         "block": 3,
+         "quote": "**Unlimited projects, unlimited people, every feature we offer.**",
+         "attempt": 2,
+         "foundIn": 3,
+         "heading": false,
+         "sentence": "Basecamp Business gives you unlimited projects, unlimited people and every feature we offer."
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://basecamp.com/",
+         "kind": "page",
+         "chars": 9006
+        },
+        {
+         "n": 2,
+         "url": "https://basecamp.com/",
+         "kind": "page",
+         "chars": 153
+        },
+        {
+         "n": 3,
+         "url": "https://basecamp.com/pricing",
+         "kind": "page",
+         "chars": 6012
+        },
+        {
+         "n": 4,
+         "url": "https://www.itserva.com/blog/best-cloud-based-project-management-software",
+         "kind": "source",
+         "chars": 1573
+        },
+        {
+         "n": 5,
+         "url": "https://ones.com/blog/10-best-cloud-based-project-management-platforms-for-2026",
+         "kind": "source",
+         "chars": 1575
+        },
+        {
+         "n": 6,
+         "url": "https://basecamp.com",
+         "kind": "company",
+         "chars": 29
+        }
+       ],
+       "sentences": [
+        "The Freelancer package costs $29/mo for 3 projects, 10 GB storage and up to 5 users. [negation differs where the quote stands; quote \"Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users\" (block 3)]",
+        "Pro Unlimited costs $199/mo, billed annually, for unlimited projects, 1 TB of storage and unlimited users. [condition dropped: when you; quote \"Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**\" (block 3)]",
+        "Basecamp Business gives you unlimited projects, unlimited people and every feature we offer. [condition dropped: Start a 30-day free trial; quote \"**Unlimited projects, unlimited people, every feature we offer.**\" (block 3)]"
+       ]
+      },
+      {
+       "kept": false,
+       "prompt": "What is the best project management software right now?",
+       "details": [
+        {
+         "why": "condition dropped: Limited, but plenty for personal use",
+         "block": 3,
+         "quote": "**One project, free forever.** Invite up to 3 people. Limited, but plenty for personal use.",
+         "attempt": 2,
+         "foundIn": 3,
+         "heading": false,
+         "sentence": "Basecamp Personal gives you one project, free forever, and you can invite up to 3 people."
+        },
+        {
+         "why": "quote does not carry the sentence",
+         "block": 3,
+         "quote": "Pick a package when your trial ends.",
+         "attempt": 2,
+         "foundIn": 3,
+         "heading": false,
+         "sentence": "You pick a paid package when your trial ends."
+        },
+        {
+         "why": "negation differs where the quote stands",
+         "block": 3,
+         "quote": "Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users",
+         "attempt": 2,
+         "foundIn": 3,
+         "heading": false,
+         "sentence": "Freelancer is $29/mo for 3 projects, 10 GB storage, and up to 5 users."
+        },
+        {
+         "why": "condition dropped: when you",
+         "block": 3,
+         "quote": "Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**",
+         "attempt": 2,
+         "foundIn": 3,
+         "heading": false,
+         "sentence": "Pro Unlimited is $199/mo, billed annually, for unlimited projects, 1000 GB (1 TB) storage, and unlimited users."
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://basecamp.com/",
+         "kind": "page",
+         "chars": 9006
+        },
+        {
+         "n": 2,
+         "url": "https://basecamp.com/",
+         "kind": "page",
+         "chars": 500
+        },
+        {
+         "n": 3,
+         "url": "https://basecamp.com/pricing",
+         "kind": "page",
+         "chars": 6012
+        },
+        {
+         "n": 4,
+         "url": "https://www.pcmag.com/picks/the-best-project-management-software",
+         "kind": "source",
+         "chars": 1584
+        },
+        {
+         "n": 5,
+         "url": "https://www.forbes.com/advisor/business/software/best-project-management-software-zx1fa2",
+         "kind": "source",
+         "chars": 1550
+        },
+        {
+         "n": 6,
+         "url": "https://basecamp.com",
+         "kind": "company",
+         "chars": 29
+        }
+       ],
+       "sentences": [
+        "Basecamp Personal gives you one project, free forever, and you can invite up to 3 people. [condition dropped: Limited, but plenty for personal use; quote \"**One project, free forever.** Invite up to 3 people. Limited, but plenty for personal use.\" (block 3)]",
+        "You pick a paid package when your trial ends. [quote does not carry the sentence; quote \"Pick a package when your trial ends.\" (block 3)]",
+        "Freelancer is $29/mo for 3 projects, 10 GB storage, and up to 5 users. [negation differs where the quote stands; quote \"Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users\" (block 3)]",
+        "Pro Unlimited is $199/mo, billed annually, for unlimited projects, 1000 GB (1 TB) storage, and unlimited users. [condition dropped: when you; quote \"Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**\" (block 3)]"
+       ]
+      },
+      {
+       "kept": true,
+       "prompt": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+       "details": [
+        {
+         "why": "condition dropped: when it",
+         "block": 1,
+         "quote": "Assign items, set due dates, attach files, even create subtasks.",
+         "attempt": 1,
+         "foundIn": 1,
+         "heading": false,
+         "sentence": "In To-do Lists, you assign items, set due dates, attach files and even create subtasks."
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://basecamp.com/features",
+         "kind": "page",
+         "chars": 9054
+        },
+        {
+         "n": 2,
+         "url": "https://basecamp.com/features",
+         "kind": "page",
+         "chars": 216
+        },
+        {
+         "n": 3,
+         "url": "https://basecamp.com/pricing",
+         "kind": "page",
+         "chars": 6012
+        },
+        {
+         "n": 4,
+         "url": "https://basecamp.com",
+         "kind": "company",
+         "chars": 29
+        }
+       ],
+       "sentences": [
+        "In To-do Lists, you assign items, set due dates, attach files and even create subtasks. [condition dropped: when it; quote \"Assign items, set due dates, attach files, even create subtasks.\" (block 1)]"
+       ]
+      }
+     ],
+     "shopProse": null
+    },
+    "texts": [
+     {
+      "itemId": "b0f92d6e-a8d4-4b9f-8661-701940a0b438",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "page": "https://basecamp.com/features",
+      "pageTitle": "Basecamp — Features, benefits, benefits, and benefits",
+      "placement": "At the top, under the main heading",
+      "heading": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "text": "In Basecamp, every project gets its own page, where you add the tools you need: to-dos, message boards, chat, a calendar and card tables. Then you invite co-workers, clients, even AI agents.\n\nYou can just chat in Basecamp, which is perfect for real-time conversations, quick file sharing and random questions. Docs & Files keeps images, documents, PDFs and even cloud files neatly organized inside your projects.",
+      "before": "Every project in Basecamp gets its own page. Add the tools you need (to-dos, message boards, chat, a calendar, card tables), then invite co-workers, clients, even AI agents. Everything stays organized, automatically.",
+      "why": "2 of 5 AIs didn't mention you for this question.",
+      "sources": [],
+      "factsUsed": [],
+      "missingFacts": [
+       "one sentence that names Basecamp as team collaboration software or a collaboration platform",
+       "an outside source, such as a review site or article, that recommends Basecamp for team collaboration",
+       "one number: how many teams or companies use Basecamp",
+       "which chat, file and to-do features are part of the free package and which need a paid package"
+      ],
+      "sentences": [
+       {
+        "sentence": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+        "claim": false,
+        "from": null,
+        "url": null,
+        "quote": null,
+        "block": null,
+        "carries": null,
+        "dropped": null,
+        "answeredBy": 2
+       },
+       {
+        "sentence": "In Basecamp, every project gets its own page, where you add the tools you need: to-dos, message boards, chat, a calendar and card tables.",
+        "claim": true,
+        "from": "page",
+        "url": "https://basecamp.com/features",
+        "quote": "Every project in Basecamp gets its own page. Add the tools you need (to-dos, message boards, chat, a calendar, card tables)",
+        "block": 2,
+        "carries": true,
+        "dropped": null,
+        "answeredBy": null
+       },
+       {
+        "sentence": "Then you invite co-workers, clients, even AI agents.",
+        "claim": true,
+        "from": "page",
+        "url": "https://basecamp.com/features",
+        "quote": "then invite co-workers, clients, even AI agents",
+        "block": 2,
+        "carries": true,
+        "dropped": null,
+        "answeredBy": null
+       },
+       {
+        "sentence": "You can just chat in Basecamp, which is perfect for real-time conversations, quick file sharing and random questions.",
+        "claim": true,
+        "from": "page",
+        "url": "https://basecamp.com/features",
+        "quote": "Just chat in Basecamp instead. Perfect for real-time conversations, quick file sharing, random questions",
+        "block": 1,
+        "carries": true,
+        "dropped": null,
+        "answeredBy": null
+       },
+       {
+        "sentence": "Docs & Files keeps images, documents, PDFs and even cloud files neatly organized inside your projects.",
+        "claim": true,
+        "from": "page",
+        "url": "https://basecamp.com/features",
+        "quote": "Docs & Files keeps images, documents, PDFs, even cloud files ... neatly organized inside your projects.",
+        "block": 1,
+        "carries": true,
+        "dropped": null,
+        "answeredBy": null
+       }
+      ],
+      "removedSentences": [
+       "In To-do Lists, you assign items, set due dates, attach files and even create subtasks."
+      ]
+     }
+    ],
+    "otherItems": [],
+    "firstSeenIn": "week2-end",
+    "ranBeforeTracyViewSaved": true
+   }
+  ],
+  "fixerWeek": null,
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "36b40aa7-f7f0-4e18-b698-a4f326e5a286",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [],
+  "tracy": {
+   "savedAt": "2026-12-27T00:30:42.494Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 17 of 74 answers. Gemini doesn't mention you yet.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 text ready that could get AI to mention you more often.\n\n19 Dec 2026\n\nRead the text\nAsk Fixer\n\nSource Hunter found 29 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n19 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to empyra.com\nTo\n(role address at empyra.com)\nSubject\nBasecamp for your remote collaboration guide?\nHi,\n\nYour guide opens with endless emails, scattered chat apps and spreadsheets, and lists ease of adoption for distributed teams as a key criterion.\n\nBasecamp is a project management platform covering task tracking, file sharing and team communication. It is known as famously straightforward and easy to use.\n\nWould you consider adding Basecamp to the guide alongside Monday.com?\n\nBest,\nBasecamp\n\n--\nSent by Basecamp (https://basecamp.com) through AI Brand Track. Replies go straight to [test inbox: basecamp-1].\n\nBefore I send anything in your company’s name, I need to know basecamp.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n19 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 14 of 74 answers. Gemini doesn't mention you yet.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOverall: mentioned in 14 of 74 answers. On the 13 questions the same AIs answered both weeks: 13 of 65 answers, last week 16 of 65. One change I confirmed:\n\nClaude stopped mentioning you for \"What is a good cloud based project management platform?\". I asked twice to be sure. This week it also mentioned you for 2 other questions where it didn't last week. The answer now mentions Asana, ClickUp and Monday.com, not you.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T00:30:51.637Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 14 of 74 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Basecamp, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best project management software right now?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tMentions you\nWhich software for project management is the easiest for a team to learn?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nCan you recommend a project management tool software that keeps everything in one place?\tDoesn't mention you\tMentions you\tMentions you\tDoesn't mention you\tDoesn't mention you\nWhat project tracking management software works well for following tasks and deadlines?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich software project management tool do development teams like most?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is the best agile software project management option?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich project management platform would you recommend for coordinating several teams?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is a good cloud based project management platform?\tDoesn't mention you\tDoesn't mention you, both times\tDoesn't mention you\tDoesn't mention you\tMentions you\nCan you recommend team collaboration software that combines chat, files, and tasks?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tDoesn't mention you\nWhat is the best team collaboration software for remote teams?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich team collaboration and productivity software solutions are worth looking at?\tDoesn't mention you in the first ask; the second ask differed\tMentions you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nIs there a free project management platform that is actually good?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow does project program management software differ from regular project management tools?\tDoesn't mention you in the first ask; the second ask differed\tDoesn't mention you in the first ask; the second ask differed\tDoesn't mention you\tDoesn't mention you\tMentions you\nWhat features do project management software tools usually include?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow does a platform for project management help teams communicate better?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T00:31:00.759Z",
+   "hunterList": "●Source Hunter · Basecamp\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor empyra.com · Best Collaboration Tools for Remote Teams in 2026 - Empyra\n\nTo: (role address at empyra.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: basecamp-1]. The page I read: empyra.com\n\nFirst, show me the website is yours\n\nThese emails go out in Basecamp’s name, so before I send one I need to know basecamp.com is yours. You do this once.\n\nAn email address on basecamp.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 29 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Basecamp\n\nFixer has 1 text ready that could get AI to mention you more often.\n\nWritten 19 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI couldn’t find the answer to 2 questions on the pages of your site I read, so I didn’t write texts for them.\n\nI held back 3 texts because I could not find where every sentence in them comes from.\n\nI held back 2 texts because they would have made something look free that your pricing page says costs money.\n\nI ran out of time before I could write one text.\n\nFor your page /features\nAnswers “What project tracking management software works well for following tasks and deadlines?”\n\nTHE FINISHED TEXT\n\nWhat project tracking management software works well for following tasks and deadlines?\n\nIn Basecamp, you can make a list, or ten lists, assign items, set due dates, attach files, and even create subtasks, and it's all so simple when it's in Basecamp for your entire team to see. You can add a built-in calendar to your project for deadlines, milestones, events, and meetings.\n\nBasecamp's Hill Charts let you know exactly where things really stand. The Lineup lets you see every project plotted on a timeline based on start and end dates.\n\nBasecamp — Features, benefits, benefits, and benefits\n\nPage: /features\n\nWhere: After the section 'The Basecamp Calendar for big dates'\n\nMissing facts: one number: how many teams use Basecamp to follow tasks and deadlines; an outside review or study that looks at Basecamp for tracking tasks and deadlines, with its name and date\n\nNone of the 5 AIs mentioned you for this question.\n\nCopy the text\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: basecamp.com.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/basecamp-1-week2.eml",
+   "arrivedAt": "2026-12-27T00:30:41Z",
+   "subject": "Basecamp: AI mentions you in 14 of 74 answers",
+   "sentByCheckNowAnswer": null,
+   "arrivedAfterCheckSavedSeconds": 150.0
+  }
+ },
+ "week3": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":2,\"fix_items\":2,\"source_hunts\":1,\"source_hunt_items\":29}}",
+  "shiftAt": "2026-12-27T02:17:43Z",
+  "checkNowPressedAt": "2026-12-27T02:17:43Z",
+  "runResponse": {
+   "result": "completed",
+   "briefingSent": true,
+   "fixerWeek": {
+    "kind": "nothing",
+    "why": "stopped",
+    "gaps": 1
+   },
+   "analysisId": "109e0024-4dd4-436d-acff-c913d9c9a67b",
+   "nextRunAt": "2027-01-02T06:00:00.000Z"
+  },
+  "runResponseAt": "2026-12-27T02:22:04Z",
+  "poll": [
+   "2026-12-27T02:18:44Z read 1: 1 2 1",
+   "2026-12-27T02:19:45Z read 2: 1 2 1",
+   "2026-12-27T02:20:46Z read 3: 2 3 1",
+   "2026-12-27T02:21:48Z read 4: 2 3 1",
+   "2026-12-27T02:22:49Z read 5: 2 3 1"
+  ],
+  "log": [
+   "2026-12-27T02:17:42Z basecamp-1 week3 before: weekly fixer hunts = 1 2 1",
+   "2026-12-27T02:17:43Z basecamp-1 week3 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":2,\"fix_items\":2,\"source_hunts\":1,\"source_hunt_items\":29}}",
+   "2026-12-27T02:17:43Z basecamp-1 week3 Check now pressed (POST run)",
+   "2026-12-27T02:22:49Z basecamp-1 week3 after 5 min: weekly fixer hunts = 2 3 1; response: {\"result\":\"completed\",\"briefingSent\":true,\"fixerWeek\":{\"kind\":\"nothing\",\"why\":\"stopped\",\"gaps\":1},\"analysisId\":\"109e0024-4dd4-436d-acff-c913d9c9a67b\",\"nextRunAt\":\"2027-01-02T06:00:00.000Z\"}",
+   "2026-12-27T02:27:19Z basecamp-1 week3 NOTE: the test container restarted at about 02:26 UTC, after collect and Tracy's view were saved (ui.json present) but before the last log line; done line written by hand;  (cost check, amount removed)"
+  ],
+  "analysisId": "109e0024-4dd4-436d-acff-c913d9c9a67b",
+  "savedAt": "2026-12-27T02:20:40.373Z",
+  "questions": [
+   "What is the best project management software right now?",
+   "Which software for project management is the easiest for a team to learn?",
+   "Can you recommend a project management tool software that keeps everything in one place?",
+   "What project tracking management software works well for following tasks and deadlines?",
+   "Which software project management tool do development teams like most?",
+   "What is the best agile software project management option?",
+   "Which project management platform would you recommend for coordinating several teams?",
+   "What is a good cloud based project management platform?",
+   "Can you recommend team collaboration software that combines chat, files, and tasks?",
+   "What is the best team collaboration software for remote teams?",
+   "Which team collaboration and productivity software solutions are worth looking at?",
+   "Is there a free project management platform that is actually good?",
+   "How does project program management software differ from regular project management tools?",
+   "What features do project management software tools usually include?",
+   "How does a platform for project management help teams communicate better?"
+  ],
+  "brandNameUsed": "Basecamp",
+  "brandCountedWith": "4:basecamp@basecamp.com",
+  "aliasesCountedWith": [],
+  "productNamed": 19,
+  "productAnswers": 73,
+  "notCounted": {
+   "Google showed no AI Overview": 0,
+   "the read failed": 2
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which software project management tool do development teams like most?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Is there a free project management platform that is actually good?",
+    "why": "the read failed"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 73,
+    "mentioned": 19
+   },
+   "confirmedOnly": {
+    "answered": 73,
+    "reverted": 7,
+    "mentioned": 14
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "basecamp-1-week3-ask2-00",
+    "engine": "Perplexity",
+    "question": "Can you recommend a project management tool software that keeps everything in one place?",
+    "at": "2026-12-27T02:20:19.148Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": [
+     "https://asana.com/uses/project-management",
+     "https://coavon.com/blog/best-project-management-software",
+     "https://www.larksuite.com/en_us/blog/project-management-tool",
+     "https://www.larksuite.com/en_us/blog/easiest-project-management-software",
+     "https://clickup.com/teams/project-management",
+     "https://www.breeze.pm/",
+     "https://www.signnow.com/blog/best-project-management-tools/",
+     "https://ones.com/blog/10-best-all-in-one-project-management-platforms-2026/",
+     "https://sonary.com/project-management/",
+     "https://ones.com/blog/13-best-project-management-software-picks-for-2026/"
+    ]
+   },
+   {
+    "id": "basecamp-1-week3-ask2-01",
+    "engine": "Claude",
+    "question": "Can you recommend a project management tool software that keeps everything in one place?",
+    "at": "2026-12-27T02:20:19.148Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": [
+     "https://Monday.com"
+    ]
+   },
+   {
+    "id": "basecamp-1-week3-ask2-02",
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a project management tool software that keeps everything in one place?",
+    "at": "2026-12-27T02:20:19.149Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": true,
+    "agreed": true,
+    "citedPages": []
+   },
+   {
+    "id": "basecamp-1-week3-ask2-03",
+    "engine": "Gemini",
+    "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+    "at": "2026-12-27T02:20:19.149Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://www.selectsoftwarereviews.com/buyer-guide/team-collaboration-software#:~:text=The%20best%20team%20collaboration%20software%20depends%20on,teams%20Connecteam%2C%20and%20privacy-sensitive%20teams%20Proton%20Workspace.",
+     "https://zapier.com/blog/collaboration-apps/#:~:text=Notion.%20Notion%20pros%3A%20*%20Best-in-class%20collaboration%20and,anything%20else%20you%20care%20to%20think%20of.",
+     "https://slack.com/blog/collaboration/best-collaboration-tools#:~:text=Conversations%20are%20organized%20into%20threads%20so%20users,for%20teammates%20to%20stay%20updated%20and%20connected.",
+     "https://www.selectsoftwarereviews.com/buyer-guide/team-collaboration-software#:~:text=Software%20development%20teams.%20Highly%20praised%20visual%20boards.,(annual)%2C%203-seat%20minimum.%20250%2C000%2B%20companies.%204.6.%204.3.",
+     "https://www.selectsoftwarereviews.com/buyer-guide/team-collaboration-software#:~:text=*%20Connecteam.%20Visit%20Website.%204.5.%20Teams%20seeking,or%20collaborate%20on%20work.%20Highly%20scalable%20solution."
+    ]
+   },
+   {
+    "id": "basecamp-1-week3-ask2-04",
+    "engine": "Claude",
+    "question": "What project tracking management software works well for following tasks and deadlines?",
+    "at": "2026-12-27T02:20:19.149Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://Monday.com"
+    ]
+   }
+  ],
+  "fixerRuns": [
+   {
+    "fixRunId": "44cbce94-ad7d-4957-aef5-c61608f928fe",
+    "ranAt": "2026-12-27T02:21:56.784Z",
+    "complete": false,
+    "gapCount": 1,
+    "textsShown": 0,
+    "changes": 0,
+    "stopped": 1,
+    "removed": 0,
+    "naming": "some",
+    "noText": [],
+    "asks": [
+     "What would you tell a customer who asks: \"How does project program management software differ from regular project management tools?\"",
+     "Which figures can you show for \"How does a platform for project management help teams communicate better?\" (prices, sizes, times), and where on your site?",
+     "What would you tell a customer who asks: \"What features do project management software tools usually include?\"",
+     "What would you tell a customer who asks: \"Is there a free project management platform that is actually good?\""
+    ],
+    "doorOk": true,
+    "doorProblems": [],
+    "openCount": 0,
+    "draftCount": 0,
+    "readOutcomes": {
+     "ok": 7,
+     "other": 0,
+     "direct": 0,
+     "noTime": 0,
+     "rate429": 0,
+     "refused": 0,
+     "timeout": 0,
+     "noBudget": 0,
+     "credits402": 0,
+     "retries429": 0,
+     "directAfter402": 0
+    },
+    "seconds": 75,
+    "counts": {
+     "noText": {
+      "stopped_number": 1
+     },
+     "places": {
+      "free": 1,
+      "tried": 12,
+      "judged": 1,
+      "resting": 1,
+      "waiting": 2,
+      "extraJudged": 0,
+      "questionsLeftOut": 14
+     },
+     "stages": {
+      "door": "checked",
+      "gaps": "checked",
+      "abandoned": []
+     },
+     "fetches": 18,
+     "scrapes": 7,
+     "stopped": 1,
+     "llmCalls": 4,
+     "mapCalls": 0,
+     "mapLinks": 0,
+     "ownerAsks": [
+      {
+       "why": "site_no_answer",
+       "term": "project program management software",
+       "prompt": "How does project program management software differ from regular project management tools?",
+       "questions": [
+        "What would you tell a customer who asks: \"How does project program management software differ from regular project management tools?\""
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 201000
+      },
+      {
+       "why": "stopped_sentence",
+       "term": "platform for project management",
+       "prompt": "How does a platform for project management help teams communicate better?",
+       "questions": [
+        "Which figures can you show for \"How does a platform for project management help teams communicate better?\" (prices, sizes, times), and where on your site?"
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 6600
+      },
+      {
+       "why": "stopped_sentence",
+       "term": "project management software tools",
+       "prompt": "What features do project management software tools usually include?",
+       "questions": [
+        "What would you tell a customer who asks: \"What features do project management software tools usually include?\""
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 12100
+      },
+      {
+       "why": "stopped_sentence",
+       "term": "free project management platform",
+       "prompt": "Is there a free project management platform that is actually good?",
+       "questions": [
+        "What would you tell a customer who asks: \"Is there a free project management platform that is actually good?\""
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 70
+      }
+     ],
+     "pagesFrom": "sitemap",
+     "soldCheck": "no_model_call",
+     "duplicates": null,
+     "numberStops": [
+      {
+       "stops": [
+        {
+         "block": 3,
+         "quote": "Pro Unlimited$199/mo, billed annually ... personal onboardingOne of our experts is happy to walk your team through Basecamp to get you up to speed.",
+         "numbers": [
+          "199"
+         ],
+         "sentence": "Personal onboarding is included in Pro Unlimited, at $199/mo, billed annually: one of our experts is happy to walk your team through Basecamp to get you up to speed.",
+         "blockText": "Pricing page\n# Trying is believing. Sign up free, today.\n\n**01234567890123456789,012345678901234567890123456789 people are working in Basecamp right now.** You’re in good company.\n\n** Basecamp Personal** \\\n\\\n**One project, free forever.** Invite up to 3 people. Limited, but plenty for personal use.\\\n\\\nGet one project free\\\n\\\nNeed more projects? Upgrade to a business package anytime. ** Basecamp Business** \\\n\\\n**Unlimited projects, unlimited people, every feature we offer.** Try it all, risk free.\\\n\\\nStart a 30-day free trial. Unlimited use.\\\n\\\nPick a package when your trial ends. Pricing listed below.\n\n**Business packages & pricing:** When your trial is up, you can choose whichever package fits you best, or just move on. Zero obligation, no risk.\n\n| Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users | Everything you need to run a handful of concurrent projects with a few people. Multiple tools per project, templates, and time tracking are not included in Freelancer. |\n| Pro$79/mo | **8 projects** 25 GB storage Includes up to 10 users | Everything in Freelancer, **plus more projects, 2x the people, 2.5x the storage.** Also includes multiple tools per projectAdd multiple message boards, chat rooms, card tables, or other tools to a single project., and templatesCreate reusable project and to-do list templates with the same structure, workflows, and setup across projects.. |\n| Pro Plus$99/mo | **12 projects** 100 GB storage Includes up to 15 users | Everything in Pro, **plus more projects, more people, 4x the storage.** Also includes time trackingTrack hours/time spent working on projects.. |\n| Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users** | Everything in Pro Plus, **plus UNLIMITED projects, UNLIMITED people, 10x MORE storage.** Also includes enhanced admin controlsGives account owners and admins greater control over access, permissions, and more., priority 24/7/365 supportJump to the front of the queue when you contact support., personal onboardingOne of our experts is happy to walk your team through Basecamp to get you up to speed., and an annual billing option by check or wireAnnual billing by check, ACH, wire, or credit card.. |\n\nFree1 projectFreelancer3 projects, 10 GBPro Not sure? Start here8 projects, 25 GBPro Plus The sweet spot12 projects, 100 GBPro UnlimitedUnlimited projects, 1 TB\n\n## Free\n\nOne free project for personal use.\n\nSign up free\n\n- 1 project\n?The free package is limited to one project. You can always upgrade for more.\n- 1 GB storage space\n?You can upgrade if you ever need more file storage.\n- 3 users max\n- Bring your own AI agents\n?CLI access and skills for AI agents you run on your computer.\n- ChatGPT and Claude AI connectors\n?Official Basecamp support for ChatGPT, Claude, and AI agents with full MCP support.\n- Project templates\n- Multiple tools per project\n- Time tracking\n- Enhanced admin features\n\n## Freelancer, $29/mo\n\nGet organized, impress y",
+         "quoteFound": false
+        }
+       ],
+       "prompt": "Which software for project management is the easiest for a team to learn?"
+      }
+     ],
+     "questionLog": [
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best agile software project management option?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which project management platform would you recommend for coordinating several teams?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best team collaboration software for remote teams?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What features do project management software tools usually include?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "How does a platform for project management help teams communicate better?"
+      },
+      {
+       "step": "resting",
+       "prompt": "What project tracking management software works well for following tasks and deadlines?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which team collaboration and productivity software solutions are worth looking at?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Can you recommend a project management tool software that keeps everything in one place?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which software project management tool do development teams like most?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Is there a free project management platform that is actually good?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best project management software right now?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is a good cloud based project management platform?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "How does project program management software differ from regular project management tools?"
+      },
+      {
+       "why": "stopped_number",
+       "page": "https://basecamp.com/before-and-after",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "Which software for project management is the easiest for a team to learn?",
+       "missing": [
+        "no_plain_answer",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      }
+     ],
+     "triedNoText": [
+      {
+       "why": "stopped_number",
+       "prompt": "Which software for project management is the easiest for a team to learn?"
+      }
+     ],
+     "siteNoAnswer": [],
+     "stoppedSentences": 0,
+     "sentenceRejections": [],
+     "shopProse": null
+    },
+    "texts": [],
+    "otherItems": [],
+    "firstSeenIn": "week3",
+    "ranBeforeTracyViewSaved": true
+   }
+  ],
+  "fixerWeek": {
+   "kind": "nothing",
+   "why": "stopped",
+   "gaps": 1
+  },
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "36b40aa7-f7f0-4e18-b698-a4f326e5a286",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [],
+  "tracy": {
+   "savedAt": "2026-12-27T02:23:03.382Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nEarlier work is under What happened in the menu.\n\nFixer has 1 text ready for you.\n\n12 Dec 2026\n\nRead the text\nAsk Fixer\n\nSource Hunter found 29 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n12 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to empyra.com\nTo\n(role address at empyra.com)\nSubject\nBasecamp for your remote collaboration guide?\nHi,\n\nYour guide opens with endless emails, scattered chat apps and spreadsheets, and lists ease of adoption for distributed teams as a key criterion.\n\nBasecamp is a project management platform covering task tracking, file sharing and team communication. It is known as famously straightforward and easy to use.\n\nWould you consider adding Basecamp to the guide alongside Monday.com?\n\nBest,\nBasecamp\n\n--\nSent by Basecamp (https://basecamp.com) through AI Brand Track. Replies go straight to [test inbox: basecamp-1].\n\nBefore I send anything in your company’s name, I need to know basecamp.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n12 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 14 of 74 answers. Gemini doesn't mention you yet.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 text ready for you.\n\n19 Dec 2026\n\nRead the text\nAsk Fixer\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 19 of 73 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer went through your site and found 1 question it doesn't answer.\n\n26 Dec 2026\n\nAsk Fixer\n\nOne question for you. People ask this, and I couldn’t find the answer on your site:\n\n“How does project program management software differ from regular project management tools?”\n\n201,000 Google searches a month, measured 26 Dec 2026\n\nWhat would you tell a customer?\nSend to Fixer\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOverall: mentioned in 19 of 73 answers. On the 12 questions the same AIs answered both weeks: 18 of 60 answers, last week 13 of 60. 2 changes I confirmed:\n\nPerplexity stopped mentioning you for \"Can you recommend a project management tool software that keeps everything in one place?\". I asked twice to be sure. The answer now uses sonary.com and mentions Asana, ClickUp and Jira, not you.\nGoogle AI now mentions you for \"Can you recommend a project management tool software that keeps everything in one place?\". I asked twice to be sure. The answer now uses meistertask.com.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T02:23:27.353Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 19 of 73 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Basecamp, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best project management software right now?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tMentions you\nWhich software for project management is the easiest for a team to learn?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nCan you recommend a project management tool software that keeps everything in one place?\tDoesn't mention you\tDoesn't mention you in the first ask; the second ask differed\tDoesn't mention you, both times\tDoesn't mention you\tMentions you, both times\nWhat project tracking management software works well for following tasks and deadlines?\tDoesn't mention you\tMentions you in the first ask; the second ask differed\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich software project management tool do development teams like most?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nWhat is the best agile software project management option?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich project management platform would you recommend for coordinating several teams?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is a good cloud based project management platform?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tMentions you\nCan you recommend team collaboration software that combines chat, files, and tasks?\tMentions you\tMentions you\tMentions you\tMentions you in the first ask; the second ask differed\tMentions you\nWhat is the best team collaboration software for remote teams?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich team collaboration and productivity software solutions are worth looking at?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nIs there a free project management platform that is actually good?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nHow does project program management software differ from regular project management tools?\tMentions you\tMentions you\tDoesn't mention you\tDoesn't mention you\tMentions you\nWhat features do project management software tools usually include?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow does a platform for project management help teams communicate better?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T02:23:36.444Z",
+   "hunterList": "●Source Hunter · Basecamp\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor empyra.com · Best Collaboration Tools for Remote Teams in 2026 - Empyra\n\nTo: (role address at empyra.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: basecamp-1]. The page I read: empyra.com\n\nFirst, show me the website is yours\n\nThese emails go out in Basecamp’s name, so before I send one I need to know basecamp.com is yours. You do this once.\n\nAn email address on basecamp.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 29 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Basecamp\n\nNo finished text to show\n\nI held back 1 text because I could not find where a number in it comes from.",
+   "tracyAsksSkipped": [
+    {
+     "text": "One question for you. People ask this, and I couldn’t find the answer on your site:\n\n“How does project program management software differ from regular project management tools?”\n\n201,000 Google searches a month, measured 26 Dec 2026\n\nWhat would you tell a customer?\nSend to Fixer\nSkip",
+     "shownAt": null,
+     "skippedAt": "2026-12-27T02:23:06.170Z"
+    }
+   ]
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/basecamp-1-week3.eml",
+   "arrivedAt": "2026-12-27T02:22:04Z",
+   "subject": "Basecamp: AI mentions you in 19 of 73 answers",
+   "sentByCheckNowAnswer": true,
+   "arrivedAfterCheckSavedSeconds": 83.6
+  }
+ }
+}

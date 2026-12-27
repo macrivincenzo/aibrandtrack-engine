@@ -1,0 +1,1182 @@
+{
+ "week2": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":3,\"source_hunts\":1,\"source_hunt_items\":24}}",
+  "shiftAt": "2026-12-26T22:59:54Z",
+  "checkNowPressedAt": "2026-12-26T22:59:54Z",
+  "runResponse": {
+   "testCallCut": "(empty: the call ended with no body)"
+  },
+  "runResponseAt": "2026-12-26T23:04:25Z",
+  "poll": [
+   "2026-12-26T23:00:55Z read 1: 0 1 1",
+   "2026-12-26T23:01:56Z read 2: 0 1 1",
+   "2026-12-26T23:02:58Z read 3: 0 1 1",
+   "2026-12-26T23:03:59Z read 4: 0 1 1"
+  ],
+  "log": [
+   "2026-12-26T22:59:53Z fellow-1 week2 before: weekly fixer hunts = 0 1 1",
+   "2026-12-26T22:59:54Z fellow-1 week2 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":3,\"source_hunts\":1,\"source_hunt_items\":24}}",
+   "2026-12-26T22:59:54Z fellow-1 week2 Check now pressed (POST run)",
+   "2026-12-26T23:15:28Z fellow-1 week2 NOTE: the week runner (started detached with setsid) died at about 23:04:25 UTC; the Check now call's answer was cut off empty (curl ended with no body), so briefingSent is unknown: the inbox decides (the week-2 e-mail arrived, Date 23:10:25 UTC). Rest of the week done by hand with the same scripts.",
+   "2026-12-26T23:15:29Z fellow-1 week2 after (read by hand): weekly fixer hunts = 1 2 1",
+   "2026-12-26T23:16:19Z fellow-1 week2 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "a93192a7-dc54-413f-adeb-991f26ffa3fd",
+  "savedAt": "2026-12-26T23:07:05.033Z",
+  "questions": [
+   "What is the best espresso machine for home?",
+   "Which home espresso machine should I buy?",
+   "Can you recommend a good machine for making espresso at home?",
+   "What are the best rated home espresso machines?",
+   "What's the best automatic espresso machine for home?",
+   "Which espresso machine is best for home use?",
+   "Which home espresso coffee machine makes the best coffee?",
+   "What's the best pour over kettle?",
+   "Can you recommend a good electric gooseneck kettle?",
+   "Which gooseneck kettle is best for pour over coffee?",
+   "What's a good pour over tea kettle to buy?",
+   "Which electric gooseneck tea kettle should I get?",
+   "What should I look for in an espresso machine for the home?",
+   "How does a special kettle help when making pour over coffee?",
+   "Is it worth buying an espresso machine for home use?"
+  ],
+  "brandNameUsed": "Fellow Products",
+  "brandCountedWith": "4:fellow|fellow products@fellowproducts.com",
+  "aliasesCountedWith": [
+   "Fellow"
+  ],
+  "productNamed": 24,
+  "productAnswers": 65,
+  "notCounted": {
+   "Google showed no AI Overview": 5,
+   "the read failed": 5
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which home espresso machine should I buy?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What are the best rated home espresso machines?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What's the best automatic espresso machine for home?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which espresso machine is best for home use?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which home espresso coffee machine makes the best coffee?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What's a good pour over tea kettle to buy?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which electric gooseneck tea kettle should I get?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Gemini",
+    "question": "What should I look for in an espresso machine for the home?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Gemini",
+    "question": "How does a special kettle help when making pour over coffee?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Gemini",
+    "question": "Is it worth buying an espresso machine for home use?",
+    "why": "the read failed"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": {
+   "kind": "weekly",
+   "pending": 0,
+   "filled": 0,
+   "lost": 3,
+   "lostRows": [
+    {
+     "engine": "gemini",
+     "question": "What should I look for in an espresso machine for the home?",
+     "why": "closed",
+     "postedAt": "2026-12-26T23:00:56.347Z"
+    },
+    {
+     "engine": "gemini",
+     "question": "How does a special kettle help when making pour over coffee?",
+     "why": "closed",
+     "postedAt": "2026-12-26T23:01:04.975Z"
+    },
+    {
+     "engine": "gemini",
+     "question": "Is it worth buying an espresso machine for home use?",
+     "why": "closed",
+     "postedAt": "2026-12-26T23:01:13.133Z"
+    }
+   ],
+   "filledRows": [],
+   "pendingRows": [],
+   "closedAt": "2026-12-26T23:07:04.982Z",
+   "weekly": null
+  },
+  "totals": {
+   "raw": {
+    "answered": 65,
+    "mentioned": 24
+   },
+   "confirmedOnly": {
+    "answered": 65,
+    "reverted": 2,
+    "mentioned": 24
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "fellow-1-week2-ask2-00",
+    "engine": "Perplexity",
+    "question": "What are the best rated home espresso machines?",
+    "at": "2026-12-26T23:04:13.487Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": [
+     "https://www.nytimes.com/wirecutter/reviews/best-espresso-machine-grinder-and-accessories-for-beginners",
+     "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a73963429/best-espresso-machines-review/",
+     "https://www.tomsguide.com/home/coffee-makers/the-best-espresso-machines",
+     "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a74568799/best-automatic-espresso-machine/",
+     "https://www.businessinsider.com/guides/kitchen/best-espresso-machines-reviewed",
+     "https://www.cnet.com/home/kitchen-and-household/best-espresso-machine/",
+     "https://www.nbcnews.com/select/shopping/best-espresso-machines-rcna264502",
+     "https://www.yahoo.com/lifestyle/best-espresso-machines-150440788.html",
+     "https://www.techradar.com/home/coffee-machines/best-espresso-machines",
+     "https://www.wired.com/gallery/best-espresso-machines/"
+    ]
+   },
+   {
+    "id": "fellow-1-week2-ask2-01",
+    "engine": "Gemini",
+    "question": "Can you recommend a good machine for making espresso at home?",
+    "at": "2026-12-26T23:04:13.487Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": [
+     "https://coffeechronicler.com/gear/espresso-machines/#:~:text=Straight%20to%20the%20Point.%20My%20top%20picks,with%2058%20mm%20basket%20and%20pressure%20gauge.",
+     "https://cliffandpebble.com/blogs/our-blog/the-best-espresso-machines-of-2026-chosen-by-real-home-baristas#:~:text=You%20can%20brew%20and%20steam%20at%20once%2C,that%20I'd%20call%20a%20real%20espresso%20machine.",
+     "https://cliffandpebble.com/blogs/our-blog/the-best-espresso-machines-of-2026-chosen-by-real-home-baristas#:~:text=If%20you%20want%20the%20long%20version%20for,first%20machine%3A%20Turin%20Legato%20V2%2C%20from%20%24479.",
+     "https://homecoffeeexpert.com/best-super-automatic-espresso-machine/#:~:text=This%20is%20for%20you%20if%20you%20want,button.%20Espresso%20Quality%3A%205%2F5.%20Milk%20Quality%3A%205%2F5.",
+     "https://homecoffeeexpert.com/best-super-automatic-espresso-machine/#:~:text=DeLonghi%20Eletta%20Explore%3A%20Best%20Drinks%20Choice%20*,coffees%20for%20travel%20mugs.%20*%20Easy%20cleaning.",
+     "https://homecoffeeexpert.com/best-super-automatic-espresso-machine/#:~:text=Philips%205500%3A%20Best%20for%20Families%20*%20High-quality,shot%E2%80%9D%20button.%20*%20Quieter%20than%20many%20others.",
+     "https://homecoffeeexpert.com/best-super-automatic-espresso-machine/#:~:text=Jura%20Z10%3A%20Best%20Luxury%20Machine%20*%2028,*%20Stunning%20design.%20*%20Exceptional%20build%20quality."
+    ]
+   },
+   {
+    "id": "fellow-1-week2-ask2-02",
+    "engine": "ChatGPT",
+    "question": "What are the best rated home espresso machines?",
+    "at": "2026-12-26T23:04:13.487Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": [
+     "https://tollbit.forbes.com/sites/forbes-personal-shopper/2021/09/17/best-espresso-machines/?utm_source=chatgpt.com",
+     "https://tollbit.forbes.com/sites/forbes-personal-shopper/2019/04/17/best-expresso-machines/?utm_source=chatgpt.com",
+     "https://www.bonappetit.com/bon-appetit/story/best-espresso-machines?utm_source=chatgpt.com",
+     "https://www.wired.com/gallery/best-espresso-machines/?utm_source=chatgpt.com",
+     "https://www.tomsguide.com/home/coffee-makers/brevilles-iconic-bean-to-cup-espresso-machine-has-22-000-5-star-reviews-on-amazon-and-its-usd200-off-before-black-friday?utm_source=chatgpt.com",
+     "https://www.wholelattelove.com/products/profitec-go-espresso-machine?utm_campaign=openai_catalog&utm_content=product_card&utm_medium=feed&variant=43046168297526&utm_source=chatgpt.com",
+     "https://www.wholelattelove.com/products/gaggia-classic-e24?utm_campaign=openai_catalog&utm_content=product_card&utm_medium=feed&variant=43085101924406&utm_source=chatgpt.com",
+     "https://www.wayfair.com/DeLonghi--Fully-Automatic-Espresso-Machine-with-BuiltIn-Coffee-Grinder-EXAM44055-L914-K~DLG10092.html?PiID%5B%5D=114989225&refid=AISOAI49-DLG10092_114989225&utm_medium=OpenAIFeeds&utm_source=chatgpt.com"
+    ]
+   },
+   {
+    "id": "fellow-1-week2-ask2-03",
+    "engine": "Claude",
+    "question": "Which espresso machine is best for home use?",
+    "at": "2026-12-26T23:04:13.488Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": []
+   },
+   {
+    "id": "fellow-1-week2-ask2-04",
+    "engine": "Claude",
+    "question": "Can you recommend a good machine for making espresso at home?",
+    "at": "2026-12-26T23:04:13.488Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": []
+   }
+  ],
+  "fixerRuns": [
+   {
+    "fixRunId": "453a8b16-d288-4dc8-8dea-0093d7c5321a",
+    "ranAt": "2026-12-26T23:10:22.042Z",
+    "complete": false,
+    "gapCount": 6,
+    "textsShown": 0,
+    "changes": 1,
+    "stopped": 1,
+    "removed": 0,
+    "naming": "some",
+    "noText": [
+     "I held back 3 texts because I could not find where every sentence in them comes from.",
+     "I ran out of time before I could write one text.",
+     "I write only a few texts per run, so I didn’t get to one question this time."
+    ],
+    "asks": [
+     "What would you tell a customer who asks: \"What should I look for in an espresso machine for the home?\""
+    ],
+    "doorOk": false,
+    "doorProblems": [
+     "ChatGPT, Claude and Perplexity only see 49% of the text on /"
+    ],
+    "openCount": 1,
+    "draftCount": 0,
+    "readOutcomes": {
+     "ok": 11,
+     "other": 1,
+     "direct": 1,
+     "noTime": 0,
+     "rate429": 0,
+     "refused": 0,
+     "timeout": 0,
+     "noBudget": 0,
+     "credits402": 0,
+     "retries429": 0,
+     "directAfter402": 0
+    },
+    "seconds": 195,
+    "counts": {
+     "noText": {
+      "not_tried": 1,
+      "out_of_time": 1,
+      "stopped_number": 1,
+      "stopped_sentence": 3
+     },
+     "places": {
+      "free": 1,
+      "tried": 1,
+      "judged": 7,
+      "resting": 2,
+      "waiting": 2,
+      "extraJudged": 0,
+      "questionsLeftOut": 10
+     },
+     "stages": {
+      "door": "checked",
+      "gaps": "checked",
+      "abandoned": []
+     },
+     "fetches": 41,
+     "scrapes": 13,
+     "stopped": 1,
+     "llmCalls": 19,
+     "mapCalls": 0,
+     "mapLinks": 0,
+     "ownerAsks": [
+      {
+       "why": "stopped_number",
+       "term": "espresso machine for the home",
+       "prompt": "What should I look for in an espresso machine for the home?",
+       "questions": [
+        "What would you tell a customer who asks: \"What should I look for in an espresso machine for the home?\""
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 40500
+      }
+     ],
+     "pagesFrom": "sitemap",
+     "soldCheck": "no_model_call",
+     "duplicates": [
+      {
+       "prompt": "Can you recommend a good machine for making espresso at home?"
+      }
+     ],
+     "numberStops": [
+      {
+       "stops": [
+        {
+         "block": 2,
+         "quote": "It stabilizes temperature, pressure, and flow to produce consistent, repeatable shots without constant adjustment.",
+         "numbers": [
+          "1"
+         ],
+         "sentence": "Our Espresso Series 1 stabilizes temperature, pressure, and flow to produce consistent, repeatable shots without constant adjustment.",
+         "quoteFound": true
+        }
+       ],
+       "prompt": "What should I look for in an espresso machine for the home?"
+      }
+     ],
+     "questionLog": [
+      {
+       "why": "stopped_sentence",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "What is the best espresso machine for home?",
+       "missing": [
+        "no_plain_answer",
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": false
+      },
+      {
+       "step": "resting",
+       "prompt": "Which home espresso machine should I buy?"
+      },
+      {
+       "why": "duplicate",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "Can you recommend a good machine for making espresso at home?",
+       "missing": [
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "why": "out_of_time",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "What are the best rated home espresso machines?",
+       "missing": [
+        "no_plain_answer",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "why": "stopped_sentence",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "Which espresso machine is best for home use?",
+       "missing": [
+        "no_plain_answer",
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": false
+      },
+      {
+       "why": "stopped_sentence",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "Which home espresso coffee machine makes the best coffee?",
+       "missing": [
+        "no_plain_answer",
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "why": "stopped_number",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "What should I look for in an espresso machine for the home?",
+       "missing": [
+        "no_plain_answer",
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Is it worth buying an espresso machine for home use?"
+      },
+      {
+       "step": "not_judged",
+       "prompt": "What's the best automatic espresso machine for home?"
+      },
+      {
+       "step": "resting",
+       "prompt": "How does a special kettle help when making pour over coffee?"
+      }
+     ],
+     "triedNoText": [
+      {
+       "why": "stopped_sentence",
+       "prompt": "What is the best espresso machine for home?"
+      },
+      {
+       "why": "stopped_sentence",
+       "prompt": "Which espresso machine is best for home use?"
+      },
+      {
+       "why": "stopped_sentence",
+       "prompt": "Which home espresso coffee machine makes the best coffee?"
+      },
+      {
+       "why": "stopped_number",
+       "prompt": "What should I look for in an espresso machine for the home?"
+      },
+      {
+       "why": "not_tried",
+       "prompt": "Can you recommend a good machine for making espresso at home?"
+      },
+      {
+       "why": "out_of_time",
+       "prompt": "What are the best rated home espresso machines?"
+      }
+     ],
+     "siteNoAnswer": [],
+     "stoppedSentences": 3,
+     "sentenceRejections": [
+      {
+       "kept": false,
+       "prompt": "What is the best espresso machine for home?",
+       "details": [
+        {
+         "why": "heading asks a question the text does not answer",
+         "block": null,
+         "quote": null,
+         "attempt": 2,
+         "foundIn": null,
+         "heading": true,
+         "sentence": "What is the best espresso machine for home?"
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://fellowproducts.com/products/espresso-series-1",
+         "kind": "page",
+         "chars": 8707
+        },
+        {
+         "n": 2,
+         "url": "https://fellowproducts.com/products/espresso-series-1",
+         "kind": "page",
+         "chars": 362
+        },
+        {
+         "n": 3,
+         "url": "https://fellowproducts.com",
+         "kind": "page",
+         "chars": 122
+        },
+        {
+         "n": 4,
+         "url": "https://www.tomsguide.com/home/coffee-makers/the-best-espresso-machines",
+         "kind": "source",
+         "chars": 1595
+        },
+        {
+         "n": 5,
+         "url": "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a73963429/best-espresso-machines-review",
+         "kind": "source",
+         "chars": 1568
+        },
+        {
+         "n": 6,
+         "url": "https://fellowproducts.com",
+         "kind": "company",
+         "chars": 42
+        }
+       ],
+       "sentences": [
+        "What is the best espresso machine for home? [heading asks a question the text does not answer]"
+       ]
+      },
+      {
+       "kept": false,
+       "prompt": "Which espresso machine is best for home use?",
+       "details": [
+        {
+         "why": "heading asks a question the text does not answer",
+         "block": null,
+         "quote": null,
+         "attempt": 2,
+         "foundIn": null,
+         "heading": true,
+         "sentence": "Which espresso machine is best for home use?"
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://fellowproducts.com/products/espresso-series-1",
+         "kind": "page",
+         "chars": 8707
+        },
+        {
+         "n": 2,
+         "url": "https://fellowproducts.com/products/espresso-series-1",
+         "kind": "page",
+         "chars": 362
+        },
+        {
+         "n": 3,
+         "url": "https://fellowproducts.com",
+         "kind": "page",
+         "chars": 122
+        },
+        {
+         "n": 4,
+         "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-espresso-machine",
+         "kind": "source",
+         "chars": 1553
+        },
+        {
+         "n": 5,
+         "url": "https://www.businessinsider.com/guides/kitchen/best-espresso-machines-reviewed",
+         "kind": "source",
+         "chars": 1576
+        },
+        {
+         "n": 6,
+         "url": "https://fellowproducts.com",
+         "kind": "company",
+         "chars": 42
+        }
+       ],
+       "sentences": [
+        "Which espresso machine is best for home use? [heading asks a question the text does not answer]"
+       ]
+      },
+      {
+       "kept": false,
+       "prompt": "Which home espresso coffee machine makes the best coffee?",
+       "details": [
+        {
+         "why": "heading asks a question the text does not answer",
+         "block": null,
+         "quote": null,
+         "attempt": 2,
+         "foundIn": null,
+         "heading": true,
+         "sentence": "Which home espresso coffee machine makes the best coffee?"
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://fellowproducts.com/products/espresso-series-1",
+         "kind": "page",
+         "chars": 8707
+        },
+        {
+         "n": 2,
+         "url": "https://fellowproducts.com/products/espresso-series-1",
+         "kind": "page",
+         "chars": 362
+        },
+        {
+         "n": 3,
+         "url": "https://fellowproducts.com",
+         "kind": "page",
+         "chars": 122
+        },
+        {
+         "n": 4,
+         "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-espresso-machine",
+         "kind": "source",
+         "chars": 1553
+        },
+        {
+         "n": 5,
+         "url": "https://www.cnn.com/cnn-underscored/reviews/best-espresso-machines",
+         "kind": "source",
+         "chars": 1588
+        },
+        {
+         "n": 6,
+         "url": "https://fellowproducts.com",
+         "kind": "company",
+         "chars": 42
+        }
+       ],
+       "sentences": [
+        "Which home espresso coffee machine makes the best coffee? [heading asks a question the text does not answer]"
+       ]
+      }
+     ],
+     "shopProse": {
+      "read": [
+       "https://fellowproducts.com"
+      ],
+      "used": [
+       {
+        "prompt": "What is the best espresso machine for home?",
+        "passages": [
+         "https://fellowproducts.com"
+        ]
+       },
+       {
+        "prompt": "Which espresso machine is best for home use?",
+        "passages": [
+         "https://fellowproducts.com"
+        ]
+       },
+       {
+        "prompt": "Which home espresso coffee machine makes the best coffee?",
+        "passages": [
+         "https://fellowproducts.com"
+        ]
+       },
+       {
+        "prompt": "What should I look for in an espresso machine for the home?",
+        "passages": [
+         "https://fellowproducts.com"
+        ]
+       },
+       {
+        "prompt": "Can you recommend a good machine for making espresso at home?",
+        "passages": [
+         "https://fellowproducts.com"
+        ]
+       }
+      ],
+      "tried": 13,
+      "passages": 1
+     }
+    },
+    "texts": [],
+    "otherItems": [
+     {
+      "itemId": "a890455b-81e5-4dd7-a328-e0f6c4ef8a10",
+      "kind": "door",
+      "title": "ChatGPT, Claude and Perplexity only see 49% of the text on /",
+      "page": "https://fellowproducts.com/",
+      "text": "Note for the developer. On 2026-12-26 I fetched these pages twice: once as plain HTML (no JavaScript, the way OpenAI's, Anthropic's and Perplexity's robots read) and once rendered in a browser. I compared the content words (unique words of four letters or more):\n\n    https://fellowproducts.com/\n      294 of 605 content words are in the plain HTML (49%)\n      words a browser shows that the HTML lacks, for example: main, enable, accessibility, vision, open, menu, right, place, free, orders, them, choose\n\nThe text that is missing from the plain HTML is added by JavaScript in the browser. Make the server send it in the HTML itself: server-side rendering, static generation or prerendering of these pages. Google renders JavaScript, so this is about the other robots.\n\nCheck afterwards with:  curl -sL https://fellowproducts.com/ | grep -ci \"vision\"\nA count above 0 means the word is now in the HTML.",
+      "why": "Some of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.",
+      "sources": [
+       {
+        "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+        "title": null,
+        "date": "2026-11-07",
+        "written": "2024-12-17"
+       }
+      ]
+     }
+    ],
+    "firstSeenIn": "week2",
+    "ranBeforeTracyViewSaved": true
+   }
+  ],
+  "fixerWeek": null,
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "b666344e-1e6e-45c6-8c86-20444de7468e",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [],
+  "tracy": {
+   "savedAt": "2026-12-26T23:15:43.563Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 27 of 66 answers.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change and 2 texts ready for you.\n\n19 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 24 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n19 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to seriouseats.com\nTo\n(role address at seriouseats.com)\nSubject\nA Fellow espresso machine for your guide?\nHi,\n\nI was reading your Serious Eats guide to the best espresso machines.\n\nFellow Products designs precision-driven espresso machines in San Francisco. We also make grinders, kettles and coffee makers used around the world.\n\nWould you consider testing a Fellow espresso machine for the next update of the guide?\n\nBest,\nFellow Products\n\n--\nSent by Fellow Products (https://fellowproducts.com) through AI Brand Track. Replies go straight to [test inbox: fellow-1].\n\nBefore I send anything in your company’s name, I need to know fellowproducts.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 3 times)\n·\n19 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 24 of 65 answers. Gemini answered 12 of the 15 questions; the rest couldn't be read.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change ready that could get AI to mention you more often.\n\n26 Dec 2026\n\nAsk Fixer\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOverall: mentioned in 24 of 65 answers. On the 9 questions the same AIs answered both weeks: 23 of 39 answers, last week 26 of 39. 3 changes I confirmed:\n\nPerplexity stopped mentioning you for \"What are the best rated home espresso machines?\". I asked twice to be sure. The answer now uses forbes.com and mentions Breville and Profitec, not you.\nGemini stopped mentioning you for \"Can you recommend a good machine for making espresso at home?\". I asked twice to be sure. The answer now uses danielnorris.com and mentions Breville, Gaggia and De'Longhi, not you.\nChatGPT stopped mentioning you for \"What are the best rated home espresso machines?\". I asked twice to be sure. The answer now uses consumerreports.org and mentions Breville, De'Longhi and Profitec, not you.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-26T23:15:52.737Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 24 of 65 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Fellow Products, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best espresso machine for home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich home espresso machine should I buy?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nCan you recommend a good machine for making espresso at home?\tDoesn't mention you\tMentions you in the first ask; the second ask differed\tDoesn't mention you\tDoesn't mention you, both times\tDoesn't mention you\nWhat are the best rated home espresso machines?\tDoesn't mention you, both times\tDoesn't mention you\tDoesn't mention you, both times\tDoesn't mention you\tGoogle showed no AI answer\nWhat's the best automatic espresso machine for home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nWhich espresso machine is best for home use?\tDoesn't mention you\tDoesn't mention you in the first ask; the second ask differed\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhich home espresso coffee machine makes the best coffee?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nWhat's the best pour over kettle?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a good electric gooseneck kettle?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich gooseneck kettle is best for pour over coffee?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat's a good pour over tea kettle to buy?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhich electric gooseneck tea kettle should I get?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat should I look for in an espresso machine for the home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tNo answer in this check\tDoesn't mention you\nHow does a special kettle help when making pour over coffee?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tNo answer in this check\tDoesn't mention you\nIs it worth buying an espresso machine for home use?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tNo answer in this check\tDoesn't mention you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-26T23:16:01.848Z",
+   "hunterList": "●Source Hunter · Fellow Products\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor seriouseats.com\n\nTo: (role address at seriouseats.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: fellow-1]. The page I read: seriouseats.com\n\nFirst, show me the website is yours\n\nThese emails go out in Fellow Products’s name, so before I send one I need to know fellowproducts.com is yours. You do this once.\n\nAn email address on fellowproducts.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 24 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Fellow Products\n\nFixer has 1 change ready that could get AI to mention you more often.\n\nWritten 26 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI held back 1 text because I could not find where a number in it comes from.\n\nI held back 3 texts because I could not find where every sentence in them comes from.\n\nI ran out of time before I could write one text.\n\nI write only a few texts per run, so I didn’t get to one question this time.\n\nChatGPT, Claude and Perplexity only see 49% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nShare link\n\nOnly facts from the site and the sources listed. Site: fellowproducts.com.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/fellow-1-week2.eml",
+   "arrivedAt": "2026-12-26T23:10:25Z",
+   "subject": "Fellow Products: AI mentions you in 24 of 65 answers",
+   "sentByCheckNowAnswer": null,
+   "arrivedAfterCheckSavedSeconds": 200.0
+  }
+ },
+ "week3": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":2,\"fix_items\":4,\"source_hunts\":1,\"source_hunt_items\":24}}",
+  "shiftAt": "2026-12-27T01:03:22Z",
+  "checkNowPressedAt": "2026-12-27T01:03:22Z",
+  "runResponse": {
+   "testCallCut": "upstream request failed"
+  },
+  "runResponseAt": "2026-12-27T01:08:22Z",
+  "poll": [
+   "2026-12-27T01:04:23Z read 1: 1 2 1",
+   "2026-12-27T01:05:24Z read 2: 1 2 1",
+   "2026-12-27T01:06:26Z read 3: 2 2 1",
+   "2026-12-27T01:07:27Z read 4: 2 3 1",
+   "2026-12-27T01:08:28Z read 5: 2 3 1"
+  ],
+  "log": [
+   "2026-12-27T01:03:22Z fellow-1 week3 before: weekly fixer hunts = 1 2 1",
+   "2026-12-27T01:03:22Z fellow-1 week3 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":2,\"fix_items\":4,\"source_hunts\":1,\"source_hunt_items\":24}}",
+   "2026-12-27T01:03:22Z fellow-1 week3 Check now pressed (POST run)",
+   "2026-12-27T01:08:28Z fellow-1 week3 after 5 min: weekly fixer hunts = 2 3 1; response: upstream request failed",
+   "2026-12-27T01:09:18Z fellow-1 week3 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "233f4403-e97a-4b17-b06c-f62339f5bc4d",
+  "savedAt": "2026-12-27T01:06:25.921Z",
+  "questions": [
+   "What is the best espresso machine for home?",
+   "Which home espresso machine should I buy?",
+   "Can you recommend a good machine for making espresso at home?",
+   "What are the best rated home espresso machines?",
+   "What's the best automatic espresso machine for home?",
+   "Which espresso machine is best for home use?",
+   "Which home espresso coffee machine makes the best coffee?",
+   "What's the best pour over kettle?",
+   "Can you recommend a good electric gooseneck kettle?",
+   "Which gooseneck kettle is best for pour over coffee?",
+   "What's a good pour over tea kettle to buy?",
+   "Which electric gooseneck tea kettle should I get?",
+   "What should I look for in an espresso machine for the home?",
+   "How does a special kettle help when making pour over coffee?",
+   "Is it worth buying an espresso machine for home use?"
+  ],
+  "brandNameUsed": "Fellow Products",
+  "brandCountedWith": "4:fellow|fellow products@fellowproducts.com",
+  "aliasesCountedWith": [
+   "Fellow"
+  ],
+  "productNamed": 25,
+  "productAnswers": 67,
+  "notCounted": {
+   "Google showed no AI Overview": 7,
+   "the read failed": 1
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which home espresso machine should I buy?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a good machine for making espresso at home?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What are the best rated home espresso machines?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What's the best automatic espresso machine for home?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which home espresso coffee machine makes the best coffee?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What's the best pour over kettle?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which gooseneck kettle is best for pour over coffee?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which electric gooseneck tea kettle should I get?",
+    "why": "Google showed no AI Overview"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 67,
+    "mentioned": 25
+   },
+   "confirmedOnly": {
+    "answered": 67,
+    "reverted": 1,
+    "mentioned": 24
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "fellow-1-week3-ask2-00",
+    "engine": "ChatGPT",
+    "question": "Which home espresso coffee machine makes the best coffee?",
+    "at": "2026-12-27T01:06:04.156Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": true,
+    "agreed": true,
+    "citedPages": [
+     "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-espresso-machine/?utm_source=chatgpt.com",
+     "https://www.bonappetit.com/story/best-espresso-machines?utm_source=chatgpt.com",
+     "https://www.wired.com/gallery/best-espresso-machines/?utm_source=chatgpt.com"
+    ]
+   },
+   {
+    "id": "fellow-1-week3-ask2-01",
+    "engine": "Claude",
+    "question": "Which home espresso machine should I buy?",
+    "at": "2026-12-27T01:06:04.157Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": []
+   }
+  ],
+  "fixerRuns": [
+   {
+    "fixRunId": "46da3613-5669-4599-a758-fb87d9deb576",
+    "ranAt": "2026-12-27T01:08:32.279Z",
+    "complete": false,
+    "gapCount": 3,
+    "textsShown": 0,
+    "changes": 1,
+    "stopped": 1,
+    "removed": 0,
+    "naming": "some",
+    "noText": [
+     "I held back one text because I could not find where every sentence in it comes from.",
+     "I write only a few texts per run, so I didn’t get to one question this time."
+    ],
+    "asks": [
+     "What would you tell a customer who asks: \"What should I look for in an espresso machine for the home?\""
+    ],
+    "doorOk": false,
+    "doorProblems": [
+     "ChatGPT, Claude and Perplexity only see 49% of the text on /"
+    ],
+    "openCount": 1,
+    "draftCount": 0,
+    "readOutcomes": {
+     "ok": 10,
+     "other": 2,
+     "direct": 1,
+     "noTime": 0,
+     "rate429": 0,
+     "refused": 0,
+     "timeout": 0,
+     "noBudget": 0,
+     "credits402": 0,
+     "retries429": 0,
+     "directAfter402": 0
+    },
+    "seconds": 125,
+    "counts": {
+     "noText": {
+      "not_tried": 1,
+      "stopped_number": 1,
+      "stopped_sentence": 1
+     },
+     "places": {
+      "free": 1,
+      "tried": 5,
+      "judged": 3,
+      "resting": 2,
+      "waiting": 2,
+      "extraJudged": 0,
+      "questionsLeftOut": 10
+     },
+     "stages": {
+      "door": "checked",
+      "gaps": "checked",
+      "abandoned": []
+     },
+     "fetches": 41,
+     "scrapes": 13,
+     "stopped": 1,
+     "llmCalls": 12,
+     "mapCalls": 0,
+     "mapLinks": 0,
+     "ownerAsks": [
+      {
+       "why": "stopped_number",
+       "term": "espresso machine for the home",
+       "prompt": "What should I look for in an espresso machine for the home?",
+       "questions": [
+        "What would you tell a customer who asks: \"What should I look for in an espresso machine for the home?\""
+       ],
+       "measuredAt": "2026-12-26",
+       "googleVolume": 40500
+      }
+     ],
+     "pagesFrom": "sitemap",
+     "soldCheck": "no_model_call",
+     "duplicates": [
+      {
+       "prompt": "Can you recommend a good machine for making espresso at home?"
+      }
+     ],
+     "numberStops": [
+      {
+       "stops": [
+        {
+         "block": 2,
+         "quote": "4.5 220 Reviews Highly rated by customers for: Overall Machine Experience, Espresso Shot Quality, Aesthetic Appeal",
+         "numbers": [
+          "4.5",
+          "220"
+         ],
+         "sentence": "It has a 4.5 rating from 220 reviews and is highly rated by customers for overall machine experience, espresso shot quality and aesthetic appeal.",
+         "quoteFound": true
+        }
+       ],
+       "prompt": "What are the best rated home espresso machines?"
+      }
+     ],
+     "questionLog": [
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best espresso machine for home?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which espresso machine is best for home use?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Is it worth buying an espresso machine for home use?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What should I look for in an espresso machine for the home?"
+      },
+      {
+       "step": "resting",
+       "prompt": "How does a special kettle help when making pour over coffee?"
+      },
+      {
+       "why": "stopped_number",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "What are the best rated home espresso machines?",
+       "missing": [
+        "no_plain_answer",
+        "no_sources"
+       ],
+       "siteAnswers": false
+      },
+      {
+       "why": "stopped_sentence",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "What's the best automatic espresso machine for home?",
+       "missing": [
+        "no_plain_answer",
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": false
+      },
+      {
+       "step": "resting",
+       "prompt": "Which home espresso machine should I buy?"
+      },
+      {
+       "why": "duplicate",
+       "page": "https://fellowproducts.com/products/espresso-series-1",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "Can you recommend a good machine for making espresso at home?",
+       "missing": [
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which home espresso coffee machine makes the best coffee?"
+      }
+     ],
+     "triedNoText": [
+      {
+       "why": "stopped_number",
+       "prompt": "What are the best rated home espresso machines?"
+      },
+      {
+       "why": "stopped_sentence",
+       "prompt": "What's the best automatic espresso machine for home?"
+      },
+      {
+       "why": "not_tried",
+       "prompt": "Can you recommend a good machine for making espresso at home?"
+      }
+     ],
+     "siteNoAnswer": [],
+     "stoppedSentences": 1,
+     "sentenceRejections": [
+      {
+       "kept": false,
+       "prompt": "What's the best automatic espresso machine for home?",
+       "details": [
+        {
+         "why": "heading asks a question the text does not answer",
+         "block": null,
+         "quote": null,
+         "attempt": 1,
+         "foundIn": null,
+         "heading": true,
+         "sentence": "What's the best automatic espresso machine for home?"
+        },
+        {
+         "why": "quote does not carry the sentence",
+         "block": 1,
+         "quote": "Espresso Series 1 Semi Automatic Home Espresso Machine – Fellow",
+         "attempt": 2,
+         "foundIn": 1,
+         "heading": false,
+         "sentence": "Our pick for home is Fellow's Espresso Series 1, a semi automatic home espresso machine."
+        },
+        {
+         "why": "heading asks a question the text does not answer",
+         "block": null,
+         "quote": null,
+         "attempt": 2,
+         "foundIn": null,
+         "heading": true,
+         "sentence": "What's the best automatic espresso machine for home?"
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://fellowproducts.com/products/espresso-series-1",
+         "kind": "page",
+         "chars": 8707
+        },
+        {
+         "n": 2,
+         "url": "https://fellowproducts.com/products/espresso-series-1",
+         "kind": "page",
+         "chars": 362
+        },
+        {
+         "n": 3,
+         "url": "https://fellowproducts.com",
+         "kind": "page",
+         "chars": 122
+        },
+        {
+         "n": 4,
+         "url": "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/a74568799/best-automatic-espresso-machine",
+         "kind": "source",
+         "chars": 1585
+        },
+        {
+         "n": 5,
+         "url": "https://www.bonappetit.com/story/best-automatic-espresso-machines",
+         "kind": "source",
+         "chars": 1605
+        },
+        {
+         "n": 6,
+         "url": "https://fellowproducts.com",
+         "kind": "company",
+         "chars": 42
+        }
+       ],
+       "sentences": [
+        "What's the best automatic espresso machine for home? [heading asks a question the text does not answer]",
+        "Our pick for home is Fellow's Espresso Series 1, a semi automatic home espresso machine. [quote does not carry the sentence; quote \"Espresso Series 1 Semi Automatic Home Espresso Machine – Fellow\" (block 1)]",
+        "What's the best automatic espresso machine for home? [heading asks a question the text does not answer]"
+       ]
+      }
+     ],
+     "shopProse": {
+      "read": [
+       "https://fellowproducts.com"
+      ],
+      "used": [
+       {
+        "prompt": "What are the best rated home espresso machines?",
+        "passages": [
+         "https://fellowproducts.com"
+        ]
+       },
+       {
+        "prompt": "What's the best automatic espresso machine for home?",
+        "passages": [
+         "https://fellowproducts.com"
+        ]
+       },
+       {
+        "prompt": "Can you recommend a good machine for making espresso at home?",
+        "passages": [
+         "https://fellowproducts.com"
+        ]
+       }
+      ],
+      "tried": 13,
+      "passages": 1
+     }
+    },
+    "texts": [],
+    "otherItems": [
+     {
+      "itemId": "da578e7f-1e45-4722-8a4a-39f3c70ef321",
+      "kind": "door",
+      "title": "ChatGPT, Claude and Perplexity only see 49% of the text on /",
+      "page": "https://fellowproducts.com/",
+      "text": "Note for the developer. On 2026-12-27 I fetched these pages twice: once as plain HTML (no JavaScript, the way OpenAI's, Anthropic's and Perplexity's robots read) and once rendered in a browser. I compared the content words (unique words of four letters or more):\n\n    https://fellowproducts.com/\n      294 of 605 content words are in the plain HTML (49%)\n      words a browser shows that the HTML lacks, for example: main, enable, accessibility, vision, open, menu, right, place, free, orders, them, choose\n\nThe text that is missing from the plain HTML is added by JavaScript in the browser. Make the server send it in the HTML itself: server-side rendering, static generation or prerendering of these pages. Google renders JavaScript, so this is about the other robots.\n\nCheck afterwards with:  curl -sL https://fellowproducts.com/ | grep -ci \"vision\"\nA count above 0 means the word is now in the HTML.",
+      "why": "Some of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.",
+      "sources": [
+       {
+        "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+        "title": null,
+        "date": "2026-11-07",
+        "written": "2024-12-17"
+       }
+      ]
+     }
+    ],
+    "firstSeenIn": "week3-end",
+    "ranBeforeTracyViewSaved": true
+   }
+  ],
+  "fixerWeek": null,
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "b666344e-1e6e-45c6-8c86-20444de7468e",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [],
+  "tracy": {
+   "savedAt": "2026-12-27T01:08:42.363Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nEarlier work is under What happened in the menu.\n\nFixer has 1 change and 2 texts ready for you.\n\n12 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 24 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n12 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to seriouseats.com\nTo\n(role address at seriouseats.com)\nSubject\nA Fellow espresso machine for your guide?\nHi,\n\nI was reading your Serious Eats guide to the best espresso machines.\n\nFellow Products designs precision-driven espresso machines in San Francisco. We also make grinders, kettles and coffee makers used around the world.\n\nWould you consider testing a Fellow espresso machine for the next update of the guide?\n\nBest,\nFellow Products\n\n--\nSent by Fellow Products (https://fellowproducts.com) through AI Brand Track. Replies go straight to [test inbox: fellow-1].\n\nBefore I send anything in your company’s name, I need to know fellowproducts.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 3 times)\n·\n12 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 24 of 65 answers. Gemini answered 12 of the 15 questions.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change ready for you.\n\n19 Dec 2026\n\nAsk Fixer\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 25 of 67 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change ready that could get AI to mention you more often.\n\n26 Dec 2026\n\nAsk Fixer\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOverall: mentioned in 25 of 67 answers. One change I confirmed:\n\nChatGPT now mentions you for \"Which home espresso coffee machine makes the best coffee?\". I asked twice to be sure. The answer now uses tollbit.forbes.com.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T01:08:51.491Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 25 of 67 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Fellow Products, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best espresso machine for home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich home espresso machine should I buy?\tDoesn't mention you\tMentions you in the first ask; the second ask differed\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nCan you recommend a good machine for making espresso at home?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhat are the best rated home espresso machines?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhat's the best automatic espresso machine for home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nWhich espresso machine is best for home use?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich home espresso coffee machine makes the best coffee?\tMentions you, both times\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhat's the best pour over kettle?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nCan you recommend a good electric gooseneck kettle?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich gooseneck kettle is best for pour over coffee?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat's a good pour over tea kettle to buy?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich electric gooseneck tea kettle should I get?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat should I look for in an espresso machine for the home?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow does a special kettle help when making pour over coffee?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nIs it worth buying an espresso machine for home use?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T01:09:00.607Z",
+   "hunterList": "●Source Hunter · Fellow Products\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor seriouseats.com\n\nTo: (role address at seriouseats.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: fellow-1]. The page I read: seriouseats.com\n\nFirst, show me the website is yours\n\nThese emails go out in Fellow Products’s name, so before I send one I need to know fellowproducts.com is yours. You do this once.\n\nAn email address on fellowproducts.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 24 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Fellow Products\n\nFixer has 1 change ready that could get AI to mention you more often.\n\nWritten 19 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI held back 1 text because I could not find where a number in it comes from.\n\nI held back 3 texts because I could not find where every sentence in them comes from.\n\nI ran out of time before I could write one text.\n\nI write only a few texts per run, so I didn’t get to one question this time.\n\nChatGPT, Claude and Perplexity only see 49% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nShare link\n\nOnly facts from the site and the sources listed. Site: fellowproducts.com.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/fellow-1-week3.eml",
+   "arrivedAt": "2026-12-27T01:08:32Z",
+   "subject": "Fellow Products: AI mentions you in 25 of 67 answers",
+   "sentByCheckNowAnswer": null,
+   "arrivedAfterCheckSavedSeconds": 126.1
+  }
+ }
+}

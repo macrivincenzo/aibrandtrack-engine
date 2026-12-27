@@ -1,0 +1,2257 @@
+{
+ "run": "basecamp-1",
+ "business": "Basecamp",
+ "site": "basecamp.com",
+ "kind": "software",
+ "runNo": "1",
+ "reserveFor": null,
+ "status": "completed",
+ "stoppedText": null,
+ "accountStartedAt": "2026-12-26T21:37:11.501Z",
+ "clicks": [
+  {
+   "label": "Yes, that’s it",
+   "question": null,
+   "at": "2026-12-26T21:37:19.323Z"
+  },
+  {
+   "label": "That’s right",
+   "question": null,
+   "at": "2026-12-26T21:37:26.388Z"
+  },
+  {
+   "label": "Looks right",
+   "question": null,
+   "at": "2026-12-26T21:38:24.614Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Is this what people ask AI about you?",
+   "at": "2026-12-26T21:38:28.664Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Are these the ones you compete with?",
+   "at": "2026-12-26T21:38:32.707Z"
+  },
+  {
+   "label": "Email is enough",
+   "at": "2026-12-26T21:38:36.788Z"
+  },
+  {
+   "label": "Open my results",
+   "at": "2026-12-26T21:40:43.143Z"
+  }
+ ],
+ "checkStartedAt": "2026-12-26T21:38:32.707Z",
+ "firstResultShownAt": "2026-12-26T21:40:46.148Z",
+ "firstResultShown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 17 of 74 answers. Gemini doesn't mention you yet.",
+ "secondsToFirstResultShown": 133.4,
+ "checkSavedAt": "2026-12-26T21:40:40.241Z",
+ "secondsToCheckSaved": 127.5,
+ "shortNameAsked": null,
+ "shortNameAnswer": null,
+ "shortName": null,
+ "market": {
+  "source": "html lang en, home country",
+  "country": "United States",
+  "language": "English",
+  "countryIso": "US",
+  "languageCode": "en",
+  "locationCode": 2840
+ },
+ "brandNameUsed": "Basecamp",
+ "brandCountedWith": "4:basecamp@basecamp.com",
+ "aliasesCountedWith": [],
+ "questions": [
+  "What is the best project management software right now?",
+  "Which software for project management is the easiest for a team to learn?",
+  "Can you recommend a project management tool software that keeps everything in one place?",
+  "What project tracking management software works well for following tasks and deadlines?",
+  "Which software project management tool do development teams like most?",
+  "What is the best agile software project management option?",
+  "Which project management platform would you recommend for coordinating several teams?",
+  "What is a good cloud based project management platform?",
+  "Can you recommend team collaboration software that combines chat, files, and tasks?",
+  "What is the best team collaboration software for remote teams?",
+  "Which team collaboration and productivity software solutions are worth looking at?",
+  "Is there a free project management platform that is actually good?",
+  "How does project program management software differ from regular project management tools?",
+  "What features do project management software tools usually include?",
+  "How does a platform for project management help teams communicate better?"
+ ],
+ "competitors": [
+  "Asana",
+  "ClickUp",
+  "Monday.com",
+  "Trello",
+  "Jira",
+  "Smartsheet"
+ ],
+ "productNamed": 17,
+ "productAnswers": 74,
+ "notCounted": {
+  "Google showed no AI Overview": 0,
+  "the read failed": 1
+ },
+ "notCountedRows": [
+  {
+   "engine": "Google AI Overviews",
+   "question": "How does a platform for project management help teams communicate better?",
+   "why": "the read failed"
+  }
+ ],
+ "unplacedRows": [],
+ "lateReads": null,
+ "fixer": {
+  "fixRunId": "a7bf0ba1-f811-4412-b05b-7755bf5c3d45",
+  "ranAt": "2026-12-26T21:44:03.377Z",
+  "complete": false,
+  "gapCount": 9,
+  "textsShown": 1,
+  "changes": 0,
+  "stopped": 0,
+  "removed": 0,
+  "naming": "some",
+  "noText": [
+   "I couldn’t find the answer to 2 questions on the pages of your site I read, so I didn’t write texts for them.",
+   "I held back 3 texts because I could not find where every sentence in them comes from.",
+   "I held back 2 texts because they would have made something look free that your pricing page says costs money.",
+   "I ran out of time before I could write one text."
+  ],
+  "asks": [
+   "What would you tell a customer who asks: \"What features do project management software tools usually include?\"",
+   "What would you tell a customer who asks: \"Is there a free project management platform that is actually good?\""
+  ],
+  "doorOk": true,
+  "doorProblems": [],
+  "openCount": 1,
+  "draftCount": 1,
+  "readOutcomes": {
+   "ok": 12,
+   "other": 0,
+   "direct": 2,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 0,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "seconds": 201,
+  "counts": {
+   "noText": {
+    "out_of_time": 1,
+    "stopped_price": 2,
+    "site_no_answer": 2,
+    "stopped_sentence": 3
+   },
+   "places": {
+    "free": 3,
+    "tried": 0,
+    "judged": 15,
+    "resting": 0,
+    "waiting": 0,
+    "extraJudged": 3,
+    "questionsLeftOut": 15
+   },
+   "stages": {
+    "door": "checked",
+    "gaps": "checked",
+    "abandoned": []
+   },
+   "fetches": 26,
+   "scrapes": 14,
+   "stopped": 0,
+   "llmCalls": 32,
+   "mapCalls": 0,
+   "mapLinks": 0,
+   "ownerAsks": [
+    {
+     "why": "stopped_sentence",
+     "term": "project management software tools",
+     "prompt": "What features do project management software tools usually include?",
+     "questions": [
+      "What would you tell a customer who asks: \"What features do project management software tools usually include?\""
+     ],
+     "measuredAt": "2026-12-26",
+     "googleVolume": 12100
+    },
+    {
+     "why": "stopped_sentence",
+     "term": "free project management platform",
+     "prompt": "Is there a free project management platform that is actually good?",
+     "questions": [
+      "What would you tell a customer who asks: \"Is there a free project management platform that is actually good?\""
+     ],
+     "measuredAt": "2026-12-26",
+     "googleVolume": 70
+    }
+   ],
+   "pagesFrom": "sitemap",
+   "soldCheck": "no_model_call",
+   "duplicates": null,
+   "numberStops": null,
+   "questionLog": [
+    {
+     "page": "https://basecamp.com/features",
+     "step": "written",
+     "round": 1,
+     "prompt": "What project tracking management software works well for following tasks and deadlines?",
+     "missing": [
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "site_no_answer",
+     "page": "https://basecamp.com/shapeup",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Which software project management tool do development teams like most?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "site_no_answer",
+     "page": "https://basecamp.com/shapeup",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What is the best agile software project management option?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "stopped_sentence",
+     "page": "https://basecamp.com/features",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Which project management platform would you recommend for coordinating several teams?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_price",
+     "page": "https://basecamp.com/features",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What is the best team collaboration software for remote teams?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_sentence",
+     "page": "https://basecamp.com/pricing",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Is there a free project management platform that is actually good?",
+     "missing": [
+      "no_plain_answer",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_sentence",
+     "page": "https://basecamp.com/features",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "What features do project management software tools usually include?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "out_of_time",
+     "page": "https://basecamp.com/",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "What is a good cloud based project management platform?",
+     "missing": [
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_price",
+     "page": "https://basecamp.com/",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "Which team collaboration and productivity software solutions are worth looking at?",
+     "missing": [
+      "no_plain_answer",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "step": "not_judged",
+     "prompt": "How does a platform for project management help teams communicate better?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "What is the best project management software right now?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Can you recommend a project management tool software that keeps everything in one place?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "How does project program management software differ from regular project management tools?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Which software for project management is the easiest for a team to learn?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Can you recommend team collaboration software that combines chat, files, and tasks?"
+    }
+   ],
+   "triedNoText": [
+    {
+     "why": "site_no_answer",
+     "prompt": "Which software project management tool do development teams like most?"
+    },
+    {
+     "why": "site_no_answer",
+     "prompt": "What is the best agile software project management option?"
+    },
+    {
+     "why": "stopped_sentence",
+     "prompt": "Which project management platform would you recommend for coordinating several teams?"
+    },
+    {
+     "why": "stopped_price",
+     "prompt": "What is the best team collaboration software for remote teams?"
+    },
+    {
+     "why": "stopped_sentence",
+     "prompt": "Is there a free project management platform that is actually good?"
+    },
+    {
+     "why": "stopped_sentence",
+     "prompt": "What features do project management software tools usually include?"
+    },
+    {
+     "why": "stopped_price",
+     "prompt": "Which team collaboration and productivity software solutions are worth looking at?"
+    },
+    {
+     "why": "out_of_time",
+     "prompt": "What is a good cloud based project management platform?"
+    }
+   ],
+   "siteNoAnswer": [
+    "Which software project management tool do development teams like most?",
+    "What is the best agile software project management option?"
+   ],
+   "stoppedSentences": 5,
+   "sentenceRejections": [
+    {
+     "kept": true,
+     "prompt": "What project tracking management software works well for following tasks and deadlines?",
+     "details": [
+      {
+       "why": "condition dropped: up to",
+       "block": 1,
+       "quote": "To-do Lists for tracking all the little things",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Basecamp has To-do Lists for tracking all the little things."
+      },
+      {
+       "why": "condition dropped: when it",
+       "block": 2,
+       "quote": "Make a list, or ten lists. Assign items, set due dates, attach files, even create subtasks.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "You can make a list, or ten lists, then assign items, set due dates, attach files, and even create subtasks."
+      },
+      {
+       "why": "condition dropped: when it",
+       "block": 2,
+       "quote": "It’s all so simple when it’s in Basecamp for your entire team to see.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "It’s all in Basecamp for your entire team to see."
+      },
+      {
+       "why": "negation differs where the quote stands",
+       "block": 1,
+       "quote": "Get instant access to your tasks, events, bookmarks, and notes, right from the “My Bar” at the bottom of the screen.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "You get instant access to your tasks, events, bookmarks, and notes from the “My Bar” at the bottom of the screen."
+      },
+      {
+       "why": "overlap 0.43",
+       "block": 1,
+       "quote": "We can see exactly what needs to be done and when. We were missing tasks and deadlines before we found Basecamp.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "One customer, Tina Lannin, says: “We can see exactly what needs to be done and when."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 1,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "What project tracking management software works well for following tasks and deadlines?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://basecamp.com/features",
+       "kind": "page",
+       "chars": 9054
+      },
+      {
+       "n": 2,
+       "url": "https://basecamp.com/features",
+       "kind": "page",
+       "chars": 211
+      },
+      {
+       "n": 3,
+       "url": "https://basecamp.com/pricing",
+       "kind": "page",
+       "chars": 6012
+      },
+      {
+       "n": 4,
+       "url": "https://basecamp.com",
+       "kind": "company",
+       "chars": 29
+      }
+     ],
+     "sentences": [
+      "Basecamp has To-do Lists for tracking all the little things. [condition dropped: up to; quote \"To-do Lists for tracking all the little things\" (block 1)]",
+      "You can make a list, or ten lists, then assign items, set due dates, attach files, and even create subtasks. [condition dropped: when it; quote \"Make a list, or ten lists. Assign items, set due dates, attach files, even create subtasks.\" (block 2)]",
+      "It’s all in Basecamp for your entire team to see. [condition dropped: when it; quote \"It’s all so simple when it’s in Basecamp for your entire team to see.\" (block 2)]",
+      "You get instant access to your tasks, events, bookmarks, and notes from the “My Bar” at the bottom of the screen. [negation differs where the quote stands; quote \"Get instant access to your tasks, events, bookmarks, and notes, right from the “My Bar” at the bottom of the screen.\" (block 1)]",
+      "One customer, Tina Lannin, says: “We can see exactly what needs to be done and when. [overlap 0.43; quote \"We can see exactly what needs to be done and when. We were missing tasks and deadlines before we found Basecamp.\" (block 1)]",
+      "What project tracking management software works well for following tasks and deadlines? [heading asks a question the text does not answer]"
+     ]
+    },
+    {
+     "kept": false,
+     "prompt": "What is the best team collaboration software for remote teams?",
+     "details": [
+      {
+       "why": "condition dropped: up to",
+       "block": 1,
+       "quote": "Message Boards replace email. Announcements and discussions live as posts, with every reply attached right below.",
+       "attempt": 2,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Message Boards replace email, and announcements and discussions live as posts with every reply attached right below."
+      },
+      {
+       "why": "negation differs where the quote stands",
+       "block": 3,
+       "quote": "| Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users |",
+       "attempt": 2,
+       "foundIn": 3,
+       "heading": false,
+       "sentence": "Our Freelancer package costs $29/mo, with 3 projects, 10 GB storage, and up to 5 users."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 2,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "What is the best team collaboration software for remote teams?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://basecamp.com/features",
+       "kind": "page",
+       "chars": 9054
+      },
+      {
+       "n": 2,
+       "url": "https://basecamp.com/features",
+       "kind": "page",
+       "chars": 216
+      },
+      {
+       "n": 3,
+       "url": "https://basecamp.com/pricing",
+       "kind": "page",
+       "chars": 6012
+      },
+      {
+       "n": 4,
+       "url": "https://www.pcmag.com/picks/the-best-online-collaboration-software",
+       "kind": "source",
+       "chars": 1586
+      },
+      {
+       "n": 5,
+       "url": "https://basecamp.com",
+       "kind": "company",
+       "chars": 29
+      }
+     ],
+     "sentences": [
+      "Message Boards replace email, and announcements and discussions live as posts with every reply attached right below. [condition dropped: up to; quote \"Message Boards replace email. Announcements and discussions live as posts, with every reply attached right below.\" (block 1)]",
+      "Our Freelancer package costs $29/mo, with 3 projects, 10 GB storage, and up to 5 users. [negation differs where the quote stands; quote \"| Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users |\" (block 3)]",
+      "What is the best team collaboration software for remote teams? [heading asks a question the text does not answer]"
+     ]
+    },
+    {
+     "kept": false,
+     "prompt": "Which project management platform would you recommend for coordinating several teams?",
+     "details": [
+      {
+       "why": "condition dropped: when you",
+       "block": 3,
+       "quote": "Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**",
+       "attempt": 1,
+       "foundIn": 3,
+       "heading": false,
+       "sentence": "Pro Unlimited costs $199/mo, billed annually, and includes unlimited projects, 1000 GB (1 TB) storage and unlimited users."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 1,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "Which project management platform would you recommend for coordinating several teams?"
+      },
+      {
+       "why": "condition dropped: when you",
+       "block": 3,
+       "quote": "Everything in Pro Plus, **plus UNLIMITED projects, UNLIMITED people",
+       "attempt": 2,
+       "foundIn": 3,
+       "heading": false,
+       "sentence": "It includes everything in Pro Plus, plus unlimited projects and unlimited people."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 2,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "Which project management platform would you recommend for coordinating several teams?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://basecamp.com/features",
+       "kind": "page",
+       "chars": 9054
+      },
+      {
+       "n": 2,
+       "url": "https://basecamp.com/features",
+       "kind": "page",
+       "chars": 226
+      },
+      {
+       "n": 3,
+       "url": "https://basecamp.com/pricing",
+       "kind": "page",
+       "chars": 6012
+      },
+      {
+       "n": 4,
+       "url": "https://www.pcmag.com/picks/the-best-project-management-software",
+       "kind": "source",
+       "chars": 1584
+      },
+      {
+       "n": 5,
+       "url": "https://basecamp.com",
+       "kind": "company",
+       "chars": 29
+      }
+     ],
+     "sentences": [
+      "Pro Unlimited costs $199/mo, billed annually, and includes unlimited projects, 1000 GB (1 TB) storage and unlimited users. [condition dropped: when you; quote \"Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**\" (block 3)]",
+      "Which project management platform would you recommend for coordinating several teams? [heading asks a question the text does not answer]",
+      "It includes everything in Pro Plus, plus unlimited projects and unlimited people. [condition dropped: when you; quote \"Everything in Pro Plus, **plus UNLIMITED projects, UNLIMITED people\" (block 3)]",
+      "Which project management platform would you recommend for coordinating several teams? [heading asks a question the text does not answer]"
+     ]
+    },
+    {
+     "kept": false,
+     "prompt": "Is there a free project management platform that is actually good?",
+     "details": [
+      {
+       "why": "quote does not carry the sentence",
+       "block": 2,
+       "quote": "**One project, free forever.** Invite up to 3 people.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Yes, we offer one project, free forever, and you can invite up to 3 people."
+      },
+      {
+       "why": "condition dropped: to a business",
+       "block": 1,
+       "quote": "Need more projects? Upgrade to a business package anytime.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Need more projects?"
+      },
+      {
+       "why": "negation differs where the quote stands",
+       "block": 1,
+       "quote": "Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Freelancer is $29/mo for 3 projects, 10 GB storage and up to 5 users."
+      },
+      {
+       "why": "condition dropped: when you",
+       "block": 1,
+       "quote": "Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Pro Unlimited is $199/mo, billed annually, for unlimited projects, 1000 GB (1 TB) storage and unlimited users."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 1,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "Is there a free project management platform that is actually good?"
+      },
+      {
+       "why": "quote does not carry the sentence",
+       "block": 2,
+       "quote": "**One project, free forever.** Invite up to 3 people.",
+       "attempt": 2,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Yes: we offer one project, free forever, and you can invite up to 3 people."
+      },
+      {
+       "why": "negation differs where the quote stands",
+       "block": 1,
+       "quote": "Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users",
+       "attempt": 2,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "The Freelancer package is $29/mo and includes 3 projects, 10 GB storage and up to 5 users."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 2,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "Is there a free project management platform that is actually good?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://basecamp.com/pricing",
+       "kind": "page",
+       "chars": 9019
+      },
+      {
+       "n": 2,
+       "url": "https://basecamp.com/pricing",
+       "kind": "page",
+       "chars": 91
+      },
+      {
+       "n": 3,
+       "url": "https://basecamp.com",
+       "kind": "company",
+       "chars": 29
+      }
+     ],
+     "sentences": [
+      "Yes, we offer one project, free forever, and you can invite up to 3 people. [quote does not carry the sentence; quote \"**One project, free forever.** Invite up to 3 people.\" (block 2)]",
+      "Need more projects? [condition dropped: to a business; quote \"Need more projects? Upgrade to a business package anytime.\" (block 1)]",
+      "Freelancer is $29/mo for 3 projects, 10 GB storage and up to 5 users. [negation differs where the quote stands; quote \"Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users\" (block 1)]",
+      "Pro Unlimited is $199/mo, billed annually, for unlimited projects, 1000 GB (1 TB) storage and unlimited users. [condition dropped: when you; quote \"Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**\" (block 1)]",
+      "Is there a free project management platform that is actually good? [heading asks a question the text does not answer]",
+      "Yes: we offer one project, free forever, and you can invite up to 3 people. [quote does not carry the sentence; quote \"**One project, free forever.** Invite up to 3 people.\" (block 2)]",
+      "The Freelancer package is $29/mo and includes 3 projects, 10 GB storage and up to 5 users. [negation differs where the quote stands; quote \"Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users\" (block 1)]",
+      "Is there a free project management platform that is actually good? [heading asks a question the text does not answer]"
+     ]
+    },
+    {
+     "kept": false,
+     "prompt": "Which team collaboration and productivity software solutions are worth looking at?",
+     "details": [
+      {
+       "why": "quote does not carry the sentence",
+       "block": 1,
+       "quote": "The famously straightforward, easiest-to-use project management platform.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Basecamp is worth a look: it is the famously straightforward, easiest-to-use project management platform."
+      },
+      {
+       "why": "negation differs where the quote stands",
+       "block": 3,
+       "quote": "Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users",
+       "attempt": 1,
+       "foundIn": 3,
+       "heading": false,
+       "sentence": "Freelancer is $29/mo for 3 projects, 10 GB storage and up to 5 users."
+      },
+      {
+       "why": "condition dropped: when you",
+       "block": 3,
+       "quote": "Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**",
+       "attempt": 1,
+       "foundIn": 3,
+       "heading": false,
+       "sentence": "Pro Unlimited is $199/mo, billed annually, for unlimited projects, 1000 GB (1 TB) storage and unlimited users."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 1,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "Which team collaboration and productivity software solutions are worth looking at?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://basecamp.com/",
+       "kind": "page",
+       "chars": 9005
+      },
+      {
+       "n": 2,
+       "url": "https://basecamp.com/",
+       "kind": "page",
+       "chars": 244
+      },
+      {
+       "n": 3,
+       "url": "https://basecamp.com/pricing",
+       "kind": "page",
+       "chars": 6012
+      },
+      {
+       "n": 4,
+       "url": "https://basecamp.com",
+       "kind": "company",
+       "chars": 29
+      }
+     ],
+     "sentences": [
+      "Basecamp is worth a look: it is the famously straightforward, easiest-to-use project management platform. [quote does not carry the sentence; quote \"The famously straightforward, easiest-to-use project management platform.\" (block 1)]",
+      "Freelancer is $29/mo for 3 projects, 10 GB storage and up to 5 users. [negation differs where the quote stands; quote \"Freelancer$29/mo | **3 projects** 10 GB storage Includes up to 5 users\" (block 3)]",
+      "Pro Unlimited is $199/mo, billed annually, for unlimited projects, 1000 GB (1 TB) storage and unlimited users. [condition dropped: when you; quote \"Pro Unlimited$199/mo, billed annually | **UNLIMITED projects** **1000 GB (1 TB) storage** **UNLIMITED users**\" (block 3)]",
+      "Which team collaboration and productivity software solutions are worth looking at? [heading asks a question the text does not answer]"
+     ]
+    },
+    {
+     "kept": false,
+     "prompt": "What features do project management software tools usually include?",
+     "details": [
+      {
+       "why": "condition dropped: when it",
+       "block": 1,
+       "quote": "Assign items, set due dates, attach files, even create subtasks.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "In To-do Lists, you assign items, set due dates, attach files, and even create subtasks."
+      },
+      {
+       "why": "condition dropped: up to",
+       "block": 1,
+       "quote": "Announcements and discussions live as posts, with every reply attached right below.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "On Message Boards, announcements and discussions live as posts, with every reply attached right below."
+      },
+      {
+       "why": "quote does not carry the sentence",
+       "block": 1,
+       "quote": "Docs & Files keeps images, documents, PDFs, even cloud files from Figma, Google Docs, and Dropbox neatly organized inside your projects.",
+       "attempt": 1,
+       "foundIn": 1,
+       "heading": false,
+       "sentence": "Docs & Files keeps images, documents, PDFs, and cloud files neatly organized inside your projects."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 1,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "What features do project management software tools usually include?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://basecamp.com/features",
+       "kind": "page",
+       "chars": 9054
+      },
+      {
+       "n": 2,
+       "url": "https://basecamp.com/features",
+       "kind": "page",
+       "chars": 216
+      },
+      {
+       "n": 3,
+       "url": "https://basecamp.com/pricing",
+       "kind": "page",
+       "chars": 6012
+      },
+      {
+       "n": 4,
+       "url": "https://basecamp.com",
+       "kind": "company",
+       "chars": 29
+      }
+     ],
+     "sentences": [
+      "In To-do Lists, you assign items, set due dates, attach files, and even create subtasks. [condition dropped: when it; quote \"Assign items, set due dates, attach files, even create subtasks.\" (block 1)]",
+      "On Message Boards, announcements and discussions live as posts, with every reply attached right below. [condition dropped: up to; quote \"Announcements and discussions live as posts, with every reply attached right below.\" (block 1)]",
+      "Docs & Files keeps images, documents, PDFs, and cloud files neatly organized inside your projects. [quote does not carry the sentence; quote \"Docs & Files keeps images, documents, PDFs, even cloud files from Figma, Google Docs, and Dropbox neatly organized insid\" (block 1)]",
+      "What features do project management software tools usually include? [heading asks a question the text does not answer]"
+     ]
+    }
+   ],
+   "shopProse": null
+  },
+  "texts": [
+   {
+    "itemId": "8397aab1-b58b-4140-94d3-c58f0c29f9fe",
+    "question": "What project tracking management software works well for following tasks and deadlines?",
+    "page": "https://basecamp.com/features",
+    "pageTitle": "Basecamp — Features, benefits, benefits, and benefits",
+    "placement": "After the section 'The Basecamp Calendar for big dates'",
+    "heading": "What project tracking management software works well for following tasks and deadlines?",
+    "text": "In Basecamp, you can make a list, or ten lists, assign items, set due dates, attach files, and even create subtasks, and it's all so simple when it's in Basecamp for your entire team to see. You can add a built-in calendar to your project for deadlines, milestones, events, and meetings.\n\nBasecamp's Hill Charts let you know exactly where things really stand. The Lineup lets you see every project plotted on a timeline based on start and end dates.",
+    "before": "## To-do Lists for tracking all the little things Make a list, or ten lists. Assign items, set due dates, attach files, even create subtasks. It’s all so simple when it’s in Basecamp for your entire team to see.",
+    "why": "None of the 5 AIs mentioned you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "one number: how many teams use Basecamp to follow tasks and deadlines",
+     "an outside review or study that looks at Basecamp for tracking tasks and deadlines, with its name and date"
+    ],
+    "sentences": [
+     {
+      "sentence": "What project tracking management software works well for following tasks and deadlines?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "In Basecamp, you can make a list, or ten lists, assign items, set due dates, attach files, and even create subtasks, and it's all so simple when it's in Basecamp for your entire team to see.",
+      "claim": true,
+      "from": "page",
+      "url": "https://basecamp.com/features",
+      "quote": "Make a list, or ten lists. Assign items, set due dates, attach files, even create subtasks. It’s all so simple when it’s in Basecamp for your entire team to see.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You can add a built-in calendar to your project for deadlines, milestones, events, and meetings.",
+      "claim": true,
+      "from": "page",
+      "url": "https://basecamp.com/features",
+      "quote": "Add a built-in calendar to your project for deadlines, milestones, events, and meetings.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Basecamp's Hill Charts let you know exactly where things really stand.",
+      "claim": true,
+      "from": "page",
+      "url": "https://basecamp.com/features",
+      "quote": "Basecamp’s Hill Charts let you know exactly where things really stand.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "The Lineup lets you see every project plotted on a timeline based on start and end dates.",
+      "claim": true,
+      "from": "page",
+      "url": "https://basecamp.com/features",
+      "quote": "Want to see every project plotted on a timeline based on start and end dates? Then you want The Lineup.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   }
+  ],
+  "otherItems": []
+ },
+ "sourceHunter": {
+  "huntId": "36b40aa7-f7f0-4e18-b698-a4f326e5a286",
+  "ranAt": "2026-12-26T21:44:44.000Z",
+  "trigger": "day1",
+  "pages": 29,
+  "drafts": 1,
+  "draftsCountedFromItems": 1,
+  "listingSites": 2,
+  "couldNotLook": null,
+  "readOutcomes": {
+   "ok": 15,
+   "other": 0,
+   "direct": 2,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 3,
+   "timeout": 0,
+   "noBudget": 1,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "leftOut": {
+   "pages": [
+    {
+     "url": "https://asana.com/resources/best-agile-project-management-software",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://asana.com/resources/best-project-management-software",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://clickup.com/blog/free-project-management-software",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://github.com/features/issues",
+     "why": "community_site"
+    },
+    {
+     "url": "https://clickup.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://asana.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://monday.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://trello.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.smartsheet.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://asana.com/resources/best-task-management-software",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.reddit.com/r/projectmanagers/comments/1q4ndn0/best_project_management_software_for_2026",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.reddit.com/r/projectmanagement/comments/1r7dr5i/project_management_tools_ranked_comparison_table",
+     "why": "community_site"
+    },
+    {
+     "url": "https://asana.com/pricing",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://monday.com/pricing",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://clickup.com/pricing",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.smartsheet.com/pricing",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://monday.com/dev",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://asana.com/resources/best-team-collaboration-software",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.atlassian.com/software/jira",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.teamwork.com/blog/best-project-management-tools",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.notion.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://storyflow.so/blog/best-project-planning-tools-2026",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.atlassian.com/software/jira/pricing",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://linear.app/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.quickbase.com/blog/best-agile-project-management-tools",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://slack.com/blog/collaboration/best-collaboration-tools",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.atlassian.com/agile/project-management/task-management-tools",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.atlassian.com/agile/project-management/tools",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://azure.microsoft.com/en-us/products/devops",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://blog.toodledo.com/best-task-management-software-for-advanced-workflows-2026",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://freedcamp.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://linear.app/pricing",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.microsoft.com/en-us/microsoft-365/business/task-management-software",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.microsoft.com/en-us/microsoft-365/planner/microsoft-planner",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.microsoft.com/microsoft-teams",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://notion.so/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://ones.com/blog/10-best-project-management-tools-for-software-development-in-2026-3",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/agile-project-management-software-7-top-picks-compared-for-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/best-agile-project-management-software-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/what-task-management-software-tools-are-best-for-coordinating-work-across-multiple-teams-in-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/ones-solutions/multi-team-gantt-chart-tool-2026-recommendations",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/ones-solutions/best-project-management-tools-for-multi-team-collaboration",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/tool-guide/best-project-management-tool-for-managing-multiple-projects-for-2026-2",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/10-best-cloud-based-project-management-platforms-for-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/15-cloud-based-project-management-software-examples-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/tool-guide/which-cloud-based-project-management-software-should-i-choose-in-2026-2",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/10-best-cloud-based-project-management-systems-for-2026/?primary_category=knowledge",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/7-best-cloud-based-project-management-software-picks-for-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/tool-guide/best-cloud-based-project-management-software-2026-comparison",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/10-best-free-project-management-software-tools-for-2026-443",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/9-best-free-project-management-software-tools-for-2026-12",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/10-best-free-project-management-software-tools-for-2026-932",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/7-best-free-project-management-software-tools-for-2026-101",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/ones-solutions/best-multi-team-project-management-tools-2026-shortlist",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/ones-solutions/2026-program-management-tools-for-multi-team-collaboration",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://ones.com/blog/solution-guide/best-team-collaboration-software-2026-2",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://planner.cloud.microsoft/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://plusreviews.net/software/best-free-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.pmworld360.com/best-project-management-software-2026-top-tools-compared-for-teams",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://productexplained.com/guides/best-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://project-management.com/free-project-management-software-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://pumble.com/blog/best-collaboration-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://rankite.com/blog/best-it-project-management-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://rankite.com/blog/best-collaboration-and-productivity-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://saaszap.com/best-team-collaboration-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.selectsoftwarereviews.com/buyer-guide/team-collaboration-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://serpastra.com/blog/best-team-collaboration-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://shrilearning.com/best-project-management-tools-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.signnow.com/blog/best-project-management-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://slack.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.spotsaas.com/blog/best-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://statlyst.com/best/best-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.teamwork.com/blog/best-project-tracking-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.teamwork.com/blog/best-project-collaboration-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.teamwork.com/blog/team-productivity-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://technologyadvice.com/agile-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.techradar.com/pro/notion-review",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.techrepublic.com/pt/article/project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.techrepublic.com/article/free-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://techstackdaily.com/listicle/top-project-management-tools-for-developers-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.tempo.io/blog/best-agile-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://thedigitalprojectmanager.com/tools/collaboration-tools-for-remote-teams",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://thedigitalprojectmanager.com/tools/best-cloud-productivity-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://thedigitalprojectmanager.com/tools/agile-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://thedigitalprojectmanager.com/tools/best-collaboration-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://thedigitalprojectmanager.com/tools/best-free-task-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://thedigitalprojectmanager.com/tools/best-team-collaboration-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://therightstack.com/cloud-developer-and-cloud-security-surveys/the-pragmatic-engineer-2025-survey-asks-whats-in-your-tech-stack-the-first-look-dives-into-ai-tools-used-by-dev-teams",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://therightstack.com/cloud-developer-and-cloud-security-surveys/whats-in-your-stack-the-state-of-tech-tools-in-2025",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://toolnerdy.com/best-project-management-software-2026",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://wac-cdn-a.atlassian.com/agile/project-management/free-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://wac-cdn-a.atlassian.com/agile/project-management/tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://whennotesfly.com/technology/tools-software/best-project-management-tools",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.wplegible.com/blog/best-software-development-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.wrike.com/blog/enterprise-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://zapier.com/blog/free-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.zdnet.com/article/best-project-management-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.zdnet.com/article/best-online-collaboration-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.itserva.com/blog/best-remote-collaboration-tools",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://learn.g2.com/best-project-management-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://ones.com/blog/10-best-project-management-tracking-tools-to-hit-deadlines-in-2026/?primary_category=knowledge",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://ones.com/blog/which-task-management-software-tools-help-teams-coordinate-follow-up-on-overdue-tasks-when-project-deadline-alerts-are-missed-in-2026",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://ones.com/blog/which-project-management-software-do-developers-love-most",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.techrepublic.com/article/project-management-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.capterra.com/agile-project-management-tools-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://choosemystack.com/blog/project-management-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://cloudappcritic.com/team-collaboration-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.datamation.com/applications/cloud-project-management-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.forbes.com/advisor/business/software/free-project-management-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.getapp.com/project-management-planning-software/project-tracking/f/deadline-management",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.getapp.com/project-management-planning-software/project-tracking/f/status-tracking",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.issuelinker.com/blog/jira-alternative",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.larksuite.com/en_us/blog/project-tracking-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.larksuite.com/en_us/blog/project-management-tool",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.larksuite.com/en_us/blog/agile-project-management-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.larksuite.com/en_us/blog/productivity-tools",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.pcmag.com/picks/the-best-project-management-software",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://zapier.com/blog/collaboration-apps",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.techrepublic.com/article/cloud-project-management-software",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.techrepublic.com/article/project-management-software/?id=r00520011204aue01.htm",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.forbes.com/advisor/business/software/best-project-management-software-zx1fa2",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.pcmag.com/picks/the-best-online-collaboration-software",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.saasworthy.com/blog/best-agile-project-management-software",
+     "why": "listing_no_email"
+    },
+    {
+     "url": "https://aibusinessweekly.net/p/clickup-vs-notion-vs-asana",
+     "why": "no_address"
+    },
+    {
+     "url": "https://airmore.ai/ai-review/best-project-tracking-software",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.coursera.org/articles/project-management-tools",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.flozic.ai/blog/best-communication-tools",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.forbes.com/advisor/business/software/best-project-management-software",
+     "why": "no_address"
+    },
+    {
+     "url": "https://freeplantested.com/best/best-free-project-management-software",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://fueler.io/blog/best-collaboration-software-for-large-teams",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://getmarlee.com/blog/best-collaboration-software",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.goodday.work/blog/best-free-project-management-software",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.icagile.com/resources/honest-review-of-6-personal-project-management-tools-with-kanban-view",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.itserva.com/blog/best-multi-team-project-management-tools",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.itserva.com/blog/best-cloud-based-project-management-software",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.jibble.io/best-project-tracking-software",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.larksuite.com/en_us/blog/collaboration-tools-for-remote-teams",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://looketup.com/software/best-project-management-software-2027",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://madeiraremote.com/blog/project-management-tools-for-teams",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://meetgeek.ai/blog/best-remote-collaboration-tools",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-2025-survey-part-2",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://nexagan.com/blog/best-project-management-software-for-cross-functional-teams-in-2026",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://ones.com/blog/10-best-project-tracker-tools-to-hit-every-deadline-in-2026",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.g2.com/best-software-companies/top-collaboration-and-productivity",
+     "why": "listing_no_email"
+    },
+    {
+     "url": "https://www.g2.com/categories/project-management?exec=1ba4560",
+     "why": "listing_no_email"
+    }
+   ],
+   "counts": {
+    "no_address": 10,
+    "sorted_other": 60,
+    "over_list_cap": 18,
+    "over_read_cap": 15,
+    "sorted_vendor": 21,
+    "community_site": 3,
+    "names_customer": 1,
+    "competitor_site": 15,
+    "listing_no_email": 3
+   }
+  },
+  "namesNotOnPage": [
+   {
+    "url": "https://zapier.com/blog/collaboration-apps",
+    "names": [
+     "ClickUp",
+     "Monday.com",
+     "Jira"
+    ]
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-online-collaboration-software",
+    "names": [
+     "ClickUp"
+    ]
+   },
+   {
+    "url": "https://airmore.ai/ai-review/best-project-tracking-software",
+    "names": [
+     "Trello",
+     "Jira",
+     "Smartsheet"
+    ]
+   },
+   {
+    "url": "https://www.coursera.org/articles/project-management-tools",
+    "names": [
+     "ClickUp"
+    ]
+   },
+   {
+    "url": "https://www.flozic.ai/blog/best-communication-tools",
+    "names": [
+     "Asana",
+     "ClickUp",
+     "Trello"
+    ]
+   }
+  ],
+  "cost": {
+   "llmCalls": 4,
+   "scrapes": 20,
+   "reads": {
+    "ok": 15,
+    "other": 0,
+    "direct": 2,
+    "noTime": 0,
+    "rate429": 0,
+    "refused": 3,
+    "timeout": 0,
+    "noBudget": 1,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   }
+  },
+  "items": [
+   {
+    "domain": "zapier.com",
+    "page": "https://zapier.com/blog/collaboration-apps",
+    "title": "The best team collaboration tools in 2026 - Zapier",
+    "kind": "editorial",
+    "timesCited": 4,
+    "engines": [
+     "Perplexity",
+     "Gemini",
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "Trello"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "techrepublic.com",
+    "page": "https://www.techrepublic.com/article/cloud-project-management-software",
+    "title": "8 Best Cloud-Based Project Management Software Tools for 2026",
+    "kind": "editorial",
+    "timesCited": 3,
+    "engines": [
+     "Perplexity",
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira",
+     "Smartsheet"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "techrepublic.com",
+    "page": "https://www.techrepublic.com/article/project-management-software/?id=r00520011204aue01.htm",
+    "title": "Best Project Management Software: A Certified PM's Picks in 2026",
+    "kind": "editorial",
+    "timesCited": 3,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Smartsheet",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "forbes.com",
+    "page": "https://www.forbes.com/advisor/business/software/best-project-management-software-zx1fa2",
+    "title": "Best Project Management Software – Forbes Advisor",
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "pcmag.com",
+    "page": "https://www.pcmag.com/picks/the-best-online-collaboration-software",
+    "title": "The Best Online Collaboration Software We've Tested for 2026 | PCMag",
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "Monday.com",
+     "Trello",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "saasworthy.com",
+    "page": "https://www.saasworthy.com/blog/best-agile-project-management-software",
+    "title": null,
+    "kind": "listing",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Jira",
+     "Asana",
+     "ClickUp",
+     "Trello"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "aibusinessweekly.net",
+    "page": "https://aibusinessweekly.net/p/clickup-vs-notion-vs-asana",
+    "title": "ClickUp vs Notion vs Asana: Which Is Best in 2026?",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "airmore.ai",
+    "page": "https://airmore.ai/ai-review/best-project-tracking-software",
+    "title": "5 Best Project Tracking Software Tools in 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "coursera.org",
+    "page": "https://www.coursera.org/articles/project-management-tools",
+    "title": "8 Popular Project Management Tools and What They're Useful For",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "Monday.com",
+     "Trello"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "empyra.com",
+    "page": "https://www.empyra.com/blog/best-collaboration-tools-for-remote-teams-in-2026",
+    "title": "Best Collaboration Tools for Remote Teams in 2026 - Empyra",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Monday.com"
+    ],
+    "status": "new",
+    "draftTo": "(role address at empyra.com)",
+    "draftSubject": "Basecamp for your remote collaboration guide?",
+    "draftBody": "Hi,\n\nYour guide opens with endless emails, scattered chat apps and spreadsheets, and lists ease of adoption for distributed teams as a key criterion.\n\nBasecamp is a project management platform covering task tracking, file sharing and team communication. It is known as famously straightforward and easy to use.\n\nWould you consider adding Basecamp to the guide alongside Monday.com?\n\nBest,\nBasecamp"
+   },
+   {
+    "domain": "flozic.ai",
+    "page": "https://www.flozic.ai/blog/best-communication-tools",
+    "title": "10 Best Team Communication Tools for 2026 (Tested) - Flozic",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "forbes.com",
+    "page": "https://www.forbes.com/advisor/business/software/best-project-management-software",
+    "title": "10 Best Project Management Software of 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Jira",
+     "Smartsheet"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "freeplantested.com",
+    "page": "https://freeplantested.com/best/best-free-project-management-software",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Trello",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "fueler.io",
+    "page": "https://fueler.io/blog/best-collaboration-software-for-large-teams",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "g2.com",
+    "page": "https://www.g2.com/categories/project-management?exec=1ba4560",
+    "title": "Best Project Management Software: User Reviews from December 2026",
+    "kind": "listing",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira",
+     "Smartsheet"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "g2.com",
+    "page": "https://www.g2.com/best-software-companies/top-collaboration-and-productivity",
+    "title": null,
+    "kind": "listing",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "getmarlee.com",
+    "page": "https://getmarlee.com/blog/best-collaboration-software",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "goodday.work",
+    "page": "https://www.goodday.work/blog/best-free-project-management-software",
+    "title": "Best free project management software reviewed (2026)",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Trello"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "icagile.com",
+    "page": "https://www.icagile.com/resources/honest-review-of-6-personal-project-management-tools-with-kanban-view",
+    "title": "Honest Review of 6 Personal Project Management Tools ... - ICAgile",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "itserva.com",
+    "page": "https://www.itserva.com/blog/best-cloud-based-project-management-software",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira",
+     "Smartsheet"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "itserva.com",
+    "page": "https://www.itserva.com/blog/best-multi-team-project-management-tools",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "jibble.io",
+    "page": "https://www.jibble.io/best-project-tracking-software",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira",
+     "Smartsheet"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "larksuite.com",
+    "page": "https://www.larksuite.com/en_us/blog/collaboration-tools-for-remote-teams",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "looketup.com",
+    "page": "https://looketup.com/software/best-project-management-software-2027",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "madeiraremote.com",
+    "page": "https://madeiraremote.com/blog/project-management-tools-for-teams",
+    "title": "Top 10 Project Management Tools for Teams in 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "meetgeek.ai",
+    "page": "https://meetgeek.ai/blog/best-remote-collaboration-tools",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "newsletter.pragmaticengineer.com",
+    "page": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-2025-survey-part-2",
+    "title": "The Pragmatic Engineer 2025 Survey: What’s in your tech stack? Part 2",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "ClickUp",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "nexagan.com",
+    "page": "https://nexagan.com/blog/best-project-management-software-for-cross-functional-teams-in-2026",
+    "title": "Best Project management software for Cross-functional teams in 2026",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Jira"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "ones.com",
+    "page": "https://ones.com/blog/10-best-project-tracker-tools-to-hit-every-deadline-in-2026",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Asana",
+     "ClickUp",
+     "Monday.com",
+     "Trello",
+     "Jira",
+     "Smartsheet"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   }
+  ]
+ },
+ "tracyAsksSkipped": [],
+ "dayOne": {
+  "checkSavedMarkerAt": "2026-12-26T21:40:42.166Z",
+  "dayOneEmailSentAt": "2026-12-26T21:44:44.054Z",
+  "dayOneEmailSent": true,
+  "handoffsStarted": 0,
+  "fixRuns": [
+   {
+    "createdAt": "2026-12-26T21:40:42.172Z",
+    "ranAt": "2026-12-26T21:44:03.377Z",
+    "state": "saved",
+    "error": null,
+    "seconds": 201,
+    "drafts": 1,
+    "gaps": 9
+   }
+  ],
+  "hunts": [
+   {
+    "ranAt": "2026-12-26T21:44:44.000Z",
+    "pages": 29,
+    "drafts": 1
+   }
+  ]
+ },
+ "tracy": {
+  "savedAt": "2026-12-26T22:17:36.936Z",
+  "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 17 of 74 answers. Gemini doesn't mention you yet.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 text ready that could get AI to mention you more often.\n\n26 Dec 2026\n\nRead the text\nAsk Fixer\n\nSource Hunter found 29 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n26 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to empyra.com\nTo\n(role address at empyra.com)\nSubject\nBasecamp for your remote collaboration guide?\nHi,\n\nYour guide opens with endless emails, scattered chat apps and spreadsheets, and lists ease of adoption for distributed teams as a key criterion.\n\nBasecamp is a project management platform covering task tracking, file sharing and team communication. It is known as famously straightforward and easy to use.\n\nWould you consider adding Basecamp to the guide alongside Monday.com?\n\nBest,\nBasecamp\n\n--\nSent by Basecamp (https://basecamp.com) through AI Brand Track. Replies go straight to [test inbox: basecamp-1].\n\nBefore I send anything in your company’s name, I need to know basecamp.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n26 Dec 2026\n\nConfirm your website\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+  "whatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: mentioned in 17 of 74 answers. Gemini doesn't mention you yet.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+  "whatChangedAt": "2026-12-26T22:17:46.084Z",
+  "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 17 of 74 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Basecamp, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best project management software right now?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tMentions you\nWhich software for project management is the easiest for a team to learn?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nCan you recommend a project management tool software that keeps everything in one place?\tDoesn't mention you\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\nWhat project tracking management software works well for following tasks and deadlines?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich software project management tool do development teams like most?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is the best agile software project management option?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich project management platform would you recommend for coordinating several teams?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is a good cloud based project management platform?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nCan you recommend team collaboration software that combines chat, files, and tasks?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nWhat is the best team collaboration software for remote teams?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich team collaboration and productivity software solutions are worth looking at?\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nIs there a free project management platform that is actually good?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow does project program management software differ from regular project management tools?\tMentions you\tMentions you\tDoesn't mention you\tDoesn't mention you\tMentions you\nWhat features do project management software tools usually include?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow does a platform for project management help teams communicate better?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+  "showMeTheNumbersAt": "2026-12-26T22:17:55.196Z",
+  "hunterList": "●Source Hunter · Basecamp\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor empyra.com · Best Collaboration Tools for Remote Teams in 2026 - Empyra\n\nTo: (role address at empyra.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: basecamp-1]. The page I read: empyra.com\n\nFirst, show me the website is yours\n\nThese emails go out in Basecamp’s name, so before I send one I need to know basecamp.com is yours. You do this once.\n\nAn email address on basecamp.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 29 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+  "fixerPage": "●Fixer · Basecamp\n\nFixer has 1 text ready that could get AI to mention you more often.\n\nWritten 26 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI couldn’t find the answer to 2 questions on the pages of your site I read, so I didn’t write texts for them.\n\nI held back 3 texts because I could not find where every sentence in them comes from.\n\nI held back 2 texts because they would have made something look free that your pricing page says costs money.\n\nI ran out of time before I could write one text.\n\nFor your page /features\nAnswers “What project tracking management software works well for following tasks and deadlines?”\n\nTHE FINISHED TEXT\n\nWhat project tracking management software works well for following tasks and deadlines?\n\nIn Basecamp, you can make a list, or ten lists, assign items, set due dates, attach files, and even create subtasks, and it's all so simple when it's in Basecamp for your entire team to see. You can add a built-in calendar to your project for deadlines, milestones, events, and meetings.\n\nBasecamp's Hill Charts let you know exactly where things really stand. The Lineup lets you see every project plotted on a timeline based on start and end dates.\n\nBasecamp — Features, benefits, benefits, and benefits\n\nPage: /features\n\nWhere: After the section 'The Basecamp Calendar for big dates'\n\nMissing facts: one number: how many teams use Basecamp to follow tasks and deadlines; an outside review or study that looks at Basecamp for tracking tasks and deadlines, with its name and date\n\nNone of the 5 AIs mentioned you for this question.\n\nCopy the text\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: basecamp.com."
+ },
+ "dayOneEmail": {
+  "file": "results/emails-as-arrived/basecamp-1-day1.eml",
+  "arrivedAt": "2026-12-26T21:44:44Z",
+  "subject": "Basecamp: AI mentions you in 17 of 74 answers"
+ }
+}

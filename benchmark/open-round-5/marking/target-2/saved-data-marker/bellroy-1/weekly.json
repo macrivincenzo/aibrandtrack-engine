@@ -1,0 +1,462 @@
+{
+ "week2": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":4,\"source_hunts\":1,\"source_hunt_items\":9}}",
+  "shiftAt": "2026-12-26T23:48:23Z",
+  "checkNowPressedAt": "2026-12-26T23:48:23Z",
+  "runResponse": {
+   "result": "completed",
+   "briefingSent": true,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "analysisId": "a050cb85-7ca2-4a2d-8d1a-c34dd896de4b",
+   "nextRunAt": "2027-01-02T06:00:00.000Z"
+  },
+  "runResponseAt": "2026-12-26T23:51:04Z",
+  "poll": [
+   "2026-12-26T23:49:24Z read 1: 0 1 1",
+   "2026-12-26T23:50:25Z read 2: 0 1 1",
+   "2026-12-26T23:51:27Z read 3: 1 1 1",
+   "2026-12-26T23:52:28Z read 4: 1 1 1",
+   "2026-12-26T23:53:29Z read 5: 1 1 1",
+   "2026-12-26T23:54:30Z read 6: 1 1 1",
+   "2026-12-26T23:55:32Z read 7: 1 1 1",
+   "2026-12-26T23:56:33Z read 8: 1 1 1",
+   "2026-12-26T23:57:35Z read 9: 1 1 1",
+   "2026-12-26T23:58:36Z read 10: 1 1 1",
+   "2026-12-26T23:59:37Z read 11: 1 1 1",
+   "2026-12-27T00:00:39Z read 12: 1 1 1",
+   "2026-12-27T00:01:40Z read 13: 1 1 1",
+   "2026-12-27T00:02:42Z read 14: 1 1 1",
+   "2026-12-27T00:03:43Z read 15: 1 1 1",
+   "2026-12-27T00:04:44Z read 16: 1 1 1",
+   "2026-12-27T00:05:46Z read 17: 1 1 1",
+   "2026-12-27T00:06:47Z read 18: 1 1 1",
+   "2026-12-27T00:07:48Z read 19: 1 1 1",
+   "2026-12-27T00:08:50Z read 20: 1 1 1",
+   "2026-12-27T00:09:51Z read 21: 1 1 1",
+   "2026-12-27T00:10:52Z read 22: 1 1 1",
+   "2026-12-27T00:11:54Z read 23: 1 1 1",
+   "2026-12-27T00:12:55Z read 24: 1 1 1",
+   "2026-12-27T00:13:56Z read 25: 1 1 1",
+   "2026-12-27T00:14:58Z read 26: 1 1 1",
+   "2026-12-27T00:15:59Z read 27: 1 1 1",
+   "2026-12-27T00:17:01Z read 28: 1 1 1",
+   "2026-12-27T00:18:02Z read 29: 1 1 1",
+   "2026-12-27T00:19:04Z read 30: 1 1 1"
+  ],
+  "log": [
+   "2026-12-26T23:48:22Z bellroy-1 week2 before: weekly fixer hunts = 0 1 1",
+   "2026-12-26T23:48:23Z bellroy-1 week2 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":4,\"source_hunts\":1,\"source_hunt_items\":9}}",
+   "2026-12-26T23:48:23Z bellroy-1 week2 Check now pressed (POST run)",
+   "2026-12-27T00:19:04Z bellroy-1 week2 after 30 min: weekly fixer hunts = 1 1 1; response: {\"result\":\"completed\",\"briefingSent\":true,\"fixerWeek\":{\"kind\":\"full\",\"waiting\":3},\"analysisId\":\"a050cb85-7ca2-4a2d-8d1a-c34dd896de4b\",\"nextRunAt\":\"2027-01-02T06:00:00.000Z\"}",
+   "2026-12-27T00:19:04Z bellroy-1 week2 MISSING: Fixer's weekly run not saved within 30 min",
+   "2026-12-27T00:19:54Z bellroy-1 week2 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "a050cb85-7ca2-4a2d-8d1a-c34dd896de4b",
+  "savedAt": "2026-12-26T23:51:03.279Z",
+  "questions": [
+   "What is the best minimalist wallet to buy right now?",
+   "Can you recommend a good wallet for a minimalist?",
+   "Which minimalist front pocket wallet is most comfortable to carry?",
+   "How is a front pocket minimalist wallet different from a regular wallet?",
+   "Where can I buy a good minimalist wallet for men?",
+   "Can you recommend a men's minimalist wallet brand that lasts?",
+   "What is the best everyday carry backpack?",
+   "What should I look for in a backpack for everyday carry?",
+   "Which brands make a good leather minimalist wallet?",
+   "What are the pros and cons of a minimalist leather wallet?",
+   "What is the best slim leather wallet for men?",
+   "Which men's slim leather wallet brands are worth the money?",
+   "What is the best mens minimalist wallet?",
+   "Can you recommend a slim minimalist wallet?",
+   "What's the thinnest minimalist wallet I can buy?"
+  ],
+  "brandNameUsed": "Bellroy",
+  "brandCountedWith": "4:bellroy@bellroy.com",
+  "aliasesCountedWith": [],
+  "productNamed": 44,
+  "productAnswers": 64,
+  "notCounted": {
+   "Google showed no AI Overview": 7,
+   "the read failed": 4
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "What is the best minimalist wallet to buy right now?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a good wallet for a minimalist?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What is the best everyday carry backpack?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What should I look for in a backpack for everyday carry?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which brands make a good leather minimalist wallet?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What is the best slim leather wallet for men?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which men's slim leather wallet brands are worth the money?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a slim minimalist wallet?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What's the thinnest minimalist wallet I can buy?",
+    "why": "Google showed no AI Overview"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 64,
+    "mentioned": 44
+   },
+   "confirmedOnly": {
+    "answered": 64,
+    "reverted": 3,
+    "mentioned": 43
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "bellroy-1-week2-ask2-00",
+    "engine": "Google AI Overviews",
+    "question": "Where can I buy a good minimalist wallet for men?",
+    "at": "2026-12-26T23:50:39.433Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": null,
+    "agreed": false,
+    "citedPages": []
+   },
+   {
+    "id": "bellroy-1-week2-ask2-01",
+    "engine": "Perplexity",
+    "question": "What is the best everyday carry backpack?",
+    "at": "2026-12-26T23:50:39.434Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://www.gq.com/story/best-carry-on-backpacks",
+     "https://www.nytimes.com/wirecutter/reviews/buy-for-life-backpack/",
+     "https://shopping.yahoo.com/style/luggage/articles/editors-tested-dozens-backpacks-11-190700653.html",
+     "https://www.thebrokebackpacker.com/best-everyday-backpack/",
+     "https://www.smarterranking.com/style/best-everyday-backpacks-2026/",
+     "https://www.t3.com/luxury/style/i-tested-7-of-the-best-high-end-edc-backpacks-for-techies-heres-how-they-stacked-up-2026",
+     "https://nomadsnation.com/15-ultimate-backpacks-for-everyday-carry/",
+     "https://www.goodhousekeeping.com/what-to-buy/travel-products/g73726241/best-carry-on-backpack/",
+     "https://ablecarry.com/blogs/guides/best-edc-backpacks",
+     "https://www.adventurealan.com/best-edc-backpack/"
+    ]
+   },
+   {
+    "id": "bellroy-1-week2-ask2-02",
+    "engine": "ChatGPT",
+    "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+    "at": "2026-12-26T23:50:39.434Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://ashlandleather.com/collections/leather-wallets?utm_source=chatgpt.com",
+     "https://secrid.com/en-us/premium-slimwallet-dusk-black--/?utm_source=chatgpt.com",
+     "https://www.slimfoldwallet.com/?utm_source=chatgpt.com"
+    ]
+   }
+  ],
+  "fixerRuns": [],
+  "fixerWeek": {
+   "kind": "full",
+   "waiting": 3
+  },
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "fe9484ab-dacf-4dc2-8da4-f24ab13935cc",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [
+   "bellroy-1 week2 MISSING: Fixer's weekly run not saved within 30 min"
+  ],
+  "tracy": {
+   "savedAt": "2026-12-27T00:19:18.120Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 43 of 64 answers.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change and 3 texts ready that could get AI to mention you more often.\n\n19 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 9 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n19 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to packhacker.com\nTo\n(role address at packhacker.com)\nSubject\nWould you test a Bellroy backpack?\nHi,\n\nYour post judges a commuter bag on three things: durability, water resistance and space, whether you cycle, ride transit or drive.\n\nBellroy designs and sells bags, backpacks, wallets and travel accessories. We focus on functional, well-made gear for everyday carry.\n\nWould you be open to testing one of our backpacks for a future update?\n\nBest,\nBellroy\n\n--\nSent by Bellroy (https://bellroy.com) through AI Brand Track. Replies go straight to [test inbox: bellroy-1].\n\nBefore I send anything in your company’s name, I need to know bellroy.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n19 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 44 of 64 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer wrote nothing new after this check: 3 texts already wait for you. After a weekly check it writes a new one only while fewer than 3 wait.\n\n26 Dec 2026\n\nAsk Fixer\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nNothing changed since last week on the 13 questions the same AIs answered both weeks. Mentioned in 44 of 64 answers.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T00:19:27.282Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 44 of 64 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Bellroy, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best minimalist wallet to buy right now?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nCan you recommend a good wallet for a minimalist?\tMentions you\tMentions you\tMentions you\tMentions you\tCould not be read\nWhich minimalist front pocket wallet is most comfortable to carry?\tMentions you\tMentions you\tDoesn't mention you\tMentions you\tCould not be read\nHow is a front pocket minimalist wallet different from a regular wallet?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhere can I buy a good minimalist wallet for men?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you\nCan you recommend a men's minimalist wallet brand that lasts?\tMentions you in the first ask; the second ask differed\tMentions you\tMentions you\tMentions you\tCould not be read\nWhat is the best everyday carry backpack?\tDoesn't mention you\tMentions you\tMentions you in the first ask; the second ask differed\tDoesn't mention you\tGoogle showed no AI answer\nWhat should I look for in a backpack for everyday carry?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nWhich brands make a good leather minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat are the pros and cons of a minimalist leather wallet?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is the best slim leather wallet for men?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhich men's slim leather wallet brands are worth the money?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat is the best mens minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a slim minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat's the thinnest minimalist wallet I can buy?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\tGoogle showed no AI answer\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T00:19:36.395Z",
+   "hunterList": "●Source Hunter · Bellroy\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor packhacker.com · Choosing The Best Commuter Backpack\n\nTo: (role address at packhacker.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: bellroy-1]. The page I read: packhacker.com\n\nFirst, show me the website is yours\n\nThese emails go out in Bellroy’s name, so before I send one I need to know bellroy.com is yours. You do this once.\n\nAn email address on bellroy.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 9 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Bellroy\n\nFixer has 1 change and 3 texts ready that could get AI to mention you more often.\n\nWritten 19 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI write only a few texts per run, so I didn’t get to 3 questions this time.\n\nChatGPT, Claude and Perplexity only see 61% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nFor your page /collection/slim-your-wallet\nAnswers “How is a front pocket minimalist wallet different from a regular wallet?”\n\nTHE FINISHED TEXT\n\nHow is a front pocket minimalist wallet different from a regular wallet?\n\nA front pocket wallet is designed to be carried in the front trouser pocket rather than the back. A rectangular wallet dropped into a front pocket bridges the curve at its corners, which means it sits high and shifts when you walk.\n\nOur wallets are designed to hold what you need, while keeping your pockets trim and tailored. They use fewer layers of leather, to eliminate bulk from the start.\n\nSlim Your Wallet: Minimalist Wallets & Card Holders | Bellroy\n\nPage: /collection/slim-your-wallet\n\nWhere: After the section 'The same capacity, without the extra bulk'\n\nMissing facts: how thin your slimmest wallets are when closed, measured by you; whether any of your wallets are cut on a curve for front pocket carry; how many cards each slim wallet holds compared with a regular wallet\n\nNone of the 5 AIs mentioned you for this question.\n\nOUTSIDE PAGES I READ FOR THIS TEXT\n\nWhat Is a Front Pocket Wallet? The Shape, Not the Marketing | Hide & Thread (5 Oct 2026)\nCopy the text\nFor your \"Classic Backpack\" page\nAnswers “What is the best everyday carry backpack?”\nFor your page /journal/product-review-slim-backpack\nAnswers “What should I look for in a backpack for everyday carry?”\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: bellroy.com.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/bellroy-1-week2.eml",
+   "arrivedAt": "2026-12-26T23:51:05Z",
+   "subject": "Bellroy: AI mentions you in 44 of 64 answers",
+   "sentByCheckNowAnswer": true,
+   "arrivedAfterCheckSavedSeconds": 1.7
+  }
+ },
+ "week3": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":1,\"fix_items\":4,\"source_hunts\":1,\"source_hunt_items\":9}}",
+  "shiftAt": "2026-12-27T01:41:06Z",
+  "checkNowPressedAt": "2026-12-27T01:41:06Z",
+  "runResponse": {
+   "result": "completed",
+   "briefingSent": true,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "analysisId": "f573e8fb-f3c4-4660-9055-8de7dd7e47df",
+   "nextRunAt": "2027-01-02T06:00:00.000Z"
+  },
+  "runResponseAt": "2026-12-27T01:43:55Z",
+  "poll": [
+   "2026-12-27T01:42:08Z read 1: 1 1 1",
+   "2026-12-27T01:43:09Z read 2: 1 1 1",
+   "2026-12-27T01:44:10Z read 3: 2 1 1",
+   "2026-12-27T01:45:11Z read 4: 2 1 1",
+   "2026-12-27T01:46:13Z read 5: 2 1 1",
+   "2026-12-27T01:47:14Z read 6: 2 1 1",
+   "2026-12-27T01:48:15Z read 7: 2 1 1",
+   "2026-12-27T01:49:17Z read 8: 2 1 1",
+   "2026-12-27T01:50:18Z read 9: 2 1 1",
+   "2026-12-27T01:52:18Z read 10: ",
+   "2026-12-27T01:53:19Z read 11: 2 1 1",
+   "2026-12-27T01:54:21Z read 12: 2 1 1",
+   "2026-12-27T01:55:22Z read 13: 2 1 1",
+   "2026-12-27T01:56:23Z read 14: 2 1 1",
+   "2026-12-27T01:57:25Z read 15: 2 1 1",
+   "2026-12-27T01:58:26Z read 16: 2 1 1",
+   "2026-12-27T01:59:27Z read 17: 2 1 1",
+   "2026-12-27T02:00:29Z read 18: 2 1 1",
+   "2026-12-27T02:01:30Z read 19: 2 1 1",
+   "2026-12-27T02:02:31Z read 20: 2 1 1",
+   "2026-12-27T02:03:32Z read 21: 2 1 1",
+   "2026-12-27T02:04:34Z read 22: 2 1 1",
+   "2026-12-27T02:05:35Z read 23: 2 1 1",
+   "2026-12-27T02:06:36Z read 24: 2 1 1",
+   "2026-12-27T02:07:38Z read 25: 2 1 1",
+   "2026-12-27T02:08:39Z read 26: 2 1 1",
+   "2026-12-27T02:09:40Z read 27: 2 1 1",
+   "2026-12-27T02:10:42Z read 28: 2 1 1",
+   "2026-12-27T02:11:43Z read 29: 2 1 1",
+   "2026-12-27T02:12:44Z read 30: 2 1 1"
+  ],
+  "log": [
+   "2026-12-27T01:41:06Z bellroy-1 week3 before: weekly fixer hunts = 1 1 1",
+   "2026-12-27T01:41:06Z bellroy-1 week3 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":1,\"fix_items\":4,\"source_hunts\":1,\"source_hunt_items\":9}}",
+   "2026-12-27T01:41:06Z bellroy-1 week3 Check now pressed (POST run)",
+   "2026-12-27T02:12:44Z bellroy-1 week3 after 30 min: weekly fixer hunts = 2 1 1; response: {\"result\":\"completed\",\"briefingSent\":true,\"fixerWeek\":{\"kind\":\"full\",\"waiting\":3},\"analysisId\":\"f573e8fb-f3c4-4660-9055-8de7dd7e47df\",\"nextRunAt\":\"2027-01-02T06:00:00.000Z\"}",
+   "2026-12-27T02:12:45Z bellroy-1 week3 MISSING: Fixer's weekly run not saved within 30 min",
+   "2026-12-27T02:13:35Z bellroy-1 week3 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "f573e8fb-f3c4-4660-9055-8de7dd7e47df",
+  "savedAt": "2026-12-27T01:43:46.904Z",
+  "questions": [
+   "What is the best minimalist wallet to buy right now?",
+   "Can you recommend a good wallet for a minimalist?",
+   "Which minimalist front pocket wallet is most comfortable to carry?",
+   "How is a front pocket minimalist wallet different from a regular wallet?",
+   "Where can I buy a good minimalist wallet for men?",
+   "Can you recommend a men's minimalist wallet brand that lasts?",
+   "What is the best everyday carry backpack?",
+   "What should I look for in a backpack for everyday carry?",
+   "Which brands make a good leather minimalist wallet?",
+   "What are the pros and cons of a minimalist leather wallet?",
+   "What is the best slim leather wallet for men?",
+   "Which men's slim leather wallet brands are worth the money?",
+   "What is the best mens minimalist wallet?",
+   "Can you recommend a slim minimalist wallet?",
+   "What's the thinnest minimalist wallet I can buy?"
+  ],
+  "brandNameUsed": "Bellroy",
+  "brandCountedWith": "4:bellroy@bellroy.com",
+  "aliasesCountedWith": [],
+  "productNamed": 45,
+  "productAnswers": 70,
+  "notCounted": {
+   "Google showed no AI Overview": 4,
+   "the read failed": 1
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "What is the best minimalist wallet to buy right now?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a good wallet for a minimalist?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which brands make a good leather minimalist wallet?",
+    "why": "Google showed no AI Overview"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a slim minimalist wallet?",
+    "why": "the read failed"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 70,
+    "mentioned": 45
+   },
+   "confirmedOnly": {
+    "answered": 70,
+    "reverted": 1,
+    "mentioned": 46
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "bellroy-1-week3-ask2-00",
+    "engine": "Perplexity",
+    "question": "What is the best everyday carry backpack?",
+    "at": "2026-12-27T01:43:14.340Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": [
+     "https://reviews.chicagotribune.com/travel/luggage/best-backpacks",
+     "https://www.gq.com/story/best-carry-on-backpacks",
+     "https://www.nytimes.com/wirecutter/reviews/buy-for-life-backpack/",
+     "https://shopping.yahoo.com/style/luggage/articles/editors-tested-dozens-backpacks-11-190700653.html",
+     "https://www.smarterranking.com/style/best-everyday-backpacks-2026/",
+     "https://www.thebrokebackpacker.com/best-everyday-backpack/",
+     "https://www.t3.com/luxury/style/i-tested-7-of-the-best-high-end-edc-backpacks-for-techies-heres-how-they-stacked-up-2026",
+     "https://nomadsnation.com/15-ultimate-backpacks-for-everyday-carry/",
+     "https://ablecarry.com/blogs/guides/best-edc-backpacks",
+     "https://www.goodhousekeeping.com/what-to-buy/travel-products/g73726241/best-carry-on-backpack/"
+    ]
+   },
+   {
+    "id": "bellroy-1-week3-ask2-01",
+    "engine": "Gemini",
+    "question": "What's the thinnest minimalist wallet I can buy?",
+    "at": "2026-12-27T01:43:14.341Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": [
+     "https://www.ekster.com/blogs/the-journal/best-minimalist-wallets-2026#:~:text=What%20is%20the%20slimmest%20minimalist%20wallet%3F%20The,If%20you%20carry%20a%20traditional%20bifold%2C%20yes.",
+     "https://www.slimfoldwallet.com/collections/thin-wallet#:~:text=In%20general%2C%20the%20fewer%20cards%20they%20carry%2C,and%20SlimFold%20favorite%20since%20it%20first%20launched."
+    ]
+   },
+   {
+    "id": "bellroy-1-week3-ask2-02",
+    "engine": "ChatGPT",
+    "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+    "at": "2026-12-27T01:43:14.341Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": [
+     "https://www.lostdutchmanleather.com/products/the-franklin-black?utm_campaign=openai_catalog&utm_content=product_card&utm_medium=feed&variant=45612859064518&utm_source=chatgpt.com",
+     "https://www.popovleather.com/products/leather-5-card-wallet?utm_campaign=openai_catalog&utm_content=product_card&utm_medium=feed&variant=46678192193759&utm_source=chatgpt.com",
+     "https://saddlebackleather.com/products/medium-bifold-wallet?utm_campaign=openai_catalog&utm_content=product_card&utm_medium=feed&variant=59968420086046&utm_source=chatgpt.com",
+     "https://www.scheels.com/p/81017178888?utm_medium=feed&utm_source=chatgpt.com"
+    ]
+   },
+   {
+    "id": "bellroy-1-week3-ask2-03",
+    "engine": "Google AI Overviews",
+    "question": "What is the best mens minimalist wallet?",
+    "at": "2026-12-27T01:43:14.342Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": []
+   },
+   {
+    "id": "bellroy-1-week3-ask2-04",
+    "engine": "Google AI Overviews",
+    "question": "Where can I buy a good minimalist wallet for men?",
+    "at": "2026-12-27T01:43:14.342Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": true,
+    "agreed": true,
+    "citedPages": []
+   }
+  ],
+  "fixerRuns": [],
+  "fixerWeek": {
+   "kind": "full",
+   "waiting": 3
+  },
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "fe9484ab-dacf-4dc2-8da4-f24ab13935cc",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [
+   "bellroy-1 week3 MISSING: Fixer's weekly run not saved within 30 min"
+  ],
+  "tracy": {
+   "savedAt": "2026-12-27T02:12:58.890Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 43 of 64 answers.\n\n12 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change and 3 texts ready that could get AI to mention you more often.\n\n12 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 9 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n12 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to packhacker.com\nTo\n(role address at packhacker.com)\nSubject\nWould you test a Bellroy backpack?\nHi,\n\nYour post judges a commuter bag on three things: durability, water resistance and space, whether you cycle, ride transit or drive.\n\nBellroy designs and sells bags, backpacks, wallets and travel accessories. We focus on functional, well-made gear for everyday carry.\n\nWould you be open to testing one of our backpacks for a future update?\n\nBest,\nBellroy\n\n--\nSent by Bellroy (https://bellroy.com) through AI Brand Track. Replies go straight to [test inbox: bellroy-1].\n\nBefore I send anything in your company’s name, I need to know bellroy.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n12 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 44 of 64 answers.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 45 of 70 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer wrote nothing new after this check: 3 texts already wait for you. After a weekly check it writes a new one only while fewer than 3 wait.\n\n26 Dec 2026\n\nAsk Fixer\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOverall: mentioned in 45 of 70 answers. On the 9 questions the same AIs answered both weeks: 28 of 40 answers, last week 29 of 40. Changes I confirmed:\n\nPerplexity stopped mentioning you for \"What is the best everyday carry backpack?\". I asked twice to be sure. The answer now uses reviews.chicagotribune.com and mentions Peak Design, not you.\nChatGPT stopped mentioning you for \"Can you recommend a men's minimalist wallet brand that lasts?\". I asked twice to be sure. The answer now uses lostdutchmanleather.com and mentions Popov Leather, Secrid and SlimFold, not you.\nGoogle AI now mentions you for \"Where can I buy a good minimalist wallet for men?\". I asked twice to be sure. This week it also left you out of another question where it did last week.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T02:13:08.021Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 45 of 70 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Bellroy, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best minimalist wallet to buy right now?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nCan you recommend a good wallet for a minimalist?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhich minimalist front pocket wallet is most comfortable to carry?\tMentions you\tMentions you\tDoesn't mention you\tMentions you\tMentions you\nHow is a front pocket minimalist wallet different from a regular wallet?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhere can I buy a good minimalist wallet for men?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you, both times\nCan you recommend a men's minimalist wallet brand that lasts?\tDoesn't mention you, both times\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat is the best everyday carry backpack?\tDoesn't mention you\tMentions you\tDoesn't mention you, both times\tDoesn't mention you\tDoesn't mention you\nWhat should I look for in a backpack for everyday carry?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tMentions you\nWhich brands make a good leather minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhat are the pros and cons of a minimalist leather wallet?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is the best slim leather wallet for men?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich men's slim leather wallet brands are worth the money?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best mens minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you, both times\nCan you recommend a slim minimalist wallet?\tMentions you\tMentions you\tMentions you\tMentions you\tCould not be read\nWhat's the thinnest minimalist wallet I can buy?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you in the first ask; the second ask differed\tDoesn't mention you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T02:13:17.130Z",
+   "hunterList": "●Source Hunter · Bellroy\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor packhacker.com · Choosing The Best Commuter Backpack\n\nTo: (role address at packhacker.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: bellroy-1]. The page I read: packhacker.com\n\nFirst, show me the website is yours\n\nThese emails go out in Bellroy’s name, so before I send one I need to know bellroy.com is yours. You do this once.\n\nAn email address on bellroy.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 9 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Bellroy\n\nFixer has 1 change and 3 texts ready that could get AI to mention you more often.\n\nWritten 12 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI write only a few texts per run, so I didn’t get to 3 questions this time.\n\nChatGPT, Claude and Perplexity only see 61% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nFor your page /collection/slim-your-wallet\nAnswers “How is a front pocket minimalist wallet different from a regular wallet?”\n\nTHE FINISHED TEXT\n\nHow is a front pocket minimalist wallet different from a regular wallet?\n\nA front pocket wallet is designed to be carried in the front trouser pocket rather than the back. A rectangular wallet dropped into a front pocket bridges the curve at its corners, which means it sits high and shifts when you walk.\n\nOur wallets are designed to hold what you need, while keeping your pockets trim and tailored. They use fewer layers of leather, to eliminate bulk from the start.\n\nSlim Your Wallet: Minimalist Wallets & Card Holders | Bellroy\n\nPage: /collection/slim-your-wallet\n\nWhere: After the section 'The same capacity, without the extra bulk'\n\nMissing facts: how thin your slimmest wallets are when closed, measured by you; whether any of your wallets are cut on a curve for front pocket carry; how many cards each slim wallet holds compared with a regular wallet\n\nNone of the 5 AIs mentioned you for this question.\n\nOUTSIDE PAGES I READ FOR THIS TEXT\n\nWhat Is a Front Pocket Wallet? The Shape, Not the Marketing | Hide & Thread (5 Oct 2026)\nCopy the text\nFor your \"Classic Backpack\" page\nAnswers “What is the best everyday carry backpack?”\nFor your page /journal/product-review-slim-backpack\nAnswers “What should I look for in a backpack for everyday carry?”\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: bellroy.com.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/bellroy-1-week3.eml",
+   "arrivedAt": "2026-12-27T01:43:55Z",
+   "subject": "Bellroy: AI mentions you in 45 of 70 answers",
+   "sentByCheckNowAnswer": true,
+   "arrivedAfterCheckSavedSeconds": 8.1
+  }
+ }
+}

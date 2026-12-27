@@ -1,0 +1,319 @@
+{
+ "answers": 1270,
+ "differentYesNo": 0,
+ "different": [],
+ "checks": [
+  {
+   "run": "fellow-1",
+   "check": "day1",
+   "countedWith": {
+    "name": "Fellow Products",
+    "aliases": [
+     "Fellow"
+    ]
+   },
+   "engine": [
+    27,
+    66
+   ],
+   "product": [
+    27,
+    66
+   ],
+   "same": true
+  },
+  {
+   "run": "fellow-1",
+   "check": "week2",
+   "countedWith": {
+    "name": "Fellow Products",
+    "aliases": [
+     "Fellow"
+    ]
+   },
+   "engine": [
+    24,
+    65
+   ],
+   "product": [
+    24,
+    65
+   ],
+   "same": true
+  },
+  {
+   "run": "fellow-1",
+   "check": "week3",
+   "countedWith": {
+    "name": "Fellow Products",
+    "aliases": [
+     "Fellow"
+    ]
+   },
+   "engine": [
+    25,
+    67
+   ],
+   "product": [
+    25,
+    67
+   ],
+   "same": true
+  },
+  {
+   "run": "away-1",
+   "check": "day1",
+   "countedWith": {
+    "name": "Away",
+    "aliases": []
+   },
+   "engine": [
+    41,
+    71
+   ],
+   "product": [
+    41,
+    71
+   ],
+   "same": true
+  },
+  {
+   "run": "away-1",
+   "check": "week2",
+   "countedWith": {
+    "name": "Away",
+    "aliases": []
+   },
+   "engine": [
+    39,
+    70
+   ],
+   "product": [
+    39,
+    70
+   ],
+   "same": true
+  },
+  {
+   "run": "away-1",
+   "check": "week3",
+   "countedWith": {
+    "name": "Away",
+    "aliases": []
+   },
+   "engine": [
+    42,
+    72
+   ],
+   "product": [
+    42,
+    72
+   ],
+   "same": true
+  },
+  {
+   "run": "bellroy-1",
+   "check": "day1",
+   "countedWith": {
+    "name": "Bellroy",
+    "aliases": []
+   },
+   "engine": [
+    43,
+    64
+   ],
+   "product": [
+    43,
+    64
+   ],
+   "same": true
+  },
+  {
+   "run": "bellroy-1",
+   "check": "week2",
+   "countedWith": {
+    "name": "Bellroy",
+    "aliases": []
+   },
+   "engine": [
+    44,
+    64
+   ],
+   "product": [
+    44,
+    64
+   ],
+   "same": true
+  },
+  {
+   "run": "bellroy-1",
+   "check": "week3",
+   "countedWith": {
+    "name": "Bellroy",
+    "aliases": []
+   },
+   "engine": [
+    45,
+    70
+   ],
+   "product": [
+    45,
+    70
+   ],
+   "same": true
+  },
+  {
+   "run": "ghost-1",
+   "check": "day1",
+   "countedWith": {
+    "name": "Ghost",
+    "aliases": []
+   },
+   "engine": [
+    41,
+    75
+   ],
+   "product": [
+    41,
+    75
+   ],
+   "same": true
+  },
+  {
+   "run": "ghost-1",
+   "check": "week2",
+   "countedWith": {
+    "name": "Ghost",
+    "aliases": []
+   },
+   "engine": [
+    42,
+    75
+   ],
+   "product": [
+    42,
+    75
+   ],
+   "same": true
+  },
+  {
+   "run": "ghost-1",
+   "check": "week3",
+   "countedWith": {
+    "name": "Ghost",
+    "aliases": []
+   },
+   "engine": [
+    45,
+    74
+   ],
+   "product": [
+    45,
+    74
+   ],
+   "same": true
+  },
+  {
+   "run": "basecamp-1",
+   "check": "day1",
+   "countedWith": {
+    "name": "Basecamp",
+    "aliases": []
+   },
+   "engine": [
+    17,
+    74
+   ],
+   "product": [
+    17,
+    74
+   ],
+   "same": true
+  },
+  {
+   "run": "basecamp-1",
+   "check": "week2",
+   "countedWith": {
+    "name": "Basecamp",
+    "aliases": []
+   },
+   "engine": [
+    14,
+    74
+   ],
+   "product": [
+    14,
+    74
+   ],
+   "same": true
+  },
+  {
+   "run": "basecamp-1",
+   "check": "week3",
+   "countedWith": {
+    "name": "Basecamp",
+    "aliases": []
+   },
+   "engine": [
+    19,
+    73
+   ],
+   "product": [
+    19,
+    73
+   ],
+   "same": true
+  },
+  {
+   "run": "tally-1",
+   "check": "day1",
+   "countedWith": {
+    "name": "Tally",
+    "aliases": []
+   },
+   "engine": [
+    59,
+    74
+   ],
+   "product": [
+    59,
+    74
+   ],
+   "same": true
+  },
+  {
+   "run": "tally-1",
+   "check": "week2",
+   "countedWith": {
+    "name": "Tally",
+    "aliases": []
+   },
+   "engine": [
+    55,
+    71
+   ],
+   "product": [
+    55,
+    71
+   ],
+   "same": true
+  },
+  {
+   "run": "tally-1",
+   "check": "week3",
+   "countedWith": {
+    "name": "Tally",
+    "aliases": []
+   },
+   "engine": [
+    58,
+    71
+   ],
+   "product": [
+    58,
+    71
+   ],
+   "same": true
+  }
+ ]
+}
