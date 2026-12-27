@@ -32,7 +32,10 @@ was decided in [`PROTOCOL.md`](PROTOCOL.md) before anything was run:
 **Not yet verified by anyone outside AI Brand Track.** The results review was done by a fresh Claude Fable 5.2 session
 on 27 December 2026. Its verdict was "fix first", with one must and eight shoulds; all nine are fixed in this version.
 A second fresh Claude Fable 5.2 session checked the changed lines on 27 December 2026: two must-fixes (the scrub
-exemption was too wide; the export time) and small wording fixes, all fixed in this version.
+exemption was too wide; the export time) and small wording fixes, all fixed in this version. A third fresh Claude
+Fable 5.2 session checked those changes on 27 December 2026: one must-fix (the business facts behind Source Hunter's
+drafts are saved in the business profile, which this round did not collect) and three small wording fixes, all fixed
+in this version.
 
 ## In short
 
@@ -186,11 +189,14 @@ right in both markings.
 - **42 lines not settled by either.** All are sentences of Source Hunter's drafts shown in Tracy's view, each shown in
   all three views (day 1, week 2, week 3): 14 different sentences, three times each. They state facts about the outside
   page the draft is for (one names a competitor, Jotform), describe the business, or ask the page's owner. The answers
-  do not cover them. The saved data does not cover them either, because the product saves no source for a draft's
-  facts (checked in the product's code at `6c603a0a`): the page excerpt and the business facts a draft is written from
-  are given to the writer (`lib/source-hunt/run.ts:364` and `:396`) but not saved, and the saved page row holds only
-  the page, its title, kind, engines, competitors named, role address and the draft's subject and body
-  (`lib/db/schema.ts:168-186`, saved at `run.ts:465-477`). This is not a collection gap: there is nothing more to read.
+  do not cover them. The saved data does not cover them either (checked in the product's code at `6c603a0a`). The page
+  excerpt is given to the draft writer (built at `lib/source-hunt/run.ts:364`, passed at `:407`) and not saved; the saved
+  page row holds no excerpt, facts or sources (`lib/db/schema.ts:168-186`, saved at `run.ts:465-477`: ids, domain, page,
+  title, kind, times cited, engines, competitors named, role address, the draft's subject and body, status, sent time
+  and timestamps). The business facts come from the saved business profile (`brand_monitors.company`,
+  `schema.ts:115`, read at `run.ts:272` and `:396`); they are not saved with the draft, and this round did not collect
+  that profile. So for the sentences about the outside page there is nothing more to read; for the sentences that
+  describe the business, the saved profile was not collected (a gap in the collection).
 
 | Run | Ids (day 1, week 2, week 3) | Sentence |
 | --- | --- | --- |
@@ -334,8 +340,9 @@ Ghost has 2 of 15 (counted separately, 27 December 2026). So the named shares ar
    `sourceExcerpt` was empty in the reader's material, and the 4 quotes whose hosts our proxy refused had nothing to fall
    back on. They are "not checked". This is a fault of the collection, not a finding about the product. (The product's
    code at `6c603a0a` saves an `excerpt` for cited outside sources, unless the page is for another market
-   (`lib/fixaren/write.ts:1151`). For the customer's own pages it saves only the quoted words of sentences that contain
-   a number, under `own: true` (`write.ts:1165-1172`).) The reader's reasons and `marking/target-3/instruction.md` ("`null` when the product saved
+   (`lib/fixaren/write.ts:1151`). For the customer's own pages it saves, in the item's sources, only the quoted words of sentences that
+   contain a number, under `own: true` (`write.ts:1165-1172`); the full quote of every sentence is also saved with the
+   run, in `fix_runs.cost.sentenceChecks` (`write.ts:1162-1164`, `lib/fixaren/run.ts:892-893`), which this round did not collect.) The reader's reasons and `marking/target-3/instruction.md` ("`null` when the product saved
    none") repeat the builder's empty field; those files are left unchanged, and `marking/README.md` has a dated note.
 9. **Ghost was read as the United Kingdom,** as in round 4. As section 1 says, the run is kept and the results say so.
 10. **Only Fellow was asked the short-name question.** The protocol expected it for Fellow and said a question that does
