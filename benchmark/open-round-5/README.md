@@ -9,29 +9,37 @@ was decided in [`PROTOCOL.md`](PROTOCOL.md) before anything was run:
   `git diff 243a012 ca7a330 -- src package.json`, so the counting code is the one frozen in section 2.
 - **Product:** the test server, branch `staging`, at exactly the product's main-branch commit `6c603a0a`, with default
   settings. Staging was fast-forwarded from `d0514ce2` to `6c603a0a` at 18:26 UTC. The deployment reported "Deployment
-  has completed" at 18:27 UTC, and at 18:28 UTC the site served text that exists only from `6c603a0a` on (section 9).
+  has completed" at 18:27:24 UTC, and at 18:28 UTC the deployed commit was checked: the site served text that exists
+  only from `6c603a0a` on (section 9). There was no second check immediately before the first run (deviation 14).
 - **The readability re-check (section 1):** 30 of 30 tries passed (3 tries each for the six businesses and the four
   reserves, at 18:29, 18:30 and 18:31 UTC). No business was replaced. The whole output is in
   [`results/readability-recheck.txt`](results/readability-recheck.txt).
 - **Timing:** the first check started at 18:55:46 UTC on 26 December and the last first check at 22:19:57 UTC. The
   moved weeks ran from 22:59:54 UTC (Fellow, week 2) to 02:59:03 UTC on 27 December (Tally, week 3). Every `or5`
-  account's weekly check was paused with the product's pause button at 02:59:16 UTC, long before the 05:45 UTC limit,
+  account's weekly check was paused with the product's pause button at 02:59:16 UTC (from the run's log, not
+  published), long before the 05:45 UTC limit,
   so the 06:00 UTC rule never had to be used and no check started on its own.
+- **The practice export before the start (section 7):** a round-4 e-mail (fellow-1, day 1 of round 4) was exported as
+  the original `.eml`, and `scripts/eml2text.py` ran on it successfully before Fellow started. It is not marked and not
+  published.
 - **First run:** Fellow ran first, alone, and went well by the conditions of protocol section 3. Its day-1 e-mail
   (arrived 19:01:49 UTC) was exported as the original `.eml` before the other runs started; the gate was written at
-  19:35:31 UTC, and Away's account was made at 19:35:43 UTC.
-- **Before the start:** the vendor balances were read, as protocol section 2 says. The cost stop ran before every
+  19:35:31 UTC (from the run's log, not published), and Away's account was made at 19:35:44 UTC.
+- **Before the start:** the vendor balances were read, as protocol section 2 says (from the run's log, not published). The cost stop ran before every
   account and every week, and it never stopped the round. Amounts are not published.
 - **No code was changed** while the round ran.
 
-**Not yet verified by anyone outside AI Brand Track.** A fresh results reviewer (Claude Fable 5.2) checks this README
-against the protocol and the files before it is merged; that review is still to come.
+**Not yet verified by anyone outside AI Brand Track.** The results review was done by a fresh Claude Fable 5.2 session
+on 27 December 2026. Its verdict was "fix first", with one must and eight shoulds; all nine are fixed in this version.
+A second fresh Claude Fable 5.2 session checks the changed lines.
 
 ## In short
 
 Six businesses, one run each, with two moved weeks per run. All six runs reached their first check, and no reserve was
 used. All 18 checks were saved: 6 first checks and 12 weeks. All 18 e-mails arrived and were exported before the
-marking started. No e-mail went to anyone outside AI Brand Track, and no draft was sent ("Approve" is not tested in this
+marking started. Other e-mails to `or5` addresses (section 7, step 5): none reported by the exporter, a session with
+read access to the inbox, which reported only these 18 up to and after the last export (Tally week 3, 02:32:00 UTC).
+No e-mail went to anyone outside AI Brand Track, and no draft was sent ("Approve" is not tested in this
 round, protocol section 7).
 
 | # | Target | Round 5 | Round 4 | Met? |
@@ -63,7 +71,8 @@ Named share in per cent (product = reference): Fellow 40.9, 36.9, 37.3; Away 57.
 64.3; Ghost 54.7, 56.0, 60.8; Basecamp 23.0, 18.9, 26.0; Tally 79.7, 77.5, 81.7 (`results/target-5.json`).
 
 **The short-name question (protocol section 3, step 4)** came only for Fellow: "Do AI answers call you "Fellow"?",
-shown at 18:58:42.086 UTC as the first result and answered Yes at 18:58:42.142 UTC. Fellow's checks are counted with
+shown as the first result at 18:58:41.995 UTC (`firstResultShownAt`, as in target 6) and answered Yes at
+18:58:42.142 UTC. Fellow's checks are counted with
 "Fellow Products" and the alias "Fellow" (the checks' `brandCountedWith`). The product did not ask in any other run;
 Away, Bellroy, Ghost, Basecamp and Tally were saved as one-word names, which the product counts as the whole name
 (section 1).
@@ -76,7 +85,8 @@ management software differ from regular project management…").
 its clock was moved). Snapshot B was read 10 to 115 seconds after each day-1 e-mail arrived. In Fellow's week 2, three
 Gemini answers were still being read when the check was closed; they are not in the check and not counted.
 
-**E-mails, arrival time (UTC, the `Date` header):**
+**E-mails, arrival time (UTC).** "Arrival time" is the e-mail's `Date` header; the `Received` header
+(`emails.json`, `receivedHeaderAt`) is 0 to 1 second later.
 
 | Run | Day 1 (26 Dec) | Week 2 | Week 3 (27 Dec) |
 | --- | --- | --- | --- |
@@ -228,9 +238,13 @@ The ids are `<run>-<number>`. The markers' unanswered questions, from both repor
 page, but the general advice "Look for a simple construction" is added; the quote describes one bag.
 
 **Not checked:** `away-1-t0-s01`, `away-1-t0-s02`, `bellroy-1-t0-s01`, `bellroy-1-t0-s02`. Our network proxy refused
-those outside hosts, and the product saved no `excerpt` for them, so there was no saved page text to check against
-(protocol section 4: listed, not counted as supported). Read against its quote only, each sentence says what the quote
-says.
+those outside hosts. The saved page text was not collected (deviation 8): the test read Fixer's texts through the
+product's own page data, which returns a source's address, title and date but not its `excerpt`, and
+`fix_items.sources` was not read. So `sourceExcerpt` was empty in the reader's material, these 4 quotes had nothing to
+fall back on, and they are "not checked" (protocol section 4: listed, not counted as supported). This is a fault of the
+collection, not a finding about the product. Read against its quote only, each sentence says what the quote says. The
+reader's reasons ("the product saved no excerpt of this outside page") and `marking/target-3/instruction.md` ("`null`
+when the product saved none") repeat the builder's empty field; those files are left unchanged.
 
 **A correction made to the script after the reading.** `scripts/target-3.py` first counted the reader's `mark` field
 only. The reader's format has no "not checked" mark: the 4 not-checked sentences carry `checkedAgainst: "not checked"`
@@ -266,7 +280,7 @@ question was the first thing shown), Away 154.4 s, Bellroy 145.5 s, Ghost 172.5 
 ## Fellow and Ghost compared with round 4
 
 The questions are the product's own and are not the same as in round 4: Fellow has none of round 4's 15 questions and
-Ghost has 2 of 15. So the named shares are not a like-for-like comparison.
+Ghost has 2 of 15 (counted separately, 27 December 2026). So the named shares are not a like-for-like comparison.
 
 | | Fellow, round 4 | Fellow, round 5 | Ghost, round 4 | Ghost, round 5 |
 | --- | --- | --- | --- | --- |
@@ -290,9 +304,9 @@ Ghost has 2 of 15. So the named shares are not a like-for-like comparison.
 ## Where the run differs from the protocol
 
 1. **Ghost's driver was stopped by the test session's 2-hour limit.** The run's driver script was stopped at about
-   21:35 UTC by the test session's own 2-hour limit for background jobs, after Ghost's onboarding had ended (21:29:22,
+   21:35 UTC (from the run's log, not published) by the test session's own 2-hour limit for background jobs, after Ghost's onboarding had ended (21:29:22,
    done) and before the collection. The collection, Tracy's view after day 1 and snapshot A were then done by hand with
-   the same scripts (snapshot A at 21:36:57 UTC, before Basecamp's account was made at 21:37:11). The product was not
+   the same scripts (snapshot A at 21:36:56 UTC, before Basecamp's account was made at 21:37:11). The product was not
    affected.
 2. **Fellow, week 2: the "Check now" answer was empty.** The week's runner died at about 23:04:25 UTC and the call's
    answer was cut off with no body, so `briefingSent` and Fixer's weekly answer are unknown. As section 3 says, the inbox
@@ -311,9 +325,13 @@ Ghost has 2 of 15. So the named shares are not a like-for-like comparison.
    e-mails. The lines also include the sentences of Source Hunter's drafts as Tracy's view shows them, and each row of
    the "Show me the numbers" table. They were marked rather than left out, because the customer sees them. The 42
    "not settled by either" lines are all draft sentences.
-8. **No outside-page excerpts were saved.** Section 4 checks a quote our own network cannot fetch against the
-   `excerpt` the product saved. The product saved no `excerpt` for any outside page in this round, so the 4 quotes whose
-   hosts our proxy refused had nothing to fall back on and are "not checked".
+8. **The saved page text was not collected.** The test read Fixer's texts through the product's own page data, which
+   returns a source's address, title and date but not its `excerpt`. `fix_items.sources` was not read, so
+   `sourceExcerpt` was empty in the reader's material, and the 4 quotes whose hosts our proxy refused had nothing to fall
+   back on. They are "not checked". This is a fault of the collection, not a finding about the product. (The product's
+   code at `6c603a0a` saves an `excerpt` for cited outside sources, unless the page is for another market, and for the
+   customer's own pages.) The reader's reasons and `marking/target-3/instruction.md` ("`null` when the product saved
+   none") repeat the builder's empty field; those files are left unchanged, and `marking/README.md` has a dated note.
 9. **Ghost was read as the United Kingdom,** as in round 4. As section 1 says, the run is kept and the results say so.
 10. **Only Fellow was asked the short-name question.** The protocol expected it for Fellow and said a question that does
     not come is recorded, not added by hand. Away, Bellroy, Ghost, Basecamp and Tally were saved as one-word names, so
@@ -323,6 +341,19 @@ Ghost has 2 of 15. So the named shares are not a like-for-like comparison.
     was closed (a "Check now" check is closed when it is saved, section 3).
 12. **The target-3 script was corrected after the reading** (see "Target 3"): the headline counts now go by
     `checkedAgainst`, so the 4 not-checked sentences are not counted as supported. The outcome did not change.
+13. **The read-back after Fellow's short-name Yes was empty.** Right after the Yes, the driver's read-back of the
+    names the next check is counted with (`brandCountedWith`, section 3 step 4) returned nothing
+    (`data/runs.json`, `fellow-1.shortName.afterYesRead`). The counted names come from snapshots A, B and C instead,
+    which all show `4:fellow|fellow products@fellowproducts.com` (counter 4; "fellow" and "fellow products" counted;
+    the business's site after the "@").
+14. **The deployed commit was not checked again just before the first run.** Section 2 asks for it. It was checked at
+    18:28 UTC (`6c603a0a`, deployment finished 18:27:24 UTC), and Fellow's account was made at 18:53:36 UTC, 25 minutes
+    later. No deployment was made in between, as far as the run knows.
+15. **A scrub slip, fixed after the review.** The first scrub turned the counter label in the note of
+    `fellow-1.shortName.afterYesRead` into "(role address at fellowproducts.com)", as if it were an e-mail address. It is
+    restored in `data/runs.json` in the same form as the `brandCountedWith` fields, and `scripts/scrub.py` now keeps
+    this label pattern. The copy in the saved-data marker's packet (`marking/target-2/saved-data-marker/fellow-1/runs.json`)
+    is left as the marker got it.
 
 ## What we learned
 
@@ -335,8 +366,9 @@ Ghost has 2 of 15. So the named shares are not a like-for-like comparison.
   testimonials widget). This is likely but not proven: the reader did not open the pages in a browser. Either way a
   reader cannot find the words in the page, so Fixer could quote only text that stands in the page's plain HTML, the
   rule it already uses for prices.
-- **The product saves no excerpt for outside pages,** so a quote from a page our network cannot fetch cannot be checked
-  at all. Saving the excerpt Fixer read would make every quote checkable.
+- **The next round must read `fix_items.sources` from the database** (the saved page text the protocol names). This
+  round read Fixer's texts through the product's page data, which leaves the excerpt out, so 4 quotes could not be
+  checked at all (deviation 8).
 - **Fixer was "full" every week for three of six accounts** (Away, Bellroy, Tally): 3 texts waiting from day 1, so it
   wrote nothing in either week. With no owner approving texts, the weeks test Fixer only for Fellow, Ghost and Basecamp.
 
@@ -370,5 +402,7 @@ Ghost has 2 of 15. So the named shares are not a like-for-like comparison.
 - **Scripts:** [`scripts/`](scripts/README.md), for all six targets, and `scrub.py`. `scripts/scrub.py --check` finds
   nothing in any file of this folder except `PROTOCOL.md`, which is not checked (section 5).
 - **Readability re-check:** `results/readability-recheck.txt`.
+- **Database row ids** (`analysisId`, `fixRunId`, `huntId`, `itemId`) are kept, as round 4 kept `analysisId`: they name
+  rows in the product's database and can be used only with a signed-in session.
 
 What the round cost is not published, here or anywhere.

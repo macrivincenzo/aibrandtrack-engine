@@ -47,6 +47,10 @@ TEST_SERVER = re.compile(r'(?:https?://)?[a-z0-9-]+\.vercel\.app\b[^\s"\'<>)\]]*
 INBOX = re.compile(r'[A-Za-z0-9._-]+\+(?:or\d+-)?([a-z0-9]+-\d+)@aibrandtrack\.com', re.I)
 INBOX_ANY = re.compile(r'[A-Za-z0-9._-]+\+[A-Za-z0-9._+-]+@aibrandtrack\.com', re.I)
 EMAIL = re.compile(r'(?<![A-Za-z0-9._%+-])[A-Za-z0-9._%+-]+@((?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,})(?![A-Za-z0-9-])')
+# The product's counter label, e.g. "4:fellow|fellow products@fellowproducts.com" (counter version, the counted names,
+# "@", the business's own site). It is not an e-mail address and is kept as it is (added 27 December 2026, after the
+# first scrub turned the label inside a note into "(role address at ...)").
+COUNTER_LABEL = re.compile(r"(?<![A-Za-z0-9])\d+:[a-z0-9][a-z0-9 |.&'-]*@(?:[a-z0-9-]+\.)+[a-z]{2,}(?![A-Za-z0-9-])")
 POSTAL = re.compile(r'\b\d{1,5} [A-Z][A-Za-z0-9.]*(?: [A-Z][A-Za-z0-9.]*)* (?:Street|St\.?|Avenue|Ave\.?|Road|Rd\.?|Boulevard|Blvd\.?|Lane|Ln\.?|Drive|Dr\.?|Suite|Way)\b[^\n"]*?\b[A-Z]{2} \d{5}(?:-\d{4})?\b|\bP\.?O\.? Box \d+\b')
 
 TEXT_EXT = {'.json', '.jsonl', '.md', '.txt', '.eml', '.html', '.py', '.ts', '.cjs', '.mts', '.js', '.csv', '.tsv'}
@@ -65,6 +69,10 @@ def cut_link(u):
     return m.group(1) if m else '(link removed)'
 
 
+def in_counter_label(s, m):
+    return any(c.start() <= m.start() and m.end() <= c.end() for c in COUNTER_LABEL.finditer(s))
+
+
 def scrub_text(s, literals, answer=False, email=False):
     """Items 1-8 on one string. answer=True: the text of an AI answer (item 7 does not apply, item 4/5 only to the
     product's own links, i.e. test-server addresses)."""
@@ -78,7 +86,7 @@ def scrub_text(s, literals, answer=False, email=False):
     s = TEST_SERVER.sub('(test server)', s)
     s = INBOX.sub(lambda m: f'[test inbox: {m.group(1).lower()}]', s)
     if not answer:
-        s = EMAIL.sub(lambda m: m.group(0) if m.group(0).lower() == SUPPORT else f'(role address at {m.group(1).lower()})', s)
+        s = EMAIL.sub(lambda m: m.group(0) if (m.group(0).lower() == SUPPORT or in_counter_label(m.string, m)) else f'(role address at {m.group(1).lower()})', s)
     if email:
         s = POSTAL.sub('(postal address)', s)
     return s
@@ -98,7 +106,7 @@ def findings_text(s, literals, answer=False, email=False):
     if INBOX_ANY.search(s): out.append((6, INBOX_ANY.search(s).group(0)[:5] + '…@aibrandtrack.com'))
     if not answer:
         for m in EMAIL.finditer(s):
-            if m.group(0).lower() != SUPPORT and not INBOX_ANY.fullmatch(m.group(0)): out.append((7, '…@' + m.group(1)))
+            if m.group(0).lower() != SUPPORT and not INBOX_ANY.fullmatch(m.group(0)) and not in_counter_label(s, m): out.append((7, '…@' + m.group(1)))
     if email and POSTAL.search(s): out.append((8, POSTAL.search(s).group(0)[:40]))
     return out
 

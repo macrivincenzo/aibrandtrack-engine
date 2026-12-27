@@ -86,3 +86,9 @@ the scripts in `../scripts/` count it. Protocol sections named are those of [`..
 - `target-3/instruction.md`: the sentence reader's instruction, with the heading rule of protocol section 4 word for
   word and the live check and saved-text rules of target 3.
 - **Output:** `../results/fixer-sentences-reading.jsonl` (format in the instruction).
+- **Note added 27 December 2026, after the results review:** the "saved page text" in `sentences.jsonl` is not what the
+  product saved. The builder took Fixer's texts from the product's page data (`GET /api/fixaren/<id>`), which returns a
+  source's address, title and date but not its `excerpt`; `fix_items.sources` was never read. So `sourceExcerpt` is
+  `null` for every outside source here, although the product's code at `6c603a0a` saves an excerpt for cited outside
+  sources. The instruction's words "`null` when the product saved none" therefore describe the builder's empty field,
+  not the product. The instruction and `sentences.jsonl` are left as the reader got them (README, deviation 8).

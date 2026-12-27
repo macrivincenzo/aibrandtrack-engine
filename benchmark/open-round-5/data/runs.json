@@ -61,7 +61,7 @@
    "afterYesRead": {
     "at": "2026-12-26T18:58:50.148Z",
     "countedWith": [],
-    "note": "The read-back right after the Yes returned nothing (the driver saved no team, analyses or monitors at that moment), so countedWith is empty there. The saved first check, read back at snapshots A, B and C, is counted with '4:fellow|fellow (role address at fellowproducts.com)'."
+    "note": "The read-back right after the Yes returned nothing (the driver saved no team, analyses or monitors at that moment), so countedWith is empty there. The saved first check, read back at snapshots A, B and C, is counted with '4:fellow|fellow products@fellowproducts.com'."
    }
   },
   "market": {
