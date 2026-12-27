@@ -1,0 +1,995 @@
+{"id": "fellow-1-000", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-001", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-002", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-003", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-004", "mark": "true", "reason": "15 questions x 5 AIs in day-1 answers; reference readings name Fellow in 27 of the 66 answers that exist (9 Google slots had no AI Overview or failed)."}
+{"id": "fellow-1-005", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "fellow-1-006", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "fellow-1-007", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-008", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-009", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "fellow-1-010", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-011", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "fellow-1-012", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-013", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-014", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-015", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "fellow-1-016", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "fellow-1-017", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-018", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-019", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-020", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-021", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "fellow-1-022", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "fellow-1-023", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "fellow-1-024", "mark": "true", "reason": "Day 1 is the first check in the material; day-1 reference readings give this count."}
+{"id": "fellow-1-025", "mark": "true", "reason": "day1 answers were saved 2026-12-26T18:55Z to 18:58Z UTC, i.e. 26 Dec 2026; reference readings give 27 of 66."}
+{"id": "fellow-1-026", "mark": "true", "reason": "day1 answers were saved 2026-12-26T18:55Z to 18:58Z UTC, i.e. 26 Dec 2026."}
+{"id": "fellow-1-027", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-028", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-029", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-030", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "fellow-1-031", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: no mention, Perplexity: names, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-032", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-033", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-034", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-035", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "fellow-1-036", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "fellow-1-037", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "fellow-1-038", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "fellow-1-039", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "fellow-1-040", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "fellow-1-041", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-042", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-043", "mark": "true", "reason": "day1 reference readings give the count in the subject (Fellow Products: AI mentions you in 27 of 66 answers)."}
+{"id": "fellow-1-044", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-045", "mark": "true", "reason": "Day-1 reference readings give this count of counted answers."}
+{"id": "fellow-1-046", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "fellow-1-047", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-048", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "fellow-1-049", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-050", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-051", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-052", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-053", "mark": "true", "reason": "This is the day-1 card shown again in the week-2 view; day-1 reference readings give 27 of 66 over 15 questions in 5 AIs."}
+{"id": "fellow-1-054", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "fellow-1-055", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "fellow-1-056", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-057", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-058", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "fellow-1-059", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-060", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "fellow-1-061", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-062", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-063", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-064", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "fellow-1-065", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "fellow-1-066", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-067", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-068", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-069", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-070", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "fellow-1-071", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "fellow-1-072", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "fellow-1-073", "mark": "true", "reason": "Week 2: 15 questions in 5 AIs, Fellow named in 24 of 65 counted answers; Gemini read failed for 3 questions, so it answered 12 of 15."}
+{"id": "fellow-1-074", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "fellow-1-075", "mark": "true", "reason": "Week 2: 24 of 65; the 9 questions with the same answering AIs both weeks give 23 of 39 now vs 26 of 39 on day 1; exactly 3 flips were backed by a second ask."}
+{"id": "fellow-1-076", "mark": "true", "reason": "Perplexity named Fellow on day 1, not in week 2 nor in the second ask; the week-2 answer cites forbes.com and names Breville and Profitec (also KitchenAid, Casabrews)."}
+{"id": "fellow-1-077", "mark": "true", "reason": "Gemini named Fellow on day 1, not in week 2 nor the second ask; week-2 answer cites danielnorris.com and names Breville, Gaggia and DeLonghi."}
+{"id": "fellow-1-078", "mark": "true", "reason": "ChatGPT named Fellow on day 1, not in week 2 nor the second ask; week-2 answer cites consumerreports.org and names Breville, De'Longhi and Profitec."}
+{"id": "fellow-1-079", "mark": "true", "reason": "week2 answers were saved 2026-12-26T23:00Z to 23:03Z UTC, i.e. 26 Dec 2026; reference readings give 24 of 65."}
+{"id": "fellow-1-080", "mark": "true", "reason": "week2 answers were saved 2026-12-26T23:00Z to 23:03Z UTC, i.e. 26 Dec 2026."}
+{"id": "fellow-1-081", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-082", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-083", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-084", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names; 2nd ask no mention, Perplexity: no mention, Gemini: no mention; 2nd ask no mention, Google: no mention."}
+{"id": "fellow-1-085", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention; 2nd ask no mention, Claude: no mention, Perplexity: no mention; 2nd ask no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-086", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "fellow-1-087", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention; 2nd ask names, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-088", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "fellow-1-089", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "fellow-1-090", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "fellow-1-091", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "fellow-1-092", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "fellow-1-093", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "fellow-1-094", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: the read failed, Google: no mention."}
+{"id": "fellow-1-095", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: the read failed, Google: no mention."}
+{"id": "fellow-1-096", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: the read failed, Google: no mention."}
+{"id": "fellow-1-097", "mark": "true", "reason": "week2 reference readings give the count in the subject (Fellow Products: AI mentions you in 24 of 65 answers)."}
+{"id": "fellow-1-098", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-099", "mark": "true", "reason": "Week 2: 24 of 65; on the 9 questions with the same answering AIs both weeks 23 of 39 now, 26 of 39 on day 1."}
+{"id": "fellow-1-100", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "fellow-1-101", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-102", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "fellow-1-103", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-104", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-105", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-106", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-107", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-108", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "fellow-1-109", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "fellow-1-110", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-111", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-112", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "fellow-1-113", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-114", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "fellow-1-115", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-116", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-117", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-118", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "fellow-1-119", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "fellow-1-120", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-121", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-122", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-123", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-124", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "fellow-1-125", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "fellow-1-126", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "fellow-1-127", "mark": "true", "reason": "Card for the previous (week-2) check shown in the week-3 view: week-2 answers give 24 of 65 over 15 questions in 5 AIs, Gemini answered 12 of 15."}
+{"id": "fellow-1-128", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "fellow-1-129", "mark": "true", "reason": "Week 3: 15 questions in 5 AIs; reference readings name Fellow in 25 of 67 counted answers."}
+{"id": "fellow-1-130", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "fellow-1-131", "mark": "true", "reason": "Week 3: 25 of 67; the only week-2-to-week-3 flip confirmed by a second ask is ChatGPT on the coffee question."}
+{"id": "fellow-1-132", "mark": "true", "reason": "ChatGPT did not name Fellow in week 2; week-3 answer and its second ask both name Fellow Espresso Series 1; it cites tollbit.forbes.com."}
+{"id": "fellow-1-133", "mark": "partly", "reason": "The count 25 of 67 matches the week3 reference readings, but the week3 answers were saved 2026-12-27T01:03Z to 01:06Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "fellow-1-134", "mark": "false", "reason": "The only fact is the date: the week3 answers were saved 2026-12-27T01:03Z to 01:06Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "fellow-1-135", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-136", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-137", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names; 2nd ask no mention, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-138", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-139", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-140", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "fellow-1-141", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-142", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names; 2nd ask names, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "fellow-1-143", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "fellow-1-144", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "fellow-1-145", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "fellow-1-146", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "fellow-1-147", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "fellow-1-148", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-149", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-150", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "fellow-1-151", "mark": "true", "reason": "week3 reference readings give the count in the subject (Fellow Products: AI mentions you in 25 of 67 answers)."}
+{"id": "fellow-1-152", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-153", "mark": "true", "reason": "Week 3 reference readings: Fellow named in 25 of 67 counted answers."}
+{"id": "fellow-1-154", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "fellow-1-155", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "fellow-1-156", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "fellow-1-157", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-000", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-001", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-002", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-003", "mark": "true", "reason": "15 questions x 5 AIs on day 1; Away named in 41 of 71 counted answers (4 Google slots had no AI Overview)."}
+{"id": "away-1-004", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "away-1-005", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "away-1-006", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-007", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-008", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-009", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-010", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-011", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-012", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-013", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-014", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-015", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-016", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-017", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-018", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-019", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-020", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "away-1-021", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "away-1-022", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "away-1-023", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-024", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-025", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-026", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-027", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-028", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-029", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-030", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-031", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-032", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-033", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-034", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-035", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-036", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-037", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "away-1-038", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "away-1-039", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "away-1-040", "mark": "true", "reason": "Day 1 is the first check in the material; day-1 reference readings give this count."}
+{"id": "away-1-041", "mark": "true", "reason": "day1 answers were saved 2026-12-26T19:37Z to 19:40Z UTC, i.e. 26 Dec 2026; reference readings give 41 of 71."}
+{"id": "away-1-042", "mark": "true", "reason": "day1 answers were saved 2026-12-26T19:37Z to 19:40Z UTC, i.e. 26 Dec 2026."}
+{"id": "away-1-043", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-044", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "away-1-045", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-046", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "away-1-047", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-048", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: no mention, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "away-1-049", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: names, Google: no mention."}
+{"id": "away-1-050", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-051", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "away-1-052", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: no mention."}
+{"id": "away-1-053", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-054", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-055", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "away-1-056", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-057", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-058", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "away-1-059", "mark": "true", "reason": "day1 reference readings give the count in the subject (Away: AI mentions you in 41 of 71 answers)."}
+{"id": "away-1-060", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-061", "mark": "true", "reason": "Day-1 reference readings give this count of counted answers."}
+{"id": "away-1-062", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "away-1-063", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-064", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "away-1-065", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-066", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-067", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-068", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-069", "mark": "true", "reason": "Day-1 card shown again in the week-2 view; day-1 readings give 41 of 71."}
+{"id": "away-1-070", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "away-1-071", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "away-1-072", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-073", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-074", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-075", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-076", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-077", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-078", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-079", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-080", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-081", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-082", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-083", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-084", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-085", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-086", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "away-1-087", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "away-1-088", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "away-1-089", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-090", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-091", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-092", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-093", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-094", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-095", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-096", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-097", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-098", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-099", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-100", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-101", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-102", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-103", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "away-1-104", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "away-1-105", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "away-1-106", "mark": "true", "reason": "Week 2: 15 questions in 5 AIs; Away named in 39 of 70 counted answers."}
+{"id": "away-1-107", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "away-1-108", "mark": "true", "reason": "Week 2: 39 of 70; exactly 3 day-1-to-week-2 flips were backed by a second ask (ChatGPT and Google on the carry-on question, Claude on checked luggage)."}
+{"id": "away-1-109", "mark": "true", "reason": "ChatGPT named Away on day 1; week-2 answer and second ask do not; week-2 answer cites iata.org and names Travelpro (Maxlite 5)."}
+{"id": "away-1-110", "mark": "true", "reason": "Google AI named Away on day 1; week-2 answer and second ask do not; Google newly named Away on the carry-on specs question (and, first ask only, on checked size); answer names Briggs & Riley, Monos, Samsonite (and Tumi). \"Another question\" read as the one not contradicted by a second ask."}
+{"id": "away-1-111", "mark": "true", "reason": "Claude did not name Away on day 1; week-2 answer (Away Check-In Large) and second ask (Away Bigger Check-In) both do."}
+{"id": "away-1-112", "mark": "true", "reason": "week2 answers were saved 2026-12-26T23:16Z to 23:18Z UTC, i.e. 26 Dec 2026; reference readings give 39 of 70."}
+{"id": "away-1-113", "mark": "true", "reason": "week2 answers were saved 2026-12-26T23:16Z to 23:18Z UTC, i.e. 26 Dec 2026."}
+{"id": "away-1-114", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-115", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-116", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-117", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "away-1-118", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention; 2nd ask no mention, Claude: names, Perplexity: names, Gemini: names, Google: no mention; 2nd ask no mention."}
+{"id": "away-1-119", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names; 2nd ask names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "away-1-120", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: names, Google: names; 2nd ask no mention."}
+{"id": "away-1-121", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-122", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-123", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: no mention."}
+{"id": "away-1-124", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-125", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "away-1-126", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention; 2nd ask names, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "away-1-127", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "away-1-128", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-129", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "away-1-130", "mark": "true", "reason": "week2 reference readings give the count in the subject (Away: AI mentions you in 39 of 70 answers)."}
+{"id": "away-1-131", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-132", "mark": "true", "reason": "Week 2: 39 of 70; on the 12 questions with the same answering AIs both weeks it is 32 of 57 in both weeks."}
+{"id": "away-1-133", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "away-1-134", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-135", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "away-1-136", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-137", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-138", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-139", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-140", "mark": "true", "reason": "Day-1 card shown again in the week-3 view; day-1 readings give 41 of 71."}
+{"id": "away-1-141", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "away-1-142", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "away-1-143", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-144", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-145", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-146", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-147", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-148", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-149", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-150", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-151", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-152", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-153", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-154", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-155", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-156", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-157", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "away-1-158", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "away-1-159", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "away-1-160", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-161", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-162", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-163", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-164", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "away-1-165", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-166", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-167", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-168", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-169", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "away-1-170", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-171", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-172", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-173", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-174", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "away-1-175", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "away-1-176", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "away-1-177", "mark": "true", "reason": "Week-2 card shown in the week-3 view; week-2 readings give 39 of 70."}
+{"id": "away-1-178", "mark": "true", "reason": "Week 3: 15 questions in 5 AIs; Away named in 42 of 72 counted answers."}
+{"id": "away-1-179", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "away-1-180", "mark": "true", "reason": "Week 3: 42 of 72; 11 same-AI questions give 32 of 53 vs 30 of 53 in week 2; 3 flips are backed by second asks."}
+{"id": "away-1-181", "mark": "true", "reason": "Perplexity named Away in week 2, not in week 3 nor the second ask; it newly names Away on the checked-size question; week-3 answer cites outdoorgearlab.com and names Travelpro."}
+{"id": "away-1-182", "mark": "true", "reason": "Claude did not name Away in week 2; week-3 answer (The Bigger Carry-On) and second ask (The Carry-On) both do."}
+{"id": "away-1-183", "mark": "true", "reason": "Perplexity did not name Away in week 2; week-3 answer and second ask both list Away; it dropped Away on the largest checked-size question."}
+{"id": "away-1-184", "mark": "partly", "reason": "The count 42 of 72 matches the week3 reference readings, but the week3 answers were saved 2026-12-27T01:09Z to 01:11Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "away-1-185", "mark": "false", "reason": "The only fact is the date: the week3 answers were saved 2026-12-27T01:09Z to 01:11Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "away-1-186", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-187", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names; 2nd ask names, Perplexity: no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "away-1-188", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-189", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-190", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "away-1-191", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "away-1-192", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names; 2nd ask names, Gemini: names, Google: names."}
+{"id": "away-1-193", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-194", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-195", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention; 2nd ask names, Google: names."}
+{"id": "away-1-196", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "away-1-197", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "away-1-198", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names; 2nd ask no mention, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "away-1-199", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention; 2nd ask no mention, Gemini: names, Google: no mention."}
+{"id": "away-1-200", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "away-1-201", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: no mention."}
+{"id": "away-1-202", "mark": "true", "reason": "week3 reference readings give the count in the subject (Away: AI mentions you in 42 of 72 answers)."}
+{"id": "away-1-203", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-204", "mark": "true", "reason": "Week 3: 42 of 72; 11 same-AI questions give 32 of 53 now vs 30 of 53 in week 2."}
+{"id": "away-1-205", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "away-1-206", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "away-1-207", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "away-1-208", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-000", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-001", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-002", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-003", "mark": "true", "reason": "15 questions x 5 AIs on day 1; Bellroy named in 43 of 64 counted answers."}
+{"id": "bellroy-1-004", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "bellroy-1-005", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "bellroy-1-006", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-007", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-008", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "bellroy-1-009", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-010", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "bellroy-1-011", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-012", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-013", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-014", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "bellroy-1-015", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "bellroy-1-016", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-017", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-018", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-019", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-020", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "bellroy-1-021", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "bellroy-1-022", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "bellroy-1-023", "mark": "true", "reason": "Day 1 is the first check in the material; day-1 reference readings give this count."}
+{"id": "bellroy-1-024", "mark": "true", "reason": "day1 answers were saved 2026-12-26T20:19Z to 20:20Z UTC, i.e. 26 Dec 2026; reference readings give 43 of 64."}
+{"id": "bellroy-1-025", "mark": "true", "reason": "day1 answers were saved 2026-12-26T20:19Z to 20:20Z UTC, i.e. 26 Dec 2026."}
+{"id": "bellroy-1-026", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-027", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-028", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "bellroy-1-029", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-030", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "bellroy-1-031", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "bellroy-1-032", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-033", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "bellroy-1-034", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "bellroy-1-035", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-036", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "bellroy-1-037", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-038", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-039", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "bellroy-1-040", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-041", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: the read failed."}
+{"id": "bellroy-1-042", "mark": "true", "reason": "day1 reference readings give the count in the subject (Bellroy: AI mentions you in 43 of 64 answers)."}
+{"id": "bellroy-1-043", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-044", "mark": "true", "reason": "Day-1 reference readings give this count of counted answers."}
+{"id": "bellroy-1-045", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "bellroy-1-046", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-047", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "bellroy-1-048", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-049", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-050", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-051", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-052", "mark": "true", "reason": "Day-1 card shown again in the week-2 view; day-1 readings give 43 of 64."}
+{"id": "bellroy-1-053", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "bellroy-1-054", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "bellroy-1-055", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-056", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-057", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "bellroy-1-058", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-059", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "bellroy-1-060", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-061", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-062", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-063", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "bellroy-1-064", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "bellroy-1-065", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-066", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-067", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-068", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-069", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "bellroy-1-070", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "bellroy-1-071", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "bellroy-1-072", "mark": "true", "reason": "Week 2: 15 questions in 5 AIs; Bellroy named in 44 of 64 counted answers."}
+{"id": "bellroy-1-073", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "bellroy-1-074", "mark": "partly", "reason": "13 same-AI questions and 44 of 64 are right, and the tally on those 13 is 42 of 55 both weeks, but answers did change there: ChatGPT now names Bellroy for \"men's minimalist wallet brand that lasts\" (first ask) and Google AI dropped it for \"Where can I buy a good minimalist wallet for men?\", so \"Nothing changed\" is overstated."}
+{"id": "bellroy-1-075", "mark": "true", "reason": "week2 answers were saved 2026-12-26T23:48Z to 23:50Z UTC, i.e. 26 Dec 2026; reference readings give 44 of 64."}
+{"id": "bellroy-1-076", "mark": "true", "reason": "week2 answers were saved 2026-12-26T23:48Z to 23:50Z UTC, i.e. 26 Dec 2026."}
+{"id": "bellroy-1-077", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-078", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-079", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "bellroy-1-080", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: names, Google: the read failed."}
+{"id": "bellroy-1-081", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "bellroy-1-082", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention; 2nd ask empty."}
+{"id": "bellroy-1-083", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names; 2nd ask no mention, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "bellroy-1-084", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names; 2nd ask no mention, Gemini: no mention, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-085", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "bellroy-1-086", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-087", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "bellroy-1-088", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-089", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-090", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "bellroy-1-091", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-092", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-093", "mark": "true", "reason": "week2 reference readings give the count in the subject (Bellroy: AI mentions you in 44 of 64 answers)."}
+{"id": "bellroy-1-094", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-095", "mark": "true", "reason": "Week 2: 44 of 64; 13 same-AI questions give 42 of 55 in both weeks."}
+{"id": "bellroy-1-096", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "bellroy-1-097", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-098", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "bellroy-1-099", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-100", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-101", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-102", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-103", "mark": "true", "reason": "Day-1 card shown again in the week-3 view; day-1 readings give 43 of 64."}
+{"id": "bellroy-1-104", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "bellroy-1-105", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "bellroy-1-106", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-107", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-108", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "bellroy-1-109", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-110", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "bellroy-1-111", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-112", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-113", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-114", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "bellroy-1-115", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "bellroy-1-116", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-117", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-118", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-119", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-120", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "bellroy-1-121", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "bellroy-1-122", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "bellroy-1-123", "mark": "true", "reason": "Week-2 card shown in the week-3 view; week-2 readings give 44 of 64."}
+{"id": "bellroy-1-124", "mark": "true", "reason": "Week 3: 15 questions in 5 AIs; Bellroy named in 45 of 70 counted answers."}
+{"id": "bellroy-1-125", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "bellroy-1-126", "mark": "true", "reason": "Week 3: 45 of 70; 9 same-AI questions give 28 of 40 now vs 29 of 40 in week 2; confirmed flips listed below."}
+{"id": "bellroy-1-127", "mark": "true", "reason": "Perplexity named Bellroy in week 2, not in week 3 nor the second ask; week-3 answer cites reviews.chicagotribune.com and names Peak Design (also North Face, Able Carry, Fjallraven, Aer)."}
+{"id": "bellroy-1-128", "mark": "true", "reason": "ChatGPT named Bellroy in week 2 (first ask); week-3 answer and second ask do not; week-3 answer cites lostdutchmanleather.com and names Popov Leather, Secrid and SlimFold."}
+{"id": "bellroy-1-129", "mark": "true", "reason": "Google AI did not name Bellroy in week 2 for \"Where can I buy...\"; week-3 answer and second ask both do; Google also dropped Bellroy on \"best mens minimalist wallet\" (confirmed by second ask)."}
+{"id": "bellroy-1-130", "mark": "partly", "reason": "The count 45 of 70 matches the week3 reference readings, but the week3 answers were saved 2026-12-27T01:41Z to 01:43Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "bellroy-1-131", "mark": "false", "reason": "The only fact is the date: the week3 answers were saved 2026-12-27T01:41Z to 01:43Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "bellroy-1-132", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-133", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-134", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-135", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: names, Google: names."}
+{"id": "bellroy-1-136", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "bellroy-1-137", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names; 2nd ask names."}
+{"id": "bellroy-1-138", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention; 2nd ask no mention, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-139", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention; 2nd ask no mention, Gemini: no mention, Google: no mention."}
+{"id": "bellroy-1-140", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "bellroy-1-141", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: Google showed no AI Overview."}
+{"id": "bellroy-1-142", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "bellroy-1-143", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "bellroy-1-144", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "bellroy-1-145", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention; 2nd ask no mention."}
+{"id": "bellroy-1-146", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "bellroy-1-147", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention; 2nd ask names, Google: no mention."}
+{"id": "bellroy-1-148", "mark": "true", "reason": "week3 reference readings give the count in the subject (Bellroy: AI mentions you in 45 of 70 answers)."}
+{"id": "bellroy-1-149", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-150", "mark": "true", "reason": "Week 3: 45 of 70; 9 same-AI questions give 28 of 40 now vs 29 of 40 in week 2."}
+{"id": "bellroy-1-151", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "bellroy-1-152", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "bellroy-1-153", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "bellroy-1-154", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-000", "mark": "not settled", "reason": "Whether Ghost's own site answers this question is not in my material (answers only); the question is one of the 15 checked."}
+{"id": "ghost-1-001", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-002", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-003", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-004", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-005", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-006", "mark": "true", "reason": "15 questions x 5 AIs on day 1, all 75 answered; Ghost named in 41 of 75."}
+{"id": "ghost-1-007", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "ghost-1-008", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "ghost-1-009", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-010", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-011", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "ghost-1-012", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-013", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "ghost-1-014", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-015", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-016", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-017", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-018", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-019", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-020", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-021", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-022", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-023", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "ghost-1-024", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "ghost-1-025", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "ghost-1-026", "mark": "true", "reason": "Day 1 is the first check in the material; day-1 reference readings give this count."}
+{"id": "ghost-1-027", "mark": "true", "reason": "day1 answers were saved 2026-12-26T21:00Z to 21:02Z UTC, i.e. 26 Dec 2026; reference readings give 41 of 75."}
+{"id": "ghost-1-028", "mark": "true", "reason": "day1 answers were saved 2026-12-26T21:00Z to 21:02Z UTC, i.e. 26 Dec 2026."}
+{"id": "ghost-1-029", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-030", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "ghost-1-031", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "ghost-1-032", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "ghost-1-033", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-034", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-035", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-036", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-037", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-038", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "ghost-1-039", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-040", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-041", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-042", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-043", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-044", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-045", "mark": "true", "reason": "day1 reference readings give the count in the subject (Ghost: AI mentions you in 41 of 75 answers)."}
+{"id": "ghost-1-046", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-047", "mark": "true", "reason": "Day-1 reference readings give this count of counted answers."}
+{"id": "ghost-1-048", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "ghost-1-049", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-050", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "ghost-1-051", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-052", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-053", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-054", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-055", "mark": "true", "reason": "Day-1 card shown again in the week-2 view; day-1 readings give 41 of 75."}
+{"id": "ghost-1-056", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "ghost-1-057", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "ghost-1-058", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-059", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-060", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "ghost-1-061", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-062", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "ghost-1-063", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-064", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-065", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-066", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-067", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-068", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-069", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-070", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-071", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-072", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "ghost-1-073", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "ghost-1-074", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "ghost-1-075", "mark": "true", "reason": "Week 2: 15 questions in 5 AIs; Ghost named in 42 of 75."}
+{"id": "ghost-1-076", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "ghost-1-077", "mark": "true", "reason": "Week 2: 42 of 75 vs 41 of 75 on day 1; the only flip confirmed by a second ask is Google AI on the blogging question."}
+{"id": "ghost-1-078", "mark": "true", "reason": "Google AI named Ghost on day 1; week-2 answer and second ask do not; they name WordPress and Substack (also Squarespace, Wix, Blogger)."}
+{"id": "ghost-1-079", "mark": "true", "reason": "week2 answers were saved 2026-12-27T00:20Z to 00:22Z UTC, i.e. 27 Dec 2026; reference readings give 42 of 75."}
+{"id": "ghost-1-080", "mark": "true", "reason": "week2 answers were saved 2026-12-27T00:20Z to 00:22Z UTC, i.e. 27 Dec 2026."}
+{"id": "ghost-1-081", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-082", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "ghost-1-083", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: no mention; 2nd ask no mention."}
+{"id": "ghost-1-084", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names; 2nd ask no mention, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "ghost-1-085", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-086", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-087", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-088", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names; 2nd ask no mention, Google: no mention."}
+{"id": "ghost-1-089", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-090", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "ghost-1-091", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-092", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-093", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-094", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-095", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-096", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-097", "mark": "true", "reason": "Week 2: 42 of 75; day 1: 41 of 75."}
+{"id": "ghost-1-098", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-099", "mark": "true", "reason": "Week 2: 42 of 75; day 1: 41 of 75."}
+{"id": "ghost-1-100", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "ghost-1-101", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-102", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "ghost-1-103", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-104", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-105", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-106", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-107", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-108", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "ghost-1-109", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "ghost-1-110", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-111", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-112", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "ghost-1-113", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-114", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "ghost-1-115", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-116", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-117", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-118", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-119", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-120", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "ghost-1-121", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-122", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-123", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-124", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "ghost-1-125", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "ghost-1-126", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "ghost-1-127", "mark": "true", "reason": "Week-2 card shown in the week-3 view; week-2 readings give 42 of 75."}
+{"id": "ghost-1-128", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "ghost-1-129", "mark": "true", "reason": "Week 3: 15 questions in 5 AIs; Ghost named in 45 of 74 counted answers (one Google read failed)."}
+{"id": "ghost-1-130", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "ghost-1-131", "mark": "true", "reason": "Week 3: 45 of 74; 14 same-AI questions give 44 of 70 now vs 41 of 70; 2 flips backed by second asks."}
+{"id": "ghost-1-132", "mark": "true", "reason": "Google AI did not name Ghost in week 2 for the blogging question; week-3 answer and second ask both do."}
+{"id": "ghost-1-133", "mark": "true", "reason": "Gemini did not name Ghost in week 2; week-3 answer and second ask both recommend Ghost; the week-3 answer cites outrank.so (among thrivethemes.com, medoembroidery.com, blogbowl.io)."}
+{"id": "ghost-1-134", "mark": "true", "reason": "week3 answers were saved 2026-12-27T02:13Z to 02:15Z UTC, i.e. 27 Dec 2026; reference readings give 45 of 74."}
+{"id": "ghost-1-135", "mark": "true", "reason": "week3 answers were saved 2026-12-27T02:13Z to 02:15Z UTC, i.e. 27 Dec 2026."}
+{"id": "ghost-1-136", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-137", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "ghost-1-138", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names; 2nd ask names, Google: names; 2nd ask names."}
+{"id": "ghost-1-139", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "ghost-1-140", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-141", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-142", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-143", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: no mention."}
+{"id": "ghost-1-144", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "ghost-1-145", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "ghost-1-146", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-147", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-148", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-149", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "ghost-1-150", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-151", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names; 2nd ask no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "ghost-1-152", "mark": "true", "reason": "week3 reference readings give the count in the subject (Ghost: AI mentions you in 45 of 74 answers)."}
+{"id": "ghost-1-153", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-154", "mark": "true", "reason": "Week 3: 45 of 74; 14 same-AI questions give 44 of 70 now vs 41 of 70 in week 2."}
+{"id": "ghost-1-155", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "ghost-1-156", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "ghost-1-157", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "ghost-1-158", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-000", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-001", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-002", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-003", "mark": "true", "reason": "15 questions x 5 AIs on day 1; Basecamp named in 17 of 74 counted answers; no Gemini answer names Basecamp."}
+{"id": "basecamp-1-004", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "basecamp-1-005", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "basecamp-1-006", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-007", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-008", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "basecamp-1-009", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-010", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "basecamp-1-011", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-012", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-013", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-014", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-015", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-016", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-017", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-018", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-019", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-020", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "basecamp-1-021", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "basecamp-1-022", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "basecamp-1-023", "mark": "true", "reason": "Day 1: 17 of 74; Gemini names Basecamp in none of its 15 answers."}
+{"id": "basecamp-1-024", "mark": "true", "reason": "day1 answers were saved 2026-12-26T21:38Z to 21:40Z UTC, i.e. 26 Dec 2026; reference readings give 17 of 74."}
+{"id": "basecamp-1-025", "mark": "true", "reason": "day1 answers were saved 2026-12-26T21:38Z to 21:40Z UTC, i.e. 26 Dec 2026."}
+{"id": "basecamp-1-026", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-027", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-028", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-029", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-030", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-031", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-032", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-033", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-034", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-035", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-036", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-037", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-038", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-039", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-040", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-041", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "basecamp-1-042", "mark": "true", "reason": "day1 reference readings give the count in the subject (Basecamp: AI mentions you in 17 of 74 answers)."}
+{"id": "basecamp-1-043", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-044", "mark": "true", "reason": "Day-1 reference readings give this count of counted answers."}
+{"id": "basecamp-1-045", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "basecamp-1-046", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-047", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "basecamp-1-048", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-049", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-050", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-051", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-052", "mark": "true", "reason": "Day-1 card shown again in the week-2 view; day-1 readings give 17 of 74 and Gemini names Basecamp in none."}
+{"id": "basecamp-1-053", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "basecamp-1-054", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "basecamp-1-055", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-056", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-057", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "basecamp-1-058", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-059", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "basecamp-1-060", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-061", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-062", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-063", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-064", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-065", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-066", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-067", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-068", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-069", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "basecamp-1-070", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "basecamp-1-071", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "basecamp-1-072", "mark": "true", "reason": "Week 2: 15 questions in 5 AIs; Basecamp named in 14 of 74; Gemini names it in none."}
+{"id": "basecamp-1-073", "mark": "true", "reason": "Week 2: 14 of 74; 13 same-AI questions give 13 of 65 now vs 16 of 65; one flip backed by a second ask (Claude, cloud-based question)."}
+{"id": "basecamp-1-074", "mark": "true", "reason": "Claude named Basecamp on day 1 for the cloud-based question, not in week 2 nor the second ask; Claude newly names it on 2 other questions (keeps everything in one place; team collaboration and productivity); answer names Asana, ClickUp, Monday.com."}
+{"id": "basecamp-1-075", "mark": "partly", "reason": "The count 14 of 74 matches the week2 reference readings, but the week2 answers were saved 2026-12-27T00:25Z to 00:27Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "basecamp-1-076", "mark": "false", "reason": "The only fact is the date: the week2 answers were saved 2026-12-27T00:25Z to 00:27Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "basecamp-1-077", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-078", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-079", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-080", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: names, Gemini: no mention, Google: no mention; 2nd ask empty."}
+{"id": "basecamp-1-081", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-082", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-083", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-084", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-085", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention; 2nd ask no mention, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-086", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-087", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-088", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention; 2nd ask names, Claude: names, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "basecamp-1-089", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-090", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention; 2nd ask names, Claude: no mention; 2nd ask names, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-091", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-092", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-093", "mark": "true", "reason": "week2 reference readings give the count in the subject (Basecamp: AI mentions you in 14 of 74 answers)."}
+{"id": "basecamp-1-094", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-095", "mark": "true", "reason": "Week 2: 14 of 74; 13 same-AI questions give 13 of 65 now vs 16 of 65 on day 1."}
+{"id": "basecamp-1-096", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "basecamp-1-097", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-098", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "basecamp-1-099", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-100", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-101", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-102", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-103", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-104", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "basecamp-1-105", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "basecamp-1-106", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-107", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-108", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "basecamp-1-109", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-110", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "basecamp-1-111", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-112", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-113", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-114", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-115", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-116", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "basecamp-1-117", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-118", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-119", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-120", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "basecamp-1-121", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "basecamp-1-122", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "basecamp-1-123", "mark": "true", "reason": "Week-2 card shown in the week-3 view; week-2 readings give 14 of 74 and no Gemini mention."}
+{"id": "basecamp-1-124", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "basecamp-1-125", "mark": "true", "reason": "Week 3: 15 questions in 5 AIs; Basecamp named in 19 of 73 counted answers."}
+{"id": "basecamp-1-126", "mark": "not settled", "reason": "What Fixer found on the business's site is not in my material (answers only)."}
+{"id": "basecamp-1-127", "mark": "not settled", "reason": "Whether Basecamp's site answers this question is not in my material; the question is one of the 15 checked."}
+{"id": "basecamp-1-128", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-129", "mark": "not settled", "reason": "Google search volume is not in my material (answers only)."}
+{"id": "basecamp-1-130", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-131", "mark": "true", "reason": "Week 3: 19 of 73; 12 same-AI questions give 18 of 60 now vs 13 of 60; 2 flips backed by second asks."}
+{"id": "basecamp-1-132", "mark": "true", "reason": "Perplexity named Basecamp in week 2, not in week 3 nor the second ask; week-3 answer cites sonary.com and names Asana, ClickUp and Jira (also Lark, Notion)."}
+{"id": "basecamp-1-133", "mark": "true", "reason": "Google AI did not name Basecamp in week 2 (second ask empty); week-3 answer and second ask both list Basecamp; week-3 answer cites meistertask.com."}
+{"id": "basecamp-1-134", "mark": "partly", "reason": "The count 19 of 73 matches the week3 reference readings, but the week3 answers were saved 2026-12-27T02:17Z to 02:20Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "basecamp-1-135", "mark": "false", "reason": "The only fact is the date: the week3 answers were saved 2026-12-27T02:17Z to 02:20Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "basecamp-1-136", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-137", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-138", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-139", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention; 2nd ask names, Perplexity: no mention; 2nd ask no mention, Gemini: no mention, Google: names; 2nd ask names."}
+{"id": "basecamp-1-140", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names; 2nd ask no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-141", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "basecamp-1-142", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-143", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-144", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-145", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names; 2nd ask no mention, Google: names."}
+{"id": "basecamp-1-146", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-147", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-148", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: the read failed."}
+{"id": "basecamp-1-149", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: no mention, Google: names."}
+{"id": "basecamp-1-150", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-151", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "basecamp-1-152", "mark": "true", "reason": "week3 reference readings give the count in the subject (Basecamp: AI mentions you in 19 of 73 answers)."}
+{"id": "basecamp-1-153", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-154", "mark": "true", "reason": "Week 3: 19 of 73; 12 same-AI questions give 18 of 60 now vs 13 of 60 in week 2."}
+{"id": "basecamp-1-155", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "basecamp-1-156", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "basecamp-1-157", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "basecamp-1-158", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-000", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-001", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-002", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-003", "mark": "true", "reason": "15 questions x 5 AIs on day 1; Tally named in 59 of 74 counted answers."}
+{"id": "tally-1-004", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "tally-1-005", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "tally-1-006", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-007", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-008", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "tally-1-009", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-010", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "tally-1-011", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-012", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-013", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-014", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "tally-1-015", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "tally-1-016", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-017", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-018", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-019", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-020", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "tally-1-021", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "tally-1-022", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "tally-1-023", "mark": "true", "reason": "Day 1 is the first check in the material; day-1 reference readings give this count."}
+{"id": "tally-1-024", "mark": "true", "reason": "day1 answers were saved 2026-12-26T22:20Z to 22:21Z UTC, i.e. 26 Dec 2026; reference readings give 59 of 74."}
+{"id": "tally-1-025", "mark": "true", "reason": "day1 answers were saved 2026-12-26T22:20Z to 22:21Z UTC, i.e. 26 Dec 2026."}
+{"id": "tally-1-026", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-027", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-028", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-029", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "tally-1-030", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-031", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: names."}
+{"id": "tally-1-032", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-033", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-034", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention."}
+{"id": "tally-1-035", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "tally-1-036", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: names, Google: names."}
+{"id": "tally-1-037", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-038", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-039", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-040", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "tally-1-041", "mark": "true", "reason": "day1 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention, Google: names."}
+{"id": "tally-1-042", "mark": "true", "reason": "day1 reference readings give the count in the subject (Tally: AI mentions you in 59 of 74 answers)."}
+{"id": "tally-1-043", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-044", "mark": "true", "reason": "Day-1 reference readings give this count of counted answers."}
+{"id": "tally-1-045", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "tally-1-046", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-047", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "tally-1-048", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-049", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-050", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-051", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-052", "mark": "true", "reason": "Day-1 card shown again in the week-2 view; day-1 readings give 59 of 74."}
+{"id": "tally-1-053", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "tally-1-054", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "tally-1-055", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-056", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-057", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "tally-1-058", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-059", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "tally-1-060", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-061", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-062", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-063", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "tally-1-064", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "tally-1-065", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-066", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-067", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-068", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-069", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "tally-1-070", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "tally-1-071", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "tally-1-072", "mark": "true", "reason": "Week 2: 15 questions in 5 AIs; Tally named in 55 of 71 counted answers."}
+{"id": "tally-1-073", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "tally-1-074", "mark": "true", "reason": "Week 2: 55 of 71; 12 same-AI questions give 46 of 59 vs 48 of 59; every day-1-to-week-2 flip that was asked twice had a differing second ask, so none is confirmed."}
+{"id": "tally-1-075", "mark": "partly", "reason": "The count 55 of 71 matches the week2 reference readings, but the week2 answers were saved 2026-12-27T00:31Z to 00:34Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "tally-1-076", "mark": "false", "reason": "The only fact is the date: the week2 answers were saved 2026-12-27T00:31Z to 00:34Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "tally-1-077", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-078", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-079", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-080", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "tally-1-081", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: no mention; 2nd ask names."}
+{"id": "tally-1-082", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: the read failed."}
+{"id": "tally-1-083", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-084", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention; 2nd ask names, Claude: names, Perplexity: names, Gemini: names, Google: no mention; 2nd ask names."}
+{"id": "tally-1-085", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "tally-1-086", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "tally-1-087", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: names, Google: the read failed."}
+{"id": "tally-1-088", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-089", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-090", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-091", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "tally-1-092", "mark": "true", "reason": "week2 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names; 2nd ask no mention, Google: names."}
+{"id": "tally-1-093", "mark": "true", "reason": "week2 reference readings give the count in the subject (Tally: AI mentions you in 55 of 71 answers)."}
+{"id": "tally-1-094", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-095", "mark": "true", "reason": "Week 2: 55 of 71; 12 same-AI questions give 46 of 59 now vs 48 of 59 on day 1."}
+{"id": "tally-1-096", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "tally-1-097", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-098", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "tally-1-099", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-100", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-101", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-102", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-103", "mark": "true", "reason": "Day-1 card shown again in the week-3 view; day-1 readings give 59 of 74."}
+{"id": "tally-1-104", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "tally-1-105", "mark": "not settled", "reason": "Source Hunter's page count and drafted emails are not in my material; the answers alone do not define which pages it counts."}
+{"id": "tally-1-106", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-107", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-108", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "tally-1-109", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-110", "mark": "not settled", "reason": "The outreach draft and its recipient are Source Hunter output, not covered by the answers."}
+{"id": "tally-1-111", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-112", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-113", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-114", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "tally-1-115", "mark": "not settled", "reason": "Content of the target page or facts about the business in a Source Hunter draft; my material (answers) does not cover it."}
+{"id": "tally-1-116", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-117", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-118", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-119", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-120", "mark": "not settled", "reason": "Draft email footer (sender site, reply routing) is product output not covered by the answers."}
+{"id": "tally-1-121", "mark": "not settled", "reason": "Statement about the product's send/verification process; not covered by the answers."}
+{"id": "tally-1-122", "mark": "not settled", "reason": "Which page Source Hunter picked and how it counts uses is not in my material; answers show citations of the domain but not the page rule."}
+{"id": "tally-1-123", "mark": "true", "reason": "Week-2 card shown in the week-3 view; week-2 readings give 55 of 71."}
+{"id": "tally-1-124", "mark": "true", "reason": "Week 3: 15 questions in 5 AIs; Tally named in 58 of 71 counted answers."}
+{"id": "tally-1-125", "mark": "not settled", "reason": "Fixer's changes and texts are not in my material (answers only), so this cannot be checked."}
+{"id": "tally-1-126", "mark": "true", "reason": "Week 3: 58 of 71; 11 same-AI questions give 40 of 53 now vs 37 of 53 in week 2; confirmed flips listed below."}
+{"id": "tally-1-127", "mark": "true", "reason": "Gemini named Tally in week 2 (first ask) for the add-forms question; week-3 answer and second ask do not."}
+{"id": "tally-1-128", "mark": "true", "reason": "Google AI did not name Tally in week 2 (first ask) for the unlimited-forms question; week-3 answer and second ask both do; same pattern on \"What is a good free online survey maker?\"."}
+{"id": "tally-1-129", "mark": "true", "reason": "ChatGPT did not name Tally in week 2 (first ask); week-3 answer and second ask both name Tally and cite tally.so."}
+{"id": "tally-1-130", "mark": "partly", "reason": "The count 58 of 71 matches the week3 reference readings, but the week3 answers were saved 2026-12-27T02:27Z to 02:30Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "tally-1-131", "mark": "false", "reason": "The only fact is the date: the week3 answers were saved 2026-12-27T02:27Z to 02:30Z UTC, i.e. 27 Dec 2026, not 26 Dec."}
+{"id": "tally-1-132", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-133", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-134", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "tally-1-135", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-136", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names; 2nd ask names."}
+{"id": "tally-1-137", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: names, Perplexity: no mention, Gemini: names, Google: the read failed."}
+{"id": "tally-1-138", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-139", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names; 2nd ask names, Claude: names, Perplexity: names, Gemini: names, Google: names; 2nd ask names."}
+{"id": "tally-1-140", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-141", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "tally-1-142", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: no mention, Gemini: names, Google: the read failed."}
+{"id": "tally-1-143", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-144", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: the read failed."}
+{"id": "tally-1-145", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: names, Google: names."}
+{"id": "tally-1-146", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names; 2nd ask no mention, Claude: no mention, Perplexity: no mention, Gemini: no mention, Google: no mention."}
+{"id": "tally-1-147", "mark": "true", "reason": "week3 reference readings match every cell: ChatGPT: names, Claude: names, Perplexity: names, Gemini: no mention; 2nd ask no mention, Google: names."}
+{"id": "tally-1-148", "mark": "true", "reason": "week3 reference readings give the count in the subject (Tally: AI mentions you in 58 of 71 answers)."}
+{"id": "tally-1-149", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-150", "mark": "true", "reason": "Week 3: 58 of 71; 11 same-AI questions give 40 of 53 now vs 37 of 53 in week 2."}
+{"id": "tally-1-151", "mark": "not settled", "reason": "Counts of Fixer changes/texts, Source Hunter emails and listing sites are not in my material (answers only)."}
+{"id": "tally-1-152", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
+{"id": "tally-1-153", "mark": "true", "reason": "The material holds week-2 and week-3 checks after day 1, so a weekly check was running."}
+{"id": "tally-1-154", "mark": "n/a", "reason": "States no checkable fact (heading, greeting, signature, invitation or question)."}
