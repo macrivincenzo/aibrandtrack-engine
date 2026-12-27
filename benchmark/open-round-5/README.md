@@ -396,7 +396,7 @@ Ghost has 2 of 15 (counted separately, 27 December 2026). So the named shares ar
 - **The two line markers (target 2):** Claude Opus 5.5, one against the saved data and one against the answers and their
   reference reading, separate sessions (instructions in `marking/target-2/`, appendix B).
 - **The sentence reader (target 3):** Claude Fable 5.2, a separate session (`marking/target-3/instruction.md`).
-- **The results reviewer:** Claude Fable 5.2, a fresh session (to come).
+- **The results reviewer:** Claude Fable 5.2, four fresh sessions on 27 December 2026 (see the review status near the top of this README); the last verdict was "publish".
 
 ## Files
 
