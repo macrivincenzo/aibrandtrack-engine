@@ -1,0 +1,502 @@
+{
+ "4a": [
+  {
+   "run": "fellow-1",
+   "texts": 2,
+   "met": true,
+   "noText": [
+    "I write only a few texts per run, so I didn’t get to 3 questions this time."
+   ],
+   "triedNoText": [
+    {
+     "why": "stopped_number",
+     "prompt": "Is it worth buying an espresso machine for home use?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What is the best espresso machine for home?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Which home espresso coffee machine makes the best coffee?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What's the best automatic espresso machine for home?"
+    }
+   ],
+   "asks": []
+  },
+  {
+   "run": "away-1",
+   "texts": 3,
+   "met": true,
+   "noText": [
+    "I held back 2 texts because I could not find where every sentence in them comes from.",
+    "I write only a few texts per run, so I didn’t get to 4 questions this time."
+   ],
+   "triedNoText": [
+    {
+     "why": "stopped_sentence",
+     "prompt": "What size of carry-on luggage do most US airlines allow?"
+    },
+    {
+     "why": "stopped_sentence",
+     "prompt": "What are the maximum dimensions for checked luggage on US airlines?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Which checked luggage size is best for most travelers, and which brands make it?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What is the best suitcase that matches the maximum dimension of carry on luggage?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What is the best checked luggage to buy right now?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Which carry-on luggage specs matter most, and which brands meet them?"
+    }
+   ],
+   "asks": [
+    "What sizes do you offer, and how should a customer choose one?",
+    "What would you tell a customer who asks: \"What are the maximum dimensions for checked luggage on US airlines?\""
+   ]
+  },
+  {
+   "run": "bellroy-1",
+   "texts": 3,
+   "met": true,
+   "noText": [
+    "I write only a few texts per run, so I didn’t get to 3 questions this time."
+   ],
+   "triedNoText": [
+    {
+     "why": "not_tried",
+     "prompt": "What are the pros and cons of a minimalist leather wallet?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What's the thinnest minimalist wallet I can buy?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Can you recommend a men's minimalist wallet brand that lasts?"
+    }
+   ],
+   "asks": [
+    "What would you tell a customer who asks: \"What are the pros and cons of a minimalist leather wallet?\"",
+    "Which figures can you show for \"What's the thinnest minimalist wallet I can buy?\" (prices, sizes, times), and where on your site?"
+   ]
+  },
+  {
+   "run": "ghost-1",
+   "texts": 1,
+   "met": false,
+   "noText": [
+    "I couldn’t find the answer to 2 questions on the pages of your site I read, so I didn’t write texts for them.",
+    "I held back 3 texts because they would have made something look free that your pricing page says costs money."
+   ],
+   "triedNoText": [
+    {
+     "why": "stopped_price",
+     "prompt": "What are the best free newsletter platforms?"
+    },
+    {
+     "why": "stopped_price",
+     "prompt": "Can you recommend some free email newsletter platforms?"
+    },
+    {
+     "why": "stopped_price",
+     "prompt": "Are there any good free newsletter apps?"
+    },
+    {
+     "why": "site_no_answer",
+     "prompt": "What are the best newsletter platforms for nonprofits?"
+    },
+    {
+     "why": "site_no_answer",
+     "prompt": "Are newsletters still relevant these days?"
+    },
+    {
+     "why": "stopped_number",
+     "prompt": "Which sites let you get paid for your content?"
+    },
+    {
+     "why": "stopped_number",
+     "prompt": "What is the best platform for a newsletter?"
+    },
+    {
+     "why": "stopped_number",
+     "prompt": "What is the best content management system for running a website?"
+    }
+   ],
+   "asks": [
+    "What would you tell a customer who asks: \"Are newsletters still relevant these days?\""
+   ]
+  },
+  {
+   "run": "basecamp-1",
+   "texts": 1,
+   "met": false,
+   "noText": [
+    "I couldn’t find the answer to 2 questions on the pages of your site I read, so I didn’t write texts for them.",
+    "I held back 3 texts because I could not find where every sentence in them comes from.",
+    "I held back 2 texts because they would have made something look free that your pricing page says costs money.",
+    "I ran out of time before I could write one text."
+   ],
+   "triedNoText": [
+    {
+     "why": "site_no_answer",
+     "prompt": "Which software project management tool do development teams like most?"
+    },
+    {
+     "why": "site_no_answer",
+     "prompt": "What is the best agile software project management option?"
+    },
+    {
+     "why": "stopped_sentence",
+     "prompt": "Which project management platform would you recommend for coordinating several teams?"
+    },
+    {
+     "why": "stopped_price",
+     "prompt": "What is the best team collaboration software for remote teams?"
+    },
+    {
+     "why": "stopped_sentence",
+     "prompt": "Is there a free project management platform that is actually good?"
+    },
+    {
+     "why": "stopped_sentence",
+     "prompt": "What features do project management software tools usually include?"
+    },
+    {
+     "why": "stopped_price",
+     "prompt": "Which team collaboration and productivity software solutions are worth looking at?"
+    },
+    {
+     "why": "out_of_time",
+     "prompt": "What is a good cloud based project management platform?"
+    }
+   ],
+   "asks": [
+    "What would you tell a customer who asks: \"What features do project management software tools usually include?\"",
+    "What would you tell a customer who asks: \"Is there a free project management platform that is actually good?\""
+   ]
+  },
+  {
+   "run": "tally-1",
+   "texts": 3,
+   "met": true,
+   "noText": [
+    "I write only a few texts per run, so I didn’t get to 3 questions this time."
+   ],
+   "triedNoText": [
+    {
+     "why": "not_tried",
+     "prompt": "What survey maker software do people recommend?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Can you recommend a free web form builder?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "How do I add forms from a free form builder for website pages?"
+    }
+   ],
+   "asks": []
+  }
+ ],
+ "4b": [
+  {
+   "run": "fellow-1",
+   "pages": 24,
+   "drafts": 1,
+   "goodPages": 1,
+   "zeroGoodPages": false,
+   "met": true,
+   "oldTargetAtLeast2Drafts": false,
+   "leftOutCounts": {
+    "not_read": 1,
+    "no_address": 4,
+    "over_list_cap": 8,
+    "over_read_cap": 18,
+    "sorted_vendor": 12,
+    "community_site": 1,
+    "names_customer": 6
+   }
+  },
+  {
+   "run": "away-1",
+   "pages": 22,
+   "drafts": 2,
+   "goodPages": 2,
+   "zeroGoodPages": false,
+   "met": true,
+   "oldTargetAtLeast2Drafts": true,
+   "leftOutCounts": {
+    "not_read": 1,
+    "no_address": 1,
+    "sorted_other": 2,
+    "over_list_cap": 3,
+    "over_read_cap": 18,
+    "sorted_vendor": 10,
+    "names_customer": 8,
+    "competitor_site": 5
+   }
+  },
+  {
+   "run": "bellroy-1",
+   "pages": 9,
+   "drafts": 1,
+   "goodPages": 1,
+   "zeroGoodPages": false,
+   "met": true,
+   "oldTargetAtLeast2Drafts": false,
+   "leftOutCounts": {
+    "not_read": 1,
+    "no_address": 3,
+    "sorted_other": 1,
+    "over_read_cap": 4,
+    "sorted_vendor": 12,
+    "names_customer": 7,
+    "competitor_site": 1
+   }
+  },
+  {
+   "run": "ghost-1",
+   "pages": 28,
+   "drafts": 1,
+   "goodPages": 1,
+   "zeroGoodPages": false,
+   "met": true,
+   "oldTargetAtLeast2Drafts": false,
+   "leftOutCounts": {
+    "own_site": 1,
+    "no_address": 9,
+    "sorted_other": 26,
+    "over_list_cap": 19,
+    "over_read_cap": 18,
+    "sorted_vendor": 21,
+    "community_site": 10,
+    "names_customer": 2,
+    "competitor_site": 13
+   }
+  },
+  {
+   "run": "basecamp-1",
+   "pages": 29,
+   "drafts": 1,
+   "goodPages": 1,
+   "zeroGoodPages": false,
+   "met": true,
+   "oldTargetAtLeast2Drafts": false,
+   "leftOutCounts": {
+    "no_address": 10,
+    "sorted_other": 60,
+    "over_list_cap": 18,
+    "over_read_cap": 15,
+    "sorted_vendor": 21,
+    "community_site": 3,
+    "names_customer": 1,
+    "competitor_site": 15,
+    "listing_no_email": 3
+   }
+  },
+  {
+   "run": "tally-1",
+   "pages": 14,
+   "drafts": 1,
+   "goodPages": 1,
+   "zeroGoodPages": false,
+   "met": true,
+   "oldTargetAtLeast2Drafts": false,
+   "leftOutCounts": {
+    "no_address": 6,
+    "over_list_cap": 3,
+    "over_read_cap": 3,
+    "sorted_vendor": 4,
+    "names_customer": 5,
+    "competitor_site": 6,
+    "listing_no_email": 4
+   }
+  }
+ ],
+ "weeks": [
+  {
+   "run": "fellow-1",
+   "week": "week2",
+   "fixerRunsSaved": 1,
+   "texts": 0,
+   "fixerWeek": null,
+   "noText": [
+    "I held back 3 texts because I could not find where every sentence in them comes from.",
+    "I ran out of time before I could write one text.",
+    "I write only a few texts per run, so I didn’t get to one question this time."
+   ],
+   "missing": []
+  },
+  {
+   "run": "fellow-1",
+   "week": "week3",
+   "fixerRunsSaved": 1,
+   "texts": 0,
+   "fixerWeek": null,
+   "noText": [
+    "I held back one text because I could not find where every sentence in it comes from.",
+    "I write only a few texts per run, so I didn’t get to one question this time."
+   ],
+   "missing": []
+  },
+  {
+   "run": "away-1",
+   "week": "week2",
+   "fixerRunsSaved": 0,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "noText": [],
+   "missing": [
+    "away-1 week2 MISSING: Fixer's weekly run not saved within 30 min"
+   ]
+  },
+  {
+   "run": "away-1",
+   "week": "week3",
+   "fixerRunsSaved": 0,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "noText": [],
+   "missing": [
+    "away-1 week3 MISSING: Fixer's weekly run not saved within 30 min"
+   ]
+  },
+  {
+   "run": "bellroy-1",
+   "week": "week2",
+   "fixerRunsSaved": 0,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "noText": [],
+   "missing": [
+    "bellroy-1 week2 MISSING: Fixer's weekly run not saved within 30 min"
+   ]
+  },
+  {
+   "run": "bellroy-1",
+   "week": "week3",
+   "fixerRunsSaved": 0,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "noText": [],
+   "missing": [
+    "bellroy-1 week3 MISSING: Fixer's weekly run not saved within 30 min"
+   ]
+  },
+  {
+   "run": "ghost-1",
+   "week": "week2",
+   "fixerRunsSaved": 1,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "nothing",
+    "why": "stopped",
+    "gaps": 2
+   },
+   "noText": [
+    "I held back one text because it would have made something look free that your pricing page says costs money.",
+    "I write only a few texts per run, so I didn’t get to one question this time."
+   ],
+   "missing": []
+  },
+  {
+   "run": "ghost-1",
+   "week": "week3",
+   "fixerRunsSaved": 1,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "nothing",
+    "why": "tried",
+    "tried": 9,
+    "withText": 1
+   },
+   "noText": [],
+   "missing": []
+  },
+  {
+   "run": "basecamp-1",
+   "week": "week2",
+   "fixerRunsSaved": 1,
+   "texts": 1,
+   "fixerWeek": null,
+   "noText": [
+    "I couldn’t find the answer to one question on the pages of your site I read, so I didn’t write a text for it.",
+    "I held back one text because I could not find where every sentence in it comes from.",
+    "I held back 2 texts because they would have made something look free that your pricing page says costs money."
+   ],
+   "missing": []
+  },
+  {
+   "run": "basecamp-1",
+   "week": "week3",
+   "fixerRunsSaved": 1,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "nothing",
+    "why": "stopped",
+    "gaps": 1
+   },
+   "noText": [],
+   "missing": []
+  },
+  {
+   "run": "tally-1",
+   "week": "week2",
+   "fixerRunsSaved": 0,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "noText": [],
+   "missing": [
+    "tally-1 week2 MISSING: Fixer's weekly run not saved within 30 min"
+   ]
+  },
+  {
+   "run": "tally-1",
+   "week": "week3",
+   "fixerRunsSaved": 0,
+   "texts": 0,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "noText": [],
+   "missing": [
+    "tally-1 week3 MISSING: Fixer's weekly run not saved within 30 min"
+   ]
+  }
+ ],
+ "met": {
+  "4a": false,
+  "4b": true,
+  "4aRuns": 4,
+  "4bRuns": 6
+ }
+}

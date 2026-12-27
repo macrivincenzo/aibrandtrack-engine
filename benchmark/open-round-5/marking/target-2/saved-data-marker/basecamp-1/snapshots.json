@@ -1,0 +1,1656 @@
+{
+ "A": {
+  "label": "A",
+  "takenAt": "2026-12-26T22:18:11Z",
+  "checks": [
+   {
+    "analysisId": "b0129b8f-33c6-4217-b94d-da7206a8d60a",
+    "savedAt": "2026-12-26T21:40:40.241Z",
+    "answers": 74,
+    "named": 17,
+    "countedWith": "4:basecamp@basecamp.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "basecamp-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:55.897Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-01",
+      "engine": "Claude",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:45.021Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:40.186Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-03",
+      "engine": "Gemini",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:50.618Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:39:00.971Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-05",
+      "engine": "ChatGPT",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:50.307Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-06",
+      "engine": "Claude",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:43.886Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-07",
+      "engine": "Perplexity",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:40.305Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-08",
+      "engine": "Gemini",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:55.806Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:40:28.975Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-10",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:50.582Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-11",
+      "engine": "Claude",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:43.625Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-12",
+      "engine": "Perplexity",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:46.465Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-13",
+      "engine": "Gemini",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:39:11.667Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-14",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:47.392Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-15",
+      "engine": "ChatGPT",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:50.570Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-16",
+      "engine": "Claude",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:56.669Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-17",
+      "engine": "Perplexity",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:51.870Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-18",
+      "engine": "Gemini",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:39:00.984Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-19",
+      "engine": "Google AI Overviews",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:39:00.639Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-20",
+      "engine": "ChatGPT",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:50.403Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-21",
+      "engine": "Claude",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:55.515Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-22",
+      "engine": "Perplexity",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:52.048Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-23",
+      "engine": "Gemini",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:50.577Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-24",
+      "engine": "Google AI Overviews",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:39:11.605Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-25",
+      "engine": "ChatGPT",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:07.862Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-26",
+      "engine": "Claude",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:38:57.022Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-27",
+      "engine": "Perplexity",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:38:57.896Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-28",
+      "engine": "Gemini",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:09.620Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-29",
+      "engine": "Google AI Overviews",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:02.434Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-30",
+      "engine": "ChatGPT",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:05.765Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-31",
+      "engine": "Claude",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:06.845Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-32",
+      "engine": "Perplexity",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:02.320Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-33",
+      "engine": "Gemini",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:06.128Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-34",
+      "engine": "Google AI Overviews",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:32.083Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-35",
+      "engine": "ChatGPT",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:06.339Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-36",
+      "engine": "Claude",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:07.273Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-37",
+      "engine": "Perplexity",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:04.845Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-38",
+      "engine": "Gemini",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:11.816Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-39",
+      "engine": "Google AI Overviews",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:01.886Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-40",
+      "engine": "ChatGPT",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:16.570Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-41",
+      "engine": "Claude",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:07.752Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-42",
+      "engine": "Perplexity",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:08.944Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-43",
+      "engine": "Gemini",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:26.235Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-44",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:40:06.796Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-45",
+      "engine": "ChatGPT",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:47.472Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-46",
+      "engine": "Claude",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:18.543Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-47",
+      "engine": "Perplexity",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:13.798Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-48",
+      "engine": "Gemini",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:22.383Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-49",
+      "engine": "Google AI Overviews",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:50.020Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-50",
+      "engine": "ChatGPT",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:31.781Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-51",
+      "engine": "Claude",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:27.650Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-52",
+      "engine": "Perplexity",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:17.942Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-53",
+      "engine": "Gemini",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:37.366Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-54",
+      "engine": "Google AI Overviews",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:40:39.844Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-55",
+      "engine": "ChatGPT",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:28.343Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-56",
+      "engine": "Claude",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:18.504Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-57",
+      "engine": "Perplexity",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:20.466Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-58",
+      "engine": "Gemini",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:30.077Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-59",
+      "engine": "Google AI Overviews",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:17.334Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-60",
+      "engine": "ChatGPT",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:37.490Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-61",
+      "engine": "Claude",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:39.023Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-62",
+      "engine": "Perplexity",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:32.969Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-63",
+      "engine": "Gemini",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:27.179Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-64",
+      "engine": "Google AI Overviews",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:28.668Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-65",
+      "engine": "ChatGPT",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:43.140Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-66",
+      "engine": "Claude",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:36.744Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-67",
+      "engine": "Perplexity",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:34.670Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-68",
+      "engine": "Gemini",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:48.086Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-69",
+      "engine": "Google AI Overviews",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:46.244Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-70",
+      "engine": "ChatGPT",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:42.540Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-71",
+      "engine": "Claude",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:36.208Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-72",
+      "engine": "Perplexity",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:37.600Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-73",
+      "engine": "Gemini",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:43.756Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-x74-goo",
+      "engine": "Google AI Overviews",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "B": {
+  "label": "B",
+  "takenAt": "2026-12-26T21:45:16Z",
+  "checks": [
+   {
+    "analysisId": "b0129b8f-33c6-4217-b94d-da7206a8d60a",
+    "savedAt": "2026-12-26T21:40:40.241Z",
+    "answers": 74,
+    "named": 17,
+    "countedWith": "4:basecamp@basecamp.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "basecamp-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:55.897Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-01",
+      "engine": "Claude",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:45.021Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:40.186Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-03",
+      "engine": "Gemini",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:50.618Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:39:00.971Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-05",
+      "engine": "ChatGPT",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:50.307Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-06",
+      "engine": "Claude",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:43.886Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-07",
+      "engine": "Perplexity",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:40.305Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-08",
+      "engine": "Gemini",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:55.806Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:40:28.975Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-10",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:50.582Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-11",
+      "engine": "Claude",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:43.625Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-12",
+      "engine": "Perplexity",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:46.465Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-13",
+      "engine": "Gemini",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:39:11.667Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-14",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:47.392Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-15",
+      "engine": "ChatGPT",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:50.570Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-16",
+      "engine": "Claude",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:56.669Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-17",
+      "engine": "Perplexity",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:51.870Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-18",
+      "engine": "Gemini",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:39:00.984Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-19",
+      "engine": "Google AI Overviews",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:39:00.639Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-20",
+      "engine": "ChatGPT",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:50.403Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-21",
+      "engine": "Claude",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:55.515Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-22",
+      "engine": "Perplexity",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:52.048Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-23",
+      "engine": "Gemini",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:50.577Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-24",
+      "engine": "Google AI Overviews",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:39:11.605Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-25",
+      "engine": "ChatGPT",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:07.862Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-26",
+      "engine": "Claude",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:38:57.022Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-27",
+      "engine": "Perplexity",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:38:57.896Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-28",
+      "engine": "Gemini",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:09.620Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-29",
+      "engine": "Google AI Overviews",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:02.434Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-30",
+      "engine": "ChatGPT",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:05.765Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-31",
+      "engine": "Claude",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:06.845Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-32",
+      "engine": "Perplexity",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:02.320Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-33",
+      "engine": "Gemini",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:06.128Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-34",
+      "engine": "Google AI Overviews",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:32.083Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-35",
+      "engine": "ChatGPT",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:06.339Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-36",
+      "engine": "Claude",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:07.273Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-37",
+      "engine": "Perplexity",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:04.845Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-38",
+      "engine": "Gemini",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:11.816Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-39",
+      "engine": "Google AI Overviews",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:01.886Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-40",
+      "engine": "ChatGPT",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:16.570Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-41",
+      "engine": "Claude",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:07.752Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-42",
+      "engine": "Perplexity",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:08.944Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-43",
+      "engine": "Gemini",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:26.235Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-44",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:40:06.796Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-45",
+      "engine": "ChatGPT",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:47.472Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-46",
+      "engine": "Claude",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:18.543Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-47",
+      "engine": "Perplexity",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:13.798Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-48",
+      "engine": "Gemini",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:22.383Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-49",
+      "engine": "Google AI Overviews",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:50.020Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-50",
+      "engine": "ChatGPT",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:31.781Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-51",
+      "engine": "Claude",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:27.650Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-52",
+      "engine": "Perplexity",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:17.942Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-53",
+      "engine": "Gemini",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:37.366Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-54",
+      "engine": "Google AI Overviews",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:40:39.844Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-55",
+      "engine": "ChatGPT",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:28.343Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-56",
+      "engine": "Claude",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:18.504Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-57",
+      "engine": "Perplexity",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:20.466Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-58",
+      "engine": "Gemini",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:30.077Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-59",
+      "engine": "Google AI Overviews",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:17.334Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-60",
+      "engine": "ChatGPT",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:37.490Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-61",
+      "engine": "Claude",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:39.023Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-62",
+      "engine": "Perplexity",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:32.969Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-63",
+      "engine": "Gemini",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:27.179Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-64",
+      "engine": "Google AI Overviews",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:28.668Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-65",
+      "engine": "ChatGPT",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:43.140Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-66",
+      "engine": "Claude",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:36.744Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-67",
+      "engine": "Perplexity",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:34.670Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-68",
+      "engine": "Gemini",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:48.086Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-69",
+      "engine": "Google AI Overviews",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:46.244Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-70",
+      "engine": "ChatGPT",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:42.540Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-71",
+      "engine": "Claude",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:36.208Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-72",
+      "engine": "Perplexity",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:37.600Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-73",
+      "engine": "Gemini",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:43.756Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-x74-goo",
+      "engine": "Google AI Overviews",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     }
+    ]
+   }
+  ],
+  "shortName": [],
+  "dayOneEmailArrivedAt": "2026-12-26T21:44:44Z",
+  "secondsAfterArrival": 32.0,
+  "within10Minutes": true,
+  "note": "B is the 2-minute automatic snapshot (auto) nearest after the e-mail arrived."
+ },
+ "C": {
+  "label": "C",
+  "takenAt": "2026-12-27T00:25:16Z",
+  "checks": [
+   {
+    "analysisId": "b0129b8f-33c6-4217-b94d-da7206a8d60a",
+    "savedAt": "2026-12-26T21:40:40.241Z",
+    "answers": 74,
+    "named": 17,
+    "countedWith": "4:basecamp@basecamp.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "basecamp-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:55.897Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-01",
+      "engine": "Claude",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:45.021Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:40.186Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-03",
+      "engine": "Gemini",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:38:50.618Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-04",
+      "engine": "Google AI Overviews",
+      "question": "What is the best project management software right now?",
+      "savedAt": "2026-12-26T21:39:00.971Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-05",
+      "engine": "ChatGPT",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:50.307Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-06",
+      "engine": "Claude",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:43.886Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-07",
+      "engine": "Perplexity",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:40.305Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-08",
+      "engine": "Gemini",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:38:55.806Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-09",
+      "engine": "Google AI Overviews",
+      "question": "Which software for project management is the easiest for a team to learn?",
+      "savedAt": "2026-12-26T21:40:28.975Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-10",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:50.582Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-11",
+      "engine": "Claude",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:43.625Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-12",
+      "engine": "Perplexity",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:46.465Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-13",
+      "engine": "Gemini",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:39:11.667Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-14",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a project management tool software that keeps everything in one place?",
+      "savedAt": "2026-12-26T21:38:47.392Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-15",
+      "engine": "ChatGPT",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:50.570Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-16",
+      "engine": "Claude",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:56.669Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-17",
+      "engine": "Perplexity",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:38:51.870Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-18",
+      "engine": "Gemini",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:39:00.984Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-19",
+      "engine": "Google AI Overviews",
+      "question": "What project tracking management software works well for following tasks and deadlines?",
+      "savedAt": "2026-12-26T21:39:00.639Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-20",
+      "engine": "ChatGPT",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:50.403Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-21",
+      "engine": "Claude",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:55.515Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-22",
+      "engine": "Perplexity",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:52.048Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-23",
+      "engine": "Gemini",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:38:50.577Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-24",
+      "engine": "Google AI Overviews",
+      "question": "Which software project management tool do development teams like most?",
+      "savedAt": "2026-12-26T21:39:11.605Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-25",
+      "engine": "ChatGPT",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:07.862Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-26",
+      "engine": "Claude",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:38:57.022Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-27",
+      "engine": "Perplexity",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:38:57.896Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-28",
+      "engine": "Gemini",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:09.620Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-29",
+      "engine": "Google AI Overviews",
+      "question": "What is the best agile software project management option?",
+      "savedAt": "2026-12-26T21:39:02.434Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-30",
+      "engine": "ChatGPT",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:05.765Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-31",
+      "engine": "Claude",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:06.845Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-32",
+      "engine": "Perplexity",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:02.320Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-33",
+      "engine": "Gemini",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:06.128Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-34",
+      "engine": "Google AI Overviews",
+      "question": "Which project management platform would you recommend for coordinating several teams?",
+      "savedAt": "2026-12-26T21:39:32.083Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-35",
+      "engine": "ChatGPT",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:06.339Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-36",
+      "engine": "Claude",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:07.273Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-37",
+      "engine": "Perplexity",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:04.845Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-38",
+      "engine": "Gemini",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:11.816Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-39",
+      "engine": "Google AI Overviews",
+      "question": "What is a good cloud based project management platform?",
+      "savedAt": "2026-12-26T21:39:01.886Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-40",
+      "engine": "ChatGPT",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:16.570Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-41",
+      "engine": "Claude",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:07.752Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-42",
+      "engine": "Perplexity",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:08.944Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-43",
+      "engine": "Gemini",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:39:26.235Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-44",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend team collaboration software that combines chat, files, and tasks?",
+      "savedAt": "2026-12-26T21:40:06.796Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-45",
+      "engine": "ChatGPT",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:47.472Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-46",
+      "engine": "Claude",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:18.543Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-47",
+      "engine": "Perplexity",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:13.798Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-48",
+      "engine": "Gemini",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:22.383Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-49",
+      "engine": "Google AI Overviews",
+      "question": "What is the best team collaboration software for remote teams?",
+      "savedAt": "2026-12-26T21:39:50.020Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-50",
+      "engine": "ChatGPT",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:31.781Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-51",
+      "engine": "Claude",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:27.650Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-52",
+      "engine": "Perplexity",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:17.942Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-53",
+      "engine": "Gemini",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:39:37.366Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-54",
+      "engine": "Google AI Overviews",
+      "question": "Which team collaboration and productivity software solutions are worth looking at?",
+      "savedAt": "2026-12-26T21:40:39.844Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-55",
+      "engine": "ChatGPT",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:28.343Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-56",
+      "engine": "Claude",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:18.504Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-57",
+      "engine": "Perplexity",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:20.466Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-58",
+      "engine": "Gemini",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:30.077Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-59",
+      "engine": "Google AI Overviews",
+      "question": "Is there a free project management platform that is actually good?",
+      "savedAt": "2026-12-26T21:39:17.334Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-60",
+      "engine": "ChatGPT",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:37.490Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-61",
+      "engine": "Claude",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:39.023Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-62",
+      "engine": "Perplexity",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:32.969Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-63",
+      "engine": "Gemini",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:27.179Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-64",
+      "engine": "Google AI Overviews",
+      "question": "How does project program management software differ from regular project management tools?",
+      "savedAt": "2026-12-26T21:39:28.668Z",
+      "productNamed": true
+     },
+     {
+      "id": "basecamp-1-65",
+      "engine": "ChatGPT",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:43.140Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-66",
+      "engine": "Claude",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:36.744Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-67",
+      "engine": "Perplexity",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:34.670Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-68",
+      "engine": "Gemini",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:48.086Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-69",
+      "engine": "Google AI Overviews",
+      "question": "What features do project management software tools usually include?",
+      "savedAt": "2026-12-26T21:39:46.244Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-70",
+      "engine": "ChatGPT",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:42.540Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-71",
+      "engine": "Claude",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:36.208Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-72",
+      "engine": "Perplexity",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:37.600Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-73",
+      "engine": "Gemini",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": "2026-12-26T21:39:43.756Z",
+      "productNamed": false
+     },
+     {
+      "id": "basecamp-1-x74-goo",
+      "engine": "Google AI Overviews",
+      "question": "How does a platform for project management help teams communicate better?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "sameAnswersAndCounts": true,
+ "weekEnd": {
+  "week2": {
+   "label": "wk2-end",
+   "takenAt": "2026-12-27T02:17:37Z",
+   "analysisId": "0f3b1b35-518d-4e36-abc1-2eb4c5179d5a",
+   "answers": 74,
+   "named": 14,
+   "countedWith": "4:basecamp@basecamp.com",
+   "lateReads": null
+  },
+  "week3": {
+   "label": "end",
+   "takenAt": "2026-12-27T03:00:21Z",
+   "analysisId": "109e0024-4dd4-436d-acff-c913d9c9a67b",
+   "answers": 73,
+   "named": 19,
+   "countedWith": "4:basecamp@basecamp.com",
+   "lateReads": null
+  }
+ }
+}

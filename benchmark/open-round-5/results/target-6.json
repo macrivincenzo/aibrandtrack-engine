@@ -1,0 +1,53 @@
+{
+ "runs": [
+  {
+   "run": "fellow-1",
+   "from": "2026-12-26T18:55:46.499Z",
+   "to": "2026-12-26T18:58:41.995Z",
+   "shown": "Do AI answers call you \"Fellow\"?",
+   "seconds": 175.5,
+   "met": true
+  },
+  {
+   "run": "away-1",
+   "from": "2026-12-26T19:37:38.885Z",
+   "to": "2026-12-26T19:40:13.301Z",
+   "shown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 41 of 71 answers.",
+   "seconds": 154.4,
+   "met": true
+  },
+  {
+   "run": "bellroy-1",
+   "from": "2026-12-26T20:19:11.902Z",
+   "to": "2026-12-26T20:21:37.354Z",
+   "shown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 43 of 64 answers.",
+   "seconds": 145.5,
+   "met": true
+  },
+  {
+   "run": "ghost-1",
+   "from": "2026-12-26T21:00:12.749Z",
+   "to": "2026-12-26T21:03:05.249Z",
+   "shown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 41 of 75 answers.",
+   "seconds": 172.5,
+   "met": true
+  },
+  {
+   "run": "basecamp-1",
+   "from": "2026-12-26T21:38:32.707Z",
+   "to": "2026-12-26T21:40:46.148Z",
+   "shown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 17 of 74 answers. Gemini doesn't mention you yet.",
+   "seconds": 133.4,
+   "met": true
+  },
+  {
+   "run": "tally-1",
+   "from": "2026-12-26T22:19:57.515Z",
+   "to": "2026-12-26T22:21:58.898Z",
+   "shown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 59 of 74 answers.",
+   "seconds": 121.4,
+   "met": true
+  }
+ ],
+ "met": true
+}

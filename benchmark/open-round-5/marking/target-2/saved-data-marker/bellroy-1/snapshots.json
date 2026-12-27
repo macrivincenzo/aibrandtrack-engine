@@ -1,0 +1,1686 @@
+{
+ "A": {
+  "label": "A",
+  "takenAt": "2026-12-26T20:58:41Z",
+  "checks": [
+   {
+    "analysisId": "c10a41e1-c01e-403e-ae63-9a55ceacdbd7",
+    "savedAt": "2026-12-26T20:21:32.272Z",
+    "answers": 64,
+    "named": 43,
+    "countedWith": "4:bellroy@bellroy.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "bellroy-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:20:05.709Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-01",
+      "engine": "Claude",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:19:25.913Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:19:17.443Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-03",
+      "engine": "Gemini",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:20:36.591Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-04",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:34.432Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-05",
+      "engine": "Claude",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:23.426Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-06",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:19.664Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-07",
+      "engine": "Gemini",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:34.856Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x08-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-08",
+      "engine": "ChatGPT",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:35.016Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-09",
+      "engine": "Claude",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:25.165Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-10",
+      "engine": "Perplexity",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:22.785Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-11",
+      "engine": "Gemini",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:34.870Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x12-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-12",
+      "engine": "ChatGPT",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:29.522Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-13",
+      "engine": "Claude",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:34.841Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-14",
+      "engine": "Perplexity",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:29.177Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-15",
+      "engine": "Gemini",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:34.958Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-16",
+      "engine": "Google AI Overviews",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:20:44.968Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-17",
+      "engine": "ChatGPT",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:34.882Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-18",
+      "engine": "Claude",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:43.579Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-19",
+      "engine": "Perplexity",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:32.864Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-20",
+      "engine": "Gemini",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:20:05.958Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-21",
+      "engine": "Google AI Overviews",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:26.132Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-22",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:38.095Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-23",
+      "engine": "Claude",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:36.126Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-24",
+      "engine": "Perplexity",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:35.745Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-25",
+      "engine": "Gemini",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:40.390Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x26-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-26",
+      "engine": "ChatGPT",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:50.664Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-27",
+      "engine": "Claude",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:52.647Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-28",
+      "engine": "Perplexity",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:47.926Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-29",
+      "engine": "Gemini",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:55.127Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-30",
+      "engine": "Google AI Overviews",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:42.733Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-31",
+      "engine": "ChatGPT",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:50.276Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-32",
+      "engine": "Claude",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:53.850Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-33",
+      "engine": "Perplexity",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:49.691Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-34",
+      "engine": "Gemini",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:20:11.362Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-x35-goo",
+      "engine": "Google AI Overviews",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-35",
+      "engine": "ChatGPT",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:55.930Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-36",
+      "engine": "Claude",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:54.128Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-37",
+      "engine": "Perplexity",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:55.438Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-38",
+      "engine": "Gemini",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:58.589Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x39-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-39",
+      "engine": "ChatGPT",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:03.480Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-40",
+      "engine": "Claude",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:03.942Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-41",
+      "engine": "Perplexity",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:19:59.664Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-42",
+      "engine": "Gemini",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:01.362Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-x43-goo",
+      "engine": "Google AI Overviews",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-43",
+      "engine": "ChatGPT",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:16.561Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-44",
+      "engine": "Claude",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:09.594Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-45",
+      "engine": "Perplexity",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:01.573Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-46",
+      "engine": "Gemini",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:15.633Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x47-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-47",
+      "engine": "ChatGPT",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:19.058Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-48",
+      "engine": "Claude",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:16.706Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-49",
+      "engine": "Perplexity",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:05.552Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-50",
+      "engine": "Gemini",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:21.020Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x51-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-51",
+      "engine": "ChatGPT",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:24.054Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-52",
+      "engine": "Claude",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:26.470Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-53",
+      "engine": "Perplexity",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:21.149Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-54",
+      "engine": "Gemini",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:25.946Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-55",
+      "engine": "Google AI Overviews",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:14.947Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-56",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:31.540Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-57",
+      "engine": "Claude",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:25.087Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-58",
+      "engine": "Perplexity",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:22.396Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-59",
+      "engine": "Gemini",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:32.411Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x60-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-60",
+      "engine": "ChatGPT",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:46.331Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-61",
+      "engine": "Claude",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:32.256Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-62",
+      "engine": "Perplexity",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:25.778Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-63",
+      "engine": "Gemini",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:41.310Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x64-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "B": {
+  "label": "B",
+  "takenAt": "2026-12-26T20:23:46Z",
+  "checks": [
+   {
+    "analysisId": "c10a41e1-c01e-403e-ae63-9a55ceacdbd7",
+    "savedAt": "2026-12-26T20:21:32.272Z",
+    "answers": 64,
+    "named": 43,
+    "countedWith": "4:bellroy@bellroy.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "bellroy-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:20:05.709Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-01",
+      "engine": "Claude",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:19:25.913Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:19:17.443Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-03",
+      "engine": "Gemini",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:20:36.591Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-04",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:34.432Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-05",
+      "engine": "Claude",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:23.426Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-06",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:19.664Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-07",
+      "engine": "Gemini",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:34.856Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x08-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-08",
+      "engine": "ChatGPT",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:35.016Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-09",
+      "engine": "Claude",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:25.165Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-10",
+      "engine": "Perplexity",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:22.785Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-11",
+      "engine": "Gemini",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:34.870Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x12-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-12",
+      "engine": "ChatGPT",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:29.522Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-13",
+      "engine": "Claude",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:34.841Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-14",
+      "engine": "Perplexity",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:29.177Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-15",
+      "engine": "Gemini",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:34.958Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-16",
+      "engine": "Google AI Overviews",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:20:44.968Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-17",
+      "engine": "ChatGPT",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:34.882Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-18",
+      "engine": "Claude",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:43.579Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-19",
+      "engine": "Perplexity",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:32.864Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-20",
+      "engine": "Gemini",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:20:05.958Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-21",
+      "engine": "Google AI Overviews",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:26.132Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-22",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:38.095Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-23",
+      "engine": "Claude",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:36.126Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-24",
+      "engine": "Perplexity",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:35.745Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-25",
+      "engine": "Gemini",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:40.390Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x26-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-26",
+      "engine": "ChatGPT",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:50.664Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-27",
+      "engine": "Claude",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:52.647Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-28",
+      "engine": "Perplexity",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:47.926Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-29",
+      "engine": "Gemini",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:55.127Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-30",
+      "engine": "Google AI Overviews",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:42.733Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-31",
+      "engine": "ChatGPT",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:50.276Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-32",
+      "engine": "Claude",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:53.850Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-33",
+      "engine": "Perplexity",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:49.691Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-34",
+      "engine": "Gemini",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:20:11.362Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-x35-goo",
+      "engine": "Google AI Overviews",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-35",
+      "engine": "ChatGPT",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:55.930Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-36",
+      "engine": "Claude",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:54.128Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-37",
+      "engine": "Perplexity",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:55.438Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-38",
+      "engine": "Gemini",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:58.589Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x39-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-39",
+      "engine": "ChatGPT",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:03.480Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-40",
+      "engine": "Claude",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:03.942Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-41",
+      "engine": "Perplexity",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:19:59.664Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-42",
+      "engine": "Gemini",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:01.362Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-x43-goo",
+      "engine": "Google AI Overviews",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-43",
+      "engine": "ChatGPT",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:16.561Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-44",
+      "engine": "Claude",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:09.594Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-45",
+      "engine": "Perplexity",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:01.573Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-46",
+      "engine": "Gemini",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:15.633Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x47-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-47",
+      "engine": "ChatGPT",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:19.058Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-48",
+      "engine": "Claude",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:16.706Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-49",
+      "engine": "Perplexity",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:05.552Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-50",
+      "engine": "Gemini",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:21.020Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x51-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-51",
+      "engine": "ChatGPT",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:24.054Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-52",
+      "engine": "Claude",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:26.470Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-53",
+      "engine": "Perplexity",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:21.149Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-54",
+      "engine": "Gemini",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:25.946Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-55",
+      "engine": "Google AI Overviews",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:14.947Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-56",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:31.540Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-57",
+      "engine": "Claude",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:25.087Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-58",
+      "engine": "Perplexity",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:22.396Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-59",
+      "engine": "Gemini",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:32.411Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x60-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-60",
+      "engine": "ChatGPT",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:46.331Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-61",
+      "engine": "Claude",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:32.256Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-62",
+      "engine": "Perplexity",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:25.778Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-63",
+      "engine": "Gemini",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:41.310Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x64-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     }
+    ]
+   }
+  ],
+  "shortName": [],
+  "dayOneEmailArrivedAt": "2026-12-26T20:23:36Z",
+  "secondsAfterArrival": 10.0,
+  "within10Minutes": true,
+  "note": "B is the 2-minute automatic snapshot (auto) nearest after the e-mail arrived."
+ },
+ "C": {
+  "label": "C",
+  "takenAt": "2026-12-26T23:48:19Z",
+  "checks": [
+   {
+    "analysisId": "c10a41e1-c01e-403e-ae63-9a55ceacdbd7",
+    "savedAt": "2026-12-26T20:21:32.272Z",
+    "answers": 64,
+    "named": 43,
+    "countedWith": "4:bellroy@bellroy.com",
+    "lateReads": null,
+    "answerRows": [
+     {
+      "id": "bellroy-1-00",
+      "engine": "ChatGPT",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:20:05.709Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-01",
+      "engine": "Claude",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:19:25.913Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-02",
+      "engine": "Perplexity",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:19:17.443Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-03",
+      "engine": "Gemini",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": "2026-12-26T20:20:36.591Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x04-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best minimalist wallet to buy right now?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-04",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:34.432Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-05",
+      "engine": "Claude",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:23.426Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-06",
+      "engine": "Perplexity",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:19.664Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-07",
+      "engine": "Gemini",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": "2026-12-26T20:19:34.856Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x08-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a good wallet for a minimalist?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-08",
+      "engine": "ChatGPT",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:35.016Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-09",
+      "engine": "Claude",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:25.165Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-10",
+      "engine": "Perplexity",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:22.785Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-11",
+      "engine": "Gemini",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": "2026-12-26T20:19:34.870Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x12-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which minimalist front pocket wallet is most comfortable to carry?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-12",
+      "engine": "ChatGPT",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:29.522Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-13",
+      "engine": "Claude",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:34.841Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-14",
+      "engine": "Perplexity",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:29.177Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-15",
+      "engine": "Gemini",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:19:34.958Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-16",
+      "engine": "Google AI Overviews",
+      "question": "How is a front pocket minimalist wallet different from a regular wallet?",
+      "savedAt": "2026-12-26T20:20:44.968Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-17",
+      "engine": "ChatGPT",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:34.882Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-18",
+      "engine": "Claude",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:43.579Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-19",
+      "engine": "Perplexity",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:32.864Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-20",
+      "engine": "Gemini",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:20:05.958Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-21",
+      "engine": "Google AI Overviews",
+      "question": "Where can I buy a good minimalist wallet for men?",
+      "savedAt": "2026-12-26T20:19:26.132Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-22",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:38.095Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-23",
+      "engine": "Claude",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:36.126Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-24",
+      "engine": "Perplexity",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:35.745Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-25",
+      "engine": "Gemini",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": "2026-12-26T20:19:40.390Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x26-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a men's minimalist wallet brand that lasts?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-26",
+      "engine": "ChatGPT",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:50.664Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-27",
+      "engine": "Claude",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:52.647Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-28",
+      "engine": "Perplexity",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:47.926Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-29",
+      "engine": "Gemini",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:55.127Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-30",
+      "engine": "Google AI Overviews",
+      "question": "What is the best everyday carry backpack?",
+      "savedAt": "2026-12-26T20:19:42.733Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-31",
+      "engine": "ChatGPT",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:50.276Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-32",
+      "engine": "Claude",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:53.850Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-33",
+      "engine": "Perplexity",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:19:49.691Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-34",
+      "engine": "Gemini",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": "2026-12-26T20:20:11.362Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-x35-goo",
+      "engine": "Google AI Overviews",
+      "question": "What should I look for in a backpack for everyday carry?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-35",
+      "engine": "ChatGPT",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:55.930Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-36",
+      "engine": "Claude",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:54.128Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-37",
+      "engine": "Perplexity",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:55.438Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-38",
+      "engine": "Gemini",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": "2026-12-26T20:19:58.589Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x39-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which brands make a good leather minimalist wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-39",
+      "engine": "ChatGPT",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:03.480Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-40",
+      "engine": "Claude",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:03.942Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-41",
+      "engine": "Perplexity",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:19:59.664Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-42",
+      "engine": "Gemini",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": "2026-12-26T20:20:01.362Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-x43-goo",
+      "engine": "Google AI Overviews",
+      "question": "What are the pros and cons of a minimalist leather wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     },
+     {
+      "id": "bellroy-1-43",
+      "engine": "ChatGPT",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:16.561Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-44",
+      "engine": "Claude",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:09.594Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-45",
+      "engine": "Perplexity",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:01.573Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-46",
+      "engine": "Gemini",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": "2026-12-26T20:20:15.633Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x47-goo",
+      "engine": "Google AI Overviews",
+      "question": "What is the best slim leather wallet for men?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-47",
+      "engine": "ChatGPT",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:19.058Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-48",
+      "engine": "Claude",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:16.706Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-49",
+      "engine": "Perplexity",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:05.552Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-50",
+      "engine": "Gemini",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": "2026-12-26T20:20:21.020Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x51-goo",
+      "engine": "Google AI Overviews",
+      "question": "Which men's slim leather wallet brands are worth the money?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-51",
+      "engine": "ChatGPT",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:24.054Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-52",
+      "engine": "Claude",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:26.470Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-53",
+      "engine": "Perplexity",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:21.149Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-54",
+      "engine": "Gemini",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:25.946Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-55",
+      "engine": "Google AI Overviews",
+      "question": "What is the best mens minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:14.947Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-56",
+      "engine": "ChatGPT",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:31.540Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-57",
+      "engine": "Claude",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:25.087Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-58",
+      "engine": "Perplexity",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:22.396Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-59",
+      "engine": "Gemini",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": "2026-12-26T20:20:32.411Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x60-goo",
+      "engine": "Google AI Overviews",
+      "question": "Can you recommend a slim minimalist wallet?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "Google showed no AI Overview"
+     },
+     {
+      "id": "bellroy-1-60",
+      "engine": "ChatGPT",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:46.331Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-61",
+      "engine": "Claude",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:32.256Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-62",
+      "engine": "Perplexity",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:25.778Z",
+      "productNamed": false
+     },
+     {
+      "id": "bellroy-1-63",
+      "engine": "Gemini",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": "2026-12-26T20:20:41.310Z",
+      "productNamed": true
+     },
+     {
+      "id": "bellroy-1-x64-goo",
+      "engine": "Google AI Overviews",
+      "question": "What's the thinnest minimalist wallet I can buy?",
+      "savedAt": null,
+      "productNamed": null,
+      "notCountedBecause": "the read failed"
+     }
+    ]
+   }
+  ],
+  "shortName": []
+ },
+ "sameAnswersAndCounts": true,
+ "weekEnd": {
+  "week2": {
+   "label": "wk2-end",
+   "takenAt": "2026-12-27T01:41:02Z",
+   "analysisId": "a050cb85-7ca2-4a2d-8d1a-c34dd896de4b",
+   "answers": 64,
+   "named": 44,
+   "countedWith": "4:bellroy@bellroy.com",
+   "lateReads": null
+  },
+  "week3": {
+   "label": "end",
+   "takenAt": "2026-12-27T03:00:16Z",
+   "analysisId": "f573e8fb-f3c4-4660-9055-8de7dd7e47df",
+   "answers": 70,
+   "named": 45,
+   "countedWith": "4:bellroy@bellroy.com",
+   "lateReads": null
+  }
+ }
+}

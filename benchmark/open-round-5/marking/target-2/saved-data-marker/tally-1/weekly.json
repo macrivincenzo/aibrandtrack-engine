@@ -1,0 +1,432 @@
+{
+ "week2": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":3,\"source_hunts\":1,\"source_hunt_items\":14}}",
+  "shiftAt": "2026-12-27T00:31:33Z",
+  "checkNowPressedAt": "2026-12-27T00:31:33Z",
+  "runResponse": {
+   "result": "completed",
+   "briefingSent": true,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "analysisId": "479fc7c3-f2d3-4a04-b714-8a7d37eecfee",
+   "nextRunAt": "2027-01-02T06:00:00.000Z"
+  },
+  "runResponseAt": "2026-12-27T00:34:51Z",
+  "poll": [
+   "2026-12-27T00:32:34Z read 1: 0 1 1",
+   "2026-12-27T00:33:35Z read 2: 0 1 1",
+   "2026-12-27T00:34:37Z read 3: 0 1 1",
+   "2026-12-27T00:35:38Z read 4: 1 1 1",
+   "2026-12-27T00:36:39Z read 5: 1 1 1",
+   "2026-12-27T00:37:41Z read 6: 1 1 1",
+   "2026-12-27T00:38:42Z read 7: 1 1 1",
+   "2026-12-27T00:39:43Z read 8: 1 1 1",
+   "2026-12-27T00:40:45Z read 9: 1 1 1",
+   "2026-12-27T00:41:46Z read 10: 1 1 1",
+   "2026-12-27T00:42:47Z read 11: 1 1 1",
+   "2026-12-27T00:43:49Z read 12: 1 1 1",
+   "2026-12-27T00:44:50Z read 13: 1 1 1",
+   "2026-12-27T00:45:51Z read 14: 1 1 1",
+   "2026-12-27T00:46:53Z read 15: 1 1 1",
+   "2026-12-27T00:47:54Z read 16: 1 1 1",
+   "2026-12-27T00:48:55Z read 17: 1 1 1",
+   "2026-12-27T00:49:57Z read 18: 1 1 1",
+   "2026-12-27T00:50:58Z read 19: 1 1 1",
+   "2026-12-27T00:51:59Z read 20: 1 1 1",
+   "2026-12-27T00:53:01Z read 21: 1 1 1",
+   "2026-12-27T00:54:02Z read 22: 1 1 1",
+   "2026-12-27T00:55:04Z read 23: 1 1 1",
+   "2026-12-27T00:56:05Z read 24: 1 1 1",
+   "2026-12-27T00:57:06Z read 25: 1 1 1",
+   "2026-12-27T00:58:08Z read 26: 1 1 1",
+   "2026-12-27T00:59:09Z read 27: 1 1 1",
+   "2026-12-27T01:00:11Z read 28: 1 1 1",
+   "2026-12-27T01:01:12Z read 29: 1 1 1",
+   "2026-12-27T01:02:13Z read 30: 1 1 1"
+  ],
+  "log": [
+   "2026-12-27T00:31:32Z tally-1 week2 before: weekly fixer hunts = 0 1 1",
+   "2026-12-27T00:31:33Z tally-1 week2 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":3,\"source_hunts\":1,\"source_hunt_items\":14}}",
+   "2026-12-27T00:31:33Z tally-1 week2 Check now pressed (POST run)",
+   "2026-12-27T01:02:13Z tally-1 week2 after 30 min: weekly fixer hunts = 1 1 1; response: {\"result\":\"completed\",\"briefingSent\":true,\"fixerWeek\":{\"kind\":\"full\",\"waiting\":3},\"analysisId\":\"479fc7c3-f2d3-4a04-b714-8a7d37eecfee\",\"nextRunAt\":\"2027-01-02T06:00:00.000Z\"}",
+   "2026-12-27T01:02:13Z tally-1 week2 MISSING: Fixer's weekly run not saved within 30 min",
+   "2026-12-27T01:03:03Z tally-1 week2 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "479fc7c3-f2d3-4a04-b714-8a7d37eecfee",
+  "savedAt": "2026-12-27T00:34:49.388Z",
+  "questions": [
+   "What is the best online form builder?",
+   "Which online form builder for website forms should I use?",
+   "Can you recommend a survey maker for free?",
+   "What is a good free online survey maker?",
+   "Which survey maker is easiest to use?",
+   "Is there an online HTML form builder free to use without coding?",
+   "What free form builder has unlimited forms and submissions?",
+   "Can you recommend a free web form builder?",
+   "How does a survey maker online work?",
+   "What survey maker software do people recommend?",
+   "Which free survey maker sites are actually worth using?",
+   "What is the best free form builder right now?",
+   "What is the best free survey maker?",
+   "How does an online form builder & form creator work?",
+   "How do I add forms from a free form builder for website pages?"
+  ],
+  "brandNameUsed": "Tally",
+  "brandCountedWith": "4:tally@tally.so",
+  "aliasesCountedWith": [],
+  "productNamed": 55,
+  "productAnswers": 71,
+  "notCounted": {
+   "Google showed no AI Overview": 0,
+   "the read failed": 4
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a survey maker for free?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which survey maker is easiest to use?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Can you recommend a free web form builder?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What survey maker software do people recommend?",
+    "why": "the read failed"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 71,
+    "mentioned": 55
+   },
+   "confirmedOnly": {
+    "answered": 71,
+    "reverted": 4,
+    "mentioned": 57
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "tally-1-week2-ask2-00",
+    "engine": "Google AI Overviews",
+    "question": "What is a good free online survey maker?",
+    "at": "2026-12-27T00:34:17.188Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": []
+   },
+   {
+    "id": "tally-1-week2-ask2-01",
+    "engine": "ChatGPT",
+    "question": "What free form builder has unlimited forms and submissions?",
+    "at": "2026-12-27T00:34:17.188Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": [
+     "https://tally.so/?utm_source=chatgpt.com",
+     "https://tally.so/help/tally-a-free-jotform-alternative?utm_source=chatgpt.com",
+     "https://reuily.com/?utm_source=chatgpt.com",
+     "https://www.zoho.com/forms/free-forms.html?src=wordpress&utm_source=chatgpt.com"
+    ]
+   },
+   {
+    "id": "tally-1-week2-ask2-02",
+    "engine": "Google AI Overviews",
+    "question": "What free form builder has unlimited forms and submissions?",
+    "at": "2026-12-27T00:34:17.189Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": true,
+    "agreed": false,
+    "citedPages": []
+   },
+   {
+    "id": "tally-1-week2-ask2-03",
+    "engine": "Gemini",
+    "question": "How do I add forms from a free form builder for website pages?",
+    "at": "2026-12-27T00:34:17.189Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://formbuilder.com/blog/how-to-add-a-form-to-a-website-in-5-easy-steps/#:~:text=The%20embed%20snippet%20works%20on%20WordPress%2C%20Wix%2C,draft.%20Free%20to%20start.%20Build%20website%20form.",
+     "https://formbuilder.com/blog/how-to-add-a-form-to-a-website-in-5-easy-steps/#:~:text=Or%2C%20if%20you're%20collecting%20employee%20feedback%2C%20you,will%20save%20all%20the%20changes%20you%20made.",
+     "https://www.youtube.com/watch?v=srRc2ifj6N4#:~:text=However%2C%20there%20are%20times%20when%20you%20might,for%20the%20option%20you%20want%20to%20use.",
+     "https://help.formassembly.com/help/340358-embed-your-forms-html#:~:text=Make%20sure%20that%20you're%20editing%20the%20HTML,Upload%20the%20page%20(if%20applicable)%20and%20test.",
+     "https://formbuilder.com/blog/how-to-add-a-form-to-a-website-in-5-easy-steps/#:~:text=Head%20to%20the%20webpage%20on%20which%20you,your%20new%20webpage%2C%20you'll%20find%20your%20form.",
+     "https://formbuilder.com/blog/how-to-create-a-fully-visual-html-form-online-within-seconds/#:~:text=Although%20we%20used%20Google%20Sheets%20as%20an,your%20screen%2C%20you'll%20find%20a%20%22Submissions%22%20button.",
+     "https://fomr.io/blog/how-to-embed-a-form-on-any-website#:~:text=Fomr%20combines%20both%3A%20an%20iframe%20plus%20one,button%20and%20the%20same%20script%3A%20Open%20form.",
+     "https://quillforms.com/best-embeddable-form-builders/#:~:text=Add%20a%20hidden%20field%20with%20a%20matching,full-page%20versions%2C%20all%20on%20the%20free%20plan.",
+     "https://fomr.io/blog/how-to-embed-a-form-on-any-website#:~:text=*%20JavaScript%20embed%20%E2%80%94%20more%20responsive%2C%20adapts,inner%20scrollbar%20and%20no%20height%20to%20guess."
+    ]
+   }
+  ],
+  "fixerRuns": [],
+  "fixerWeek": {
+   "kind": "full",
+   "waiting": 3
+  },
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "19a95d90-845d-46fb-bc10-c55af69da0e8",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [
+   "tally-1 week2 MISSING: Fixer's weekly run not saved within 30 min"
+  ],
+  "tracy": {
+   "savedAt": "2026-12-27T01:02:27.803Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 59 of 74 answers.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 3 texts ready that could get AI to mention you more often.\n\n19 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 14 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n19 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to businessnewsdaily.com\nTo\n(role address at businessnewsdaily.com)\nSubject\nA free form builder for your guide?\nHi,\n\nYour step-by-step guide to creating online forms names Jotform as a tool to get started, and it was last updated in October 2023.\n\nTally is a free online form builder that needs no coding. It offers unlimited forms and submissions, plus conditional logic and privacy-friendly features.\n\nWould you consider adding Tally to the tools list when you next update the guide?\n\nBest,\nTally\n\n--\nSent by Tally (https://tally.so) through AI Brand Track. Replies go straight to [test inbox: tally-1].\n\nBefore I send anything in your company’s name, I need to know tally.so is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n19 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 55 of 71 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer wrote nothing new after this check: 3 texts already wait for you. After a weekly check it writes a new one only while fewer than 3 wait.\n\n26 Dec 2026\n\nAsk Fixer\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOn the 12 questions the same AIs answered both weeks the count moved, but no single change was confirmed, so I call none a change yet. Mentioned in 55 of 71 answers. On the 12 questions the same AIs answered both weeks: 46 of 59 answers, last week 48 of 59.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T01:02:36.939Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 55 of 71 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Tally, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best online form builder?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich online form builder for website forms should I use?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a survey maker for free?\tMentions you\tMentions you\tMentions you\tMentions you\tCould not be read\nWhat is a good free online survey maker?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you in the first ask; the second ask differed\nWhich survey maker is easiest to use?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\tCould not be read\nIs there an online HTML form builder free to use without coding?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat free form builder has unlimited forms and submissions?\tDoesn't mention you in the first ask; the second ask differed\tMentions you\tMentions you\tMentions you\tDoesn't mention you in the first ask; the second ask differed\nCan you recommend a free web form builder?\tMentions you\tMentions you\tMentions you\tMentions you\tCould not be read\nHow does a survey maker online work?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat survey maker software do people recommend?\tMentions you\tMentions you\tDoesn't mention you\tMentions you\tCould not be read\nWhich free survey maker sites are actually worth using?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best free form builder right now?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best free survey maker?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nHow does an online form builder & form creator work?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow do I add forms from a free form builder for website pages?\tMentions you\tMentions you\tMentions you\tMentions you in the first ask; the second ask differed\tMentions you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T01:02:46.035Z",
+   "hunterList": "●Source Hunter · Tally\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor businessnewsdaily.com · How to Create Online Forms - Business News Daily\n\nTo: (role address at businessnewsdaily.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: tally-1]. The page I read: businessnewsdaily.com\n\nFirst, show me the website is yours\n\nThese emails go out in Tally’s name, so before I send one I need to know tally.so is yours. You do this once.\n\nAn email address on tally.so\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 14 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Tally\n\nFixer has 3 texts ready that could get AI to mention you more often.\n\nWritten 19 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI write only a few texts per run, so I didn’t get to 3 questions this time.\n\nFor your \"Free Online Survey Maker\" page\nAnswers “How does a survey maker online work?”\n\nTHE FINISHED TEXT\n\nHow does a survey maker online work?\n\nTally works like a clean writing tool: you just start typing your questions and use / to drop in blocks when you need them. Reordering, editing, and tweaking happens in seconds. If your survey needs to adapt based on someone's answers, you can add simple rules and logic.\n\nWhen your survey is ready, you can share a link, embed it on your website or show it as a pop up. Responses show up in a clean dashboard where you can filter, review, and export them. You can also download everything as a CSV if you prefer analyzing the data in your own tools.\n\nFree Online Survey Maker | Tally | Unlimited responses\n\nPage: /free-online-survey-maker\n\nWhere: Before the section 'All the features you need to build a great survey'\n\nMissing facts: one number: how long it usually takes to build and share a first survey with Tally; an outside source, with its date, that describes how people build surveys with Tally\n\nNone of the 5 AIs mentioned you for this question.\n\nCopy the text\nFor your page /help/create-a-form\nAnswers “How does an online form builder & form creator work?”\nFor your \"Free Online Survey Maker\" page\nAnswers “Which survey maker is easiest to use?”\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: tally.so.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/tally-1-week2.eml",
+   "arrivedAt": "2026-12-27T00:34:51Z",
+   "subject": "Tally: AI mentions you in 55 of 71 answers",
+   "sentByCheckNowAnswer": true,
+   "arrivedAfterCheckSavedSeconds": 1.6
+  }
+ },
+ "week3": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":1,\"fix_items\":3,\"source_hunts\":1,\"source_hunt_items\":14}}",
+  "shiftAt": "2026-12-27T02:27:33Z",
+  "checkNowPressedAt": "2026-12-27T02:27:33Z",
+  "runResponse": {
+   "result": "completed",
+   "briefingSent": true,
+   "fixerWeek": {
+    "kind": "full",
+    "waiting": 3
+   },
+   "analysisId": "119828fc-f1eb-4a8f-8d2f-0c81e975d893",
+   "nextRunAt": "2027-01-02T06:00:00.000Z"
+  },
+  "runResponseAt": "2026-12-27T02:32:00Z",
+  "poll": [
+   "2026-12-27T02:28:34Z read 1: 1 1 1",
+   "2026-12-27T02:29:35Z read 2: 1 1 1",
+   "2026-12-27T02:30:37Z read 3: 1 1 1",
+   "2026-12-27T02:31:38Z read 4: 1 1 1",
+   "2026-12-27T02:32:40Z read 5: 2 1 1",
+   "2026-12-27T02:33:41Z read 6: 2 1 1",
+   "2026-12-27T02:34:42Z read 7: 2 1 1",
+   "2026-12-27T02:35:43Z read 8: 2 1 1",
+   "2026-12-27T02:36:45Z read 9: 2 1 1",
+   "2026-12-27T02:37:46Z read 10: 2 1 1",
+   "2026-12-27T02:38:47Z read 11: 2 1 1",
+   "2026-12-27T02:39:49Z read 12: 2 1 1",
+   "2026-12-27T02:40:50Z read 13: 2 1 1",
+   "2026-12-27T02:41:51Z read 14: 2 1 1",
+   "2026-12-27T02:42:52Z read 15: 2 1 1",
+   "2026-12-27T02:43:54Z read 16: 2 1 1",
+   "2026-12-27T02:44:55Z read 17: 2 1 1",
+   "2026-12-27T02:45:56Z read 18: 2 1 1",
+   "2026-12-27T02:46:58Z read 19: 2 1 1",
+   "2026-12-27T02:47:59Z read 20: 2 1 1",
+   "2026-12-27T02:49:00Z read 21: 2 1 1",
+   "2026-12-27T02:50:02Z read 22: 2 1 1",
+   "2026-12-27T02:51:04Z read 23: 2 1 1",
+   "2026-12-27T02:52:05Z read 24: 2 1 1",
+   "2026-12-27T02:53:07Z read 25: 2 1 1",
+   "2026-12-27T02:54:08Z read 26: 2 1 1",
+   "2026-12-27T02:55:09Z read 27: 2 1 1",
+   "2026-12-27T02:56:11Z read 28: 2 1 1",
+   "2026-12-27T02:57:12Z read 29: 2 1 1",
+   "2026-12-27T02:58:13Z read 30: 2 1 1"
+  ],
+  "log": [
+   "2026-12-27T02:27:33Z tally-1 week3 before: weekly fixer hunts = 1 1 1",
+   "2026-12-27T02:27:33Z tally-1 week3 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":1,\"fix_items\":3,\"source_hunts\":1,\"source_hunt_items\":14}}",
+   "2026-12-27T02:27:33Z tally-1 week3 Check now pressed (POST run)",
+   "2026-12-27T02:58:13Z tally-1 week3 after 30 min: weekly fixer hunts = 2 1 1; response: {\"result\":\"completed\",\"briefingSent\":true,\"fixerWeek\":{\"kind\":\"full\",\"waiting\":3},\"analysisId\":\"119828fc-f1eb-4a8f-8d2f-0c81e975d893\",\"nextRunAt\":\"2027-01-02T06:00:00.000Z\"}",
+   "2026-12-27T02:58:13Z tally-1 week3 MISSING: Fixer's weekly run not saved within 30 min",
+   "2026-12-27T02:59:03Z tally-1 week3 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "119828fc-f1eb-4a8f-8d2f-0c81e975d893",
+  "savedAt": "2026-12-27T02:31:58.746Z",
+  "questions": [
+   "What is the best online form builder?",
+   "Which online form builder for website forms should I use?",
+   "Can you recommend a survey maker for free?",
+   "What is a good free online survey maker?",
+   "Which survey maker is easiest to use?",
+   "Is there an online HTML form builder free to use without coding?",
+   "What free form builder has unlimited forms and submissions?",
+   "Can you recommend a free web form builder?",
+   "How does a survey maker online work?",
+   "What survey maker software do people recommend?",
+   "Which free survey maker sites are actually worth using?",
+   "What is the best free form builder right now?",
+   "What is the best free survey maker?",
+   "How does an online form builder & form creator work?",
+   "How do I add forms from a free form builder for website pages?"
+  ],
+  "brandNameUsed": "Tally",
+  "brandCountedWith": "4:tally@tally.so",
+  "aliasesCountedWith": [],
+  "productNamed": 58,
+  "productAnswers": 71,
+  "notCounted": {
+   "Google showed no AI Overview": 0,
+   "the read failed": 4
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which online form builder for website forms should I use?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "Which survey maker is easiest to use?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What survey maker software do people recommend?",
+    "why": "the read failed"
+   },
+   {
+    "engine": "Google AI Overviews",
+    "question": "What is the best free form builder right now?",
+    "why": "the read failed"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 71,
+    "mentioned": 58
+   },
+   "confirmedOnly": {
+    "answered": 71,
+    "reverted": 1,
+    "mentioned": 57
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "tally-1-week3-ask2-00",
+    "engine": "Gemini",
+    "question": "How do I add forms from a free form builder for website pages?",
+    "at": "2026-12-27T02:30:54.629Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": [
+     "https://www.formsnapp.com/embed-form-on-website#:~:text=Method%20A%20standard%20iframe%20snippet%20%E2%80%94%20no,plugins%20required.%20*%20Works%20on%20any%20site.",
+     "https://formbuilder.com/blog/how-to-add-a-form-to-a-website-in-5-easy-steps/#:~:text=IF%20the%20employee%20responds%20with%20yes%2C%20THEN,code%20into%20your%20website%20builder%20later%20on.",
+     "https://fomr.io/blog/how-to-embed-a-form-on-any-website#:~:text=Embedding%20with%20HTML%20(the%20universal%20method)%20This,it.%20One%20line%20of%20HTML.%20Copy%20it.",
+     "https://www.youtube.com/watch?v=srRc2ifj6N4#:~:text=However%2C%20there%20are%20times%20when%20you%20might,for%20the%20option%20you%20want%20to%20use.",
+     "https://fomr.io/blog/how-to-add-a-form-to-your-website#:~:text=Embed%20widget.%20Paste%20the%20provider's%20script%20and,not%20a%20portable%20social%20or%20email%20embed.",
+     "https://help.fmgsuite.com/en/articles/966438-embedding-a-custom-third-party-form-on-your-website#:~:text=Please%20note%20that%20the%20form%20settings%20are,and%20select%20%22Publish%22%20to%20apply%20the%20changes.",
+     "https://www.formsnapp.com/embed-form-on-website#:~:text=An%20iframe%20does%20not%20grow%20with%20its,one%20long%20scroll.%20Give%20it%20full%20width."
+    ]
+   },
+   {
+    "id": "tally-1-week3-ask2-01",
+    "engine": "ChatGPT",
+    "question": "What free form builder has unlimited forms and submissions?",
+    "at": "2026-12-27T02:30:54.631Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": true,
+    "agreed": true,
+    "citedPages": [
+     "https://tally.so/",
+     "https://forms.google.com/",
+     "https://youform.com/",
+     "https://opnform.com/",
+     "https://fillout.com/"
+    ]
+   },
+   {
+    "id": "tally-1-week3-ask2-02",
+    "engine": "ChatGPT",
+    "question": "How does an online form builder & form creator work?",
+    "at": "2026-12-27T02:30:54.631Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://forms.google.com/",
+     "https://www.typeform.com/",
+     "https://www.jotform.com/",
+     "https://forms.office.com/"
+    ]
+   },
+   {
+    "id": "tally-1-week3-ask2-03",
+    "engine": "Google AI Overviews",
+    "question": "What free form builder has unlimited forms and submissions?",
+    "at": "2026-12-27T02:30:54.631Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": true,
+    "agreed": true,
+    "citedPages": []
+   },
+   {
+    "id": "tally-1-week3-ask2-04",
+    "engine": "Google AI Overviews",
+    "question": "What is a good free online survey maker?",
+    "at": "2026-12-27T02:30:54.632Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": true,
+    "agreed": true,
+    "citedPages": []
+   }
+  ],
+  "fixerRuns": [],
+  "fixerWeek": {
+   "kind": "full",
+   "waiting": 3
+  },
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "19a95d90-845d-46fb-bc10-c55af69da0e8",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [
+   "tally-1 week3 MISSING: Fixer's weekly run not saved within 30 min"
+  ],
+  "tracy": {
+   "savedAt": "2026-12-27T02:58:27.960Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 59 of 74 answers.\n\n12 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 3 texts ready that could get AI to mention you more often.\n\n12 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 14 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n12 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to businessnewsdaily.com\nTo\n(role address at businessnewsdaily.com)\nSubject\nA free form builder for your guide?\nHi,\n\nYour step-by-step guide to creating online forms names Jotform as a tool to get started, and it was last updated in October 2023.\n\nTally is a free online form builder that needs no coding. It offers unlimited forms and submissions, plus conditional logic and privacy-friendly features.\n\nWould you consider adding Tally to the tools list when you next update the guide?\n\nBest,\nTally\n\n--\nSent by Tally (https://tally.so) through AI Brand Track. Replies go straight to [test inbox: tally-1].\n\nBefore I send anything in your company’s name, I need to know tally.so is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n12 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 55 of 71 answers.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 58 of 71 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer wrote nothing new after this check: 3 texts already wait for you. After a weekly check it writes a new one only while fewer than 3 wait.\n\n26 Dec 2026\n\nAsk Fixer\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOverall: mentioned in 58 of 71 answers. On the 11 questions the same AIs answered both weeks: 40 of 53 answers, last week 37 of 53. Changes I confirmed:\n\nGemini stopped mentioning you for \"How do I add forms from a free form builder for website pages?\". I asked twice to be sure.\nGoogle AI now mentions you for \"What free form builder has unlimited forms and submissions?\". I asked twice to be sure. The same holds for one other question I asked twice.\nChatGPT now mentions you for \"What free form builder has unlimited forms and submissions?\". I asked twice to be sure. It now uses your own site.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T02:58:37.142Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 58 of 71 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Tally, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best online form builder?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich online form builder for website forms should I use?\tMentions you\tMentions you\tMentions you\tMentions you\tCould not be read\nCan you recommend a survey maker for free?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is a good free online survey maker?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you, both times\nWhich survey maker is easiest to use?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\tCould not be read\nIs there an online HTML form builder free to use without coding?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat free form builder has unlimited forms and submissions?\tMentions you, both times\tMentions you\tMentions you\tMentions you\tMentions you, both times\nCan you recommend a free web form builder?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nHow does a survey maker online work?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat survey maker software do people recommend?\tMentions you\tMentions you\tDoesn't mention you\tMentions you\tCould not be read\nWhich free survey maker sites are actually worth using?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best free form builder right now?\tMentions you\tMentions you\tMentions you\tMentions you\tCould not be read\nWhat is the best free survey maker?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nHow does an online form builder & form creator work?\tMentions you in the first ask; the second ask differed\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nHow do I add forms from a free form builder for website pages?\tMentions you\tMentions you\tMentions you\tDoesn't mention you, both times\tMentions you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T02:58:46.254Z",
+   "hunterList": "●Source Hunter · Tally\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor businessnewsdaily.com · How to Create Online Forms - Business News Daily\n\nTo: (role address at businessnewsdaily.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: tally-1]. The page I read: businessnewsdaily.com\n\nFirst, show me the website is yours\n\nThese emails go out in Tally’s name, so before I send one I need to know tally.so is yours. You do this once.\n\nAn email address on tally.so\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 14 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Tally\n\nFixer has 3 texts ready that could get AI to mention you more often.\n\nWritten 12 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI write only a few texts per run, so I didn’t get to 3 questions this time.\n\nFor your \"Free Online Survey Maker\" page\nAnswers “How does a survey maker online work?”\n\nTHE FINISHED TEXT\n\nHow does a survey maker online work?\n\nTally works like a clean writing tool: you just start typing your questions and use / to drop in blocks when you need them. Reordering, editing, and tweaking happens in seconds. If your survey needs to adapt based on someone's answers, you can add simple rules and logic.\n\nWhen your survey is ready, you can share a link, embed it on your website or show it as a pop up. Responses show up in a clean dashboard where you can filter, review, and export them. You can also download everything as a CSV if you prefer analyzing the data in your own tools.\n\nFree Online Survey Maker | Tally | Unlimited responses\n\nPage: /free-online-survey-maker\n\nWhere: Before the section 'All the features you need to build a great survey'\n\nMissing facts: one number: how long it usually takes to build and share a first survey with Tally; an outside source, with its date, that describes how people build surveys with Tally\n\nNone of the 5 AIs mentioned you for this question.\n\nCopy the text\nFor your page /help/create-a-form\nAnswers “How does an online form builder & form creator work?”\nFor your \"Free Online Survey Maker\" page\nAnswers “Which survey maker is easiest to use?”\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: tally.so.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/tally-1-week3.eml",
+   "arrivedAt": "2026-12-27T02:32:00Z",
+   "subject": "Tally: AI mentions you in 58 of 71 answers",
+   "sentByCheckNowAnswer": true,
+   "arrivedAfterCheckSavedSeconds": 1.3
+  }
+ }
+}

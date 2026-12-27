@@ -1,0 +1,693 @@
+{
+ "week2": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":2,\"source_hunts\":1,\"source_hunt_items\":28}}",
+  "shiftAt": "2026-12-27T00:20:09Z",
+  "checkNowPressedAt": "2026-12-27T00:20:09Z",
+  "runResponse": {
+   "result": "completed",
+   "briefingSent": true,
+   "fixerWeek": {
+    "kind": "nothing",
+    "why": "stopped",
+    "gaps": 2
+   },
+   "analysisId": "b8b30902-52f9-4b0f-a334-fb306f8bb450",
+   "nextRunAt": "2027-01-02T06:00:00.000Z"
+  },
+  "runResponseAt": "2026-12-27T00:23:56Z",
+  "poll": [
+   "2026-12-27T00:21:11Z read 1: 0 1 1",
+   "2026-12-27T00:22:12Z read 2: 0 1 1",
+   "2026-12-27T00:23:13Z read 3: 1 2 1",
+   "2026-12-27T00:24:14Z read 4: 1 2 1"
+  ],
+  "log": [
+   "2026-12-27T00:20:09Z ghost-1 week2 before: weekly fixer hunts = 0 1 1",
+   "2026-12-27T00:20:09Z ghost-1 week2 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":1,\"fix_runs\":1,\"fix_items\":2,\"source_hunts\":1,\"source_hunt_items\":28}}",
+   "2026-12-27T00:20:09Z ghost-1 week2 Check now pressed (POST run)",
+   "2026-12-27T00:24:14Z ghost-1 week2 after 4 min: weekly fixer hunts = 1 2 1; response: {\"result\":\"completed\",\"briefingSent\":true,\"fixerWeek\":{\"kind\":\"nothing\",\"why\":\"stopped\",\"gaps\":2},\"analysisId\":\"b8b30902-52f9-4b0f-a334-fb306f8bb450\",\"nextRunAt\":\"2027-01-02T06:00:00.000Z\"}",
+   "2026-12-27T00:25:06Z ghost-1 week2 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "b8b30902-52f9-4b0f-a334-fb306f8bb450",
+  "savedAt": "2026-12-27T00:22:36.445Z",
+  "questions": [
+   "What is the best content management system for running a website?",
+   "Which blogging platform would you recommend?",
+   "What is the best platform for a newsletter?",
+   "What are the best free newsletter platforms?",
+   "Can you recommend some free email newsletter platforms?",
+   "Are newsletters still relevant these days?",
+   "Are there any good free newsletter apps?",
+   "What newsletter software should I use?",
+   "What is the best online publishing platform?",
+   "Which paid newsletter platform lets me charge subscribers?",
+   "What is the best paid newsletter platform?",
+   "Which online platform is best for a journalist starting a paid newsletter?",
+   "Can you recommend a good newsletter publishing platform?",
+   "What are the best newsletter platforms for nonprofits?",
+   "Which sites let you get paid for your content?"
+  ],
+  "brandNameUsed": "Ghost",
+  "brandCountedWith": "4:ghost@ghost.org",
+  "aliasesCountedWith": [],
+  "productNamed": 42,
+  "productAnswers": 75,
+  "notCounted": {
+   "Google showed no AI Overview": 0,
+   "the read failed": 0
+  },
+  "notCountedRows": [],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 75,
+    "mentioned": 42
+   },
+   "confirmedOnly": {
+    "answered": 75,
+    "reverted": 2,
+    "mentioned": 40
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "ghost-1-week2-ask2-00",
+    "engine": "Google AI Overviews",
+    "question": "Which blogging platform would you recommend?",
+    "at": "2026-12-27T00:22:15.315Z",
+    "namedFirstAsk": false,
+    "namedSecondAsk": false,
+    "agreed": true,
+    "citedPages": []
+   },
+   {
+    "id": "ghost-1-week2-ask2-01",
+    "engine": "ChatGPT",
+    "question": "What is the best platform for a newsletter?",
+    "at": "2026-12-27T00:22:15.316Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://www.beehiiv.com/",
+     "https://substack.com/",
+     "https://kit.com/",
+     "https://www.mailerlite.com/",
+     "https://www.sender.net/blog/best-newsletter-platforms/?utm_source=chatgpt.com",
+     "https://www.mailjet.com/blog/marketing/best-newsletter-platforms/?utm_source=chatgpt.com",
+     "https://productexplained.com/guides/best-newsletter-platforms?utm_source=chatgpt.com"
+    ]
+   },
+   {
+    "id": "ghost-1-week2-ask2-02",
+    "engine": "Gemini",
+    "question": "Are there any good free newsletter apps?",
+    "at": "2026-12-27T00:22:15.316Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://fabric.so/comparison/best-free-newsletter-tool#:~:text=Substack%20is%20free%20for%20newsletters%20that%20do,newsletters%2C%20you%20will%20never%20pay%20Substack%20anything.",
+     "https://narrareach-blog.ghost.io/best-free-newsletter-platforms/#:~:text=The%20analytics%20dashboard%20was%20also%20a%20highlight%2C,plan%2C%20and%20monetization%20tools%20from%20day%20one."
+    ]
+   }
+  ],
+  "fixerRuns": [
+   {
+    "fixRunId": "c05f5555-f167-4a73-999a-97605bc5c35a",
+    "ranAt": "2026-12-27T00:23:56.553Z",
+    "complete": false,
+    "gapCount": 2,
+    "textsShown": 0,
+    "changes": 1,
+    "stopped": 0,
+    "removed": 0,
+    "naming": "some",
+    "noText": [
+     "I held back one text because it would have made something look free that your pricing page says costs money.",
+     "I write only a few texts per run, so I didn’t get to one question this time."
+    ],
+    "asks": [
+     "What would you tell a customer who asks: \"Are newsletters still relevant these days?\""
+    ],
+    "doorOk": false,
+    "doorProblems": [
+     "ChatGPT, Claude and Perplexity only see 54% of the text on /"
+    ],
+    "openCount": 1,
+    "draftCount": 0,
+    "readOutcomes": {
+     "ok": 8,
+     "other": 0,
+     "direct": 0,
+     "noTime": 0,
+     "rate429": 0,
+     "refused": 0,
+     "timeout": 0,
+     "noBudget": 0,
+     "credits402": 0,
+     "retries429": 0,
+     "directAfter402": 0
+    },
+    "seconds": 78,
+    "counts": {
+     "noText": {
+      "not_tried": 1,
+      "stopped_price": 1
+     },
+     "places": {
+      "free": 2,
+      "tried": 8,
+      "judged": 2,
+      "resting": 1,
+      "waiting": 1,
+      "extraJudged": 0,
+      "questionsLeftOut": 11
+     },
+     "stages": {
+      "door": "checked",
+      "gaps": "checked",
+      "abandoned": []
+     },
+     "fetches": 24,
+     "scrapes": 8,
+     "stopped": 0,
+     "llmCalls": 11,
+     "mapCalls": 0,
+     "mapLinks": 0,
+     "ownerAsks": [
+      {
+       "why": "site_no_answer",
+       "term": "are newsletters still relevant in 2026?",
+       "prompt": "Are newsletters still relevant these days?",
+       "questions": [
+        "What would you tell a customer who asks: \"Are newsletters still relevant these days?\""
+       ],
+       "measuredAt": null,
+       "googleVolume": null
+      }
+     ],
+     "pagesFrom": "sitemap",
+     "soldCheck": "no_model_call",
+     "duplicates": [
+      {
+       "prompt": "Which blogging platform would you recommend?"
+      }
+     ],
+     "numberStops": null,
+     "questionLog": [
+      {
+       "step": "tried_recently",
+       "prompt": "What are the best free newsletter platforms?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Can you recommend some free email newsletter platforms?"
+      },
+      {
+       "step": "resting",
+       "prompt": "What newsletter software should I use?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What are the best newsletter platforms for nonprofits?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Are newsletters still relevant these days?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which sites let you get paid for your content?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Are there any good free newsletter apps?"
+      },
+      {
+       "why": "duplicate",
+       "page": "https://ghost.org/alternatives/",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "Which blogging platform would you recommend?",
+       "missing": [
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best content management system for running a website?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best platform for a newsletter?"
+      },
+      {
+       "why": "stopped_price",
+       "page": "https://ghost.org/publishers/",
+       "step": "no_text",
+       "round": 1,
+       "prompt": "What is the best online publishing platform?",
+       "missing": [
+        "no_plain_answer",
+        "no_numbers",
+        "no_sources"
+       ],
+       "siteAnswers": true
+      }
+     ],
+     "triedNoText": [
+      {
+       "why": "not_tried",
+       "prompt": "Which blogging platform would you recommend?"
+      },
+      {
+       "why": "stopped_price",
+       "prompt": "What is the best online publishing platform?"
+      }
+     ],
+     "siteNoAnswer": [],
+     "stoppedSentences": 1,
+     "sentenceRejections": [
+      {
+       "kept": false,
+       "prompt": "What is the best online publishing platform?",
+       "details": [
+        {
+         "why": "quote not in block; quote \"### Publisher\n\nFor custom publications ... - Paid subscriptions\" (block 3)",
+         "block": 3,
+         "quote": "### Publisher\n\nFor custom publications ... - Paid subscriptions",
+         "attempt": 2,
+         "foundIn": null,
+         "heading": false,
+         "sentence": "Paid subscriptions are part of the Publisher plan, for custom publications."
+        }
+       ],
+       "material": [
+        {
+         "n": 1,
+         "url": "https://ghost.org/publishers/",
+         "kind": "page",
+         "chars": 7689
+        },
+        {
+         "n": 2,
+         "url": "https://ghost.org/publishers/",
+         "kind": "page",
+         "chars": 148
+        },
+        {
+         "n": 3,
+         "url": "https://ghost.org/pricing/",
+         "kind": "page",
+         "chars": 6010
+        },
+        {
+         "n": 4,
+         "url": "https://ghost.org",
+         "kind": "company",
+         "chars": 23
+        }
+       ],
+       "sentences": [
+        "Paid subscriptions are part of the Publisher plan, for custom publications. [quote not in block; quote \"### Publisher\n\nFor custom publications ... - Paid subscriptions\" (block 3)]"
+       ]
+      }
+     ],
+     "shopProse": null
+    },
+    "texts": [],
+    "otherItems": [
+     {
+      "itemId": "3842acaa-9c90-4d75-b4e3-8d22b736b396",
+      "kind": "door",
+      "title": "ChatGPT, Claude and Perplexity only see 54% of the text on /",
+      "page": "https://ghost.org/",
+      "text": "Note for the developer. On 2026-12-27 I fetched these pages twice: once as plain HTML (no JavaScript, the way OpenAI's, Anthropic's and Perplexity's robots read) and once rendered in a browser. I compared the content words (unique words of four letters or more):\n\n    https://ghost.org/\n      284 of 524 content words are in the plain HTML (54%)\n      words a browser shows that the HTML lacks, for example: module, four, dashboard, view, drafts, scheduled, published, pages, tags, past, total, canceled\n\nThe text that is missing from the plain HTML is added by JavaScript in the browser. Make the server send it in the HTML itself: server-side rendering, static generation or prerendering of these pages. Google renders JavaScript, so this is about the other robots.\n\nCheck afterwards with:  curl -sL https://ghost.org/ | grep -ci \"drafts\"\nA count above 0 means the word is now in the HTML.",
+      "why": "Some of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.",
+      "sources": [
+       {
+        "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+        "title": null,
+        "date": "2026-11-07",
+        "written": "2024-12-17"
+       }
+      ]
+     }
+    ],
+    "firstSeenIn": "week2",
+    "ranBeforeTracyViewSaved": true
+   }
+  ],
+  "fixerWeek": {
+   "kind": "nothing",
+   "why": "stopped",
+   "gaps": 2
+  },
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "65420522-e316-4ed9-8c73-562a04ed59a5",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [],
+  "tracy": {
+   "savedAt": "2026-12-27T00:24:28.892Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 41 of 75 answers.\n\n19 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change and 1 text ready for you.\n\n19 Dec 2026\n\nRead the text\nAsk Fixer\n\nSource Hunter found 28 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n19 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to creatorforce.co\nTo\n(role address at creatorforce.co)\nSubject\nWould Ghost fit your newsletter list?\nHi,\n\nYour list tracks the first paid step after a free plan, and it says See vendor site instead of guessing a price.\n\nGhost is an app for professional publishers to build a website, publish content and send newsletters. It also lets them offer paid subscriptions to members.\n\nWould Ghost be worth a look for your section on what newsletter platforms cost after free?\n\nBest,\nGhost\n\n--\nSent by Ghost (https://ghost.org) through AI Brand Track. Replies go straight to [test inbox: ghost-1].\n\nBefore I send anything in your company’s name, I need to know ghost.org is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 2 times)\n·\n19 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 42 of 75 answers.\n\n27 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change ready that could get AI to mention you more often.\n\n27 Dec 2026\n\nAsk Fixer\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOverall: mentioned in 42 of 75 answers (last week 41 of 75). One change I confirmed:\n\nGoogle AI stopped mentioning you for \"Which blogging platform would you recommend?\". I asked twice to be sure. The answer now mentions Substack and WordPress, not you.\n\nOpen the report\n·\n27 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T00:24:38.032Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 27 Dec 2026: AI mentioned you in 42 of 75 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Ghost, question by question. Checked December 27, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best content management system for running a website?\tDoesn't mention you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nWhich blogging platform would you recommend?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tDoesn't mention you, both times\nWhat is the best platform for a newsletter?\tMentions you in the first ask; the second ask differed\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nWhat are the best free newsletter platforms?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nCan you recommend some free email newsletter platforms?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nAre newsletters still relevant these days?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nAre there any good free newsletter apps?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you in the first ask; the second ask differed\tDoesn't mention you\nWhat newsletter software should I use?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is the best online publishing platform?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you\nWhich paid newsletter platform lets me charge subscribers?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best paid newsletter platform?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich online platform is best for a journalist starting a paid newsletter?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a good newsletter publishing platform?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat are the best newsletter platforms for nonprofits?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich sites let you get paid for your content?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\n\nOpen the full report\n·\n27 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T00:24:47.152Z",
+   "hunterList": "●Source Hunter · Ghost\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor creatorforce.co · Best Free Newsletter Platforms, Ranked by Free Limits | CreatorForce\n\nTo: (role address at creatorforce.co)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: ghost-1]. The page I read: creatorforce.co\n\nFirst, show me the website is yours\n\nThese emails go out in Ghost’s name, so before I send one I need to know ghost.org is yours. You do this once.\n\nAn email address on ghost.org\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 28 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Ghost\n\nFixer has 1 change ready that could get AI to mention you more often.\n\nWritten 27 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI held back one text because it would have made something look free that your pricing page says costs money.\n\nI write only a few texts per run, so I didn’t get to one question this time.\n\nChatGPT, Claude and Perplexity only see 54% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nShare link\n\nOnly facts from the site and the sources listed. Site: ghost.org.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/ghost-1-week2.eml",
+   "arrivedAt": "2026-12-27T00:23:57Z",
+   "subject": "Ghost: AI mentions you in 42 of 75 answers (last week 41 of 75)",
+   "sentByCheckNowAnswer": true,
+   "arrivedAfterCheckSavedSeconds": 80.6
+  }
+ },
+ "week3": {
+  "shift": "{\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":2,\"fix_items\":3,\"source_hunts\":1,\"source_hunt_items\":28}}",
+  "shiftAt": "2026-12-27T02:13:41Z",
+  "checkNowPressedAt": "2026-12-27T02:13:41Z",
+  "runResponse": {
+   "result": "completed",
+   "briefingSent": true,
+   "fixerWeek": {
+    "kind": "nothing",
+    "why": "tried",
+    "tried": 9,
+    "withText": 1
+   },
+   "analysisId": "212ab297-7807-46cf-a24b-eb38ba88f944",
+   "nextRunAt": "2027-01-02T06:00:00.000Z"
+  },
+  "runResponseAt": "2026-12-27T02:16:21Z",
+  "poll": [
+   "2026-12-27T02:14:42Z read 1: 1 2 1",
+   "2026-12-27T02:15:43Z read 2: 1 2 1",
+   "2026-12-27T02:16:45Z read 3: 2 3 1"
+  ],
+  "log": [
+   "2026-12-27T02:13:40Z ghost-1 week3 before: weekly fixer hunts = 1 2 1",
+   "2026-12-27T02:13:41Z ghost-1 week3 shift: {\"ok\":true,\"days\":7,\"moved\":{\"brand_analyses\":2,\"fix_runs\":2,\"fix_items\":3,\"source_hunts\":1,\"source_hunt_items\":28}}",
+   "2026-12-27T02:13:41Z ghost-1 week3 Check now pressed (POST run)",
+   "2026-12-27T02:16:45Z ghost-1 week3 after 3 min: weekly fixer hunts = 2 3 1; response: {\"result\":\"completed\",\"briefingSent\":true,\"fixerWeek\":{\"kind\":\"nothing\",\"why\":\"tried\",\"tried\":9,\"withText\":1},\"analysisId\":\"212ab297-7807-46cf-a24b-eb38ba88f944\",\"nextRunAt\":\"2027-01-02T06:00:00.000Z\"}",
+   "2026-12-27T02:17:36Z ghost-1 week3 done;  (cost check, amount removed)"
+  ],
+  "analysisId": "212ab297-7807-46cf-a24b-eb38ba88f944",
+  "savedAt": "2026-12-27T02:16:16.225Z",
+  "questions": [
+   "What is the best content management system for running a website?",
+   "Which blogging platform would you recommend?",
+   "What is the best platform for a newsletter?",
+   "What are the best free newsletter platforms?",
+   "Can you recommend some free email newsletter platforms?",
+   "Are newsletters still relevant these days?",
+   "Are there any good free newsletter apps?",
+   "What newsletter software should I use?",
+   "What is the best online publishing platform?",
+   "Which paid newsletter platform lets me charge subscribers?",
+   "What is the best paid newsletter platform?",
+   "Which online platform is best for a journalist starting a paid newsletter?",
+   "Can you recommend a good newsletter publishing platform?",
+   "What are the best newsletter platforms for nonprofits?",
+   "Which sites let you get paid for your content?"
+  ],
+  "brandNameUsed": "Ghost",
+  "brandCountedWith": "4:ghost@ghost.org",
+  "aliasesCountedWith": [],
+  "productNamed": 45,
+  "productAnswers": 74,
+  "notCounted": {
+   "Google showed no AI Overview": 0,
+   "the read failed": 1
+  },
+  "notCountedRows": [
+   {
+    "engine": "Google AI Overviews",
+    "question": "What newsletter software should I use?",
+    "why": "the read failed"
+   }
+  ],
+  "unplacedRows": [],
+  "lateReads": null,
+  "totals": {
+   "raw": {
+    "answered": 74,
+    "mentioned": 45
+   },
+   "confirmedOnly": {
+    "answered": 74,
+    "reverted": 1,
+    "mentioned": 44
+   }
+  },
+  "sameQuestionsAsDay1": true,
+  "secondAsks": [
+   {
+    "id": "ghost-1-week3-ask2-00",
+    "engine": "ChatGPT",
+    "question": "Which sites let you get paid for your content?",
+    "at": "2026-12-27T02:15:43.985Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": false,
+    "agreed": false,
+    "citedPages": [
+     "https://www.youtube.com/",
+     "https://www.tiktok.com/",
+     "https://www.instagram.com/",
+     "https://www.twitch.tv/",
+     "https://medium.com/",
+     "https://substack.com/",
+     "https://vocal.media/",
+     "https://contributor.stock.adobe.com/",
+     "https://submit.shutterstock.com/",
+     "https://www.etsy.com/sell",
+     "https://www.patreon.com/",
+     "https://ko-fi.com/",
+     "https://gumroad.com/",
+     "https://onlyfans.com/",
+     "https://www.facebook.com/creators/",
+     "https://creators.snap.com/",
+     "https://creators.spotify.com/",
+     "https://www.pinterest.com/",
+     "https://www.kick.com/",
+     "https://x.com/",
+     "https://digiday.com/marketing/how-every-major-platform-pays-creators/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com",
+     "https://stripe.com/en-jp/resources/more/what-are-content-monetization-platforms-heres-what-creators-should-know?utm_source=chatgpt.com",
+     "https://pulso.games/guides/creator-monetization-by-platform?utm_source=chatgpt.com"
+    ]
+   },
+   {
+    "id": "ghost-1-week3-ask2-01",
+    "engine": "Gemini",
+    "question": "Which blogging platform would you recommend?",
+    "at": "2026-12-27T02:15:43.986Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": true,
+    "agreed": true,
+    "citedPages": [
+     "https://webflow.com/blog/blogging-platform#:~:text=plugins%20on%20all%20paid%20plans%20%7C%20%7C,%7C%20Free%20to%20publish%20%7C%20Built-in%20distribution%3B",
+     "https://thrivethemes.com/best-blog-platforms/#:~:text=The%20practicals%3A%20Writing%20%26%20editing%3A%20the%20block,platform%20cut.%20Display%20ads%2C%20affiliate%2C%20subscriptions%2C%20products.",
+     "https://medoembroidery.com/blogs/news/best-blogging-platform#:~:text=Host%20it%20yourself%20or%20pay%20for%20the,prices%20commonly%20rise%20after%20the%20first%20term.",
+     "https://webflow.com/blog/blogging-platform#:~:text=*%20For%20independent%20writers%20and%20small%20publications,newsletters%2C%20membership%2C%20and%20a%200%25%20revenue%20cut.",
+     "https://webflow.com/blog/blogging-platform#:~:text=*%20For%20maximum%20control%20and%20the%20widest,it%20is%20the%20hardest%20to%20leave%20later.",
+     "https://wpforms.com/best-blogging-platform/#:~:text=Table_title%3A%20The%20Best%20Blogging%20Platforms%20Compared%20Table_content%3A,businesses%20%7C%20No%20blog%20post%20export%20%7C",
+     "https://medoembroidery.com/blogs/news/best-blogging-platform#:~:text=Budget%20buyers%20get%20hosting%2C%20often%20a%20domain%2C,already%20on%20the%20site%20may%20find%20you."
+    ]
+   },
+   {
+    "id": "ghost-1-week3-ask2-02",
+    "engine": "Google AI Overviews",
+    "question": "Which blogging platform would you recommend?",
+    "at": "2026-12-27T02:15:43.986Z",
+    "namedFirstAsk": true,
+    "namedSecondAsk": true,
+    "agreed": true,
+    "citedPages": []
+   }
+  ],
+  "fixerRuns": [
+   {
+    "fixRunId": "625ab343-8e19-4263-8517-86dff37ee24e",
+    "ranAt": "2026-12-27T02:16:21.343Z",
+    "complete": false,
+    "gapCount": 0,
+    "textsShown": 0,
+    "changes": 1,
+    "stopped": 0,
+    "removed": 0,
+    "naming": "some",
+    "noText": [],
+    "asks": [
+     "What would you tell a customer who asks: \"Are newsletters still relevant these days?\""
+    ],
+    "doorOk": false,
+    "doorProblems": [
+     "ChatGPT, Claude and Perplexity only see 54% of the text on /"
+    ],
+    "openCount": 1,
+    "draftCount": 0,
+    "readOutcomes": {
+     "ok": 1,
+     "other": 0,
+     "direct": 0,
+     "noTime": 0,
+     "rate429": 0,
+     "refused": 0,
+     "timeout": 0,
+     "noBudget": 0,
+     "credits402": 0,
+     "retries429": 0,
+     "directAfter402": 0
+    },
+    "seconds": 3,
+    "counts": {
+     "noText": {},
+     "places": {
+      "free": 2,
+      "tried": 9,
+      "judged": 0,
+      "resting": 1,
+      "waiting": 1,
+      "extraJudged": 0,
+      "questionsLeftOut": 10
+     },
+     "stages": {
+      "door": "checked",
+      "gaps": "checked",
+      "abandoned": []
+     },
+     "fetches": 10,
+     "scrapes": 1,
+     "stopped": 0,
+     "llmCalls": 0,
+     "mapCalls": null,
+     "mapLinks": null,
+     "ownerAsks": [
+      {
+       "why": "site_no_answer",
+       "term": "are newsletters still relevant in 2026?",
+       "prompt": "Are newsletters still relevant these days?",
+       "questions": [
+        "What would you tell a customer who asks: \"Are newsletters still relevant these days?\""
+       ],
+       "measuredAt": null,
+       "googleVolume": null
+      }
+     ],
+     "pagesFrom": null,
+     "soldCheck": "not_needed",
+     "duplicates": null,
+     "numberStops": null,
+     "questionLog": [
+      {
+       "step": "tried_recently",
+       "prompt": "What are the best free newsletter platforms?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Can you recommend some free email newsletter platforms?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What are the best newsletter platforms for nonprofits?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Are newsletters still relevant these days?"
+      },
+      {
+       "step": "resting",
+       "prompt": "What newsletter software should I use?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Are there any good free newsletter apps?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "Which sites let you get paid for your content?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best content management system for running a website?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best platform for a newsletter?"
+      },
+      {
+       "step": "tried_recently",
+       "prompt": "What is the best online publishing platform?"
+      }
+     ],
+     "triedNoText": [],
+     "siteNoAnswer": [],
+     "stoppedSentences": 0,
+     "sentenceRejections": [],
+     "shopProse": null
+    },
+    "texts": [],
+    "otherItems": [
+     {
+      "itemId": "36537054-10ce-45cc-b1bf-99183f667328",
+      "kind": "door",
+      "title": "ChatGPT, Claude and Perplexity only see 54% of the text on /",
+      "page": "https://ghost.org/",
+      "text": "Note for the developer. On 2026-12-27 I fetched these pages twice: once as plain HTML (no JavaScript, the way OpenAI's, Anthropic's and Perplexity's robots read) and once rendered in a browser. I compared the content words (unique words of four letters or more):\n\n    https://ghost.org/\n      284 of 524 content words are in the plain HTML (54%)\n      words a browser shows that the HTML lacks, for example: module, four, dashboard, view, drafts, scheduled, published, pages, tags, past, total, canceled\n\nThe text that is missing from the plain HTML is added by JavaScript in the browser. Make the server send it in the HTML itself: server-side rendering, static generation or prerendering of these pages. Google renders JavaScript, so this is about the other robots.\n\nCheck afterwards with:  curl -sL https://ghost.org/ | grep -ci \"drafts\"\nA count above 0 means the word is now in the HTML.",
+      "why": "Some of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.",
+      "sources": [
+       {
+        "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+        "title": null,
+        "date": "2026-11-07",
+        "written": "2024-12-17"
+       }
+      ]
+     }
+    ],
+    "firstSeenIn": "week3",
+    "ranBeforeTracyViewSaved": true
+   }
+  ],
+  "fixerWeek": {
+   "kind": "nothing",
+   "why": "tried",
+   "tried": 9,
+   "withText": 1
+  },
+  "sourceHunter": {
+   "newHunt": false,
+   "latestHuntId": "65420522-e316-4ed9-8c73-562a04ed59a5",
+   "note": "No new Source Hunter run in this week; the latest saved hunt is the day-1 hunt (its saved time is moved back with the clock)."
+  },
+  "missing": [],
+  "tracy": {
+   "savedAt": "2026-12-27T02:16:59.371Z",
+   "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nEarlier work is under What happened in the menu.\n\nFixer has 1 change and 1 text ready for you.\n\n12 Dec 2026\n\nRead the text\nAsk Fixer\n\nSource Hunter found 28 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n12 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to creatorforce.co\nTo\n(role address at creatorforce.co)\nSubject\nWould Ghost fit your newsletter list?\nHi,\n\nYour list tracks the first paid step after a free plan, and it says See vendor site instead of guessing a price.\n\nGhost is an app for professional publishers to build a website, publish content and send newsletters. It also lets them offer paid subscriptions to members.\n\nWould Ghost be worth a look for your section on what newsletter platforms cost after free?\n\nBest,\nGhost\n\n--\nSent by Ghost (https://ghost.org) through AI Brand Track. Replies go straight to [test inbox: ghost-1].\n\nBefore I send anything in your company’s name, I need to know ghost.org is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 2 times)\n·\n12 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 42 of 75 answers.\n\n20 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change ready for you.\n\n20 Dec 2026\n\nAsk Fixer\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 45 of 74 answers.\n\n27 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change ready that could get AI to mention you more often.\n\n27 Dec 2026\n\nAsk Fixer\nWhat changed?\nShow me the numbers\nAdd a website",
+   "whatChanged": "What changed?\n\nOverall: mentioned in 45 of 74 answers. On the 14 questions the same AIs answered both weeks: 44 of 70 answers, last week 41 of 70. 2 changes I confirmed:\n\nGoogle AI now mentions you for \"Which blogging platform would you recommend?\". I asked twice to be sure.\nGemini now mentions you for \"Which blogging platform would you recommend?\". I asked twice to be sure. The answer now uses outrank.so.\n\nOpen the report\n·\n27 Dec 2026\n·\nHow we measure",
+   "whatChangedAt": "2026-12-27T02:17:08.494Z",
+   "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 27 Dec 2026: AI mentioned you in 45 of 74 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Ghost, question by question. Checked December 27, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best content management system for running a website?\tDoesn't mention you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nWhich blogging platform would you recommend?\tMentions you\tMentions you\tMentions you\tMentions you, both times\tMentions you, both times\nWhat is the best platform for a newsletter?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nWhat are the best free newsletter platforms?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nCan you recommend some free email newsletter platforms?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nAre newsletters still relevant these days?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nAre there any good free newsletter apps?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\tDoesn't mention you\nWhat newsletter software should I use?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tCould not be read\nWhat is the best online publishing platform?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you\nWhich paid newsletter platform lets me charge subscribers?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best paid newsletter platform?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich online platform is best for a journalist starting a paid newsletter?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a good newsletter publishing platform?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat are the best newsletter platforms for nonprofits?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich sites let you get paid for your content?\tMentions you in the first ask; the second ask differed\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\n\nOpen the full report\n·\n27 Dec 2026\n·\nHow we measure",
+   "showMeTheNumbersAt": "2026-12-27T02:17:17.610Z",
+   "hunterList": "●Source Hunter · Ghost\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor creatorforce.co · Best Free Newsletter Platforms, Ranked by Free Limits | CreatorForce\n\nTo: (role address at creatorforce.co)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: ghost-1]. The page I read: creatorforce.co\n\nFirst, show me the website is yours\n\nThese emails go out in Ghost’s name, so before I send one I need to know ghost.org is yours. You do this once.\n\nAn email address on ghost.org\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 28 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+   "fixerPage": "●Fixer · Ghost\n\nFixer has 1 change ready that could get AI to mention you more often.\n\nWritten 27 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nChatGPT, Claude and Perplexity only see 54% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nShare link\n\nOnly facts from the site and the sources listed. Site: ghost.org.",
+   "tracyAsksSkipped": []
+  },
+  "weeklyEmail": {
+   "file": "results/emails-as-arrived/ghost-1-week3.eml",
+   "arrivedAt": "2026-12-27T02:16:21Z",
+   "subject": "Ghost: AI mentions you in 45 of 74 answers",
+   "sentByCheckNowAnswer": true,
+   "arrivedAfterCheckSavedSeconds": 4.8
+  }
+ }
+}

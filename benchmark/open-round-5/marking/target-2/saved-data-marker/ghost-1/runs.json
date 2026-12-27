@@ -1,0 +1,1712 @@
+{
+ "run": "ghost-1",
+ "business": "Ghost",
+ "site": "ghost.org",
+ "kind": "software",
+ "runNo": "1",
+ "reserveFor": null,
+ "status": "completed",
+ "stoppedText": null,
+ "accountStartedAt": "2026-12-26T20:58:51.676Z",
+ "clicks": [
+  {
+   "label": "Yes, that’s it",
+   "question": null,
+   "at": "2026-12-26T20:58:59.362Z"
+  },
+  {
+   "label": "That’s right",
+   "question": null,
+   "at": "2026-12-26T20:59:06.427Z"
+  },
+  {
+   "label": "Looks right",
+   "question": null,
+   "at": "2026-12-26T21:00:04.656Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Is this what people ask AI about you?",
+   "at": "2026-12-26T21:00:08.699Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Are these the ones you compete with?",
+   "at": "2026-12-26T21:00:12.749Z"
+  },
+  {
+   "label": "Email is enough",
+   "at": "2026-12-26T21:00:16.831Z"
+  },
+  {
+   "label": "Open my results",
+   "at": "2026-12-26T21:03:02.246Z"
+  }
+ ],
+ "checkStartedAt": "2026-12-26T21:00:12.749Z",
+ "firstResultShownAt": "2026-12-26T21:03:05.249Z",
+ "firstResultShown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 41 of 75 answers.",
+ "secondsToFirstResultShown": 172.5,
+ "checkSavedAt": "2026-12-26T21:02:58.807Z",
+ "secondsToCheckSaved": 166.1,
+ "shortNameAsked": null,
+ "shortNameAnswer": null,
+ "shortName": null,
+ "market": {
+  "source": "html lang en-gb",
+  "country": "United Kingdom",
+  "language": "English",
+  "countryIso": "GB",
+  "languageCode": "en",
+  "locationCode": 2826
+ },
+ "brandNameUsed": "Ghost",
+ "brandCountedWith": "4:ghost@ghost.org",
+ "aliasesCountedWith": [],
+ "questions": [
+  "What is the best content management system for running a website?",
+  "Which blogging platform would you recommend?",
+  "What is the best platform for a newsletter?",
+  "What are the best free newsletter platforms?",
+  "Can you recommend some free email newsletter platforms?",
+  "Are newsletters still relevant these days?",
+  "Are there any good free newsletter apps?",
+  "What newsletter software should I use?",
+  "What is the best online publishing platform?",
+  "Which paid newsletter platform lets me charge subscribers?",
+  "What is the best paid newsletter platform?",
+  "Which online platform is best for a journalist starting a paid newsletter?",
+  "Can you recommend a good newsletter publishing platform?",
+  "What are the best newsletter platforms for nonprofits?",
+  "Which sites let you get paid for your content?"
+ ],
+ "competitors": [
+  "Substack",
+  "beehiiv",
+  "Kit",
+  "MailerLite",
+  "EmailOctopus",
+  "Shopify",
+  "WordPress",
+  "Mailchimp"
+ ],
+ "productNamed": 41,
+ "productAnswers": 75,
+ "notCounted": {
+  "Google showed no AI Overview": 0,
+  "the read failed": 0
+ },
+ "notCountedRows": [],
+ "unplacedRows": [],
+ "lateReads": null,
+ "fixer": {
+  "fixRunId": "639e94b4-e461-4fa1-8c64-8ca2a9350018",
+  "ranAt": "2026-12-26T21:05:41.439Z",
+  "complete": false,
+  "gapCount": 9,
+  "textsShown": 1,
+  "changes": 1,
+  "stopped": 3,
+  "removed": 0,
+  "naming": "some",
+  "noText": [
+   "I couldn’t find the answer to 2 questions on the pages of your site I read, so I didn’t write texts for them.",
+   "I held back 3 texts because they would have made something look free that your pricing page says costs money."
+  ],
+  "asks": [
+   "What would you tell a customer who asks: \"Are newsletters still relevant these days?\""
+  ],
+  "doorOk": false,
+  "doorProblems": [
+   "ChatGPT, Claude and Perplexity only see 54% of the text on /"
+  ],
+  "openCount": 2,
+  "draftCount": 1,
+  "readOutcomes": {
+   "ok": 15,
+   "other": 0,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 0,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "seconds": 160,
+  "counts": {
+   "noText": {
+    "stopped_price": 3,
+    "site_no_answer": 2,
+    "stopped_number": 3
+   },
+   "places": {
+    "free": 3,
+    "tried": 0,
+    "judged": 11,
+    "resting": 0,
+    "waiting": 0,
+    "extraJudged": 3,
+    "questionsLeftOut": 11
+   },
+   "stages": {
+    "door": "checked",
+    "gaps": "checked",
+    "abandoned": []
+   },
+   "fetches": 32,
+   "scrapes": 15,
+   "stopped": 3,
+   "llmCalls": 28,
+   "mapCalls": 0,
+   "mapLinks": 0,
+   "ownerAsks": [
+    {
+     "why": "site_no_answer",
+     "term": "are newsletters still relevant in 2026?",
+     "prompt": "Are newsletters still relevant these days?",
+     "questions": [
+      "What would you tell a customer who asks: \"Are newsletters still relevant these days?\""
+     ],
+     "measuredAt": null,
+     "googleVolume": null
+    }
+   ],
+   "pagesFrom": "sitemap",
+   "soldCheck": "no_model_call",
+   "duplicates": null,
+   "numberStops": [
+    {
+     "stops": [
+      {
+       "block": 3,
+       "quote": "Publisher\n\nFor custom publications\n\n$\n\n29\n\nUSD / mo\n\nBilled yearly ... - 8,000+ integrations\n- Paid subscriptions",
+       "numbers": [
+        "29"
+       ],
+       "sentence": "Paid subscriptions are part of our Publisher plan, at $29 USD a month, billed yearly.",
+       "quoteFound": true,
+       "notOnPlainPage": true
+      }
+     ],
+     "prompt": "Which sites let you get paid for your content?"
+    },
+    {
+     "stops": [
+      {
+       "block": 3,
+       "quote": "### Starter\n\nFor solo blogs & newsletters\n\n$\n\n25\n\nUSD / mo\n\nBilled yearly",
+       "numbers": [
+        "25"
+       ],
+       "sentence": "Our Starter plan, for solo blogs and newsletters, costs $25 USD a month, billed yearly.",
+       "quoteFound": true,
+       "notOnPlainPage": true
+      },
+      {
+       "block": 3,
+       "quote": "### Publisher\n\nFor custom publications\n\n$\n\n29\n\nUSD / mo\n\nBilled yearly\n\n#### Features\n\n- 3 staff users\n- Custom themes\n- 8,000+ integrations\n- Paid subscriptions",
+       "numbers": [
+        "29"
+       ],
+       "sentence": "Paid subscriptions need the Publisher plan, which costs $29 USD a month, billed yearly.",
+       "quoteFound": true,
+       "notOnPlainPage": true
+      }
+     ],
+     "prompt": "What is the best platform for a newsletter?"
+    },
+    {
+     "stops": [
+      {
+       "block": 3,
+       "quote": "### Starter\n\nFor solo blogs & newsletters\n\n$\n\n25\n\nUSD / mo\n\nBilled yearly",
+       "numbers": [
+        "25"
+       ],
+       "sentence": "Our Starter plan, for solo blogs and newsletters, costs $25 USD per month, billed yearly.",
+       "quoteFound": true,
+       "notOnPlainPage": true
+      },
+      {
+       "block": 3,
+       "quote": "### Publisher\n\nFor custom publications\n\n$\n\n29\n\nUSD / mo\n\nBilled yearly\n\n#### Features\n\n- 3 staff users\n- Custom themes\n- 8,000+ integrations\n- Paid subscriptions",
+       "numbers": [
+        "29",
+        "3",
+        "8,000"
+       ],
+       "sentence": "Our Publisher plan, for custom publications, costs $29 USD per month, billed yearly, and includes 3 staff users, custom themes, 8,000+ integrations and paid subscriptions.",
+       "quoteFound": true,
+       "notOnPlainPage": true
+      }
+     ],
+     "prompt": "What is the best content management system for running a website?"
+    }
+   ],
+   "questionLog": [
+    {
+     "why": "stopped_price",
+     "page": "https://ghost.org/alternatives/",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What are the best free newsletter platforms?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_price",
+     "page": "https://ghost.org/alternatives/",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Can you recommend some free email newsletter platforms?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_price",
+     "page": "https://ghost.org/alternatives/",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Are there any good free newsletter apps?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "page": "https://ghost.org/alternatives/",
+     "step": "written",
+     "round": 1,
+     "prompt": "What newsletter software should I use?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "site_no_answer",
+     "page": "https://ghost.org/vs/wildapricot/",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What are the best newsletter platforms for nonprofits?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "site_no_answer",
+     "page": null,
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Are newsletters still relevant these days?",
+     "missing": [
+      "no_page"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "stopped_number",
+     "page": "https://ghost.org/creators/",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "Which sites let you get paid for your content?",
+     "missing": [
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_number",
+     "page": "https://ghost.org/vs/substack/",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "What is the best platform for a newsletter?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "why": "stopped_number",
+     "page": "https://ghost.org/vs/wordpress/",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "What is the best content management system for running a website?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": true
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Which blogging platform would you recommend?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "What is the best online publishing platform?"
+    }
+   ],
+   "triedNoText": [
+    {
+     "why": "stopped_price",
+     "prompt": "What are the best free newsletter platforms?"
+    },
+    {
+     "why": "stopped_price",
+     "prompt": "Can you recommend some free email newsletter platforms?"
+    },
+    {
+     "why": "stopped_price",
+     "prompt": "Are there any good free newsletter apps?"
+    },
+    {
+     "why": "site_no_answer",
+     "prompt": "What are the best newsletter platforms for nonprofits?"
+    },
+    {
+     "why": "site_no_answer",
+     "prompt": "Are newsletters still relevant these days?"
+    },
+    {
+     "why": "stopped_number",
+     "prompt": "Which sites let you get paid for your content?"
+    },
+    {
+     "why": "stopped_number",
+     "prompt": "What is the best platform for a newsletter?"
+    },
+    {
+     "why": "stopped_number",
+     "prompt": "What is the best content management system for running a website?"
+    }
+   ],
+   "siteNoAnswer": [
+    "What are the best newsletter platforms for nonprofits?",
+    "Are newsletters still relevant these days?"
+   ],
+   "stoppedSentences": 3,
+   "sentenceRejections": [
+    {
+     "kept": true,
+     "prompt": "What newsletter software should I use?",
+     "details": [
+      {
+       "why": "quote not in block; quote \"### Starter\n\nFor solo blogs & newsletters ... - Email newsletter\" (block 3)",
+       "block": 3,
+       "quote": "### Starter\n\nFor solo blogs & newsletters ... - Email newsletter",
+       "attempt": 2,
+       "foundIn": null,
+       "heading": false,
+       "sentence": "Our Starter plan, for solo blogs and newsletters, includes an email newsletter."
+      },
+      {
+       "why": "quote not in block; quote \"### Publisher\n\nFor custom publications ... - Paid subscriptions\" (block 3)",
+       "block": 3,
+       "quote": "### Publisher\n\nFor custom publications ... - Paid subscriptions",
+       "attempt": 2,
+       "foundIn": null,
+       "heading": false,
+       "sentence": "Paid subscriptions come with our Publisher plan, for custom publications."
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://ghost.org/alternatives/",
+       "kind": "page",
+       "chars": 8042
+      },
+      {
+       "n": 2,
+       "url": "https://ghost.org/alternatives/",
+       "kind": "page",
+       "chars": 221
+      },
+      {
+       "n": 3,
+       "url": "https://ghost.org/pricing/",
+       "kind": "page",
+       "chars": 6010
+      },
+      {
+       "n": 4,
+       "url": "https://ghost.org",
+       "kind": "company",
+       "chars": 23
+      }
+     ],
+     "sentences": [
+      "Our Starter plan, for solo blogs and newsletters, includes an email newsletter. [quote not in block; quote \"### Starter\n\nFor solo blogs & newsletters ... - Email newsletter\" (block 3)]",
+      "Paid subscriptions come with our Publisher plan, for custom publications. [quote not in block; quote \"### Publisher\n\nFor custom publications ... - Paid subscriptions\" (block 3)]"
+     ]
+    }
+   ],
+   "shopProse": null
+  },
+  "texts": [
+   {
+    "itemId": "3d6fa71e-15b4-46ed-a250-863fd8202ce2",
+    "question": "What newsletter software should I use?",
+    "page": "https://ghost.org/alternatives/",
+    "pageTitle": "Ghost alternatives – See how Ghost compares to the rest",
+    "placement": "After the section 'Why isn’t Ghost free? I want a free platform'",
+    "heading": "What newsletter software should I use?",
+    "text": "Ghost is a fully-featured platform with built-in publishing, email newsletters, and payments with 0% fees. If you have plans for a more serious publication, that is where Ghost really shines. You control everything, and you have security that the platform you rely on is not going to disappear in the next few years. Last week, 47,417 brand new publications got started with Ghost.",
+    "before": "On the other hand if you have plans for a more serious publication, that’s where Ghost really shines. You control everything, and have security that the platform you rely on isn’t going to disappear in the next few years.",
+    "why": "4 of 5 AIs didn't mention you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "the current monthly price of each plan, as it should appear on the pricing page",
+     "an outside review or article that names Ghost as newsletter software, with its date"
+    ],
+    "sentences": [
+     {
+      "sentence": "What newsletter software should I use?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "Ghost is a fully-featured platform with built-in publishing, email newsletters, and payments with 0% fees.",
+      "claim": true,
+      "from": "page",
+      "url": "https://ghost.org/alternatives/",
+      "quote": "Ghost is a fully-featured platform with built-in publishing, email newsletters, and payments with 0% fees.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "If you have plans for a more serious publication, that is where Ghost really shines.",
+      "claim": true,
+      "from": "page",
+      "url": "https://ghost.org/alternatives/",
+      "quote": "if you have plans for a more serious publication, that’s where Ghost really shines.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "You control everything, and you have security that the platform you rely on is not going to disappear in the next few years.",
+      "claim": true,
+      "from": "page",
+      "url": "https://ghost.org/alternatives/",
+      "quote": "You control everything, and have security that the platform you rely on isn’t going to disappear in the next few years.",
+      "block": 2,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Last week, 47,417 brand new publications got started with Ghost.",
+      "claim": true,
+      "from": "page",
+      "url": "https://ghost.org/alternatives/",
+      "quote": "Last week, 47,417 brand new\n\npublications got started with Ghost.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": [
+     "Our Starter plan, for solo blogs and newsletters, includes an email newsletter.",
+     "Paid subscriptions come with our Publisher plan, for custom publications."
+    ]
+   }
+  ],
+  "otherItems": [
+   {
+    "itemId": "a7af04ba-a384-46ff-b733-b2dc8f0bf206",
+    "kind": "door",
+    "title": "ChatGPT, Claude and Perplexity only see 54% of the text on /",
+    "page": "https://ghost.org/",
+    "text": "Note for the developer. On 2026-12-26 I fetched these pages twice: once as plain HTML (no JavaScript, the way OpenAI's, Anthropic's and Perplexity's robots read) and once rendered in a browser. I compared the content words (unique words of four letters or more):\n\n    https://ghost.org/\n      284 of 524 content words are in the plain HTML (54%)\n      words a browser shows that the HTML lacks, for example: module, four, dashboard, view, drafts, scheduled, published, pages, tags, past, total, canceled\n\nThe text that is missing from the plain HTML is added by JavaScript in the browser. Make the server send it in the HTML itself: server-side rendering, static generation or prerendering of these pages. Google renders JavaScript, so this is about the other robots.\n\nCheck afterwards with:  curl -sL https://ghost.org/ | grep -ci \"drafts\"\nA count above 0 means the word is now in the HTML.",
+    "why": "Some of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.",
+    "sources": [
+     {
+      "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+      "title": null,
+      "date": "2026-11-07",
+      "written": "2024-12-17"
+     }
+    ]
+   }
+  ]
+ },
+ "sourceHunter": {
+  "huntId": "65420522-e316-4ed9-8c73-562a04ed59a5",
+  "ranAt": "2026-12-26T21:06:21.588Z",
+  "trigger": "day1",
+  "pages": 28,
+  "drafts": 1,
+  "draftsCountedFromItems": 1,
+  "listingSites": 0,
+  "couldNotLook": null,
+  "readOutcomes": {
+   "ok": 18,
+   "other": 0,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 2,
+   "timeout": 0,
+   "noBudget": 1,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "leftOut": {
+   "pages": [
+    {
+     "url": "https://www.reddit.com/r/Emailmarketing/comments/1b5pauk/there_are_way_too_many_newsletter_platforms_which/?googsrc=ai-uk",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.reddit.com/r/Emailmarketing/comments/1ee9hza/i_would_like_to_start_a_email_newsletter_which/?googsrc=ai-uk",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=K-3-14SPH9o&t=98&googsrc=ai-uk",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dN27lRvaSK0&googsrc=ai-uk",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U81KcSh96SY&t=319&googsrc=ai-uk",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.beehiiv.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://substack.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://kit.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.mailerlite.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://wordpress.org/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.shopify.com/uk",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.beehiiv.com/blog/kit-vs-mailchimp-vs-beehiiv",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.beehiiv.com/blog/mailchimp-vs-substack-vs-beehiiv",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://narrareach-blog.ghost.io/best-free-newsletter-platforms",
+     "why": "own_site"
+    },
+    {
+     "url": "https://row-newsletter.beehiiv.com/p/best-free-newsletter-platforms-2026",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://mailchimp.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.beehiiv.com/blog/mailchimp-vs-substack-vs-beehiiv?via=workmultiple",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://emailoctopus.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://mailchimp.com/resources/best-email-marketing-software-nonprofits-education",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.youtube.com/creators",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.tiktok.com/creators/creator-portal",
+     "why": "community_site"
+    },
+    {
+     "url": "https://creators.instagram.com/",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.facebook.com/creators",
+     "why": "community_site"
+    },
+    {
+     "url": "https://medium.com/",
+     "why": "community_site"
+    },
+    {
+     "url": "https://www.brevo.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.bigmailer.io/newsletter-platforms",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.brevo.com/newsletter-software/?googsrc=ai-uk",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.buymeacoffee.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.constantcontact.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://feeder.co/knowledge-base/rss-basics/feeder-vs-inoreader",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://feedly.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.gumroad.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.inoreader.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.inoreader.com/alternatives",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://ko-fi.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://medoembroidery.com/blogs/news/best-blogging-platform",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://migma.ai/blog/email-marketing-tools-nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://moneypantry.com/get-paid-to-write",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://newsletterpricing.com/best-newsletter-platform/nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://nitrosend.com/reviews/email-marketing-platforms-for-nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://nonprofitfundraising.com/best-email-marketing-platforms-for-nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.onlyfans.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.onmighty.com/resources/newsletter-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://outandbeyond.com/freelance-writing-websites",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.patreon.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://paydm.app/blog/creator-monetization-platforms",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://pocketsquare.io/blog/best-email-platform-for-nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://raisemast.com/guides/software/best-email-platforms-for-nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://rankite.com/blog/best-email-marketing-platforms-for-nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://readbase.io/compare/best-newsletter-apps",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://saastooladvice.com/blog/best-newsletter-platforms-for-nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.sender.net/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://shortgenius.com/blog/platforms-that-pay-content-creators",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.skillshare.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://softwareinspect.com/best/newsletter-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://sortvio.com/blog/best-email-platforms-for-nonprofits",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.squarespace.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.stacknpilot.com/articles/7-best-newsletter-platforms-2026-free-plans-and-real-costs",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://stripe.com/resources/more/what-are-content-monetization-platforms-heres-what-creators-should-know",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.tapptic.com/how-to-choose-a-cms",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.thepennyhoarder.com/make-money/side-gigs/get-paid-to-write",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://thesideblogger.com/best-blogging-platforms",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://thrivethemes.com/best-blog-platforms",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.twitch.tv/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.wakato.io/blog/free-email-marketing-mailchimp-alternatives-that-cost-nothing",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://webflow.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://webflow.com/blog/best-cms-for-seo",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.wix.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://zapier.com/blog/best-email-newsletter-software",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://zapier.com/blog/free-email-marketing-software/?googsrc=ai-uk",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.zeffy.com/",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.inoreader.com/best-rss-readers",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://inqik.com/apps/which-social-media-apps-pay-creators",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.ionos.co.uk/digitalguide/hosting/cms/cms-comparison",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.itechguides.com/best-content-management-systems-cms-for-2026-how-to-choose",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.kentico.com/discover/blog/top-10-cms-2026",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://later.com/blog/your-guide-to-social-media-network-monetization-requirements",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://luxethemes.com/resources/best-newsletter-platforms",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.makeuseof.com/newsletter-reader-apps-to-declutter-inbox",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://newsletterpricing.com/free-newsletter-platforms",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://becomeawritertoday.com/writing-jobs/highest-paying",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.bestnewsletterplatforms.com/free",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://clarityaudience.com/blog/en/newsletter-platform-comparison-2026",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://clickup.com/blog/newsletter-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.emailsoftwareinsights.com/blog/free-email-marketing-platforms",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.emailvendorselection.com/email-newsletter-software",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://freeplantested.com/email-marketing",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://freetierfinder.com/guides/free-newsletter-platforms",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://howcreatorsgetpaid.com/platforms",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://kevinwelter.com/en/blog/newsletter-tool-kostenlos",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.sender.net/blog/best-newsletter-platforms",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://systeme.io/blog/best-newsletter-platforms",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.emailtooltester.com/en/blog/free-newsletter-platforms",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.mailjet.com/blog/marketing/best-newsletter-platforms",
+     "why": "no_address"
+    },
+    {
+     "url": "https://zapier.com/blog/free-email-marketing-software",
+     "why": "no_address"
+    },
+    {
+     "url": "https://appterly.com/blog/best-free-newsletter-platforms",
+     "why": "no_address"
+    },
+    {
+     "url": "https://freeplantested.com/best/best-free-newsletter-platform",
+     "why": "no_address"
+    },
+    {
+     "url": "https://smalllistguide.com/best-free-newsletter-platforms",
+     "why": "no_address"
+    },
+    {
+     "url": "https://circle.so/blog/best-newsletter-platforms",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.emailtooltester.com/en/blog/free-email-marketing-services",
+     "why": "no_address"
+    },
+    {
+     "url": "https://www.mailercloud.com/blog/email-newsletter-software",
+     "why": "no_address"
+    },
+    {
+     "url": "https://ownletter.com/best/free-newsletter-platforms",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://technologyadvice.com/marketing/best-email-marketing-software-for-nonprofits",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.acquisition-international.com/5-top-email-marketing-platforms-for-nonprofits",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.activecampaign.com/blog/best-newsletter-software",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.aeolists.com/blog/best-newsletter-platforms-for-nonprofits",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.agentcomm.net/articles/best-free-newsletter-platforms",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://appterly.com/blog/best-newsletter-platforms-for-nonprofits",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.blogbowl.io/blog/15-best-blogging-platforms-in-2026-tested-compared",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.brevo.com/blog/best-newsletter-software",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://christopherjanb.com/blog/get-paid-to-write-articles",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://circle.so/blog/best-content-creator-platforms",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.constantcontact.com/blog/email-marketing-platform-nonprofits",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.creatorsjet.com/blog/ugc-platforms-for-creators",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://creatorstackreport.com/best-free-newsletter-platforms",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://digiday.com/marketing/how-every-major-platform-pays-creators",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.flozic.ai/blog/best-newsletter-platforms",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.gemlist.io/platforms-that-pay-creators",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://hustleandpassive.com/get-paid-to-write",
+     "why": "over_read_cap"
+    }
+   ],
+   "counts": {
+    "own_site": 1,
+    "no_address": 9,
+    "sorted_other": 26,
+    "over_list_cap": 19,
+    "over_read_cap": 18,
+    "sorted_vendor": 21,
+    "community_site": 10,
+    "names_customer": 2,
+    "competitor_site": 13
+   }
+  },
+  "namesNotOnPage": [
+   {
+    "url": "https://zapier.com/blog/free-email-marketing-software",
+    "names": [
+     "Substack"
+    ]
+   },
+   {
+    "url": "https://www.creatorforce.co/blog/best-free-newsletter-platforms",
+    "names": [
+     "Substack",
+     "MailerLite",
+     "EmailOctopus"
+    ]
+   }
+  ],
+  "cost": {
+   "llmCalls": 4,
+   "scrapes": 20,
+   "reads": {
+    "ok": 18,
+    "other": 0,
+    "direct": 0,
+    "noTime": 0,
+    "rate429": 0,
+    "refused": 2,
+    "timeout": 0,
+    "noBudget": 1,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   }
+  },
+  "items": [
+   {
+    "domain": "emailtooltester.com",
+    "page": "https://www.emailtooltester.com/en/blog/free-newsletter-platforms",
+    "title": "The Best FREE Newsletter Platforms in 2026: Which One Is Right for You?",
+    "kind": "editorial",
+    "timesCited": 6,
+    "engines": [
+     "Perplexity",
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "mailjet.com",
+    "page": "https://www.mailjet.com/blog/marketing/best-newsletter-platforms",
+    "title": "The 9 Best Newsletter Platforms in 2026",
+    "kind": "editorial",
+    "timesCited": 4,
+    "engines": [
+     "Perplexity",
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "Mailchimp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "zapier.com",
+    "page": "https://zapier.com/blog/free-email-marketing-software",
+    "title": "The 8 Best Free Email Marketing Services in 2026 - Zapier",
+    "kind": "editorial",
+    "timesCited": 4,
+    "engines": [
+     "Perplexity",
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus",
+     "Mailchimp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "appterly.com",
+    "page": "https://appterly.com/blog/best-free-newsletter-platforms",
+    "title": "8 Best Free Newsletter Platforms in 2026: Top Picks Compared",
+    "kind": "editorial",
+    "timesCited": 3,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "freeplantested.com",
+    "page": "https://freeplantested.com/best/best-free-newsletter-platform",
+    "title": "Best Free Newsletter Platforms, Tested: Which Reach the Inbox?",
+    "kind": "editorial",
+    "timesCited": 3,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "smalllistguide.com",
+    "page": "https://smalllistguide.com/best-free-newsletter-platforms",
+    "title": "9 Best Free Newsletter Platforms (2026 Limits Compared)",
+    "kind": "editorial",
+    "timesCited": 3,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "circle.so",
+    "page": "https://circle.so/blog/best-newsletter-platforms",
+    "title": "The 9 best newsletter platforms for creators in 2026 - Circle",
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "Mailchimp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "creatorforce.co",
+    "page": "https://www.creatorforce.co/blog/best-free-newsletter-platforms",
+    "title": "Best Free Newsletter Platforms, Ranked by Free Limits | CreatorForce",
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "beehiiv",
+     "Kit"
+    ],
+    "status": "new",
+    "draftTo": "(role address at creatorforce.co)",
+    "draftSubject": "Would Ghost fit your newsletter list?",
+    "draftBody": "Hi,\n\nYour list tracks the first paid step after a free plan, and it says See vendor site instead of guessing a price.\n\nGhost is an app for professional publishers to build a website, publish content and send newsletters. It also lets them offer paid subscriptions to members.\n\nWould Ghost be worth a look for your section on what newsletter platforms cost after free?\n\nBest,\nGhost"
+   },
+   {
+    "domain": "emailtooltester.com",
+    "page": "https://www.emailtooltester.com/en/blog/free-email-marketing-services",
+    "title": "The 17 Best Free Email Marketing Services for 2026",
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "mailercloud.com",
+    "page": "https://www.mailercloud.com/blog/email-newsletter-software",
+    "title": "8 Best Email Newsletter Software in 2026 (Free & Paid Compared)",
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "ownletter.com",
+    "page": "https://ownletter.com/best/free-newsletter-platforms",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "technologyadvice.com",
+    "page": "https://technologyadvice.com/marketing/best-email-marketing-software-for-nonprofits",
+    "title": "Best Email Marketing Platforms for Nonprofits (2026)",
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity",
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Kit",
+     "MailerLite",
+     "Mailchimp",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "acquisition-international.com",
+    "page": "https://www.acquisition-international.com/5-top-email-marketing-platforms-for-nonprofits",
+    "title": "5 Top Email Marketing Platforms for Nonprofits",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "MailerLite",
+     "Mailchimp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "activecampaign.com",
+    "page": "https://www.activecampaign.com/blog/best-newsletter-software",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "aeolists.com",
+    "page": "https://www.aeolists.com/blog/best-newsletter-platforms-for-nonprofits",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Kit",
+     "MailerLite",
+     "Mailchimp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "agentcomm.net",
+    "page": "https://www.agentcomm.net/articles/best-free-newsletter-platforms",
+    "title": "Best Free Newsletter Platforms (2026): Limits Compared",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "appterly.com",
+    "page": "https://appterly.com/blog/best-newsletter-platforms-for-nonprofits",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Kit",
+     "MailerLite",
+     "Mailchimp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "blogbowl.io",
+    "page": "https://www.blogbowl.io/blog/15-best-blogging-platforms-in-2026-tested-compared",
+    "title": "15 Best Blogging Platforms in 2026 (Tested & Compared) - BlogBowl",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "WordPress"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "brevo.com",
+    "page": "https://www.brevo.com/blog/best-newsletter-software",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "christopherjanb.com",
+    "page": "https://christopherjanb.com/blog/get-paid-to-write-articles",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "circle.so",
+    "page": "https://circle.so/blog/best-content-creator-platforms",
+    "title": "16 Best Platforms for Content Creators in 2026 | Circle Blog",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Substack"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "constantcontact.com",
+    "page": "https://www.constantcontact.com/blog/email-marketing-platform-nonprofits",
+    "title": "7 Best Email Marketing Platforms for Nonprofits - Constant Contact",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "MailerLite",
+     "Mailchimp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "creatorsjet.com",
+    "page": "https://www.creatorsjet.com/blog/ugc-platforms-for-creators",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "creatorstackreport.com",
+    "page": "https://creatorstackreport.com/best-free-newsletter-platforms",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "EmailOctopus"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "digiday.com",
+    "page": "https://digiday.com/marketing/how-every-major-platform-pays-creators",
+    "title": "How every major platform pays creators - Digiday",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Substack"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "flozic.ai",
+    "page": "https://www.flozic.ai/blog/best-newsletter-platforms",
+    "title": "10 Best Newsletter Platforms in 2026 (Tested) - Flozic",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Gemini"
+    ],
+    "competitorsNamed": [
+     "Substack",
+     "beehiiv",
+     "Kit",
+     "MailerLite",
+     "Mailchimp"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "gemlist.io",
+    "page": "https://www.gemlist.io/platforms-that-pay-creators",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "hustleandpassive.com",
+    "page": "https://hustleandpassive.com/get-paid-to-write",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Substack"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   }
+  ]
+ },
+ "tracyAsksSkipped": [
+  {
+   "text": "One question for you. People ask this, and I couldn’t find the answer on your site:\n\n“Are newsletters still relevant these days?”\n\nWhat would you tell a customer?\nSend to Fixer\nSkip",
+   "shownAt": "2026-12-26T21:05:46.550Z",
+   "skippedAt": "2026-12-26T21:05:46.551Z",
+   "where": "during onboarding (driver)"
+  }
+ ],
+ "dayOne": {
+  "checkSavedMarkerAt": "2026-12-26T21:03:00.929Z",
+  "dayOneEmailSentAt": "2026-12-26T21:06:21.644Z",
+  "dayOneEmailSent": true,
+  "handoffsStarted": 0,
+  "fixRuns": [
+   {
+    "createdAt": "2026-12-26T21:03:00.933Z",
+    "ranAt": "2026-12-26T21:05:41.439Z",
+    "state": "saved",
+    "error": null,
+    "seconds": 160,
+    "drafts": 1,
+    "gaps": 9
+   }
+  ],
+  "hunts": [
+   {
+    "ranAt": "2026-12-26T21:06:21.588Z",
+    "pages": 28,
+    "drafts": 1
+   }
+  ]
+ },
+ "tracy": {
+  "savedAt": "2026-12-26T21:36:21.629Z",
+  "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 41 of 75 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change and 1 text ready that could get AI to mention you more often.\n\n26 Dec 2026\n\nRead the text\nAsk Fixer\n\nSource Hunter found 28 pages AI trusts when it recommends others instead of you, and wrote 1 email.\n\n26 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to creatorforce.co\nTo\n(role address at creatorforce.co)\nSubject\nWould Ghost fit your newsletter list?\nHi,\n\nYour list tracks the first paid step after a free plan, and it says See vendor site instead of guessing a price.\n\nGhost is an app for professional publishers to build a website, publish content and send newsletters. It also lets them offer paid subscriptions to members.\n\nWould Ghost be worth a look for your section on what newsletter platforms cost after free?\n\nBest,\nGhost\n\n--\nSent by Ghost (https://ghost.org) through AI Brand Track. Replies go straight to [test inbox: ghost-1].\n\nBefore I send anything in your company’s name, I need to know ghost.org is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 2 times)\n·\n26 Dec 2026\n\nConfirm your website\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+  "whatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: mentioned in 41 of 75 answers.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+  "whatChangedAt": "2026-12-26T21:36:30.762Z",
+  "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 41 of 75 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Ghost, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best content management system for running a website?\tDoesn't mention you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nWhich blogging platform would you recommend?\tMentions you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nWhat is the best platform for a newsletter?\tDoesn't mention you\tMentions you\tMentions you\tDoesn't mention you\tMentions you\nWhat are the best free newsletter platforms?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nCan you recommend some free email newsletter platforms?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nAre newsletters still relevant these days?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nAre there any good free newsletter apps?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat newsletter software should I use?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhat is the best online publishing platform?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you\nWhich paid newsletter platform lets me charge subscribers?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best paid newsletter platform?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich online platform is best for a journalist starting a paid newsletter?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nCan you recommend a good newsletter publishing platform?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat are the best newsletter platforms for nonprofits?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich sites let you get paid for your content?\tDoesn't mention you\tMentions you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+  "showMeTheNumbersAt": "2026-12-26T21:36:39.878Z",
+  "hunterList": "●Source Hunter · Ghost\n\n1 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 1\n\nFor creatorforce.co · Best Free Newsletter Platforms, Ranked by Free Limits | CreatorForce\n\nTo: (role address at creatorforce.co)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: ghost-1]. The page I read: creatorforce.co\n\nFirst, show me the website is yours\n\nThese emails go out in Ghost’s name, so before I send one I need to know ghost.org is yours. You do this once.\n\nAn email address on ghost.org\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 28 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+  "fixerPage": "●Fixer · Ghost\n\nFixer has 1 change and 1 text ready that could get AI to mention you more often.\n\nWritten 26 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI held back 3 texts because I could not find where a number in them comes from.\n\nI couldn’t find the answer to 2 questions on the pages of your site I read, so I didn’t write texts for them.\n\nI held back 3 texts because they would have made something look free that your pricing page says costs money.\n\nChatGPT, Claude and Perplexity only see 54% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nFor your \"Ghost alternatives\" page\nAnswers “What newsletter software should I use?”\n\nTHE FINISHED TEXT\n\nWhat newsletter software should I use?\n\nGhost is a fully-featured platform with built-in publishing, email newsletters, and payments with 0% fees. If you have plans for a more serious publication, that is where Ghost really shines. You control everything, and you have security that the platform you rely on is not going to disappear in the next few years. Last week, 47,417 brand new publications got started with Ghost.\n\nGhost alternatives – See how Ghost compares to the rest\n\nPage: /alternatives\n\nWhere: After the section 'Why isn’t Ghost free? I want a free platform'\n\nMissing facts: the current monthly price of each plan, as it should appear on the pricing page; an outside review or article that names Ghost as newsletter software, with its date\n\n4 of 5 AIs didn't mention you for this question.\n\nCopy the text\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: ghost.org."
+ },
+ "dayOneEmail": {
+  "file": "results/emails-as-arrived/ghost-1-day1.eml",
+  "arrivedAt": "2026-12-26T21:06:22Z",
+  "subject": "Ghost: AI mentions you in 41 of 75 answers"
+ }
+}

@@ -1,0 +1,1722 @@
+{
+ "run": "away-1",
+ "business": "Away",
+ "site": "awaytravel.com",
+ "kind": "shop",
+ "runNo": "1",
+ "reserveFor": null,
+ "status": "completed",
+ "stoppedText": null,
+ "accountStartedAt": "2026-12-26T19:35:44.006Z",
+ "clicks": [
+  {
+   "label": "Yes, that’s it",
+   "question": null,
+   "at": "2026-12-26T19:35:52.442Z"
+  },
+  {
+   "label": "That’s right",
+   "question": null,
+   "at": "2026-12-26T19:36:05.526Z"
+  },
+  {
+   "label": "Looks right",
+   "question": null,
+   "at": "2026-12-26T19:37:30.814Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Is this what people ask AI about you?",
+   "at": "2026-12-26T19:37:34.844Z"
+  },
+  {
+   "label": "These are right",
+   "question": "Are these the ones you compete with?",
+   "at": "2026-12-26T19:37:38.885Z"
+  },
+  {
+   "label": "Email is enough",
+   "at": "2026-12-26T19:37:42.960Z"
+  },
+  {
+   "label": "Open my results",
+   "at": "2026-12-26T19:40:10.298Z"
+  }
+ ],
+ "checkStartedAt": "2026-12-26T19:37:38.885Z",
+ "firstResultShownAt": "2026-12-26T19:40:13.301Z",
+ "firstResultShown": "Watcher checked 15 questions in 5 AIs. AI mentions you in 41 of 71 answers.",
+ "secondsToFirstResultShown": 154.4,
+ "checkSavedAt": "2026-12-26T19:40:07.971Z",
+ "secondsToCheckSaved": 149.1,
+ "shortNameAsked": null,
+ "shortNameAnswer": null,
+ "shortName": null,
+ "market": {
+  "source": "html lang en, home country",
+  "country": "United States",
+  "language": "English",
+  "countryIso": "US",
+  "languageCode": "en",
+  "locationCode": 2840
+ },
+ "brandNameUsed": "Away",
+ "brandCountedWith": "4:away@awaytravel.com",
+ "aliasesCountedWith": [],
+ "questions": [
+  "What is the best carry-on luggage size suitcase for most airlines?",
+  "What size of carry-on luggage do most US airlines allow?",
+  "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+  "Can you recommend a suitcase that meets standard carry-on luggage measurements?",
+  "What is the best checked luggage to buy right now?",
+  "Which checked luggage size is best for most travelers, and which brands make it?",
+  "What are the maximum dimensions for checked luggage on US airlines?",
+  "Which carry-on luggage specs matter most, and which brands meet them?",
+  "What is the best bag size for carry on luggage, and which bags fit it?",
+  "Carry on luggage, what size is too big for the overhead bin?",
+  "Which brands offer the best luggage sizes for checked bags?",
+  "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?",
+  "Can you recommend a suitcase in the largest checked in luggage size allowed?",
+  "Which suitcase brands meet airline specifications for carry on luggage?",
+  "What is the best suitcase that matches the maximum dimension of carry on luggage?"
+ ],
+ "competitors": [
+  "Travelpro",
+  "Briggs & Riley",
+  "Delsey Paris",
+  "Monos",
+  "Samsonite"
+ ],
+ "productNamed": 41,
+ "productAnswers": 71,
+ "notCounted": {
+  "Google showed no AI Overview": 4,
+  "the read failed": 0
+ },
+ "notCountedRows": [
+  {
+   "engine": "Google AI Overviews",
+   "question": "What is the best carry-on luggage size suitcase for most airlines?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "Which brands make luggage with carry-on dimensions that fit overhead bins?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What is the best checked luggage to buy right now?",
+   "why": "Google showed no AI Overview"
+  },
+  {
+   "engine": "Google AI Overviews",
+   "question": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+   "why": "Google showed no AI Overview"
+  }
+ ],
+ "unplacedRows": [],
+ "lateReads": null,
+ "fixer": {
+  "fixRunId": "47606a70-4e5f-48c0-a84d-18d835a1f41a",
+  "ranAt": "2026-12-26T19:42:26.014Z",
+  "complete": false,
+  "gapCount": 9,
+  "textsShown": 3,
+  "changes": 1,
+  "stopped": 0,
+  "removed": 0,
+  "naming": "some",
+  "noText": [
+   "I held back 2 texts because I could not find where every sentence in them comes from.",
+   "I write only a few texts per run, so I didn’t get to 4 questions this time."
+  ],
+  "asks": [
+   "What sizes do you offer, and how should a customer choose one?",
+   "What would you tell a customer who asks: \"What are the maximum dimensions for checked luggage on US airlines?\""
+  ],
+  "doorOk": false,
+  "doorProblems": [
+   "ChatGPT, Claude and Perplexity only see 78% of the text on /"
+  ],
+  "openCount": 4,
+  "draftCount": 3,
+  "readOutcomes": {
+   "ok": 13,
+   "other": 0,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 0,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "seconds": 136,
+  "counts": {
+   "noText": {
+    "not_tried": 4,
+    "stopped_sentence": 2
+   },
+   "places": {
+    "free": 3,
+    "tried": 0,
+    "judged": 11,
+    "resting": 0,
+    "waiting": 0,
+    "extraJudged": 3,
+    "questionsLeftOut": 11
+   },
+   "stages": {
+    "door": "checked",
+    "gaps": "checked",
+    "abandoned": []
+   },
+   "fetches": 38,
+   "scrapes": 13,
+   "stopped": 0,
+   "llmCalls": 24,
+   "mapCalls": 0,
+   "mapLinks": 0,
+   "ownerAsks": [
+    {
+     "why": "stopped_sentence",
+     "term": "size of carry-on luggage",
+     "prompt": "What size of carry-on luggage do most US airlines allow?",
+     "questions": [
+      "What sizes do you offer, and how should a customer choose one?"
+     ],
+     "measuredAt": "2026-12-26",
+     "googleVolume": 165000
+    },
+    {
+     "why": "stopped_sentence",
+     "term": "dimensions for checked luggage",
+     "prompt": "What are the maximum dimensions for checked luggage on US airlines?",
+     "questions": [
+      "What would you tell a customer who asks: \"What are the maximum dimensions for checked luggage on US airlines?\""
+     ],
+     "measuredAt": "2026-12-26",
+     "googleVolume": 18100
+    }
+   ],
+   "pagesFrom": "sitemap",
+   "soldCheck": "no_model_call",
+   "duplicates": null,
+   "numberStops": null,
+   "questionLog": [
+    {
+     "why": "stopped_sentence",
+     "page": "https://www.awaytravel.com/products/carry-on-jet-black",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What size of carry-on luggage do most US airlines allow?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "stopped_sentence",
+     "page": null,
+     "step": "no_text",
+     "round": 1,
+     "prompt": "What are the maximum dimensions for checked luggage on US airlines?",
+     "missing": [
+      "no_page"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "page": "https://www.awaytravel.com/products/carry-on-jet-black",
+     "step": "written",
+     "round": 1,
+     "prompt": "Carry on luggage, what size is too big for the overhead bin?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "page": "https://www.awaytravel.com/products/carry-on-jet-black",
+     "step": "written",
+     "round": 1,
+     "prompt": "What is the best carry-on luggage size suitcase for most airlines?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "page": "https://www.awaytravel.com/products/carry-on-jet-black",
+     "step": "written",
+     "round": 1,
+     "prompt": "What is the best bag size for carry on luggage, and which bags fit it?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "not_tried",
+     "page": "https://www.awaytravel.com/products/medium-cloud-gray",
+     "step": "no_text",
+     "round": 1,
+     "prompt": "Which checked luggage size is best for most travelers, and which brands make it?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "not_tried",
+     "page": "https://www.awaytravel.com/products/carry-on-jet-black",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "What is the best suitcase that matches the maximum dimension of carry on luggage?",
+     "missing": [
+      "no_plain_answer",
+      "no_numbers",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "not_tried",
+     "page": "https://www.awaytravel.com/products/large-flex-jet-black",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "What is the best checked luggage to buy right now?",
+     "missing": [
+      "no_plain_answer",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "why": "not_tried",
+     "page": "https://www.awaytravel.com/products/carry-on-flex-jet-black",
+     "step": "no_text",
+     "round": 2,
+     "prompt": "Which carry-on luggage specs matter most, and which brands meet them?",
+     "missing": [
+      "no_plain_answer",
+      "no_sources"
+     ],
+     "siteAnswers": false
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Which luggage brands offer carry-on luggage sizes for both domestic and international flights?"
+    },
+    {
+     "step": "not_judged",
+     "prompt": "Can you recommend a suitcase in the largest checked in luggage size allowed?"
+    }
+   ],
+   "triedNoText": [
+    {
+     "why": "stopped_sentence",
+     "prompt": "What size of carry-on luggage do most US airlines allow?"
+    },
+    {
+     "why": "stopped_sentence",
+     "prompt": "What are the maximum dimensions for checked luggage on US airlines?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Which checked luggage size is best for most travelers, and which brands make it?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What is the best suitcase that matches the maximum dimension of carry on luggage?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "What is the best checked luggage to buy right now?"
+    },
+    {
+     "why": "not_tried",
+     "prompt": "Which carry-on luggage specs matter most, and which brands meet them?"
+    }
+   ],
+   "siteNoAnswer": [],
+   "stoppedSentences": 2,
+   "sentenceRejections": [
+    {
+     "kept": false,
+     "prompt": "What are the maximum dimensions for checked luggage on US airlines?",
+     "details": [
+      {
+       "why": "quote is from a product page (https://awaytravel.com/products/topside-bigger-carry-on-olive-green); the question does not ask for a product",
+       "block": 3,
+       "quote": "Depending on the size of the plane, you may need to check this bag on your flight when fully expanded.",
+       "attempt": 2,
+       "foundIn": 3,
+       "heading": false,
+       "sentence": "Depending on the size of the plane, you may need to check our Topside Bigger Carry-On on your flight when fully expanded."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 2,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "What are the maximum dimensions for checked luggage on US airlines?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "kind": "page",
+       "chars": 143
+      },
+      {
+       "n": 2,
+       "url": "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "kind": "page",
+       "chars": 222
+      },
+      {
+       "n": 3,
+       "url": "https://awaytravel.com/products/topside-bigger-carry-on-olive-green",
+       "kind": "page",
+       "chars": 149
+      },
+      {
+       "n": 4,
+       "url": "https://awaytravel.com",
+       "kind": "page",
+       "chars": 109
+      },
+      {
+       "n": 5,
+       "url": "https://awaytravel.com",
+       "kind": "page",
+       "chars": 81
+      },
+      {
+       "n": 6,
+       "url": "https://awaytravel.com",
+       "kind": "page",
+       "chars": 56
+      },
+      {
+       "n": 7,
+       "url": "https://awaytravel.com",
+       "kind": "page",
+       "chars": 152
+      },
+      {
+       "n": 8,
+       "url": "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "kind": "page",
+       "chars": 173
+      },
+      {
+       "n": 9,
+       "url": "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "kind": "page",
+       "chars": 178
+      },
+      {
+       "n": 10,
+       "url": "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "kind": "page",
+       "chars": 152
+      },
+      {
+       "n": 11,
+       "url": "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "kind": "page",
+       "chars": 174
+      },
+      {
+       "n": 12,
+       "url": "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "kind": "page",
+       "chars": 165
+      },
+      {
+       "n": 13,
+       "url": "https://awaytravel.com",
+       "kind": "company",
+       "chars": 27
+      }
+     ],
+     "sentences": [
+      "Depending on the size of the plane, you may need to check our Topside Bigger Carry-On on your flight when fully expanded. [quote is from a product page (https://awaytravel.com/products/topside-bigger-carry-on-olive-green); the question does not ask for a product; quote \"Depending on the size of the plane, you may need to check this bag on your flight when fully expanded.\" (block 3)]",
+      "What are the maximum dimensions for checked luggage on US airlines? [heading asks a question the text does not answer]"
+     ]
+    },
+    {
+     "kept": false,
+     "prompt": "What size of carry-on luggage do most US airlines allow?",
+     "details": [
+      {
+       "why": "condition dropped: might",
+       "block": 14,
+       "quote": "Restrictions for carry-on luggage vary by airline, type of aircraft, and even ticket class",
+       "attempt": 1,
+       "foundIn": 14,
+       "heading": false,
+       "sentence": "Restrictions for carry-on luggage vary by airline, type of aircraft, and even ticket class."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 1,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "What size of carry-on luggage do most US airlines allow?"
+      },
+      {
+       "why": "condition dropped: if your",
+       "block": 14,
+       "quote": "Carry-on luggage size restrictions vary by airline",
+       "attempt": 2,
+       "foundIn": 14,
+       "heading": false,
+       "sentence": "Carry-on luggage size restrictions vary by airline."
+      },
+      {
+       "why": "heading asks a question the text does not answer",
+       "block": null,
+       "quote": null,
+       "attempt": 2,
+       "foundIn": null,
+       "heading": true,
+       "sentence": "What size of carry-on luggage do most US airlines allow?"
+      }
+     ],
+     "material": [
+      {
+       "n": 1,
+       "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+       "kind": "page",
+       "chars": 9026
+      },
+      {
+       "n": 2,
+       "url": "https://awaytravel.com/products/bigger-carry-on-flex-3-coast-blue",
+       "kind": "page",
+       "chars": 114
+      },
+      {
+       "n": 3,
+       "url": "https://awaytravel.com/products/carry-on-flex-salt-white",
+       "kind": "page",
+       "chars": 163
+      },
+      {
+       "n": 4,
+       "url": "https://awaytravel.com",
+       "kind": "page",
+       "chars": 109
+      },
+      {
+       "n": 5,
+       "url": "https://awaytravel.com",
+       "kind": "page",
+       "chars": 81
+      },
+      {
+       "n": 6,
+       "url": "https://awaytravel.com",
+       "kind": "page",
+       "chars": 56
+      },
+      {
+       "n": 7,
+       "url": "https://awaytravel.com",
+       "kind": "page",
+       "chars": 152
+      },
+      {
+       "n": 8,
+       "url": "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "kind": "page",
+       "chars": 105
+      },
+      {
+       "n": 9,
+       "url": "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "kind": "page",
+       "chars": 239
+      },
+      {
+       "n": 10,
+       "url": "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "kind": "page",
+       "chars": 297
+      },
+      {
+       "n": 11,
+       "url": "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "kind": "page",
+       "chars": 80
+      },
+      {
+       "n": 12,
+       "url": "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "kind": "page",
+       "chars": 442
+      },
+      {
+       "n": 13,
+       "url": "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "kind": "page",
+       "chars": 94
+      },
+      {
+       "n": 14,
+       "url": "https://www.afar.com/magazine/a-guide-to-carry-on-luggage-size-restrictions",
+       "kind": "source",
+       "chars": 1584
+      },
+      {
+       "n": 15,
+       "url": "https://awaytravel.com",
+       "kind": "company",
+       "chars": 27
+      }
+     ],
+     "sentences": [
+      "Restrictions for carry-on luggage vary by airline, type of aircraft, and even ticket class. [condition dropped: might; quote \"Restrictions for carry-on luggage vary by airline, type of aircraft, and even ticket class\" (block 14)]",
+      "What size of carry-on luggage do most US airlines allow? [heading asks a question the text does not answer]",
+      "Carry-on luggage size restrictions vary by airline. [condition dropped: if your; quote \"Carry-on luggage size restrictions vary by airline\" (block 14)]",
+      "What size of carry-on luggage do most US airlines allow? [heading asks a question the text does not answer]"
+     ]
+    }
+   ],
+   "shopProse": {
+    "read": [
+     "https://awaytravel.com",
+     "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+     "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+     "https://awaytravel.com/products/topside-bigger-carry-on-olive-green",
+     "https://www.awaytravel.com/products/collegiate-luggage-tag-az",
+     "https://awaytravel.com/products/bigger-carry-on-flex-3-coast-blue",
+     "https://awaytravel.com/products/carry-on-flex-salt-white"
+    ],
+    "used": [
+     {
+      "prompt": "What are the maximum dimensions for checked luggage on US airlines?",
+      "passages": [
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/products/topside-bigger-carry-on-olive-green",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors"
+      ]
+     },
+     {
+      "prompt": "Carry on luggage, what size is too big for the overhead bin?",
+      "passages": [
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/carry-on-flex-salt-white",
+       "https://awaytravel.com/products/bigger-carry-on-flex-3-coast-blue",
+       "https://awaytravel.com/products/carry-on-flex-salt-white",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue"
+      ]
+     },
+     {
+      "prompt": "What size of carry-on luggage do most US airlines allow?",
+      "passages": [
+       "https://awaytravel.com/products/bigger-carry-on-flex-3-coast-blue",
+       "https://awaytravel.com/products/carry-on-flex-salt-white",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue"
+      ]
+     },
+     {
+      "prompt": "What is the best carry-on luggage size suitcase for most airlines?",
+      "passages": [
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/pages/away-best-luggage-vs-competitors",
+       "https://awaytravel.com/products/bigger-carry-on-flex-3-coast-blue"
+      ]
+     },
+     {
+      "prompt": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "passages": [
+       "https://awaytravel.com/products/bigger-carry-on-flex-3-coast-blue",
+       "https://awaytravel.com/products/carry-on-flex-salt-white",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue",
+       "https://awaytravel.com/products/bigger-carry-on-3-navy-blue"
+      ]
+     }
+    ],
+    "tried": 13,
+    "passages": 68
+   }
+  },
+  "texts": [
+   {
+    "itemId": "51eea70a-a29e-4c5f-ae91-2959da1b65cd",
+    "question": "Carry on luggage, what size is too big for the overhead bin?",
+    "page": "https://www.awaytravel.com/products/carry-on-jet-black",
+    "pageTitle": "The Carry-On in Jet Black | Away",
+    "placement": "Before the section 'Have an airline in mind?'",
+    "heading": "Carry on luggage, what size is too big for the overhead bin?",
+    "text": "The size of carry-on bag allowed in the cabin varies by airline. Contact your airline to check what can fit in the overhead bin or under the seat in front of you. Check the airline that's operating the flight, which may be different from the airline you booked with.\n\nOur Carry-On measures 21.7\" x 14.4\" x 9\" (exterior) and weighs 7.5 lbs, with a capacity of 41 liters. This size is designed to fit in the overhead bins of most major airlines, including international carriers.",
+    "before": "",
+    "why": "None of the 5 AIs mentioned you for this question.",
+    "sources": [
+     {
+      "url": "https://www.tsa.gov/travel/frequently-asked-questions/what-are-size-restrictions-carry-bags",
+      "title": "What are the size restrictions for carry-on bags? | Transportation Security Administration",
+      "date": "2026-12-26"
+     }
+    ],
+    "factsUsed": [],
+    "missingFacts": [
+     "the largest carry-on size that common airlines allow in the overhead bin, with a dated source for it",
+     "the results of your airline fit chart written out as text, so the page can say which airlines the Carry-On fits"
+    ],
+    "sentences": [
+     {
+      "sentence": "Carry on luggage, what size is too big for the overhead bin?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "The size of carry-on bag allowed in the cabin varies by airline.",
+      "claim": true,
+      "from": "source",
+      "url": "https://www.tsa.gov/travel/frequently-asked-questions/what-are-size-restrictions-carry-bags",
+      "quote": "Size dimensions of carry-on baggage allowed in the cabin of the aircraft vary by airline.",
+      "block": 14,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Contact your airline to check what can fit in the overhead bin or under the seat in front of you.",
+      "claim": true,
+      "from": "source",
+      "url": "https://www.tsa.gov/travel/frequently-asked-questions/what-are-size-restrictions-carry-bags",
+      "quote": "Contact your airline to ensure what can fit in the overhead bin or under the seat in front of you.",
+      "block": 14,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Check the airline that's operating the flight, which may be different from the airline you booked with.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "check the airline that's operating the flight, which may be different from the airline you booked with.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Our Carry-On measures 21.7\" x 14.4\" x 9\" (exterior) and weighs 7.5 lbs, with a capacity of 41 liters.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "The Away Carry-On measures 21.7\" x 14.4\" x 9\" (Exterior) and weighs 7.5 lbs, with a capacity of 41 Liters.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "This size is designed to fit in the overhead bins of most major airlines, including international carriers.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "This size is designed to fit in the overhead bins of most major airlines, including international carriers.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   },
+   {
+    "itemId": "34767675-7ee1-498e-880f-f9eca70a83c0",
+    "question": "What is the best carry-on luggage size suitcase for most airlines?",
+    "page": "https://www.awaytravel.com/products/carry-on-jet-black",
+    "pageTitle": "The Carry-On in Jet Black | Away",
+    "placement": "Before the section 'Compare Sizes'",
+    "heading": "What is the best carry-on luggage size suitcase for most airlines?",
+    "text": "The Away Carry-On is designed to fit in the overhead bins of most major airlines, including international carriers. It measures 21.7\" x 14.4\" x 9\" (exterior) and weighs 7.5 lbs, with a capacity of 41 liters. The Carry-On is the standard international-compliant size.\n\nWe tested our carry-ons at JFK, EWR, LGA, STN, LGW, and LHR to see how each size fits. Any airline can still make you gate check your bag if overhead space is full.",
+    "before": "",
+    "why": "None of the 4 AIs mentioned you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "an outside source, with its name and date, that lists the carry-on size limits of major airlines",
+     "the names of the airlines where your tests showed that The Carry-On fits in the sizer"
+    ],
+    "sentences": [
+     {
+      "sentence": "What is the best carry-on luggage size suitcase for most airlines?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 2
+     },
+     {
+      "sentence": "The Away Carry-On is designed to fit in the overhead bins of most major airlines, including international carriers.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "The Away Carry-On measures ... This size is designed to fit in the overhead bins of most major airlines, including international carriers.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "It measures 21.7\" x 14.4\" x 9\" (exterior) and weighs 7.5 lbs, with a capacity of 41 liters.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "The Away Carry-On measures 21.7\" x 14.4\" x 9\" (Exterior) and weighs 7.5 lbs, with a capacity of 41 Liters.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "The Carry-On is the standard international-compliant size.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "The Carry-On is the smaller, standard international-compliant size.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "We tested our carry-ons at JFK, EWR, LGA, STN, LGW, and LHR to see how each size fits.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "We tested our carry-ons at JFK, EWR, LGA, STN, LGW, and LHR to see how each size fits",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "Any airline can still make you gate check your bag if overhead space is full.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "any airline can still make you gate check your bag if overhead space is full",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   },
+   {
+    "itemId": "a83ed473-1040-4872-a98c-8e89b58ca66a",
+    "question": "What is the best bag size for carry on luggage, and which bags fit it?",
+    "page": "https://www.awaytravel.com/products/carry-on-jet-black",
+    "pageTitle": "The Carry-On in Jet Black | Away",
+    "placement": "After the section 'Compare Sizes'",
+    "heading": "What is the best bag size for carry on luggage, and which bags fit it?",
+    "text": "The Carry-On is our smallest suitcase, sized to fit in all overhead bins and perfect for quick trips. It is the standard international-compliant size. The Carry-On measures 21.7\" x 14.4\" x 9\" on the exterior and weighs 7.5 lbs, with a capacity of 41 Liters. This size is designed to fit in the overhead bins of most major airlines, including international carriers. It's sized for about 5-7 full outfits.\n\nThe Bigger Carry-On is approximately one inch larger in each dimension (22.7\" x 15.4\" x 9.6\") and offers 8 more liters of packing space (49L).",
+    "before": "",
+    "why": "3 of 5 AIs didn't mention you for this question.",
+    "sources": [],
+    "factsUsed": [],
+    "missingFacts": [
+     "an outside source, with its date, that states the carry-on size limits of major airlines",
+     "a written list of the airlines where your carry-on sizes passed your sizer tests, so it can be named in the text"
+    ],
+    "sentences": [
+     {
+      "sentence": "What is the best bag size for carry on luggage, and which bags fit it?",
+      "claim": false,
+      "from": null,
+      "url": null,
+      "quote": null,
+      "block": null,
+      "carries": null,
+      "dropped": null,
+      "answeredBy": 4
+     },
+     {
+      "sentence": "The Carry-On is our smallest suitcase, sized to fit in all overhead bins and perfect for quick trips.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "The Carry-On is our smallest suitcase, sized to fit in all overhead bins and perfect for quick trips.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "It is the standard international-compliant size.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "The Carry-On is the smaller, standard international-compliant size.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "The Carry-On measures 21.7\" x 14.4\" x 9\" on the exterior and weighs 7.5 lbs, with a capacity of 41 Liters.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "The Away Carry-On measures 21.7\" x 14.4\" x 9\" (Exterior) and weighs 7.5 lbs, with a capacity of 41 Liters.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "This size is designed to fit in the overhead bins of most major airlines, including international carriers.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "This size is designed to fit in the overhead bins of most major airlines, including international carriers.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "It's sized for about 5-7 full outfits.",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "It's sized for about 5-7 full outfits.",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     },
+     {
+      "sentence": "The Bigger Carry-On is approximately one inch larger in each dimension (22.7\" x 15.4\" x 9.6\") and offers 8 more liters of packing space (49L).",
+      "claim": true,
+      "from": "page",
+      "url": "https://www.awaytravel.com/products/carry-on-jet-black",
+      "quote": "The Bigger Carry-On is approximately one inch larger in each dimension (22.7\" x 15.4\" x 9.6\") and offers 8 more liters of packing space (49L).",
+      "block": 1,
+      "carries": true,
+      "dropped": null,
+      "answeredBy": null
+     }
+    ],
+    "removedSentences": []
+   }
+  ],
+  "otherItems": [
+   {
+    "itemId": "44f3bde0-2521-416a-ba32-e7cc78468652",
+    "kind": "door",
+    "title": "ChatGPT, Claude and Perplexity only see 78% of the text on /",
+    "page": "https://www.awaytravel.com/",
+    "text": "Note for the developer. On 2026-12-26 I fetched these pages twice: once as plain HTML (no JavaScript, the way OpenAI's, Anthropic's and Perplexity's robots read) and once rendered in a browser. I compared the content words (unique words of four letters or more):\n\n    https://www.awaytravel.com/\n      271 of 349 content words are in the plain HTML (78%)\n      words a browser shows that the HTML lacks, for example: verified, will, applied, checkout, information, modal, ship, country, flag, currently, shopping, united\n\nThe text that is missing from the plain HTML is added by JavaScript in the browser. Make the server send it in the HTML itself: server-side rendering, static generation or prerendering of these pages. Google renders JavaScript, so this is about the other robots.\n\nCheck afterwards with:  curl -sL https://www.awaytravel.com/ | grep -ci \"wild\"\nA count above 0 means the word is now in the HTML.",
+    "why": "Some of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.",
+    "sources": [
+     {
+      "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+      "title": null,
+      "date": "2026-11-07",
+      "written": "2024-12-17"
+     }
+    ]
+   }
+  ]
+ },
+ "sourceHunter": {
+  "huntId": "c71aadee-0d3b-4edb-90aa-5719a7ff5f34",
+  "ranAt": "2026-12-26T19:42:57.479Z",
+  "trigger": "day1",
+  "pages": 22,
+  "drafts": 2,
+  "draftsCountedFromItems": 2,
+  "listingSites": 0,
+  "couldNotLook": null,
+  "readOutcomes": {
+   "ok": 11,
+   "other": 1,
+   "direct": 0,
+   "noTime": 0,
+   "rate429": 0,
+   "refused": 2,
+   "timeout": 0,
+   "noBudget": 0,
+   "credits402": 0,
+   "retries429": 0,
+   "directAfter402": 0
+  },
+  "leftOut": {
+   "pages": [
+    {
+     "url": "https://travelpro.com/pages/carry-on-luggage-size-by-airline",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.samsonite.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://travelpro.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://monos.com/",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://travelpro.com/blogs/the-travelpro-blog/carry-on-dimensions-decoded-what-22-14-9-really-means",
+     "why": "competitor_site"
+    },
+    {
+     "url": "https://www.iata.org/en/programs/ops-infra/baggage/passenger-baggage-rules",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.briggs-riley.com/pages/carry-on-luggage-sizes-dimensions-by-airline",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://altmanluggage.com/products/samsonite-outline-pro-22-x-14-x-9-carry-on-spinner?variant=40142872707157",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.cabinzero.com/pages/carry-on-luggage-size",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.level8cases.com/blogs/blog/airline-carry-on-luggage-size-limitation-guide",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.luggagefactory.com/products/aerolite-22x14x9o-american-united-delta-airlines-max-abs-hardshell-luggage-suitcase-spinner-carry-on?variant=5885920772128",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.luggex.com/blogs/carry-on/what-size-is-carry-on-luggage-a-2026-airline-size-guide",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://shop.peacefrogstravel.com/products/travelpro-maxlite-5-compact-carry-on-spinner-pfto?variant=42486865330242",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.transportation.gov/airconsumer/plane-talk-tips-avoiding-baggage-issues",
+     "why": "sorted_other"
+    },
+    {
+     "url": "https://www.travelerchoice.com/blogs/all-blogs/best-22-x-14-x-9-carry-on-luggage",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.walmart.com/ip/iFLY-Hardside-Volt-20-Carry-on-Luggage-Silver/18274403824",
+     "why": "sorted_vendor"
+    },
+    {
+     "url": "https://www.nytimes.com/wirecutter/reviews/best-hard-shell-carry-on-luggage",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://luggagefortravel.com/carry-on-size-by-airline",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://travel.yahoo.com/advice/travel-tips/articles/frequent-flyers-share-carry-ons-141600290.html",
+     "why": "over_list_cap"
+    },
+    {
+     "url": "https://www.businessinsider.com/guides/travel/best-carry-on-bag",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.outdoorgearlab.com/topics/travel/best-carry-on-luggage",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.bestoftheyear.net/us/travel/luggage/best-carry-on-luggage-2027",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://carryandroam.com/best-luggage",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-checked-luggage",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.kayak.com/news/carry-on-luggage-size/?msockid=2162b9187e1c613e309aafb37f7b60fe",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.kayak.com/news/carry-on-luggage-size/?msockid=3abdab9549346d0b3e95bdfa48736c2d",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://luggagefortravel.com/luggage-reviews/best-carry-on-luggage",
+     "why": "names_customer"
+    },
+    {
+     "url": "https://www.nytimes.com/wirecutter/reviews/best-checked-luggage",
+     "why": "not_read"
+    },
+    {
+     "url": "https://freakingnomads.com/best-carry-on-luggage-for-digital-nomads",
+     "why": "no_address"
+    },
+    {
+     "url": "https://luggagetalk.com/best-checked-luggage",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.nerdwallet.com/travel/learn/tsa-carry-on-restrictions",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.nytimes.com/wirecutter/reviews/best-carry-on-travel-bags",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.outdoorgearlab.com/topics/travel/best-luggage?specs=n&sort_field=3",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://pack-verdict.com/guides/best-checked-luggage-2026",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://preppedtrip.com/articles/best-checked-luggage",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://reviews.chicagotribune.com/travel/luggage/best-carry-ons",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-carry-on-luggage-1192963",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://shopping.yahoo.com/style/luggage/articles/best-carry-luggage-beat-overhead-152511770.html",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://the-gadgeteer.com/2026/09/06/best-hard-shell-carry-on-suitcases",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.thediscoveriesof.com/best-cabin-luggage",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://top100sales.com/articles/top-10-carry-on-luggage",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://travel.yahoo.com/gear/article/best-carry-on-luggage-200846622.html",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://www.travelandleisure.com/best-international-carry-on-luggage-7866989",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://travelbagexperts.com/best-carry-on-luggage",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://travelspender.com/best-checked-luggage",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://upgradedpoints.com/travel/airlines/checked-luggage-size-chart-allowances",
+     "why": "over_read_cap"
+    },
+    {
+     "url": "https://flightsizer.com/airline-approved-carry-on-luggage",
+     "why": "over_read_cap"
+    }
+   ],
+   "counts": {
+    "not_read": 1,
+    "no_address": 1,
+    "sorted_other": 2,
+    "over_list_cap": 3,
+    "over_read_cap": 18,
+    "sorted_vendor": 10,
+    "names_customer": 8,
+    "competitor_site": 5
+   }
+  },
+  "namesNotOnPage": [
+   {
+    "url": "https://carryandroam.com/best-checked-luggage",
+    "names": [
+     "Briggs & Riley",
+     "Delsey Paris",
+     "Monos"
+    ]
+   },
+   {
+    "url": "https://www.flyingscanner.com/blog/carry-on-size-limits-us-airlines",
+    "names": [
+     "Travelpro",
+     "Samsonite"
+    ]
+   },
+   {
+    "url": "https://freakingnomads.com/best-carry-on-luggage-for-digital-nomads",
+    "names": [
+     "Briggs & Riley"
+    ]
+   }
+  ],
+  "cost": {
+   "llmCalls": 4,
+   "scrapes": 14,
+   "reads": {
+    "ok": 11,
+    "other": 1,
+    "direct": 0,
+    "noTime": 0,
+    "rate429": 0,
+    "refused": 2,
+    "timeout": 0,
+    "noBudget": 0,
+    "credits402": 0,
+    "retries429": 0,
+    "directAfter402": 0
+   }
+  },
+  "items": [
+   {
+    "domain": "nytimes.com",
+    "page": "https://www.nytimes.com/wirecutter/reviews/best-checked-luggage",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 2,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "carryandroam.com",
+    "page": "https://carryandroam.com/best-checked-luggage",
+    "title": "Best Checked Luggage: 6 Picks for Trips of Every Length",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": "(role address at carryandroam.com)",
+    "draftSubject": "An Away bag for your checked picks?",
+    "draftBody": "Hi,\n\nYour checked luggage guide says the top pick's main complaint is durability, with some owners reporting it broke after first use.\n\nAway makes award-winning luggage and bags thoughtfully designed for travel. The range covers luggage, carry-ons, packing cubes, duffles and backpacks.\n\nWould you consider looking at an Away bag for your six picks?\n\nBest,\nAway"
+   },
+   {
+    "domain": "flightsizer.com",
+    "page": "https://flightsizer.com/airline-approved-carry-on-luggage",
+    "title": "Airline Approved Carry-On Luggage, Checked",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Monos",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "flyingscanner.com",
+    "page": "https://www.flyingscanner.com/blog/carry-on-size-limits-us-airlines",
+    "title": "Carry-On Luggage Size 2026: Limits for Every US Airline",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [],
+    "status": "new",
+    "draftTo": "(role address at flyingscanner.com)",
+    "draftSubject": "A carry-on example for your size guide?",
+    "draftBody": "Hi,\n\nQuick one. I'd like to suggest Away as an example bag for your \"One bag size for every airline?\" section.\n\nYour page shows that a 22 x 14 x 9 inch bag fits every major US airline. That is the question readers ask before they buy a bag. Away makes award-winning luggage designed for travel, including carry-ons, packing cubes and backpacks.\n\nWould a carry-on example fit that section, or do you keep the page brand-free?\n\nBest,\nAway"
+   },
+   {
+    "domain": "freakingnomads.com",
+    "page": "https://freakingnomads.com/best-carry-on-luggage-for-digital-nomads",
+    "title": "Best Carry-On Luggage That Fits Budget Airlines (2027) | Freaking Nomads",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "luggagetalk.com",
+    "page": "https://luggagetalk.com/best-checked-luggage",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Briggs & Riley",
+     "Delsey Paris",
+     "Monos",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "nerdwallet.com",
+    "page": "https://www.nerdwallet.com/travel/learn/tsa-carry-on-restrictions",
+    "title": "TSA Carry-On Restrictions You Need to Know",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "nytimes.com",
+    "page": "https://www.nytimes.com/wirecutter/reviews/best-carry-on-travel-bags",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Briggs & Riley"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "outdoorgearlab.com",
+    "page": "https://www.outdoorgearlab.com/topics/travel/best-luggage?specs=n&sort_field=3",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Briggs & Riley",
+     "Delsey Paris",
+     "Monos",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "pack-verdict.com",
+    "page": "https://pack-verdict.com/guides/best-checked-luggage-2026",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Briggs & Riley",
+     "Delsey Paris",
+     "Monos",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "preppedtrip.com",
+    "page": "https://preppedtrip.com/articles/best-checked-luggage",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Briggs & Riley",
+     "Delsey Paris",
+     "Monos",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "reviews.chicagotribune.com",
+    "page": "https://reviews.chicagotribune.com/travel/luggage/best-carry-ons",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Monos"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "rollingstone.com",
+    "page": "https://www.rollingstone.com/product-recommendations/lifestyle/best-carry-on-luggage-1192963",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Monos"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "shopping.yahoo.com",
+    "page": "https://shopping.yahoo.com/style/luggage/articles/best-carry-luggage-beat-overhead-152511770.html",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Briggs & Riley"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "the-gadgeteer.com",
+    "page": "https://the-gadgeteer.com/2026/09/06/best-hard-shell-carry-on-suitcases",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Monos"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "thediscoveriesof.com",
+    "page": "https://www.thediscoveriesof.com/best-cabin-luggage",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Briggs & Riley"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "top100sales.com",
+    "page": "https://top100sales.com/articles/top-10-carry-on-luggage",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Monos"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "travel.yahoo.com",
+    "page": "https://travel.yahoo.com/gear/article/best-carry-on-luggage-200846622.html",
+    "title": "The 9 best carry-on luggage bags of 2026, tested by experts",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Monos",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "travelandleisure.com",
+    "page": "https://www.travelandleisure.com/best-international-carry-on-luggage-7866989",
+    "title": "The 14 Best International Carry-ons of 2026, Tested and Reviewed",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Monos",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "travelbagexperts.com",
+    "page": "https://travelbagexperts.com/best-carry-on-luggage",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Monos"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "travelspender.com",
+    "page": "https://travelspender.com/best-checked-luggage",
+    "title": null,
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "Perplexity"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Briggs & Riley",
+     "Delsey Paris",
+     "Monos",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   },
+   {
+    "domain": "upgradedpoints.com",
+    "page": "https://upgradedpoints.com/travel/airlines/checked-luggage-size-chart-allowances",
+    "title": "Checked Luggage Size and Allowance Chart for 62 Airlines",
+    "kind": "editorial",
+    "timesCited": 1,
+    "engines": [
+     "ChatGPT"
+    ],
+    "competitorsNamed": [
+     "Travelpro",
+     "Samsonite"
+    ],
+    "status": "new",
+    "draftTo": null,
+    "draftSubject": null,
+    "draftBody": null
+   }
+  ]
+ },
+ "tracyAsksSkipped": [],
+ "dayOne": {
+  "checkSavedMarkerAt": "2026-12-26T19:40:09.785Z",
+  "dayOneEmailSentAt": "2026-12-26T19:42:57.529Z",
+  "dayOneEmailSent": true,
+  "handoffsStarted": 0,
+  "fixRuns": [
+   {
+    "createdAt": "2026-12-26T19:40:09.790Z",
+    "ranAt": "2026-12-26T19:42:26.014Z",
+    "state": "saved",
+    "error": null,
+    "seconds": 136,
+    "drafts": 3,
+    "gaps": 9
+   }
+  ],
+  "hunts": [
+   {
+    "ranAt": "2026-12-26T19:42:57.479Z",
+    "pages": 22,
+    "drafts": 2
+   }
+  ]
+ },
+ "tracy": {
+  "savedAt": "2026-12-26T20:17:00.445Z",
+  "view": "●Tracy\nAI employees\nSomething is waiting for you\n\nWatcher checked 15 questions in 5 AIs. AI mentions you in 41 of 71 answers.\n\n26 Dec 2026\n\nOpen the report\nAsk Watcher\n\nFixer has 1 change and 3 texts ready that could get AI to mention you more often.\n\n26 Dec 2026\n\nRead the texts\nAsk Fixer\n\nSource Hunter found 22 pages AI trusts when it recommends others instead of you, and wrote 2 emails.\n\n26 Dec 2026\n\nOpen the list of pages\nAsk Source Hunter\n\nReady for approval\n· Source Hunter\n\nEmail to carryandroam.com\nTo\n(role address at carryandroam.com)\nSubject\nAn Away bag for your checked picks?\nHi,\n\nYour checked luggage guide says the top pick's main complaint is durability, with some owners reporting it broke after first use.\n\nAway makes award-winning luggage and bags thoughtfully designed for travel. The range covers luggage, carry-ons, packing cubes, duffles and backpacks.\n\nWould you consider looking at an Away bag for your six picks?\n\nBest,\nAway\n\n--\nSent by Away (https://awaytravel.com) through AI Brand Track. Replies go straight to [test inbox: away-1].\n\nBefore I send anything in your company’s name, I need to know awaytravel.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n26 Dec 2026\n\nConfirm your website\nEdit\nSkip\n\nReady for approval\n· Source Hunter\n\nEmail to flyingscanner.com\nTo\n(role address at flyingscanner.com)\nSubject\nA carry-on example for your size guide?\nHi,\n\nQuick one. I'd like to suggest Away as an example bag for your \"One bag size for every airline?\" section.\n\nYour page shows that a 22 x 14 x 9 inch bag fits every major US airline. That is the question readers ask before they buy a bag. Away makes award-winning luggage designed for travel, including carry-ons, packing cubes and backpacks.\n\nWould a carry-on example fit that section, or do you keep the page brand-free?\n\nBest,\nAway\n\n--\nSent by Away (https://awaytravel.com) through AI Brand Track. Replies go straight to [test inbox: away-1].\n\nBefore I send anything in your company’s name, I need to know awaytravel.com is yours. You do this once, on the email page. Nothing is sent until you approve there.\n\nThe page AI trusts (used 1 time)\n·\n26 Dec 2026\n\nConfirm your website\nEdit\nSkip\nWhat changed?\nShow me the numbers\nAdd a website",
+  "whatChanged": "What changed?\n\nThis is the first check, so there's nothing to compare with yet. Where you stand: mentioned in 41 of 71 answers.\n\nOpen the report\n·\n26 Dec 2026\n·\nHow we measure",
+  "whatChangedAt": "2026-12-26T20:17:09.590Z",
+  "showMeTheNumbers": "Show me the numbers\n\nHere are the numbers from the check on 26 Dec 2026: AI mentioned you in 41 of 71 answers, question by question and AI by AI.\n\nWhich AI answers mentioned Away, question by question. Checked December 26, 2026.\nQuestion\tChatGPT\tClaude\tPerplexity\tGemini\tGoogle's AI\nWhat is the best carry-on luggage size suitcase for most airlines?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tGoogle showed no AI answer\nWhat size of carry-on luggage do most US airlines allow?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich brands make luggage with carry-on dimensions that fit overhead bins?\tMentions you\tMentions you\tMentions you\tMentions you\tGoogle showed no AI answer\nCan you recommend a suitcase that meets standard carry-on luggage measurements?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best checked luggage to buy right now?\tMentions you\tDoesn't mention you\tMentions you\tMentions you\tGoogle showed no AI answer\nWhich checked luggage size is best for most travelers, and which brands make it?\tMentions you\tMentions you\tDoesn't mention you\tMentions you\tDoesn't mention you\nWhat are the maximum dimensions for checked luggage on US airlines?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich carry-on luggage specs matter most, and which brands meet them?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you\nWhat is the best bag size for carry on luggage, and which bags fit it?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\tDoesn't mention you\nCarry on luggage, what size is too big for the overhead bin?\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\tDoesn't mention you\nWhich brands offer the best luggage sizes for checked bags?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich luggage brands offer carry-on luggage sizes for both domestic and international flights?\tMentions you\tMentions you\tMentions you\tMentions you\tDoesn't mention you\nCan you recommend a suitcase in the largest checked in luggage size allowed?\tDoesn't mention you\tMentions you\tMentions you\tMentions you\tMentions you\nWhich suitcase brands meet airline specifications for carry on luggage?\tMentions you\tMentions you\tMentions you\tMentions you\tMentions you\nWhat is the best suitcase that matches the maximum dimension of carry on luggage?\tDoesn't mention you\tMentions you\tDoesn't mention you\tMentions you\tGoogle showed no AI answer\n\nOpen the full report\n·\n26 Dec 2026\n·\nHow we measure",
+  "showMeTheNumbersAt": "2026-12-26T20:17:18.702Z",
+  "hunterList": "●Source Hunter · Away\n\n2 left to decide. I wrote them, you decide what gets sent. Change anything you like first.\n\nEmail 1 of 2\n\nFor carryandroam.com · Best Checked Luggage: 6 Picks for Trips of Every Length\n\nTo: (role address at carryandroam.com)\n\nSubject\nEmail\n\nGoes out as “you via AI Brand Track”, replies land in [test inbox: away-1]. The page I read: carryandroam.com\n\nFirst, show me the website is yours\n\nThese emails go out in Away’s name, so before I send one I need to know awaytravel.com is yours. You do this once.\n\nAn email address on awaytravel.com\nSend me a link\nOr add a code to your website\nSkip\nMore\n\nOnly role addresses like editor@ or press@, never a person’s own. Want the whole picture? See all 22 sites (login).\n\n© AI Brand Track · Privacy · Terms",
+  "fixerPage": "●Fixer · Away\n\nFixer has 1 change and 3 texts ready that could get AI to mention you more often.\n\nWritten 26 Dec 2026. Copy the text, or share this link with whoever looks after your site. Nothing changes on your site until the text is put on the page.\n\nI held back 2 texts because I could not find where every sentence in them comes from.\n\nI write only a few texts per run, so I didn’t get to 4 questions this time.\n\nChatGPT, Claude and Perplexity only see 78% of the text on /\n\nSome of your text only appears after a script runs in the browser, and the AI tools from OpenAI, Anthropic and Perplexity don't run scripts, so they can't read that text.\n\nSource: vercel.com (written 2024-12-17, read 2026-11-07)\n\nShow for whoever runs your website\nCopy the text\nFor your page /products/carry-on-jet-black\nAnswers “Carry on luggage, what size is too big for the overhead bin?”\n\nTHE FINISHED TEXT\n\nCarry on luggage, what size is too big for the overhead bin?\n\nThe size of carry-on bag allowed in the cabin varies by airline. Contact your airline to check what can fit in the overhead bin or under the seat in front of you. Check the airline that's operating the flight, which may be different from the airline you booked with.\n\nOur Carry-On measures 21.7\" x 14.4\" x 9\" (exterior) and weighs 7.5 lbs, with a capacity of 41 liters. This size is designed to fit in the overhead bins of most major airlines, including international carriers.\n\nThe Carry-On in Jet Black | Away\n\nPage: /products/carry-on-jet-black\n\nWhere: Before the section 'Have an airline in mind?'\n\nMissing facts: the largest carry-on size that common airlines allow in the overhead bin, with a dated source for it; the results of your airline fit chart written out as text, so the page can say which airlines the Carry-On fits\n\nNone of the 5 AIs mentioned you for this question.\n\nOUTSIDE PAGES I READ FOR THIS TEXT\n\nWhat are the size restrictions for carry-on bags? | Transportation Security Administration (26 Dec 2026)\nCopy the text\nFor your page /products/carry-on-jet-black\nAnswers “What is the best carry-on luggage size suitcase for most airlines?”\nFor your page /products/carry-on-jet-black\nAnswers “What is the best bag size for carry on luggage, and which bags fit it?”\nShare link\n\nOnly facts from the site and the sources listed. If a number is missing, it is listed under “Missing facts” instead of guessed. Site: awaytravel.com."
+ },
+ "dayOneEmail": {
+  "file": "results/emails-as-arrived/away-1-day1.eml",
+  "arrivedAt": "2026-12-26T19:42:57Z",
+  "subject": "Away: AI mentions you in 41 of 71 answers"
+ }
+}
