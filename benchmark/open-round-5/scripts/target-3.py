@@ -9,7 +9,8 @@
 #   (citedPage) and quotes words (a non-empty quote). Headings are the heading candidates; the reader decides per heading
 #   whether it is a claim (rule in marking/target-3/instruction.md); a heading that is a claim counts as a sentence.
 #   Before the reading every heading candidate counts as a heading (said in the output).
-# Part 2 (needs the reading): 0 sentences "not supported"; partly supported and "not checked" are listed.
+# Part 2 (needs the reading): 0 sentences "not supported"; partly supported and "not checked" are listed. The headline
+#   counts are by `checkedAgainst` first: a "not checked" quote counts as "not checked" whatever its mark (corrected after the reading).
 # Met: 100 % of the sentences that are not headings have a page and a quote, and 0 are not supported.
 # Run from the repository root: python3 benchmark/open-round-5/scripts/target-3.py   (writes results/target-3.json)
 import json, os, collections
@@ -46,7 +47,11 @@ marks = collections.Counter(); checked = collections.Counter(); listed = []
 for s in sent:
     r = rd.get(s['id'])
     if not r: continue
-    marks[r['mark']] += 1; checked[r.get('checkedAgainst')] += 1
+    # Correction after the reading (27 Dec 2026, see README): a sentence whose quote is "not checked" is counted as
+    # "not checked", not under the reader's mark (protocol section 4, target 3: listed, and not counted as supported).
+    # The first version counted the reader's `mark` field only, so the 4 not-checked sentences showed as supported.
+    headline = 'not checked' if r.get('checkedAgainst') == 'not checked' else r['mark']
+    marks[headline] += 1; checked[r.get('checkedAgainst')] += 1
     if r['mark'] in ('partly supported', 'not supported') or r.get('checkedAgainst') in ('not checked', 'saved page text'):
         listed.append({'id': s['id'], 'sentence': s['sentence'], 'mark': r['mark'], 'checkedAgainst': r.get('checkedAgainst'), 'live': r.get('live'), 'reason': r.get('reason')})
 if R is not None:

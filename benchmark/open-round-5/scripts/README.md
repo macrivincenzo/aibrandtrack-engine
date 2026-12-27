@@ -16,7 +16,7 @@ markers' files that they read are in [`../marking/README.md`](../marking/README.
 | `target-6.py` | Target 6: seconds from "These are right" under the competitors to the first result (or the short-name question) | `data/runs.json` | `results/target-6.json` |
 | `scrub.py` | The scrub list of section 5, items 1 to 8: `scrub.py PATH...` removes them, `scrub.py --check PATH...` looks for them | any file of this folder except `PROTOCOL.md` | in place (without `--check`) |
 | `eml2text.py` | Section 7 step 6: an exported e-mail to its subject and the text of its HTML part, button and date line left out | `results/emails-as-arrived/*.eml` | prints JSON |
-| `readability-check.py` | Section 1: the readability check of the sites (run before the round) | the sites | prints |
+| `readability-check.py` | Section 1: the readability check of the sites (run before the round) | the sites | prints; the re-check of section 9 is in `results/readability-recheck.txt` |
 
 ```
 python3 benchmark/open-round-5/scripts/target-4.py
@@ -33,3 +33,9 @@ Notes:
   file is private; the session that built the data ran the check with it.
 - `target-1.py`, `target-2.py` and `target-3.py` stop with a message, or report "not yet", while their readers' files
   are not there.
+- **One correction after the reading (27 December 2026), in `target-3.py`:** its part-2 summary first counted the
+  reader's `mark` field only. The reader's format has no "not checked" mark, so the 4 sentences whose quote could not be
+  checked (`checkedAgainst` "not checked") were counted as supported (69). The protocol says "not checked" is listed and
+  not counted as supported, so the headline counts are now by `checkedAgainst` first: 65 supported, 1 partly supported,
+  4 not supported, 4 not checked. The outcome (not met) is the same either way, because of the 4 not supported. The
+  change is a few lines marked in the script; nothing else in the scripts changed after the reading.

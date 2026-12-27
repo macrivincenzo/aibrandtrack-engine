@@ -189,5 +189,9 @@
    }
   ]
  },
- "handCheck": null
+ "handCheck": {
+  "answers": 20,
+  "sameAsReference": 20,
+  "sameAsProduct": 20
+ }
 }
