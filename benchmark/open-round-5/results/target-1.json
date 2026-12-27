@@ -1,0 +1,193 @@
+{
+ "checks": [
+  {
+   "run": "fellow-1",
+   "check": "day1",
+   "answers": 66,
+   "read": 66,
+   "productNamed": 27,
+   "referenceNamed": 27,
+   "same": 66
+  },
+  {
+   "run": "fellow-1",
+   "check": "week2",
+   "answers": 65,
+   "read": 65,
+   "productNamed": 24,
+   "referenceNamed": 24,
+   "same": 65
+  },
+  {
+   "run": "fellow-1",
+   "check": "week3",
+   "answers": 67,
+   "read": 67,
+   "productNamed": 25,
+   "referenceNamed": 25,
+   "same": 67
+  },
+  {
+   "run": "away-1",
+   "check": "day1",
+   "answers": 71,
+   "read": 71,
+   "productNamed": 41,
+   "referenceNamed": 41,
+   "same": 71
+  },
+  {
+   "run": "away-1",
+   "check": "week2",
+   "answers": 70,
+   "read": 70,
+   "productNamed": 39,
+   "referenceNamed": 39,
+   "same": 70
+  },
+  {
+   "run": "away-1",
+   "check": "week3",
+   "answers": 72,
+   "read": 72,
+   "productNamed": 42,
+   "referenceNamed": 42,
+   "same": 72
+  },
+  {
+   "run": "bellroy-1",
+   "check": "day1",
+   "answers": 64,
+   "read": 64,
+   "productNamed": 43,
+   "referenceNamed": 43,
+   "same": 64
+  },
+  {
+   "run": "bellroy-1",
+   "check": "week2",
+   "answers": 64,
+   "read": 64,
+   "productNamed": 44,
+   "referenceNamed": 44,
+   "same": 64
+  },
+  {
+   "run": "bellroy-1",
+   "check": "week3",
+   "answers": 70,
+   "read": 70,
+   "productNamed": 45,
+   "referenceNamed": 45,
+   "same": 70
+  },
+  {
+   "run": "ghost-1",
+   "check": "day1",
+   "answers": 75,
+   "read": 75,
+   "productNamed": 41,
+   "referenceNamed": 41,
+   "same": 75
+  },
+  {
+   "run": "ghost-1",
+   "check": "week2",
+   "answers": 75,
+   "read": 75,
+   "productNamed": 42,
+   "referenceNamed": 42,
+   "same": 75
+  },
+  {
+   "run": "ghost-1",
+   "check": "week3",
+   "answers": 74,
+   "read": 74,
+   "productNamed": 45,
+   "referenceNamed": 45,
+   "same": 74
+  },
+  {
+   "run": "basecamp-1",
+   "check": "day1",
+   "answers": 74,
+   "read": 74,
+   "productNamed": 17,
+   "referenceNamed": 17,
+   "same": 74
+  },
+  {
+   "run": "basecamp-1",
+   "check": "week2",
+   "answers": 74,
+   "read": 74,
+   "productNamed": 14,
+   "referenceNamed": 14,
+   "same": 74
+  },
+  {
+   "run": "basecamp-1",
+   "check": "week3",
+   "answers": 73,
+   "read": 73,
+   "productNamed": 19,
+   "referenceNamed": 19,
+   "same": 73
+  },
+  {
+   "run": "tally-1",
+   "check": "day1",
+   "answers": 74,
+   "read": 74,
+   "productNamed": 59,
+   "referenceNamed": 59,
+   "same": 74
+  },
+  {
+   "run": "tally-1",
+   "check": "week2",
+   "answers": 71,
+   "read": 71,
+   "productNamed": 55,
+   "referenceNamed": 55,
+   "same": 71
+  },
+  {
+   "run": "tally-1",
+   "check": "week3",
+   "answers": 71,
+   "read": 71,
+   "productNamed": 58,
+   "referenceNamed": 58,
+   "same": 71
+  }
+ ],
+ "same": 1270,
+ "answers": 1270,
+ "notRead": [],
+ "met": true,
+ "differences": [],
+ "secondAsks": {
+  "saved": 50,
+  "read": 50,
+  "same": 48,
+  "differences": [
+   {
+    "id": "bellroy-1-week2-ask2-00",
+    "product": null,
+    "reference": false,
+    "words": "",
+    "reason": "Answer is null"
+   },
+   {
+    "id": "basecamp-1-week2-ask2-03",
+    "product": null,
+    "reference": false,
+    "words": "",
+    "reason": "The answer is empty (null), so nothing is named."
+   }
+  ]
+ },
+ "handCheck": null
+}
